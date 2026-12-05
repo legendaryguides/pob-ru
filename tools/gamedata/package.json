@@ -1,0 +1,9 @@
+{
+  "name": "pob-gamedata",
+  "private": true,
+  "type": "module",
+  "description": "Downloads raw PoE2 game files from the GGG patch CDN for src/Export",
+  "dependencies": {
+    "pathofexile-dat": "16.0.1"
+  }
+}

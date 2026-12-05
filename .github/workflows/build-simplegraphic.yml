@@ -1,0 +1,113 @@
+name: Build SimpleGraphic (RU)
+
+# Builds SimpleGraphic.dll from the upstream PathOfBuilding-SimpleGraphic sources
+# with our patch applied (Unicode glyphs in fonts + UTF-8 text input), and
+# packages it together with the Cyrillic fonts as a drop-in replacement for runtime/.
+
+on:
+  push:
+    # master/beta are written by the release workflow (update branches), nothing to build there
+    branches-ignore: [ master, beta ]
+    paths:
+      - 'SimpleGraphic/**'
+      - '.github/workflows/build-simplegraphic.yml'
+  workflow_dispatch:
+
+env:
+  # Upstream commit the patch is made against (tag v2.5.5 / master as of 2026-09)
+  SG_REPO: PathOfBuildingCommunity/PathOfBuilding-SimpleGraphic
+  SG_REF: 8694a07b7eed57a0224e113da8cea0f522fee6b9
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      TRIPLET: x64-windows-release
+      VCPKG_DEFAULT_BINARY_CACHE: ${{ github.workspace }}/vcpkg-cache
+      VCPKG_BINARY_SOURCES: 'clear;files,${{ github.workspace }}/vcpkg-cache,readwrite'
+      VCPKG_DEFAULT_TRIPLET: x64-windows-release
+      VCPKG_TARGET_TRIPLET: x64-windows-release
+      VCPKG_INSTALLED_DIR: ${{ github.workspace }}/vcpkg_installed/
+      INST_DIR: ${{ github.workspace }}/install-prefix
+    steps:
+      # Keep LF endings so the patch matches the upstream sources byte-for-byte
+      - name: Disable autocrlf
+        run: git config --global core.autocrlf false
+
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Checkout upstream SimpleGraphic
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.SG_REPO }}
+          ref: ${{ env.SG_REF }}
+          path: sg
+          submodules: recursive
+
+      # Upstream stores these files with CRLF; normalise both sides to LF so the
+      # patch applies regardless of how the runner checks files out.
+      - name: Apply RU patch
+        working-directory: sg
+        shell: bash
+        run: |
+          git --version
+          files="engine/render/r_font.cpp ui_main.cpp ui_main.h"
+          git ls-files --eol $files
+          sed -i 's/\r$//' $files
+          sed 's/\r$//' ../SimpleGraphic/ru-unicode.patch > "$RUNNER_TEMP/ru-unicode.patch"
+          git apply --verbose --whitespace=nowarn "$RUNNER_TEMP/ru-unicode.patch"
+
+      - name: Prepare cache directory
+        shell: powershell
+        run: mkdir -Force ${{ env.VCPKG_DEFAULT_BINARY_CACHE }}
+
+      - name: Cache vcpkg dependencies
+        uses: actions/cache@v6
+        with:
+          path: ${{ env.VCPKG_DEFAULT_BINARY_CACHE }}
+          key: vcpkg-${{ runner.os }}-${{ env.SG_REF }}-${{ github.run_id }}
+          restore-keys: |
+            vcpkg-${{ runner.os }}-${{ env.SG_REF }}-
+            vcpkg-${{ runner.os }}-
+
+      - name: Bootstrap vcpkg
+        working-directory: sg
+        shell: powershell
+        run: .\vcpkg\bootstrap-vcpkg.bat
+
+      # bash, not PowerShell: PowerShell splits "-DFOO=path.cmake" at the dot
+      - name: Configure
+        working-directory: sg
+        shell: bash
+        run: >
+          cmake -S . -B build
+          "-DCMAKE_TOOLCHAIN_FILE=vcpkg/scripts/buildsystems/vcpkg.cmake"
+          "-DCMAKE_INSTALL_PREFIX=$INST_DIR"
+          "-DVCPKG_INSTALLED_DIR=$VCPKG_INSTALLED_DIR"
+          "-DVCPKG_TARGET_TRIPLET=$VCPKG_TARGET_TRIPLET"
+
+      - name: Build
+        working-directory: sg
+        run: cmake --build build --config Release -t INSTALL
+
+      - name: Package runtime
+        shell: powershell
+        run: |
+          $out = "${{ github.workspace }}/runtime-ru"
+          New-Item -ItemType Directory -Force "$out/SimpleGraphic/Fonts" | Out-Null
+          Copy-Item "${{ env.INST_DIR }}/*.dll" $out
+          Copy-Item "SimpleGraphic/fonts/*" "$out/SimpleGraphic/Fonts"
+          Get-ChildItem $out -Recurse -File | Select-Object -ExpandProperty FullName
+
+      - name: Upload runtime
+        uses: actions/upload-artifact@v7
+        with:
+          name: runtime-ru
+          path: ${{ github.workspace }}/runtime-ru
+
+      - name: Upload symbols
+        uses: actions/upload-artifact@v7
+        with:
+          name: SimpleGraphic-pdb
+          path: sg/build/Release/SimpleGraphic.pdb

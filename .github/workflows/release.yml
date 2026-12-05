@@ -1,0 +1,92 @@
+name: Release
+
+# Tag v<version> (e.g. `git tag v0.1.0 && git push origin v0.1.0`) builds the portable zip and
+# the installer, publishes a GitHub Release, and force-pushes the tagged tree with the release
+# manifest.xml to the `master` and `beta` branches. Installed copies check those branches for
+# updates (tools/release/build-release.ps1 points manifest.xml at them).
+#
+# Manual run (Actions -> Release -> Run workflow) only builds and uploads the files as an
+# artifact: no release, no branch push.
+
+on:
+  push:
+    tags: [ 'v*' ]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version number for a test build (e.g. 0.1.0-test)'
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Version
+        id: ver
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install Inno Setup
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) {
+            choco install innosetup -y --no-progress
+          }
+
+      - name: Build zip and installer
+        shell: pwsh
+        run: ./tools/release/build-release.ps1 -Version "${{ steps.ver.outputs.version }}" -Repo "${{ github.repository }}"
+
+      - name: Check the installer was built
+        shell: bash
+        run: test -f "dist/PathOfBuilding-PoE2-RU-Setup-${{ steps.ver.outputs.version }}.exe"
+
+      - name: Upload test build
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-${{ steps.ver.outputs.version }}
+          path: |
+            dist/*.zip
+            dist/*.exe
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push'
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.ver.outputs.version }}
+        run: |
+          cat > notes.md <<EOF
+          **Установщик**: \`PathOfBuilding-PoE2-RU-Setup-$VERSION.exe\` - ставится без прав администратора, обновляется сам.
+          **Без установки**: \`PathOfBuilding-PoE2-RU-$VERSION.zip\` - распаковать и запустить \`Path of Building-PoE2.exe\`.
+
+          Если Windows пишет «Windows защитила ваш компьютер»: «Подробнее» -> «Выполнить в любом случае».
+          Если программа не запускается с ошибкой про SimpleGraphic.dll - выключите Smart App Control (Безопасность Windows -> Управление приложениями/браузером).
+          EOF
+          gh release create "$GITHUB_REF_NAME" \
+            "dist/PathOfBuilding-PoE2-RU-Setup-$VERSION.exe" \
+            "dist/PathOfBuilding-PoE2-RU-$VERSION.zip" \
+            --title "$GITHUB_REF_NAME" --notes-file notes.md
+
+      - name: Publish update branches
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp dist/manifest.xml manifest.xml
+          git add manifest.xml
+          git commit -m "Release ${{ steps.ver.outputs.version }}"
+          git push --force origin HEAD:refs/heads/master HEAD:refs/heads/beta

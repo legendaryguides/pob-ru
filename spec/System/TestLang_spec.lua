@@ -1,0 +1,103 @@
+describe("TestLang", function()
+	local function hasCyrillic(s) return s and s:find("[\208\209]") ~= nil end
+
+	it("translates gems and keeps the English data intact", function()
+		local gem = data.gems["Metadata/Items/Gems/SkillGemFireball"]
+		assert.is_true(hasCyrillic(L.gemName(gem)))
+		assert.are.equal("Fireball", gem.name)
+		assert.are.equal("No Such Gem", L.gemName({ id = "Metadata/Items/Gems/NoSuchGem", name = "No Such Gem" }))
+		assert.is_true(L.missing["gem:Metadata/Items/Gems/NoSuchGem:name"])
+	end)
+
+	it("translates bases, item classes and unique names", function()
+		assert.are.equal("Золотое кольцо", L.base("Gold Ring"))
+		assert.are.equal("Кольца", L.itemClass("Ring"))
+		assert.are.equal("Андвариус", L.uniqueName("Andvarius"))
+		assert.are.equal("No Such Base", L.base("No Such Base"))
+		assert.is_true(L.missing["base:No Such Base"])
+	end)
+
+	it("picks the affix form that agrees with the base", function()
+		-- Gold Ring is neuter (NS), Iron Ring too; a masculine base gets the MS form
+		assert.are.equal("Крепкое", L.affix("IncreasedLife1", "Gold Ring"))
+		assert.are.equal("силача", L.affix("Strength1", "Gold Ring"))
+		assert.is_truthy(L.affix("IncreasedLife1"))
+	end)
+
+	it("names unique and rare items", function()
+		local unique = new("Item"):Item("Rarity: UNIQUE\nAndvarius\nGold Ring\nImplicits: 0\n10% increased Rarity of Items found")
+		assert.are.equal("Андвариус", L.itemTitle(unique))
+		assert.are.equal("Андвариус, Золотое кольцо", L.itemName(unique))
+		local rare = new("Item"):Item("Rarity: RARE\nDoom Loop\nGold Ring\nImplicits: 0\n+15 to maximum Life")
+		assert.are.equal("Doom Loop", L.itemTitle(rare))
+		assert.are.equal("Doom Loop, Золотое кольцо", L.itemName(rare))
+		local normal = new("Item"):Item("Rarity: NORMAL\nGold Ring\nImplicits: 0")
+		assert.are.equal("Золотое кольцо", L.itemName(normal))
+	end)
+
+	it("translates mod lines and falls back to English", function()
+		assert.are.equal("+15 к максимуму здоровья", L.modLine("+15 to maximum Life"))
+		assert.are.equal("Cannot use Life Flasks", L.modLine("Cannot use Life Flasks"))
+		assert.is_true(L.missing["mod:Cannot use Life Flasks"])
+	end)
+
+	it("groups mod lines that form one modifier", function()
+		local groups = L.modLineGroups({
+			"Enemies take (5-10)% increased Damage for each Elemental Ailment type among",
+			"your Ailments on them",
+			"+15 to maximum Life",
+		})
+		assert.are.equal(2, #groups)
+		assert.are.same({ 1, 2 }, { groups[1].first, groups[1].count })
+		assert.is_true(hasCyrillic(groups[1].lines[1]))
+		assert.are.same({ 3, 1 }, { groups[2].first, groups[2].count })
+	end)
+
+	it("returns Russian flavour text by id", function()
+		local lines = L.flavourText("FourUniqueBodyStr1", { "English" })
+		assert.is_true(hasCyrillic(lines[1]))
+		assert.are.same({ "English" }, L.flavourText("NoSuchFlavour", { "English" }))
+	end)
+
+	it("translates UI strings and records missing ones", function()
+		assert.are.equal("Zzz Untranslated", T("Zzz Untranslated"))
+		assert.is_true(L.missing["ui:Zzz Untranslated"])
+		assert.are.equal("Дарует умение: Огненный шар", Tf("Grants Skill: {0}", "Огненный шар"))
+	end)
+
+	it("reports translation coverage", function()
+		local report = LoadModule("Modules/LangReport")
+		local text = report.format(report.build())
+		assert.is_truthy(text:find("Unique mod lines", 1, true))
+		local translated, total = text:match("Unique mod lines %(selected variant%)%s+(%d+) of%s+(%d+)")
+		assert.is_true(tonumber(translated) / tonumber(total) >= 0.97, text:match("^(.-)\n\n"))
+	end)
+
+	it("translates control texts when drawn, keeping colour codes and a trailing colon", function()
+		assert.are.equal("Дерево", L.ui("Tree"))
+		assert.are.equal("^7Сохранить", L.ui("^7Save"))
+		assert.are.equal("Оружие 1:", L.ui("Weapon 1:"))
+		assert.are.equal("Zzz Unknown", L.ui("Zzz Unknown"))
+		assert.is_true(L.uiMissing["Zzz Unknown"])
+		assert.are.equal(12, L.ui(12))
+	end)
+
+	it("translates breakdown lines with numbers through templates", function()
+		assert.are.equal("x 1.20 ^8(повышение/снижение)", L.uiLine("x 1.20 ^8(increased/reduced)"))
+		assert.are.equal("    979.5 входящего урона", L.uiLine("    979.5 incoming damage"))
+		-- colour codes with digits stay as they are
+		assert.are.equal("^x33FF7712 Zzz", L.uiLine("^x33FF7712 Zzz"))
+	end)
+
+	it("writes interface texts shown without a translation", function()
+		L.ui("Zzz Missing Caption")
+		local path = os.tmpname()
+		L.writeUiMissing(path)
+		local file = io.open(path, "rb")
+		local text = file:read("*a")
+		file:close()
+		os.remove(path)
+		assert.is_truthy(text:find("Zzz Missing Caption", 1, true))
+		assert.is_falsy(text:find("[\208\209]"))
+	end)
+end)
