@@ -48,17 +48,18 @@ local function getScope(scopeName)
 	end
 end
 
-local function matchLimit(lang, val, quality)
+local function matchLimitBy(lang, val, quality, field)
 	for _, desc in ipairs(lang) do
 		if quality or not desc.gem_quality then -- Skip gem_quality lines for regular mods
 			local match = true
 			for i, limit in ipairs(desc.limit) do
+				local value = val[i][field]
 				if limit[1] == "!" then
-					if val[i].min == limit[2] then
+					if value == limit[2] then
 						match = false
 						break
 					end
-				elseif (limit[2] ~= "#" and val[i].min > limit[2]) or (limit[1] ~= "#" and val[i].min < limit[1]) then
+				elseif (limit[2] ~= "#" and value > limit[2]) or (limit[1] ~= "#" and value < limit[1]) then
 					match = false
 					break
 				end
@@ -66,6 +67,20 @@ local function matchLimit(lang, val, quality)
 			if match then
 				return desc
 			end
+		end
+	end
+end
+
+-- The variant is picked by the low end of a range. A range from 0 ("(0-30)% increased", unique
+-- mods) matches no variant that way, so then the high end is tried.
+local function matchLimit(lang, val, quality)
+	local desc = matchLimitBy(lang, val, quality, "min")
+	if desc then
+		return desc
+	end
+	for _, v in ipairs(val) do
+		if v.min ~= v.max then
+			return matchLimitBy(lang, val, quality, "max")
 		end
 	end
 end

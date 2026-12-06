@@ -382,32 +382,77 @@ local function radiusPrefix(kind)
 	return radiusPrefixes[kind] or nil
 end
 
--- Russian text of "Allocates {0}" (a passive_hash description: the value is a node)
-local allocatesTemplate
-local function translateAllocates(line)
-	local name = line:match("^Allocates (.+)$")
-	local ruName = name and L.nodeNameByEnglish(name)
-	if not ruName then
-		return nil
-	end
-	if allocatesTemplate == nil then
-		allocatesTemplate = false
-		local scope = data.describeStats.getScope(ITEM_SCOPE)
-		for _, template in ipairs(getFileTemplates(ITEM_SCOPE).list) do
-			if template.variant.text == "Allocates {0}" then
-				local ruDescription = scope.ru[template.index]
-				local text = ruDescription and ruDescription[1] and ruDescription[1][1] and ruDescription[1][1].text
-				if text and text:find("{0}", 1, true) then
-					allocatesTemplate = text
-					break
-				end
-			end
+-- Descriptions whose value is a passive node (passive_hash): "Allocates {0}", "Passives in Radius
+-- of {} can be Allocated without being connected to your tree". PoB writes the node name in the
+-- line (on one line, case may differ), so the English text is matched with the name captured.
+local function hasPassiveHash(variant)
+	for _, entry in ipairs(variant) do
+		if type(entry) == "table" and entry.k == "passive_hash" then
+			return true
 		end
 	end
-	if not allocatesTemplate then
-		return nil
+	return false
+end
+
+local passiveHashTemplates
+local function getPassiveHashTemplates()
+	if passiveHashTemplates then
+		return passiveHashTemplates
 	end
-	return (allocatesTemplate:gsub("{0}", function() return ruName end))
+	passiveHashTemplates = { }
+	local scope = data.describeStats.getScope(ITEM_SCOPE)
+	for _, template in ipairs(getFileTemplates(ITEM_SCOPE).list) do
+		local ruDescription = hasPassiveHash(template.variant) and scope.ru[template.index]
+		local russian
+		for _, variant in ipairs(ruDescription and ruDescription[1] or { }) do
+			if not russian and hasPassiveHash(variant) then
+				russian = variant.text:gsub("\n", "\n")
+			end
+		end
+		local english = template.variant.text:gsub("\n", "\n"):gsub("%s+", " ")
+		local before, after = english:match("^(.-){0?}(.*)$")
+		if russian and before and russian:find("{0?}") then
+			t_insert(passiveHashTemplates, {
+				pattern = "^" .. escapePattern(before:lower()) .. "()(.+)()" .. escapePattern(after:lower()) .. "$",
+				russian = russian,
+			})
+		end
+	end
+	return passiveHashTemplates
+end
+
+-- Russian lines of a passive_hash description, or nil
+local function translatePassiveHash(line)
+	local normalised = line:gsub("%s+", " ")
+	local lower = normalised:lower()
+	for _, template in ipairs(getPassiveHashTemplates()) do
+		local from, _, to = lower:match(template.pattern)
+		local ruName = from and L.nodeNameByEnglish(normalised:sub(from, to - 1))
+		if ruName then
+			local russian = template.russian:gsub("{0?}", function() return ruName end)
+			local lines = { }
+			for ruLine in (russian .. "\n"):gmatch("([^\n]*)\n") do
+				t_insert(lines, ruLine)
+			end
+			return lines
+		end
+	end
+end
+
+-- "Grants 4 Passive Skill Point(s)", "100 Passive Skill Points become Weapon Set Skill Points":
+-- written by the PoB tree export; the game's texts are in ClientStrings (UI.lua)
+local function translatePassivePoints(line)
+	local count, key = line:match("^Grants (%d+) Passive Skill Points?$")
+	if count then
+		key = count == "1" and "Grants {0} Passive Skill Point" or "Grants {0} Passive Skill Points"
+	else
+		count = line:match("^(%d+) Passive Skill Points? becomes? a?%s?Weapon Set Skill Points?$")
+		key = count and (count == "1" and "{0} Passive Skill Point becomes a Weapon Set Skill Point"
+			or "{0} Passive Skill Points become Weapon Set Skill Points")
+	end
+	if key and T(key) ~= key then
+		return Tf(key, count)
+	end
 end
 
 -- A translator for the stat description scope scopeName (with its parent files)
@@ -459,10 +504,41 @@ local function newTranslator(scopeName, reverse)
 	-- Returns the Russian lines and how many English lines they replace, or nil.
 	function translator.translate(lines, start, context)
 		local first = lines[start]:gsub("^%s+", ""):gsub("%s+$", "")
+		-- "Bonded: <mod>" (shaman runes): the caption is ClientStrings ItemDisplayShamanOnly
+		local bondedFrom, bondedTo = "Bonded:", T("Bonded:")
+		if reverse then
+			bondedFrom, bondedTo = bondedTo, bondedFrom
+		end
+		if bondedTo ~= bondedFrom and first:sub(1, #bondedFrom + 1) == bondedFrom .. " " then
+			local rest = { }
+			for i = start, #lines do
+				rest[i - start + 1] = lines[i]
+			end
+			rest[1] = first:sub(#bondedFrom + 2)
+			local translated, count = translator.translate(rest, 1, context)
+			if translated then
+				-- A copy: the translated lines can be cached
+				local out = { bondedTo .. " " .. translated[1] }
+				for i = 2, #translated do
+					out[i] = translated[i]
+				end
+				return out, count
+			end
+		end
 		-- PoB-written lines ("Grants Skill", "Allocates") only in the English -> Russian direction
-		local special = not reverse and (translateGrantedSkill(first) or translateAllocates(first))
-		if special then
-			return { special }, 1
+		if not reverse then
+			local granted = translateGrantedSkill(first)
+			if granted then
+				return { granted }, 1
+			end
+			local passiveHash = translatePassiveHash(first)
+			if passiveHash then
+				return passiveHash, 1
+			end
+			local points = translatePassivePoints(first)
+			if points then
+				return { points }, 1
+			end
 		end
 		-- Longest match first: a modifier spanning lines is more specific than its first line alone
 		for count = math.min(MAX_LINES, #lines - start + 1), 1, -1 do

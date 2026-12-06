@@ -114,7 +114,57 @@ local function getMaps()
 			t_insert(maps.grants, { pattern = pattern, order = order, english = english })
 		end
 	end
+	-- Item lines the client writes from ClientStrings (flask and charm properties): Russian
+	-- pattern -> English text, so PoB treats them as for an item copied in the English client
+	maps.lineTemplates = { }
+	for _, english in ipairs({
+		"Recovers {0} Life over {1} Second", "Recovers {0} Life over {1} Seconds",
+		"Recovers {0} Life every {1} Second", "Recovers {0} Life every {1} Seconds",
+		"Recovers {0} Mana over {1} Second", "Recovers {0} Mana over {1} Seconds",
+		"Recovers {0} Mana every {1} Second", "Recovers {0} Mana every {1} Seconds",
+		"Lasts {0} Second", "Lasts {0} Seconds", "Protects you from {0} Damage from Hits",
+		"Consumes {0} of {1} Charge on use", "Consumes {0} of {1} Charges on use",
+		"Currently has {0} Charge", "Currently has {0} Charges",
+		"Currently has {0} of {1} Charge", "Currently has {0} of {1} Charges",
+	}) do
+		local russian = T(english)
+		if russian ~= english then
+			local order = { }
+			local pattern = "^" .. escapePattern(russian):gsub("{(%d)}", function(i)
+				t_insert(order, tonumber(i))
+				return "(%S+)"
+			end) .. "$"
+			t_insert(maps.lineTemplates, { pattern = pattern, order = order, english = english })
+		end
+	end
 	return maps
+end
+
+-- English text of a flask or charm property line, or nil. The Russian singular and plural
+-- texts are the same ("за {1} сек."), so the English singular is taken only for a count of 1
+-- (the last value: "over {1} Second", "Currently has {0} Charge")
+local function translateLineTemplate(line)
+	for _, rule in ipairs(getMaps().lineTemplates) do
+		local captures = { line:match(rule.pattern) }
+		if captures[1] then
+			local values = { }
+			local last = 0
+			for i, index in ipairs(rule.order) do
+				values[index] = captures[i]
+				last = math.max(last, index)
+			end
+			local singular = rule.english:match(" Second$") or rule.english:match(" Charge$") or rule.english:match(" Charge on use$")
+			if not singular or tonumber(values[last]) == 1 then
+				return (rule.english:gsub("{(%d)}", function(i) return values[tonumber(i)] or "" end))
+			end
+		end
+	end
+end
+
+-- Advanced copy (Ctrl+Alt+C) writes the roll range after a value: "25(20-30)" -> "25".
+-- Decimals with a comma ("1,50") -> "1.50", as PoB and the stat descriptions write them.
+local function normaliseValues(line)
+	return (line:gsub("(%d)%(%-?[%d%.,]+%-%-?[%d%.,]+%)", "%1"):gsub("(%d),(%d)", "%1.%2"))
 end
 
 local function translateCaption(caption)
@@ -202,8 +252,10 @@ function M.toEnglish(raw)
 	local reverse = LoadModule("Modules/ModLineTranslator").reverseForScope()
 	local lines = { }
 	for line in (raw:gsub("\r", "") .. "\n"):gmatch("([^\n]*)\n") do
-		if trim(line) ~= "" then
-			t_insert(lines, trim(line))
+		line = trim(line)
+		-- Advanced copy: "{ Префикс ... }" headers of modifiers carry nothing PoB needs
+		if line ~= "" and not line:match("^{.*}$") then
+			t_insert(lines, normaliseValues(line))
 		end
 	end
 	local out, dropped = { }, { }
@@ -248,6 +300,8 @@ function M.toEnglish(raw)
 			t_insert(out, m.flags[line])
 		elseif line:sub(1, #m.requires) == m.requires then
 			t_insert(out, translateRequires(line:sub(#m.requires + 1)))
+		elseif translateLineTemplate(line) then
+			t_insert(out, translateLineTemplate(line))
 		elseif englishCaption then
 			t_insert(out, englishCaption .. ": " .. value)
 		else

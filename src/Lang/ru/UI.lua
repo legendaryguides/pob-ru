@@ -46,6 +46,20 @@ return {
 	["Critical Hit Chance"] = { client = "ItemDisplaySkillGemCriticalStrikeChance" },
 	["Requires: "] = { client = "ItemRequirementsLabel" },
 	["Corrupted"] = { client = "MonsterCorrupted" },
+	-- Flask and charm lines of a copied item (ItemImportRu turns them into English)
+	["Recovers {0} Life over {1} Second"] = { client = "ItemDisplayFlaskLifeRecovery1Second" },
+	["Recovers {0} Life every {1} Second"] = { client = "ItemDisplayFlaskLifeRecoveryPer1Second" },
+	["Recovers {0} Life every {1} Seconds"] = { client = "ItemDisplayFlaskLifeRecoveryPerNSeconds" },
+	["Recovers {0} Mana over {1} Second"] = { client = "ItemDisplayFlaskManaRecovery1Second" },
+	["Recovers {0} Mana every {1} Second"] = { client = "ItemDisplayFlaskManaRecoveryPer1Second" },
+	["Recovers {0} Mana every {1} Seconds"] = { client = "ItemDisplayFlaskManaRecoveryPerNSeconds" },
+	["Lasts {0} Second"] = { client = "ItemDisplayFlaskBuffDuration1Second" },
+	["Protects you from {0} Damage from Hits"] = { client = "ItemDisplayFlaskGuardAmount" },
+	["Consumes {0} of {1} Charge on use"] = { client = "ItemDisplayChargesConsumptionOnUse1Charge" },
+	["Currently has {0} Charge"] = { client = "ItemDisplayCharges1Charge" },
+	["Currently has {0} Charges"] = { client = "ItemDisplayChargesNCharges" },
+	["Currently has {0} of {1} Charge"] = { client = "ItemDisplayChargesCurrentOfMax1" },
+	["Currently has {0} of {1} Charges"] = { client = "ItemDisplayChargesCurrentOfMaxN" },
 	["Category"] = { client = "SupportFamilyDisplayString" },
 	["Additional Effects From Quality:"] = { client = "ItemDescriptionGemQualityStatDivider" },
 	-- No such text in the game
@@ -214,6 +228,12 @@ return {
 	-- Item mod lines written by PoB (Modules/ModLineTranslator.lua)
 	["Grants Skill: Level {1} {0}"] = { client = "ItemDisplayGrantedSkill" },
 	["Grants Skill: {0}"] = { client = "ItemDisplayGrantedSkillNoScaling" },
+	["Bonded:"] = { client = "ItemDisplayShamanOnly" },
+	-- Passive tree lines written by the PoB export (ModLineTranslator)
+	["Grants {0} Passive Skill Point"] = { client = "PassiveNodeGrantsPassivePoint" },
+	["Grants {0} Passive Skill Points"] = { client = "PassiveNodeGrantsPassivePoints" },
+	["{0} Passive Skill Point becomes a Weapon Set Skill Point"] = { client = "PassiveNodeGrantsSpecialisationPoint" },
+	["{0} Passive Skill Points become Weapon Set Skill Points"] = { client = "PassiveNodeGrantsSpecialisationPoints" },
 
 	-- Passive node tooltip (Classes/PassiveTreeView.lua) and stat differences (Modules/Build.lua)
 	["Allocating this node will give you:"] = "Распределение этого умения даст:",

@@ -72,6 +72,35 @@ describe("TestItemImportRu", function()
 		assert.are.same({ "+15 to maximum Life" }, lineTexts(item.explicitModLines))
 	end)
 
+	it("reads the advanced copy format and decimal commas", function()
+		local raw = russianItem({ "Класс предмета: Кольца", "Редкость: Редкий", "Гибельная петля", "Золотое кольцо" },
+			{ }, { })
+		raw = raw .. "\n{ Префикс модификатора \"Крепкое\" (Уровень: 1) - Здоровье }\n"
+			.. L.modLine("+15 to maximum Life"):gsub("15", "15(10-19)")
+		local item = new("Item"):Item(raw)
+		assert.are.same({ "+15 to maximum Life" }, lineTexts(item.explicitModLines))
+		local english = importRu.toEnglish("Класс предмета: Кольца\nРедкость: Редкий\nX\nЗолотое кольцо\n--------\n"
+			.. T("Critical Hit Chance") .. ": 5,50%")
+		assert.is_truthy(english:find("Critical Hit Chance: 5.50%", 1, true), english)
+	end)
+
+	it("turns flask and charm lines of the client into English", function()
+		-- ClientStrings ItemDisplayFlask*/ItemDisplayCharges* (run langRu in Dat View)
+		local key = "Recovers {0} Life over {1} Seconds"
+		assert.are_not.equal(key, T(key))
+		local raw = russianItem({ "Класс предмета: Флаконы жизни", "Редкость: Обычный", "Совершенный флакон жизни" }, { }, { },
+			{ "--------", Tf(key, 70, 3), Tf("Consumes {0} of {1} Charges on use", 10, 60) })
+		local english, dropped = importRu.toEnglish(raw)
+		assert.is_truthy(english:find("Recovers 70 Life over 3 Seconds", 1, true), english)
+		assert.is_truthy(english:find("Consumes 10 of 60 Charges on use", 1, true), english)
+		assert.are.same({ }, dropped)
+		-- Same Russian text for one and many: the English form follows the count
+		local charges = importRu.toEnglish(russianItem({ "Класс предмета: Флаконы жизни", "Редкость: Обычный", "Совершенный флакон жизни" },
+			{ }, { }, { "--------", Tf("Currently has {0} Charges", 30), Tf("Lasts {0} Second", 1) }))
+		assert.is_truthy(charges:find("Currently has 30 Charges", 1, true), charges)
+		assert.is_truthy(charges:find("Lasts 1 Second", 1, true), charges)
+	end)
+
 	it("finds the base in a magic item name", function()
 		local raw = russianItem({ "Класс предмета: Флаконы жизни", "Редкость: Волшебный", "Бурлящий совершенный флакон жизни зелени" },
 			{ }, { })

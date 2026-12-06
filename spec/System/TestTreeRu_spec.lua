@@ -38,6 +38,22 @@ describe("TestTreeRu", function()
 		assert.are.equal("Активирует Порывы ветра", L.modLine("Allocates Gathering Winds"))
 	end)
 
+	it("translates passive point lines written by the PoB export", function()
+		-- ClientStrings PassiveNodeGrants* (run langRu in Dat View after adding them to UI.lua)
+		assert.are.equal("Дарует 1 очко пассивных умений", L.nodeLine("Grants 1 Passive Skill Point"))
+		assert.are.equal("Дарует 4 очка(-ов) пассивных умений", L.nodeLine("Grants 4 Passive Skill Point"))
+		assert.are.equal("Превращает очков пассивных умений в очки умений для набора оружия: 100",
+			L.nodeLine("100 Passive Skill Points become Weapon Set Skill Points"))
+	end)
+
+	it("translates other descriptions whose value is a passive node", function()
+		-- From Nothing: PoB writes the keystone name into one line
+		assert.are.equal("Пассивные умения в радиусе Связь с предками могут быть выбраны без связи с остальным деревом",
+			L.modLine("Passives in radius of Ancestral Bond can be Allocated without being connected to your tree"))
+		assert.are.equal("Passives in radius of No Such Node can be Allocated without being connected to your tree",
+			L.modLine("Passives in radius of No Such Node can be Allocated without being connected to your tree"))
+	end)
+
 	it("shows Russian class and ascendancy names in the dropdowns", function()
 		local labels = { }
 		for _, entry in ipairs(build.controls.classDrop.list) do
