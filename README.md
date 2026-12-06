@@ -1,63 +1,64 @@
-# Path of Building 2 Community
-## Welcome to Path of Building 2, an offline build planner for Path of Exile 2!
+# Path of Building 2 Community — русская версия
+## Добро пожаловать в Path of Building 2 — офлайн-планировщик билдов для Path of Exile 2!
+
+> Это неофициальный перевод на русский язык программы [Path of Building 2 Community](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) от команды Path of Building Community. Оригинальный репозиторий: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+>
+> Переведены интерфейс и игровые данные: камни умений, предметы, уникальные предметы, пассивное дерево. Тексты игровых данных взяты из файлов игры и совпадают с русским клиентом. Билды совместимы с оригинальной программой.
 
 <p float="middle">
-  <img alt="Tree tab" src="https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc" width="48%" />
-  <img alt="Items tab" src="https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d" width="48%" />
+  <img alt="Вкладка дерева" src="https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc" width="48%" />
+  <img alt="Вкладка предметов" src="https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d" width="48%" />
 </p>
 
-## Download
-Head over to the [Releases](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases) page to download the install wizard or portable zip.
+## Скачать
+Установщик и портативную версию (zip) можно скачать на странице [релизов](https://github.com/legendaryguides/pob-ru/releases).
 
-## Features
-* Comprehensive offence + defence calculations:
-  * Calculate your skill DPS, damage over time, life/mana/ES totals and much more!
-  * Can factor in auras, buffs, charges, curses, monster resistances and more, to estimate your effective DPS
-  * Also calculates life/mana reservations
-  * Shows a summary of character stats in the side bar, as well as a detailed calculations breakdown tab which can show you how the stats were derived
-  * Supports all skills and support gems, and most passives and item modifiers
-    * Throughout the program, supported modifiers will show in blue and unsupported ones in red
-  * Full support for minions
-  * Support for party play and support builds
-* Passive skill tree planner:
-  * Support for jewels including most radius/conversion and timeless jewels
-  * Features alternate path tracing (mouse over a sequence of nodes while holding shift, then click to allocate them all)
-  * Fully integrated with the offence/defence calculations; see exactly how each node will affect your character!
-  * Can import PathOfExile.com and PoEPlanner.com passive tree links; links shortened with PoEURL.com also work
-* Skill planner:
-  * Add any number of main or supporting skills to your build
-  * Supporting skills (auras, curses, buffs) can be toggled on and off
-  * Automatically applies Socketed Gem modifiers from the item a skill is socketed into
-  * Automatically applies support gems granted by items
-* Item planner:
-  * Add items from in game by copying and pasting them straight into the program!
-  * Automatically adds quality to non-corrupted items
-  * Search the trade site for the most impactful items
-  * Fully integrated with the offence/defence calculations; see exactly how much of an upgrade a given item is!
-  * Contains a searchable database of all uniques that are currently in game (and some that aren't yet!)
-    * You can choose the modifier rolls when you add a unique to your build
-    * Includes all league-specific items and legacy variants
-  * Features an item crafting system:
-    * You can select from any of the game's base item types
-    * You can select prefix/suffix modifiers from lists
-    * Custom modifiers can be added, with Master and Essence modifiers available
-  * Also contains a database of rare item templates:
-    * Allows you to create rare items for your build to approximate the gear you will be using
-    * Choose which modifiers appear on each item, and the rolls for each modifier, to suit your needs
-    * Has templates that should cover the majority of builds
-* Other features:
-  * You can import passive tree, items, and skills from existing characters
-  * Share builds with other users by generating a share code
-  * Automatic updating; most updates will only take a couple of seconds to apply
+## Возможности
+* Подробный расчёт нападения и защиты:
+  * Считает урон в секунду умений, урон со временем, запас здоровья, маны и энергетического щита и многое другое!
+  * Учитывает ауры, баффы, заряды, проклятия, сопротивления монстров и другое, чтобы оценить ваш реальный урон в секунду
+  * Также считает резерв здоровья и маны
+  * Показывает сводку характеристик персонажа на боковой панели, а на отдельной вкладке — подробную разбивку расчётов, из которой видно, как получено каждое значение
+  * Поддерживает все умения и камни поддержки, а также большинство пассивных умений и модификаторов предметов
+    * Во всей программе поддерживаемые модификаторы выделены синим, а неподдерживаемые — красным
+  * Полная поддержка приспешников
+  * Поддержка игры в группе и билдов поддержки
+* Планировщик пассивного дерева:
+  * Поддержка самоцветов, включая большинство радиусных, преобразующих и вневременных
+  * Прокладка альтернативного пути (проведите мышью по цепочке узлов, удерживая Shift, затем щёлкните, чтобы взять их все)
+  * Полностью связан с расчётами нападения и защиты: видно, как именно каждый узел повлияет на персонажа!
+  * Импортирует ссылки на дерево с PathOfExile.com и PoEPlanner.com; ссылки, сокращённые через PoEURL.com, тоже работают
+* Планировщик умений:
+  * Добавляйте в билд сколько угодно основных и вспомогательных умений
+  * Вспомогательные умения (ауры, проклятия, баффы) можно включать и выключать
+  * Автоматически применяет модификаторы предмета, в гнезде которого находится камень
+  * Автоматически применяет камни поддержки, которые дают предметы
+* Планировщик предметов:
+  * Добавляйте предметы из игры, просто скопировав и вставив их в программу!
+  * Автоматически добавляет качество неосквернённым предметам
+  * Поиск на торговой площадке предметов, которые сильнее всего улучшат билд
+  * Полностью связан с расчётами нападения и защиты: видно, насколько предмет лучше текущего!
+  * Содержит базу всех уникальных предметов, которые сейчас есть в игре (и некоторых, которых ещё нет!), с поиском
+    * При добавлении уникального предмета в билд можно выбрать значения модификаторов
+    * Включает все предметы лиг и устаревшие варианты
+  * Система создания предметов:
+    * Можно выбрать любой базовый тип предмета из игры
+    * Префиксы и суффиксы выбираются из списков
+    * Можно добавлять свои модификаторы, доступны модификаторы мастеров и сущностей
+  * Также содержит базу шаблонов редких предметов:
+    * Позволяет создать для билда редкие предметы, близкие к снаряжению, которое вы будете носить
+    * Выбирайте, какие модификаторы будут на каждом предмете и с какими значениями
+    * Шаблонов хватает для большинства билдов
+* Прочее:
+  * Импорт пассивного дерева, предметов и умений существующих персонажей
+  * Делитесь билдами с другими игроками с помощью кода
+  * Автоматическое обновление; большинство обновлений устанавливается за пару секунд
 
-## Changelog
-You can find the full version history [here](CHANGELOG.md).
+## История изменений
+Полная история версий оригинальной программы — [здесь](CHANGELOG.md).
 
-## Contribute
-You can find instructions on how to contribute code and bug reports [here](CONTRIBUTING.md).
-
-## Licence
+## Лицензия
 [MIT](https://opensource.org/licenses/MIT)
 
-For 3rd-party licences, see [LICENSE](LICENSE.md).
-The licencing information is considered to be part of the documentation.
+Лицензии сторонних компонентов — в файле [LICENSE](LICENSE.md).
+Сведения о лицензиях считаются частью документации.
