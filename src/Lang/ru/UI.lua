@@ -3280,6 +3280,7 @@ the "Releases" section of the GitHub page.]] ] = [[
 
 	-- Short row labels for the 130 px column of the Calcs tab (L.uiShort; the full text stays
 	-- for section titles that share the English text)
+	["short:Level"] = "Ур.",
 	["short:Maximum Hit Taken"] = "Макс. удар",
 	["short:Player modifiers"] = "Мод. персонажа",
 	["short:Reserve Duration"] = "Длит. удержания",

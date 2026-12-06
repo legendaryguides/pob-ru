@@ -219,6 +219,8 @@ function buildMode:Init(dbFileName, buildName, buildXML, convertBuild, importLin
 		self.controls.levelScalingButton.label = "Manual"
 	end)
 	self.controls.characterLevel:SetText(self.characterLevel)
+	-- "Уровень" leaves no room for the number in this box: "short:Level" in UI.lua
+	self.controls.characterLevel.shortPrompt = true
 	self.controls.characterLevel.tooltipFunc = function(tooltip)
 		if tooltip:CheckForUpdate(self.characterLevel) then
 			tooltip:AddLine(16, "Experience multiplier:")

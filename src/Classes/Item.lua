@@ -804,6 +804,8 @@ function ItemClass:ParseRaw(raw, rarity, highQuality)
 				goto continue
 			end
 			local specName, specVal = parseItemSpec(line)
+			-- A known property is consumed here, also after the modifiers have started
+			local isItemProperty = specName ~= nil
 			if specName then
 				if specName == "Unique ID" then
 					self.uniqueID = specVal
@@ -826,6 +828,14 @@ function ItemClass:ParseRaw(raw, rarity, highQuality)
 				elseif specName == "Quality" then
 					self.quality = specToNumber(specVal)
 				elseif specName == "Sockets" then
+					-- A repeated Sockets line replaces the sockets of its kind (runes follow it)
+					if specVal:find("S", 1, true) then
+						self.sockets = { }
+						self.runes = { }
+					end
+					if specVal:find("J", 1, true) then
+						self.jewelSocketCount = 0
+					end
 					local group = 0
 					for c in specVal:gmatch(".") do
 						if c:match("[S]") then
@@ -976,10 +986,16 @@ function ItemClass:ParseRaw(raw, rarity, highQuality)
 					   specName == "Armour" or specName == "Energy Shield" or specName == "Evasion" or specName == "Requires" then
 					self.hidden_specs = true
 				-- Anything else is an explicit with a colon in it (Fortress Covenant, Pure Talent, etc) unless it's part of the custom name
-				elseif not lineIsBaseImplicit and not (self.name:match(specName) and self.name:match(specVal)) then
-					foundExplicit = true
-					gameModeStage = "EXPLICIT"
+				else
+					isItemProperty = false
+					if not lineIsBaseImplicit and not (self.name:match(specName) and self.name:match(specVal)) then
+						foundExplicit = true
+						gameModeStage = "EXPLICIT"
+					end
 				end
+			end
+			if isItemProperty then
+				goto continue
 			end
 			if line == "Prefixes:" then
 				foundExplicit = true

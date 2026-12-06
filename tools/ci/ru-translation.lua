@@ -4,6 +4,8 @@
 -- Fails (exit code 1) when:
 --   - src/Lang/ru/UI.lua has a key twice, a character the fonts do not have, or a client Id
 --     that ClientStrings.lua does not have (run langRu in Dat View);
+--   - a generated file in src/Lang/ru has a character the fonts do not have and
+--     Modules/LangGlyphs.lua does not replace;
 --   - a literal T("...") / Tf("...") / L.ui("...") in Classes/ or Modules/ has no key in UI.lua;
 --   - the coverage report (Modules/LangReport.lua) finds an untranslated text that
 --     tools/ci/ru-baseline.txt does not list.
@@ -45,13 +47,15 @@ local errorGroups = {
 	"UI.lua: client Ids missing from ClientStrings.lua (run langRu in Dat View)",
 	"Literal T()/Tf()/L.ui() texts without a key in UI.lua",
 	"Untranslated texts that tools/ci/ru-baseline.txt does not list",
+	"Generated Lang/ru files: characters the fonts do not have (add them to Modules/LangGlyphs.lua)",
 }
 
 -- 1. src/Lang/ru/UI.lua
 local uiSource = readFile("Lang/ru/UI.lua")
 local ui = dofile("Lang/ru/UI.lua")
 local clientStrings = dofile("Lang/ru/ClientStrings.lua")
-local forbidden = { "\226\128\148", "\226\128\147", "\194\171", "\194\187", "\226\128\153", "\226\128\156", "\226\128\157" } -- — – « » ’ “ ”
+-- The fonts have ASCII and Cyrillic only (no — – « » ’ … − ·)
+local glyphs = LoadModule("Modules/LangGlyphs")
 local seen = { }
 local lineNo = 0
 for line in (uiSource .. "\n"):gmatch("([^\n]*)\n") do
@@ -67,11 +71,8 @@ for line in (uiSource .. "\n"):gmatch("([^\n]*)\n") do
 			end
 		end
 	end
-	for _, char in ipairs(forbidden) do
-		if line:find(char, 1, true) and not line:match("^%s*%-%-") then
-			addError(errorGroups[2], string.format("line %d: %s", lineNo, line:gsub("^%s+", "")))
-			break
-		end
+	if not line:match("^%s*%-%-") and glyphs.undrawable(line) then
+		addError(errorGroups[2], string.format("line %d: %s", lineNo, line:gsub("^%s+", "")))
 	end
 end
 for key, entry in pairs(ui) do
@@ -80,8 +81,43 @@ for key, entry in pairs(ui) do
 	end
 end
 
--- 2. Literal texts passed to the translation functions
+-- 1b. Generated files: what is left after Modules/LangGlyphs.lua replaced characters on load
 local isWindows = package.config:sub(1, 1) == "\\"
+do
+	local langCommand = isWindows and 'dir /s /b /a-d "Lang\\ru\\*.lua"' or "find Lang/ru -name '*.lua'"
+	local found = { }
+	local function scan(value, file, seenTables)
+		if type(value) == "string" then
+			local char = glyphs.undrawable(value)
+			if char and not found[char] then
+				found[char] = string.format("%s: %s", file, require("lua-utf8").sub(value, 1, 60))
+			end
+		elseif type(value) == "table" and not seenTables[value] then
+			seenTables[value] = true
+			for _, item in pairs(value) do
+				scan(item, file, seenTables)
+			end
+		end
+	end
+	for path in io.popen(langCommand):lines() do
+		local relPath = path:gsub("\\", "/"):match("(Lang/ru/.+)%.lua$")
+		if relPath and relPath ~= "Lang/ru/UI" then
+			local ok, tbl = pcall(LoadModule, relPath)
+			if ok and type(tbl) == "table" then
+				scan(glyphs.table(tbl), relPath:match("[^/]+$"), { })
+			end
+		end
+	end
+	for char, example in pairs(found) do
+		local codes = { }
+		for i = 1, #char do
+			t_insert(codes, char:byte(i))
+		end
+		addError(errorGroups[6], string.format("bytes %s in %s", table.concat(codes, " "), example))
+	end
+end
+
+-- 2. Literal texts passed to the translation functions
 local listCommand = isWindows and 'dir /s /b /a-d "Classes\\*.lua" "Modules\\*.lua"' or "find Classes Modules -name '*.lua'"
 local files = { }
 for path in io.popen(listCommand):lines() do

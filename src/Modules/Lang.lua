@@ -7,11 +7,13 @@
 --
 local L = { }
 local t_insert = table.insert
+local glyphs = LoadModule("Modules/LangGlyphs")
 
+-- Characters the fonts lack (« » — …) are replaced on load
 local function loadLang(name)
 	local ok, tbl = pcall(LoadModule, "Lang/ru/"..name)
 	if ok and type(tbl) == "table" then
-		return tbl
+		return glyphs.table(tbl)
 	end
 	ConPrintf("Lang: cannot load Lang/ru/%s: %s", name, tostring(tbl))
 	return { }

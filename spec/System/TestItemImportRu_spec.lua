@@ -64,6 +64,14 @@ describe("TestItemImportRu", function()
 		assert.is_falsy(item:BuildRaw():gsub("Гибельная петля", ""):find("[\208\209]"))
 	end)
 
+	it("replaces characters the fonts lack in the pasted text", function()
+		local raw = russianItem({ "Класс предмета: Кольца", "Редкость: Редкий", "Гибельная — петля «А»", "Золотое кольцо" },
+			{ }, { "+15 to maximum Life" })
+		local item = new("Item"):Item(raw)
+		assert.are.equal("Гибельная - петля \"А\"", item.title)
+		assert.are.same({ "+15 to maximum Life" }, lineTexts(item.explicitModLines))
+	end)
+
 	it("finds the base in a magic item name", function()
 		local raw = russianItem({ "Класс предмета: Флаконы жизни", "Редкость: Волшебный", "Бурлящий совершенный флакон жизни зелени" },
 			{ }, { })

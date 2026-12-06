@@ -477,16 +477,18 @@ local function fitItemName(colorCode, name, maxW)
 	if DrawStringWidth(16, "VAR", display) <= maxW then
 		return display
 	end
-	local lo, hi = 0, #name
+	-- Cut by characters, not bytes: a Russian name has two bytes per letter
+	local utf8 = require("lua-utf8")
+	local lo, hi = 0, utf8.len(name) or #name
 	while lo < hi do
 		local mid = m_floor((lo + hi + 1) / 2)
-		if DrawStringWidth(16, "VAR", colorCode .. name:sub(1, mid) .. "...") <= maxW then
+		if DrawStringWidth(16, "VAR", colorCode .. utf8.sub(name, 1, mid) .. "...") <= maxW then
 			lo = mid
 		else
 			hi = mid - 1
 		end
 	end
-	return colorCode .. name:sub(1, lo) .. "..."
+	return colorCode .. utf8.sub(name, 1, lo) .. "..."
 end
 
 -- Helper: draw a single compact-mode item row.

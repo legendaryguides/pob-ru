@@ -42,7 +42,14 @@ function DropDownClass:DropDownControl(anchor, rect, list, selFunc, tooltipText,
 				end
 				return StripEscapes(ui(listVal))
 		end,
-		ignoreSearchOrder
+		ignoreSearchOrder,
+		-- the English label of a translated entry is searched too
+		function(listVal)
+			local label = type(listVal) == "table" and not listVal.searchFilter and listVal.label or listVal
+			if type(label) == "string" and ui(label) ~= label then
+				return StripEscapes(label)
+			end
+		end
 	)
 	self.controls.scrollBar = new("ScrollBarControl"):ScrollBarControl({ "TOPRIGHT", self, "TOPRIGHT" }, { -1, 0, 18, 0 }, (self.height - 4) * 4)
 	self.controls.scrollBar.height = function()

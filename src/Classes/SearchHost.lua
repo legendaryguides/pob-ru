@@ -6,10 +6,14 @@
 
 ---@class SearchHost
 local SearchHostClass = newClass("SearchHost")
+local utf8 = require("lua-utf8")
 
-function SearchHostClass:SearchHost(listAccessor, valueAccessor, ignoreOrder)
+-- altValueAccessor (optional): another text of an entry (the English one of a translated
+-- label) that is searched when the shown value does not match
+function SearchHostClass:SearchHost(listAccessor, valueAccessor, ignoreOrder, altValueAccessor)
 	self.searchListAccessor = listAccessor
 	self.valueAccessor = valueAccessor
+	self.altValueAccessor = altValueAccessor
 	self.searchTerm = ""
 	self.searchInfos = {}
 	self.ignoreOrder = ignoreOrder or false
@@ -24,23 +28,27 @@ local function splitWords(s)
 	return words
 end
 
-local function letterToCaselessPattern(c)
-	return string.format("[%s%s]", string.lower(c), string.upper(c))
+-- Lower case for Latin and Cyrillic letters. The match ranges are byte positions in the
+-- original text, so a text whose length would change is lowered in ASCII only.
+local function lowerCase(text)
+	local lowered = utf8.lower(text)
+	if #lowered ~= #text then
+		return string.lower(text)
+	end
+	return lowered
 end
 
 local function wordsToCaselessPatterns(words)
 	local patterns = {}
 	for idx = 1, #words do
-		-- escape all non alphanumeric chars
-		patterns[idx] = string.gsub(words[idx], "%W", "%%%1")
-		-- make pattern case insensitive
-		patterns[idx] = string.gsub(patterns[idx], "%a", letterToCaselessPattern)
+		-- escape all non alphanumeric chars; the searched text is lowered as well
+		patterns[idx] = string.gsub(lowerCase(words[idx]), "%W", "%%%1")
 	end
 	return patterns
 end
 
 local function matchWords(searchWords, entry, valueAccessor, ignoreOrder)
-	local value = valueAccessor and valueAccessor(entry) or entry
+	local value = lowerCase(valueAccessor and valueAccessor(entry) or entry)
 	local searchInfo = { ranges = {}, matches = true }
 	local lastMatchEnd = 0
 	for _, word in ipairs(searchWords) do
@@ -78,7 +86,7 @@ local function matchWords(searchWords, entry, valueAccessor, ignoreOrder)
 	return searchInfo
 end
 
-local function matchTerm(searchTerm, list, valueAccessor, ignoreOrder)
+local function matchTerm(searchTerm, list, valueAccessor, ignoreOrder, altValueAccessor)
 	if not searchTerm or searchTerm == "" or not list then
 		return {}
 	end
@@ -87,6 +95,13 @@ local function matchTerm(searchTerm, list, valueAccessor, ignoreOrder)
 	local searchPatterns = wordsToCaselessPatterns(splitWords(searchTerm))
 	for idx, entry in ipairs(list) do
 		searchInfos[idx] = matchWords(searchPatterns, entry, valueAccessor, ignoreOrder)
+		if not searchInfos[idx].matches and altValueAccessor then
+			local altValue = altValueAccessor(entry)
+			if altValue and matchWords(searchPatterns, altValue, nil, ignoreOrder).matches then
+				-- Nothing to highlight in the shown text
+				searchInfos[idx] = { ranges = {}, matches = true }
+			end
+		end
 	end
 	return searchInfos
 end
@@ -114,7 +129,7 @@ function SearchHostClass:OnSearchKeyDown(key)
 		self:ResetSearch()
 		return self
 	elseif self:IsSearchActive() and key == "BACK" then
-		self.searchTerm = self.searchTerm:sub(1, -2)
+		self.searchTerm = utf8.sub(self.searchTerm, 1, -2)
 		self:UpdateSearch()
 		return self
 	end
@@ -136,7 +151,7 @@ end
 
 function SearchHostClass:UpdateSearch()
 	if self.searchListAccessor then
-		self.searchInfos = matchTerm(self.searchTerm, self.searchListAccessor(), self.valueAccessor, self.ignoreOrder)
+		self.searchInfos = matchTerm(self.searchTerm, self.searchListAccessor(), self.valueAccessor, self.ignoreOrder, self.altValueAccessor)
 		self:UpdateMatchCount()
 	end
 end

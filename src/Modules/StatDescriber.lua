@@ -31,7 +31,8 @@ local function getScope(scopeName)
 		local ruFile = io.open("Lang/ru/"..relPath..".lua", 'rb')
 		if ruFile then
 			ruFile:close()
-			scope.ru = LoadModule("Lang/ru/"..relPath)
+			-- Characters the fonts lack (« » — …) are replaced on load
+			scope.ru = LoadModule("Modules/LangGlyphs").table(LoadModule("Lang/ru/"..relPath))
 		end
 		if scope.parent then
 			local parentScope = getScope(scope.parent)

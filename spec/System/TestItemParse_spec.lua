@@ -398,6 +398,35 @@ describe("TestItemParse", function()
 		assert.is_false(item:FindModifierSubstring("life", "body armour"))
 	end)
 
+	it("keeps item properties after a modifier out of the modifiers", function()
+		-- An unknown "Caption: value" line counts as a modifier; the properties after it
+		-- (as a pasted item can have them) must not become modifiers too
+		local item = new("Item"):Item(raw([[
+Implicits: 0
++15 to maximum Life
+Some Unknown Caption: 5
+Sockets: S S
+Rune: None
+Quality: 20]]))
+		assert.are.equals(2, #item.sockets)
+		assert.are.equals(20, item.quality)
+		local lines = { }
+		for _, modLine in ipairs(item.explicitModLines) do
+			table.insert(lines, modLine.line)
+		end
+		assert.are.same({ "+15 to maximum Life", "Some Unknown Caption: 5" }, lines)
+		-- Saving and loading does not add sockets
+		local reloaded = new("Item"):Item(item:BuildRaw())
+		assert.are.equals(2, #reloaded.sockets)
+		assert.are.equals(2, #new("Item"):Item(reloaded:BuildRaw()).sockets)
+	end)
+
+	it("replaces sockets on a repeated Sockets line", function()
+		local item = new("Item"):Item(raw("Sockets: S S\nRune: None\nSockets: S S\nImplicits: 0\n+15 to maximum Life"))
+		assert.are.equals(2, #item.sockets)
+		assert.are.equals(2, item.itemSocketCount)
+	end)
+
 	it("Rune level requirements", function()
 		local item = new("Item"):Item([[
 			Test Wand

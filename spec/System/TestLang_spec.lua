@@ -100,4 +100,27 @@ describe("TestLang", function()
 		assert.is_truthy(text:find("Zzz Missing Caption", 1, true))
 		assert.is_falsy(text:find("[\208\209]"))
 	end)
+
+	it("replaces characters the fonts lack in game texts", function()
+		local glyphs = LoadModule("Modules/LangGlyphs")
+		assert.are.equal("\"Мы - солдаты...\" N1 a b", glyphs.text("«Мы — солдаты…» №1\194\160a\226\128\142 b"))
+		assert.are.equal("Ёлка ёж", glyphs.text("Ёлка ёж"))
+		assert.is_nil(glyphs.undrawable("Ёлка ёж, +15% к (A-z)"))
+		assert.are.equal("«", glyphs.undrawable("x «y»"))
+		-- Generated files keep the client's typography, the loaded texts do not
+		assert.are.equal("\"Путешествие\"", L.areaName("The Voyage"))
+		local flavour = L.flavourText("Amulet13")
+		assert.is_truthy(flavour[1]:find("^\"Руки"))
+		for _, line in ipairs(flavour) do
+			assert.is_nil(glyphs.undrawable(line))
+		end
+	end)
+
+	it("uses the short prompt of the character level box", function()
+		local edit = new("EditControl"):EditControl(nil, { 0, 0, 106, 20 }, "", "Level", "%D", 3)
+		assert.are.equal(T("Level"), edit:PromptText())
+		edit.shortPrompt = true
+		assert.are.equal("Ур.", edit:PromptText())
+		assert.is_true(build.controls.characterLevel.shortPrompt)
+	end)
 end)

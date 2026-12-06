@@ -25,9 +25,12 @@ local function escapePattern(text)
 	return (text:gsub("[%^%$%(%)%%%.%[%]%*%+%-%?]", "%%%0"))
 end
 
+local glyphs = LoadModule("Modules/LangGlyphs")
+
+-- Characters the fonts lack (« » — …) are replaced as in Lang.lua; the pasted text too
 local function loadLang(name)
 	local ok, tbl = pcall(LoadModule, "Lang/ru/" .. name)
-	return ok and type(tbl) == "table" and tbl or { }
+	return ok and type(tbl) == "table" and glyphs.table(tbl) or { }
 end
 
 -- Maps built on first use
@@ -195,6 +198,7 @@ function M.toEnglish(raw)
 		return raw, { }
 	end
 	local m = getMaps()
+	raw = glyphs.text(raw)
 	local reverse = LoadModule("Modules/ModLineTranslator").reverseForScope()
 	local lines = { }
 	for line in (raw:gsub("\r", "") .. "\n"):gmatch("([^\n]*)\n") do

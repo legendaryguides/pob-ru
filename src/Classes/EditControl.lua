@@ -75,6 +75,15 @@ end
 ---@class EditControl: ControlHost, Control, UndoHandler, TooltipHost
 local EditClass = newClass("EditControl", "ControlHost", "Control", "UndoHandler", "TooltipHost")
 
+-- Prompt as drawn; with self.shortPrompt a shorter "short:<English>" translation is used
+-- where there is one (a narrow box in the top bar)
+function EditClass:PromptText()
+	if self.shortPrompt and L and L.uiShort then
+		return L.uiShort(self.prompt)
+	end
+	return ui(self.prompt)
+end
+
 function EditClass:EditControl(anchor, rect, init, prompt, filter, limit, changeFunc, lineHeight, allowZoom, clearable)
 	self:ControlHost()
 	self:Control(anchor, rect)
@@ -251,7 +260,7 @@ function EditClass:UpdateScrollBars()
 		self.controls.scrollBarH:SetContentDimension(DrawStringWidth(textHeight, self.font, self.buf) + 2, width - 18)
 		self.controls.scrollBarV:SetContentDimension(newlineCount(self.buf.."\n") * textHeight, height - (self.controls.scrollBarH.enabled and 18 or 4))
 	else
-		self.controls.scrollBarH:SetContentDimension(DrawStringWidth(textHeight, self.font, self.buf) + 2, width - 4 - (ui(self.prompt) and DrawStringWidth(textHeight, self.font, ui(self.prompt)) + textHeight/2 or 0))
+		self.controls.scrollBarH:SetContentDimension(DrawStringWidth(textHeight, self.font, self.buf) + 2, width - 4 - (self.prompt and DrawStringWidth(textHeight, self.font, self:PromptText()) + textHeight/2 or 0))
 	end
 end
 
@@ -311,11 +320,11 @@ function EditClass:Draw(viewPort, noTooltip)
 	local textHeight = self.lineHeight or (height - 4)
 	if self.prompt then
 		if not enabled then
-			DrawString(textX, textY, "LEFT", textHeight, self.font, self.disableCol..ui(self.prompt))
+			DrawString(textX, textY, "LEFT", textHeight, self.font, self.disableCol..self:PromptText())
 		else
-			DrawString(textX, textY, "LEFT", textHeight, self.font, self.textCol..ui(self.prompt)..":")
+			DrawString(textX, textY, "LEFT", textHeight, self.font, self.textCol..self:PromptText()..":")
 		end
-		textX = textX + DrawStringWidth(textHeight, self.font, ui(self.prompt)) + textHeight/2
+		textX = textX + DrawStringWidth(textHeight, self.font, self:PromptText()) + textHeight/2
 	end
 	if enabled and mOver and not noTooltip then
 		SetDrawLayer(nil, 100)
@@ -527,7 +536,7 @@ function EditClass:OnKeyDown(key, doubleClick)
 			local textY = y + 2
 			local textHeight = self.lineHeight or (height - 4)
 			if self.prompt then
-				textX = textX + DrawStringWidth(textHeight, self.font, ui(self.prompt)) + textHeight/2
+				textX = textX + DrawStringWidth(textHeight, self.font, self:PromptText()) + textHeight/2
 			end
 			local cursorX, cursorY = GetCursorPos()
 			self.caret = DrawStringCursorIndex(textHeight, self.font, self.buf, cursorX - textX + self.controls.scrollBarH.offset, cursorY - textY + self.controls.scrollBarV.offset)
