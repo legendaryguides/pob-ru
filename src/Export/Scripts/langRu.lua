@@ -415,6 +415,23 @@ for row in dat("Mods"):Rows() do
 end
 writeFile("../Lang/ru/Affixes.lua", affixesRu, "Item data")
 
+-- Rare item names: a word of Words list 1 ("Doom") and one of list 2 (" Loop", with the space).
+-- prefixes: English word -> forms by gender and number ({ MS = "Роковой", FS = "Роковая", ... });
+-- suffixes: English word (with the space) -> { name = "петля", inflection = "FS" }.
+-- The two are put together by ClientStrings RareNameFormat2Words (UI.lua).
+local rareNamesRu = { prefixes = { }, suffixes = { } }
+for row in dat("Words"):Rows() do
+	local ruRow = datRu("Words"):GetRowByIndex(row._rowIndex)
+	if ruRow and #row.Text > 0 and #ruRow.Text2 > 0 then
+		if row.Wordlist == 1 and not rareNamesRu.prefixes[row.Text] then
+			rareNamesRu.prefixes[row.Text] = inflectedForms(ruRow.Text2) or { MS = ruRow.Text2 }
+		elseif row.Wordlist == 2 and not rareNamesRu.suffixes[row.Text] then
+			rareNamesRu.suffixes[row.Text] = { name = ruRow.Text2, inflection = #ruRow.Inflection > 0 and ruRow.Inflection or nil }
+		end
+	end
+end
+writeFile("../Lang/ru/RareNames.lua", rareNamesRu, "Item data")
+
 print(string.format("Item names: %d of %d bases, %d of %d uniques.", baseFound, baseCount, uniqueFound, uniqueCount))
 
 -- Passive tree: node names and flavour texts by node id (PassiveSkillNodeId, the key of

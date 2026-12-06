@@ -229,6 +229,8 @@ return {
 	["Grants Skill: Level {1} {0}"] = { client = "ItemDisplayGrantedSkill" },
 	["Grants Skill: {0}"] = { client = "ItemDisplayGrantedSkillNoScaling" },
 	["Bonded:"] = { client = "ItemDisplayShamanOnly" },
+	-- Rare item name: adjective and noun (L.rareName; English "{0}{1}", the noun has the space)
+	["Rare name: {0}{1}"] = { client = "RareNameFormat2Words" },
 	-- Passive tree lines written by the PoB export (ModLineTranslator)
 	["Grants {0} Passive Skill Point"] = { client = "PassiveNodeGrantsPassivePoint" },
 	["Grants {0} Passive Skill Points"] = { client = "PassiveNodeGrantsPassivePoints" },

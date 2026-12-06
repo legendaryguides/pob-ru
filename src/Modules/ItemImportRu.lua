@@ -82,6 +82,19 @@ local function getMaps()
 	end
 	-- Longest names first: a magic name contains the base among other words
 	table.sort(maps.baseList, function(a, b) return #a.key > #b.key end)
+	-- Rare names: Russian adjective form -> English prefixes, Russian noun -> English suffixes
+	maps.rareAdjectives, maps.rareNouns = { }, { }
+	local rareNames = loadLang("RareNames")
+	for english, forms in pairs(rareNames.prefixes or { }) do
+		for form, russian in pairs(forms) do
+			maps.rareAdjectives[russian] = maps.rareAdjectives[russian] or { }
+			t_insert(maps.rareAdjectives[russian], { english = english, form = form })
+		end
+	end
+	for english, entry in pairs(rareNames.suffixes or { }) do
+		maps.rareNouns[entry.name] = maps.rareNouns[entry.name] or { }
+		t_insert(maps.rareNouns[entry.name], { english = english, inflection = entry.inflection or "MS" })
+	end
 	maps.uniques = { }
 	for english, russian in pairs(loadLang("Uniques")) do
 		maps.uniques[russian] = english
@@ -165,6 +178,22 @@ end
 -- Decimals with a comma ("1,50") -> "1.50", as PoB and the stat descriptions write them.
 local function normaliseValues(line)
 	return (line:gsub("(%d)%(%-?[%d%.,]+%-%-?[%d%.,]+%)", "%1"):gsub("(%d),(%d)", "%1.%2"))
+end
+
+-- English name of a rare item named by the game ("Роковая петля" -> "Doom Loop"): the adjective
+-- form must agree with the noun. nil for other names (a player's own name stays as it is).
+local function englishRareName(title)
+	local m = getMaps()
+	for pos in title:gmatch("() ") do
+		local adjective, noun = title:sub(1, pos - 1), title:sub(pos + 1)
+		for _, suffix in ipairs(m.rareNouns[noun] or { }) do
+			for _, prefix in ipairs(m.rareAdjectives[adjective] or { }) do
+				if prefix.form == suffix.inflection then
+					return prefix.english .. suffix.english
+				end
+			end
+		end
+	end
 end
 
 local function translateCaption(caption)
@@ -275,7 +304,7 @@ function M.toEnglish(raw)
 		if rarity == "Unique" or rarity == "Rare" then
 			local title, base = lines[i], lines[i + 1]
 			if base and base ~= "--------" and englishBase(base) then
-				t_insert(out, rarity == "Unique" and (m.uniques[title] or title) or title)
+				t_insert(out, rarity == "Unique" and (m.uniques[title] or title) or englishRareName(title) or title)
 				t_insert(out, englishBase(base))
 				i = i + 2
 			elseif title and englishBase(title) then

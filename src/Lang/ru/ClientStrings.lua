@@ -84,6 +84,7 @@ return {
 	PassiveNodeGrantsSpecialisationPoints="Превращает очков пассивных умений в очки умений для набора оружия: {0}",
 	PercentageOfBase="{0}% от базовой",
 	Quality="Качество",
+	RareNameFormat2Words="{0} {1}",
 	SkillIsInstant="Мгновенное",
 	SkillPopupCostValueSpirit="{0} духа",
 	SkillPopupSouls="Души",

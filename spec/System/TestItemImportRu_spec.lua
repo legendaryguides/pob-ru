@@ -53,15 +53,25 @@ describe("TestItemImportRu", function()
 	end)
 
 	it("keeps the Russian name of a rare item and translates the rest", function()
-		local raw = russianItem({ "Класс предмета: Кольца", "Редкость: Редкий", "Гибельная петля", "Золотое кольцо" },
+		-- A name the game does not make (not a Words adjective + noun), e.g. a player's own
+		local raw = russianItem({ "Класс предмета: Кольца", "Редкость: Редкий", "Петля судьбы", "Золотое кольцо" },
 			{ }, { "+15 to maximum Life", "+30% to Cold Resistance" })
 		local item = new("Item"):Item(raw)
 		assert.are.equal("RARE", item.rarity)
-		assert.are.equal("Гибельная петля", item.title)
+		assert.are.equal("Петля судьбы", item.title)
 		assert.are.equal("Gold Ring", item.baseName)
 		assert.are.same({ "+15 to maximum Life", "+30% to Cold Resistance" }, lineTexts(item.explicitModLines))
 		-- The item text stays English apart from the rare name
-		assert.is_falsy(item:BuildRaw():gsub("Гибельная петля", ""):find("[\208\209]"))
+		assert.is_falsy(item:BuildRaw():gsub("Петля судьбы", ""):find("[\208\209]"))
+	end)
+
+	it("turns the Russian name of a rare item made of game words into English", function()
+		local raw = russianItem({ "Класс предмета: Кольца", "Редкость: Редкий", "Роковая петля", "Золотое кольцо" },
+			{ }, { "+15 to maximum Life" })
+		local item = new("Item"):Item(raw)
+		assert.are.equal("Doom Loop", item.title)
+		assert.is_falsy(item:BuildRaw():find("[\208\209]"))
+		assert.are.equal("Роковая петля", L.itemTitle(item))
 	end)
 
 	it("replaces characters the fonts lack in the pasted text", function()

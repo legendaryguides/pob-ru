@@ -160,14 +160,46 @@ function L.flavourText(id, englishLines)
 	return id and (ruFlavourText()[id] or ruFlavourText()[id:match("^[^_]+")]) or englishLines
 end
 
--- Title as shown: unique names are translated, rare names stay English (the game declines them)
+-- Rare item name the game made of two words ("Doom Loop" -> "Роковая петля"): the adjective
+-- (Words list 1) agrees with the noun (list 2). nil for other names.
+local ruRareNames = lazyLang("RareNames")    -- generated: { prefixes, suffixes }
+local rareNameCache = { }
+function L.rareName(title)
+	if type(title) ~= "string" then
+		return nil
+	end
+	local cached = rareNameCache[title]
+	if cached ~= nil then
+		return cached or nil
+	end
+	local names = ruRareNames()
+	local result = false
+	for english, forms in pairs(names.prefixes or { }) do
+		local suffix = title:sub(1, #english) == english and names.suffixes[title:sub(#english + 1)]
+		local template = suffix and L.T("Rare name: {0}{1}")
+		if template and template ~= "Rare name: {0}{1}" then
+			local adjective = forms[suffix.inflection or "MS"] or forms.MS
+			if adjective then
+				result = template:gsub("{0}", function() return adjective end):gsub("{1}", function() return suffix.name end)
+				break
+			end
+		end
+	end
+	rareNameCache[title] = result
+	return result or nil
+end
+
+-- Title as shown: unique names are translated; rare names made of game words too
 function L.itemTitle(item)
 	if item.title and (item.rarity == "UNIQUE" or item.rarity == "RELIC") then
 		return L.uniqueName(item.title)
 	end
-	if item.title and item.rarity == "RARE" and ruUI[item.title] then
-		-- Rare template titles from Data/Rares.lua ("Armour Helmet") are PoB's own names
-		return L.T(item.title)
+	if item.title and item.rarity == "RARE" then
+		if ruUI[item.title] then
+			-- Rare template titles from Data/Rares.lua ("Armour Helmet") are PoB's own names
+			return L.T(item.title)
+		end
+		return L.rareName(item.title) or item.title
 	end
 	return item.title
 end
