@@ -6,8 +6,8 @@
 > Переведены интерфейс и игровые данные: камни умений, предметы, уникальные предметы, пассивное дерево. Тексты игровых данных взяты из файлов игры и совпадают с русским клиентом. Билды совместимы с оригинальной программой.
 
 <p float="middle">
-  <img alt="Вкладка дерева" src="https://github.com/user-attachments/assets/225bf25f-1ac4-4639-b280-565a24d2a2fc" width="48%" />
-  <img alt="Вкладка предметов" src="https://github.com/user-attachments/assets/de8e6dc0-1e1a-46c5-b8a4-18877e67d48d" width="48%" />
+  <img alt="Вкладка дерева" src="https://github.com/user-attachments/assets/684be692-1e19-4f66-9050-fb9a8b1cb35f" width="48%" />
+  <img alt="Вкладка предметов" src="https://github.com/user-attachments/assets/bcc19a9b-81b2-4715-84a8-3d23ad01f047" width="48%" />
 </p>
 
 ## Скачать
