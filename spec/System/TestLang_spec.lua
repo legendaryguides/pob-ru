@@ -142,4 +142,20 @@ describe("TestLang", function()
 		assert.are.equal("До 0.1.1", drop:Label("Pre 0.1.1"))
 		assert.are.equal(L.variantName, build.itemsTab.controls.displayItemVariant.labelTranslator)
 	end)
+
+	it("translates build warnings with names and numbers", function()
+		-- The warnings tooltip passes each line through L.uiLine
+		assert.are.equal("Распределено слишком много очков пассивных умений", L.uiLine("You have too many passive points allocated"))
+		assert.are.equal("Пассивных умений набора оружия 1 распределено больше доступного на 3",
+			L.uiLine("You have allocated 3 too many weapon set 1 passives"))
+		local fireball = L.gemName(data.gems["Metadata/Items/Gems/SkillGemFireball"])
+		assert.are.equal("Недостаточно маны для: " .. fireball .. ", " .. fireball,
+			L.uiLine("You do not have enough Mana to use: Fireball, Fireball"))
+		assert.are.equal("Недостаточно силы для: Роковая петля, Золотое кольцо",
+			L.uiLine("You do not meet the Strength requirement of Doom Loop, Gold Ring"))
+		assert.are.equal("Слишком много групп камней: можно 5, у вас 7 (не считая групп от предметов и дарованных умений).",
+			L.uiLine("You have too many gem groups allocated. Max allowed is 5. You have 7 non-item/non-granted gem groups allocated."))
+		assert.are.equal("Превышен лимит самоцветов: Андвариус, Золотое кольцо",
+			L.uiLine("You are exceeding jewel limit with the jewel Andvarius, Gold Ring"))
+	end)
 end)

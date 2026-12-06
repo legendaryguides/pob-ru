@@ -542,8 +542,10 @@ uiLineUncached = function(text)
 	local protected = body:gsub("%^x%x%x%x%x%x%x", protect):gsub("%^%d", protect)
 	local numbers = { }
 	local template = protected:gsub("%d[%d,]*%.?%d*", function(number)
-		t_insert(numbers, number)
-		return "{" .. (#numbers - 1) .. "}"
+		-- A sentence end or list comma after a number is not part of it ("Max allowed is 5. You")
+		local trailing = number:match("[.,]+$") or ""
+		t_insert(numbers, number:sub(1, #number - #trailing))
+		return "{" .. (#numbers - 1) .. "}" .. trailing
 	end)
 	if #numbers == 0 or not template:find("%a") then
 		recordMissing(text)
@@ -597,7 +599,58 @@ local composites = {
 	{ "^You do not meet the Intelligence requirement of (.+)$", "You do not meet the Intelligence requirement of {0}" },
 	{ "^You do not have enough (.-) to use: (.+)$", "You do not have enough {0} to use: {1}", "gen:" },
 	{ "^Act: (.+)$", "Act: {0}" },
+	{ "^You are exceeding jewel limit with the jewel (.+)$", "You are exceeding jewel limit with the jewel {0}" },
+	{ "^You are exceeding augment limit with: (.+)$", "You are exceeding augment limit with: {0}" },
+	{ "^You have too many gems in your (.+) socket group$", "You have too many gems in your {0} socket group" },
+	{ "^You have too many (.-) lineage support gems allocated%. Max allowed is (%d+)%. Locations: (.+)$", "You have too many {0} lineage support gems allocated. Max allowed is {1}. Locations: {2}" },
+	{ "^You have too many (.-) lineage support gems allocated%. Max allowed is (%d+)%.$", "You have too many {0} lineage support gems allocated. Max allowed is {1}." },
 }
+-- Russian names of skill gems and granted skills by the English name
+local skillNameMap
+local function skillName(english)
+	if not skillNameMap then
+		skillNameMap = { }
+		for _, gemData in pairs(data and data.gems or { }) do
+			if gemData.name and not skillNameMap[gemData.name] then
+				skillNameMap[gemData.name] = L.gemName(gemData)
+			end
+		end
+		for _, grantedEffect in pairs(data and data.skills or { }) do
+			if grantedEffect.name and not skillNameMap[grantedEffect.name] then
+				skillNameMap[grantedEffect.name] = L.skill(grantedEffect, "name")
+			end
+		end
+	end
+	return skillNameMap[english]
+end
+
+-- A name inside a phrase the code builds (warnings): a caption, a skill, an item
+-- ("Title, Base"), or a list of these joined with ", "; nil when nothing is known
+local function translateName(part)
+	local known = lookupUI(part) or skillName(part)
+	if known then
+		return known
+	end
+	local title, base = part:match("^(.-), (.+)$")
+	if title and data and data.itemBases and data.itemBases[base] then
+		local ruTitle = ruUniques()[title] or L.rareName(title) or lookupUI(title) or title
+		return ruTitle .. ", " .. L.base(base):gsub(" %(.+%)", "")
+	end
+	if data and data.itemBases and data.itemBases[part] then
+		return L.base(part)
+	end
+	if part:find(", ", 1, true) then
+		local out, any = { }, false
+		for item in (part .. ", "):gmatch("(.-), ") do
+			local russian = translateName(item)
+			any = any or russian ~= nil
+			t_insert(out, russian or item)
+		end
+		return any and table.concat(out, ", ") or nil
+	end
+end
+L.translateName = translateName
+
 local function translateComposite(body)
 	for _, rule in ipairs(composites) do
 		local parts = { body:match(rule[1]) }
@@ -606,7 +659,7 @@ local function translateComposite(body)
 			if template then
 				return (template:gsub("{(%d)}", function(i)
 					local part = parts[tonumber(i) + 1] or ""
-					return rule[3] and lookupUI(rule[3] .. part) or L.ui(part)
+					return rule[3] and lookupUI(rule[3] .. part) or translateName(part) or L.ui(part, true)
 				end))
 			end
 		end

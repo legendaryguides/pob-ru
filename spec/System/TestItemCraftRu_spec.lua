@@ -50,12 +50,15 @@ describe("TestItemCraftRu", function()
 		assert.is_truthy(row:find("Андвариус, Золотое кольцо", 1, true), row)
 	end)
 
-	it("shows Russian rare template titles and keeps other rare names English", function()
+	it("shows Russian rare template titles and game rare names", function()
 		local template = new("Item"):Item("Rarity: RARE\nArmour Helmet\nRuneforged Imperial Greathelm\nCrafted: true\nPrefix: IncreasedLife7")
 		assert.are.equal("Шлем: броня", L.itemTitle(template))
 		assert.are.equal("Armour Helmet", template.title)
 		local rare = new("Item"):Item("Rarity: RARE\nDoom Grip\nGold Ring\nImplicits: 0\n+10 to maximum Life")
-		assert.are.equal("Doom Grip, Золотое кольцо", L.itemName(rare))
+		-- Game rare names are translated (L.rareName), names the player gave stay as they are
+		assert.are.equal("Роковая цепкость, Золотое кольцо", L.itemName(rare))
+		local own = new("Item"):Item("Rarity: RARE\nMy Ring\nGold Ring\nImplicits: 0\n+10 to maximum Life")
+		assert.are.equal("My Ring, Золотое кольцо", L.itemName(own))
 	end)
 
 	it("shows Russian names in the equipment slot list", function()
