@@ -338,8 +338,8 @@ describe("Versioned item variants", function()
 			for _, line in ipairs(tooltip.lines) do
 				text = text .. (line.text or "") .. "\n"
 			end
-			assert.matches(T("Version: ") .. "Legacy", text, 1, true)
-			assert.matches(T("Variant: ") .. "Life", text, 1, true)
+			assert.matches(T("Version: ") .. L.variantName("Legacy"), text, 1, true)
+			assert.matches(T("Variant: ") .. L.variantName("Life"), text, 1, true)
 		end)
 
 		it("updates reusable pools when changing version or selection", function()
@@ -365,8 +365,8 @@ describe("Versioned item variants", function()
 			for _, line in ipairs(tooltip.lines) do
 				text = text .. (line.text or "") .. "\n"
 			end
-			assert.matches(T("Version: ") .. "Pre 0.4.0", text, 1, true)
-			assert.matches(T("Variants: ") .. "Mana, Armour", text, 1, true)
+			assert.matches(T("Version: ") .. L.variantName("Pre 0.4.0"), text, 1, true)
+			assert.matches(T("Variants: ") .. L.variantName("Mana") .. ", " .. L.variantName("Armour"), text, 1, true)
 		end)
 
 		it("disables exhausted pools and restores legacy controls", function()

@@ -545,6 +545,7 @@ holding Shift will put it in the second.]]))
 		self:UpdateDisplayItemRangeLines()
 	end)
 	self.controls.displayItemVersion.maxDroppedWidth = 1000
+	self.controls.displayItemVersion.labelTranslator = L.variantName
 	self.controls.displayItemVersion.shown = function()
 		return self.displayItem and self.displayItem:UsesVersionedOrGroupedVariants()
 			and self.displayItem.versionList and #self.displayItem.versionList > 1
@@ -634,6 +635,8 @@ holding Shift will put it in the second.]]))
 		control.enabled = function(c)
 			return not self.displayItem or not self.displayItem:UsesVersionedOrGroupedVariants() or c.newVariantEnabled
 		end
+		-- Variant names: "Current" is "Текущий" here, not the Calcs caption
+		control.labelTranslator = L.variantName
 	end
 
 	-- Section: Sockets and Links
@@ -3820,16 +3823,16 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 	if dbMode then
 		if item:UsesVersionedOrGroupedVariants() then
 			if item.versionList and item.selectedVersion then
-				tooltip:AddLine(fontSizeBig, "^xFFFF30" .. T("Version: ") .. item.versionList[item.selectedVersion], "FONTIN SC")
+				tooltip:AddLine(fontSizeBig, "^xFFFF30" .. T("Version: ") .. L.variantName(item.versionList[item.selectedVersion]), "FONTIN SC")
 			end
 			if item:HasIndependentVariants() then
-				tooltip:AddLine(fontSizeBig, "^xFFFF30" .. T("Variant: ") .. item.variantList[item.variant], "FONTIN SC")
+				tooltip:AddLine(fontSizeBig, "^xFFFF30" .. T("Variant: ") .. L.variantName(item.variantList[item.variant]), "FONTIN SC")
 			else
 				local selectedVariants = { }
 				for groupId in pairsSortByKey(item.variantGroups) do
 					local variantId = item.variantGroupSelections[groupId]
 					if variantId and item:IsVariantGroupOptionEligible(groupId, variantId) then
-						t_insert(selectedVariants, item.variantList[variantId])
+						t_insert(selectedVariants, L.variantName(item.variantList[variantId]))
 					end
 				end
 				if #selectedVariants > 0 then
@@ -3838,9 +3841,9 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 			end
 		elseif item.variantList then
 			if #item.variantList == 1 then
-				tooltip:AddLine(fontSizeBig, "^xFFFF30"..T("Variant: ")..item.variantList[1], "FONTIN SC")
+				tooltip:AddLine(fontSizeBig, "^xFFFF30"..T("Variant: ")..L.variantName(item.variantList[1]), "FONTIN SC")
 			else
-				tooltip:AddLine(fontSizeBig, "^xFFFF30"..T("Variant: ")..item.variantList[item.variant].." ("..Tf("{0} variants", #item.variantList)..")", "FONTIN SC")
+				tooltip:AddLine(fontSizeBig, "^xFFFF30"..T("Variant: ")..L.variantName(item.variantList[item.variant]).." ("..Tf("{0} variants", #item.variantList)..")", "FONTIN SC")
 			end
 		end
 		if item.league then

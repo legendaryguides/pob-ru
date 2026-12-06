@@ -109,6 +109,8 @@ describe("TestLang", function()
 		assert.are.equal("«", glyphs.undrawable("x «y»"))
 		-- Generated files keep the client's typography, the loaded texts do not
 		assert.are.equal("\"Путешествие\"", L.areaName("The Voyage"))
+		-- PoB keeps some ids with a trailing underscore (Astramentis)
+		assert.is_truthy(L.flavourText("FourUniqueAmulet15_", { "English" })[1]:find("[\208\209]"))
 		local flavour = L.flavourText("Amulet13")
 		assert.is_truthy(flavour[1]:find("^\"Руки"))
 		for _, line in ipairs(flavour) do
@@ -122,5 +124,17 @@ describe("TestLang", function()
 		edit.shortPrompt = true
 		assert.are.equal("Ур.", edit:PromptText())
 		assert.is_true(build.controls.characterLevel.shortPrompt)
+	end)
+
+	it("translates variant names of unique items", function()
+		assert.are.equal("Текущий", L.variantName("Current"))
+		assert.are.equal("До 0.4.0", L.variantName("Pre 0.4.0"))
+		assert.are.equal(L.ui("Spirit") .. " (до 0.4.0)", L.variantName("Spirit (Pre 0.4.0)"))
+		-- The Calcs caption keeps its own translation
+		assert.are.equal("Текущие", L.ui("Current"))
+		local drop = new("DropDownControl"):DropDownControl(nil, { 0, 0, 100, 20 }, { "Current", "Pre 0.1.1" })
+		drop.labelTranslator = L.variantName
+		assert.are.equal("До 0.1.1", drop:Label("Pre 0.1.1"))
+		assert.are.equal(L.variantName, build.itemsTab.controls.displayItemVariant.labelTranslator)
 	end)
 end)

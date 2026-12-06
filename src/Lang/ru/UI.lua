@@ -101,6 +101,10 @@ return {
 	["Version: "] = "Версия: ",
 	["Variant: "] = "Вариант: ",
 	["Variants: "] = "Варианты: ",
+	-- Variant names of unique items (L.variantName)
+	["variant:Current"] = "Текущий",
+	["Pre {0}"] = "До {0}",
+	["{0} (Pre {1})"] = "{0} (до {1})",
 	["{0} variants"] = "вариантов: {0}",
 	["Exclusive to: "] = "Только в: ",
 	["Not yet available"] = "Пока недоступно",

@@ -21,6 +21,15 @@ end
 ---@class DropDownControl: Control, ControlHost, TooltipHost, SearchHost
 local DropDownClass = newClass("DropDownControl", "Control", "ControlHost", "TooltipHost", "SearchHost")
 
+-- Entry text as shown: L.ui, or self.labelTranslator (a function) for lists whose texts need
+-- another translation than the generic captions (variant names of unique items)
+function DropDownClass:Label(text)
+	if self.labelTranslator and type(text) == "string" then
+		return self.labelTranslator(text)
+	end
+	return ui(text)
+end
+
 function DropDownClass:DropDownControl(anchor, rect, list, selFunc, tooltipText, ignoreSearchOrder)
 	self:Control(anchor, rect)
 	self:ControlHost()
@@ -37,16 +46,16 @@ function DropDownClass:DropDownControl(anchor, rect, list, selFunc, tooltipText,
 						return StripEscapes(listVal.searchFilter)
 					end
 					if listVal.label then
-						return StripEscapes(ui(listVal.label))
+						return StripEscapes(self:Label(listVal.label))
 					end
 				end
-				return StripEscapes(ui(listVal))
+				return StripEscapes(self:Label(listVal))
 		end,
 		ignoreSearchOrder,
 		-- the English label of a translated entry is searched too
 		function(listVal)
 			local label = type(listVal) == "table" and not listVal.searchFilter and listVal.label or listVal
-			if type(label) == "string" and ui(label) ~= label then
+			if type(label) == "string" and self:Label(label) ~= label then
 				return StripEscapes(label)
 			end
 		end
@@ -333,11 +342,11 @@ function DropDownClass:Draw(viewPort, noTooltip)
 	else
 		local selItem = self.list[self.selIndex]
 		if type(selItem) == "table" then
-			selLabel = ui(selItem.label)
+			selLabel = self:Label(selItem.label)
 			selDetail = selItem.detail
 			selStrikethrough = selItem.strikethrough
 		else
-			selLabel = ui(selItem)
+			selLabel = self:Label(selItem)
 		end
 	end
 	SetViewport(x + 2, y + 2, width - height, lineHeight)
@@ -400,10 +409,10 @@ function DropDownClass:Draw(viewPort, noTooltip)
 				local label = nil
 				local detail = nil
 				if type(listVal) == "table" then
-					label = ui(listVal.label)
+					label = self:Label(listVal.label)
 					detail = listVal.detail
 				else 
-					label = ui(listVal)
+					label = self:Label(listVal)
 				end
 				DrawString(0, y, "LEFT", lineHeight, "VAR", label)
 				if type(listVal) == "table" and listVal.strikethrough then
@@ -560,21 +569,21 @@ function DropDownClass:CheckDroppedWidth(enable)
 					-- plus spacing between it and the label.
 					detailWidth = DrawStringWidth(lineHeight, "VAR", line.detail) + 26
 				end
-				line = ui(line.label) or ""
+				line = self:Label(line.label) or ""
 			end
 			  -- +10 to stop clipping
-			dWidth = m_max(dWidth, DrawStringWidth(lineHeight, "VAR", ui(line) or "") + detailWidth + 10)
+			dWidth = m_max(dWidth, DrawStringWidth(lineHeight, "VAR", self:Label(line) or "") + detailWidth + 10)
 		end
 		  -- no greater than self.maxDroppedWidth
 		self.droppedWidth = m_min(dWidth + scrollWidth, self.maxDroppedWidth)
 		if self.enableChangeBoxWidth then
 			local line = self.list[self.selIndex]
 			if type(line) == "table" then
-				line = ui(line.label)
+				line = self:Label(line.label)
 			end
 			-- add 20 to account for the 'down arrow' in the box
 			local boxWidth
-			boxWidth = DrawStringWidth(lineHeight, "VAR", ui(line) or "") + 20
+			boxWidth = DrawStringWidth(lineHeight, "VAR", self:Label(line) or "") + 20
 			self.width = m_max(m_min(boxWidth, 390), 190)
 		end
 		

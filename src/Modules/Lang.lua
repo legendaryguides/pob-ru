@@ -154,8 +154,10 @@ function L.affix(modId, englishBaseName)
 end
 
 -- Russian flavour text lines by the id used in Data/FlavourText.lua, else englishLines
+-- (the export keys FlavourText.Id up to the first underscore; PoB keeps some ids with a trailing
+-- one, "FourUniqueAmulet15_")
 function L.flavourText(id, englishLines)
-	return id and ruFlavourText()[id] or englishLines
+	return id and (ruFlavourText()[id] or ruFlavourText()[id:match("^[^_]+")]) or englishLines
 end
 
 -- Title as shown: unique names are translated, rare names stay English (the game declines them)
@@ -629,6 +631,27 @@ function L.ui(text, noRecord)
 	end
 	uiCache[text] = result
 	return result
+end
+
+-- Variant name of a unique item: "Current" -> "Текущий", "Pre 0.4.0" -> "До 0.4.0",
+-- "Spirit (Pre 0.4.0)" -> "<Spirit> (до 0.4.0)"; other names as captions (L.ui)
+function L.variantName(name)
+	if type(name) ~= "string" then
+		return name
+	end
+	local own = lookupUI("variant:" .. name)
+	if own then
+		return own
+	end
+	local version = name:match("^Pre (%d[%d%.]*%a?)$")
+	if version then
+		return L.Tf("Pre {0}", version)
+	end
+	local head, headVersion = name:match("^(.-) %(Pre (%d[%d%.]*%a?)%)$")
+	if head then
+		return L.Tf("{0} (Pre {1})", L.ui(head), headVersion)
+	end
+	return L.ui(name)
 end
 
 -- T() of a template with {0}, {1}... replaced by the arguments: Tf("{0} sec", "1.20")
