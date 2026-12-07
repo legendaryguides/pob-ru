@@ -20,6 +20,17 @@ local function IsAnointableNode(node)
 	return node.recipe and #node.recipe >= 1
 end
 
+-- Lower-case Russian name of a notable by its English name, for sorting
+local sortNames = { }
+local function sortName(name)
+	local key = sortNames[name]
+	if not key then
+		key = utf8.lower(L.nodeNameByEnglish(name) or name)
+		sortNames[name] = key
+	end
+	return key
+end
+
 ---@class NotableDBControl : ListControl
 ---@class NotableDBControl: ListControl
 local NotableDBClass = newClass("NotableDBControl", "ListControl")
@@ -34,7 +45,8 @@ function NotableDBClass:NotableDBControl(anchor, rect, itemsTab, db, dbType)
 	self.dbType = dbType
 	self.dragTargetList = { }
 	self.sortControl = {
-		NAME = { key = "dn", dir = "ASCEND", func = function(a,b) return a < b end },
+		-- By the Russian name (the list shows it)
+		NAME = { key = "dn", dir = "ASCEND", func = function(a,b) return sortName(a) < sortName(b) end },
 		STAT = { key = "measuredPower", dir = "DESCEND" },
 	}
 	self.sortDropList = { }
@@ -117,12 +129,23 @@ function NotableDBClass:DoesNotableMatchFilters(node)
 		local found = false
 		local mode = self.controls.searchMode.selIndex
 		if mode == 1 or mode == 2 then
-			local err, match = PCall(string.matchOrPattern, node.dn:lower(), searchStr)
+			-- English and Russian name
+			local err, match = PCall(string.matchOrPattern, node.dn:lower() .. "\n" .. utf8.lower(L.nodeName(node)), searchStr)
 			if not err and match then
 				found = true
 			end
 		end
 		if mode == 1 or mode == 3 then
+			-- Russian text of the modifiers
+			for _, group in ipairs(L.nodeLineGroups(node.sd)) do
+				if group.translated then
+					local err, match = PCall(string.matchOrPattern, utf8.lower(table.concat(group.lines, "\n")), searchStr)
+					if not err and match then
+						found = true
+						break
+					end
+				end
+			end
 			for _, line in ipairs(node.sd) do
 				local err, match = PCall(string.matchOrPattern, line:lower(), searchStr)
 				if not err and match then
@@ -205,7 +228,7 @@ function NotableDBClass:ListBuilder()
 			end
 			local now = GetTime()
 			if now - start > 50 then
-				self.defaultText = "^7Sorting... ("..m_floor(nodeIndex/#list*100).."%)"
+				self.defaultText = "^7"..Tf("Sorting... ({0}%)", m_floor(nodeIndex/#list*100))
 				coroutine.yield()
 				start = now
 			end
@@ -279,12 +302,12 @@ function NotableDBClass:GetRowValue(column, index, node)
 				local scaledPower = node.measuredPower / self.sortMaxPower
 				local powerRed = scaledPower * (0xFF - 0x80) + 0x80
 				local powerColor = s_format("^x%X8080", powerRed)
-				return powerColor..node.dn
+				return powerColor..L.nodeName(node)
 			else
-				return "^x808080"..node.dn
+				return "^x808080"..L.nodeName(node)
 			end
 		else
-			return colorCodes.ENCHANTED..node.dn
+			return colorCodes.ENCHANTED..L.nodeName(node)
 		end
 	end
 end
@@ -305,13 +328,16 @@ function NotableDBClass:AddValueTooltip(tooltip, index, node)
 		-- Node description
 		if node.sd[1] then
 			tooltip:AddLine(16, "")
-			for i, line in ipairs(node.sd) do
-				if line ~= " " and (node.mods[i].extra or not node.mods[i].list) then
-					local line = colorCodes.UNSUPPORTED..line
+			-- Russian text; a modifier can span several lines of sd
+			for _, group in ipairs(L.nodeLineGroups(node.sd)) do
+				local i = group.first
+				local text = table.concat(group.lines, "\n")
+				if node.sd[i] ~= " " and (node.mods[i].extra or not node.mods[i].list) then
+					local line = colorCodes.UNSUPPORTED..text:gsub("\n", "\n"..colorCodes.UNSUPPORTED)
 					line = main.notSupportedModTooltips and (line .. main.notSupportedTooltipText) or line
 					tooltip:AddLine(16, line)
 				else
-					tooltip:AddLine(16, colorCodes.MAGIC..line)
+					tooltip:AddLine(16, colorCodes.MAGIC..text:gsub("\n", "\n"..colorCodes.MAGIC))
 				end
 			end
 		end

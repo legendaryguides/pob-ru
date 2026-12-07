@@ -96,4 +96,43 @@ describe("TestTreeRu", function()
 		assert.is_truthy(text:find("Шанс наложить шок", 1, true), text)
 		assert.is_falsy(text:find("increased chance to Shock", 1, true), text)
 	end)
+	it("shows Russian names in the anoint list, sorts and searches by them", function()
+		build.itemsTab:SetDisplayItem(new("Item"):Item("Rarity: RARE\nTest Amulet\nCrimson Amulet"))
+		local db = new("NotableDBControl"):NotableDBControl(nil, { 0, 0, 360, 400 }, build.itemsTab, build.spec.tree.nodes, "ANOINT")
+		-- Name sort only (the stat sort runs the calculations inside a coroutine)
+		db.sortDetail = nil
+		db.sortOrder = { db.sortControl.NAME }
+		db:ListBuilder()
+		assert.is_true(#db.list > 100)
+		local names = { }
+		for i, node in ipairs(db.list) do
+			names[i] = db:GetRowValue(1, i, node):gsub("^%^x%x%x%x%x%x%x", "")
+		end
+		local translated = 0
+		for i = 1, #names do
+			translated = translated + (hasCyrillic(names[i]) and 1 or 0)
+			if i > 1 then
+				assert.is_true(utf8.lower(names[i - 1]) <= utf8.lower(names[i]), names[i - 1] .. " / " .. names[i])
+			end
+		end
+		assert.is_true(translated / #names > 0.95, translated .. " of " .. #names)
+		-- Search by a Russian name and by Russian modifier text
+		local node = db.list[1]
+		db.controls.search.buf = utf8.lower(L.nodeName(node))
+		db.controls.searchMode.selIndex = 2
+		assert.is_true(db:DoesNotableMatchFilters(node))
+		local group = L.nodeLineGroups(node.sd)[1]
+		db.controls.search.buf = utf8.lower(group.lines[1])
+		db.controls.searchMode.selIndex = 3
+		assert.is_true(db:DoesNotableMatchFilters(node))
+		-- Anoint comparison names the node in Russian
+		local tooltip = new("Tooltip"):Tooltip()
+		build.itemsTab:AppendAnointTooltip(tooltip, node)
+		local text = { }
+		for _, line in ipairs(tooltip.lines) do
+			text[#text + 1] = line.text or ""
+		end
+		text = table.concat(text, "\n")
+		assert.is_truthy(text:find("Помазание '" .. L.nodeName(node) .. "'", 1, true), text)
+	end)
 end)

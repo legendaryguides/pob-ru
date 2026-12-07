@@ -3064,7 +3064,7 @@ function ItemsTabClass:AppendAnointTooltip(tooltip, node, actionText)
 	local header
 	if node then
 		if self.build.spec.allocNodes[node.id] then
-			tooltip:AddLine(14, "^7"..actionText.." "..node.dn.." changes nothing because this node is already allocated on the tree.")
+			tooltip:AddLine(14, "^7"..Tf("{0} {1} changes nothing because this node is already allocated on the tree.", T(actionText), L.nodeName(node)))
 			return
 		end
 
@@ -3072,15 +3072,15 @@ function ItemsTabClass:AppendAnointTooltip(tooltip, node, actionText)
 		if curAnoints and #curAnoints > 0 then
 			for _, curAnoint in ipairs(curAnoints) do
 				if curAnoint == node.dn then
-					tooltip:AddLine(14, "^7"..actionText.." "..node.dn.." changes nothing because this node is already anointed.")
+					tooltip:AddLine(14, "^7"..Tf("{0} {1} changes nothing because this node is already anointed.", T(actionText), L.nodeName(node)))
 					return
 				end
 			end
 		end
 
-		header = "^7"..actionText.." "..node.dn.." will give you: "
+		header = "^7"..Tf("{0} {1} will give you:", T(actionText), L.nodeName(node)).." "
 	else
-		header = "^7"..actionText.." nothing will give you: "
+		header = "^7"..Tf("{0} nothing will give you:", T(actionText)).." "
 	end
 	local calcFunc = self.build.calcsTab:GetMiscCalculator()
 	local repSlotName = self.displayItem:GetPrimarySlot()
@@ -3088,7 +3088,7 @@ function ItemsTabClass:AppendAnointTooltip(tooltip, node, actionText)
 	local outputNew = calcFunc({ repSlotName = repSlotName, repItem = self:anointItem(node) })
 	local numChanges = self.build:AddStatComparesToTooltip(tooltip, outputBase, outputNew, header)
 	if node and numChanges == 0 then
-		tooltip:AddLine(14, "^7"..actionText.." "..node.dn.." changes nothing.")
+		tooltip:AddLine(14, "^7"..Tf("{0} {1} changes nothing.", T(actionText), L.nodeName(node)))
 	end
 end
 
