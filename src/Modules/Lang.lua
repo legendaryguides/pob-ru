@@ -311,6 +311,60 @@ function L.modLine(line, context)
 	return line
 end
 
+-- Label of a trade site stat in the trade window ("#% increased Accuracy Rating (Local)",
+-- "Notable: ...", with colour codes and a "(Implicit)" kind): the mod line is translated with a
+-- sample value in place of each "#", which then goes back. Other labels go through L.ui.
+local tradeStatCache = { }
+local TRADE_SAMPLE = "59"
+function L.tradeStat(label)
+	if type(label) ~= "string" or not label:find("#", 1, true) then
+		return L.ui(label)
+	end
+	local cached = tradeStatCache[label]
+	if cached then
+		return cached
+	end
+	local prefix, body = label:match("^(%^x%x%x%x%x%x%x)(.*)$")
+	if not prefix then
+		prefix, body = label:match("^(%^%d)(.*)$")
+	end
+	prefix, body = prefix or "", body or label
+	-- " ^x989654(Implicit)" after the text
+	local text, kindColour, kind = body:match("^(.-) (%^x%x%x%x%x%x%x)%((%a+)%)$")
+	if not text then
+		text, kindColour, kind = body:match("^(.-) (%^%d)%((%a+)%)$")
+	end
+	if not text then
+		text, kindColour, kind = body, nil, nil
+	end
+	text = text:gsub("^(%a+): ", function(size)
+		if size == "Small" or size == "Notable" then
+			return size .. " Passive Skills in Radius also grant "
+		end
+	end)
+	local isLocal = text:find(" %(Local%)$") ~= nil
+	text = text:gsub(" %((%a+)%)$", function(tag)
+		if tag == "Local" or tag == "Jewel" or tag == "Charm" then
+			return ""
+		end
+	end)
+	local sample = text:gsub("#", TRADE_SAMPLE)
+	local russian = translator().translateLine(sample, { isLocal = isLocal, isLocalCapable = isLocal })
+	local result
+	if russian then
+		result = prefix .. russian:gsub("%f[%d]" .. TRADE_SAMPLE .. "%f[%D]", "#")
+	else
+		noteMissing("trade:" .. text)
+		result = prefix .. body
+		kind = nil
+	end
+	if kind then
+		result = result .. " " .. kindColour .. "(" .. L.ui(kind) .. ")"
+	end
+	tradeStatCache[label] = result
+	return result
+end
+
 local function lineGroups(lineTranslator, missingPrefix, lines, context)
 	local groups = { }
 	local i = 1
@@ -400,6 +454,16 @@ end
 function L.ascendancyName(name)
 	local ascendancies = ruTree().ascendancies
 	return name and ascendancies and ascendancies[name] or name
+end
+
+local ruCurrency = lazyLang("Currency")  -- generated: English currency item name -> Russian
+-- Currency item name (the currency list of the trade search); prices keep the trade site's short
+-- ids ("5 divine"), as the Russian client writes them too. Other captions go through L.ui.
+function L.currency(name)
+	if type(name) ~= "string" then
+		return name
+	end
+	return ruCurrency()[name] or L.ui(name)
 end
 
 local ruWorldAreas = lazyLang("WorldAreas")  -- generated: English area name -> Russian
@@ -604,6 +668,17 @@ local composites = {
 	{ "^You have too many gems in your (.+) socket group$", "You have too many gems in your {0} socket group" },
 	{ "^You have too many (.-) lineage support gems allocated%. Max allowed is (%d+)%. Locations: (.+)$", "You have too many {0} lineage support gems allocated. Max allowed is {1}. Locations: {2}" },
 	{ "^You have too many (.-) lineage support gems allocated%. Max allowed is (%d+)%.$", "You have too many {0} lineage support gems allocated. Max allowed is {1}." },
+	-- Trade window (Classes/TradeQuery*.lua): prices stay as the trade site writes them ("5 divine")
+	{ "^Total Price: (.+)$", "Total Price: {0}" },
+	{ "^Error: (.+)$", "Error: {0}" },
+	{ "^Error while fetching league list: (.+)$", "Error while fetching league list: {0}" },
+	{ "^Using Fallback Error while fetching league list: (.+)$", "Using Fallback Error while fetching league list: {0}" },
+	{ "^Failed to Get Trade Items: (.+)$", "Failed to Get Trade Items: {0}" },
+	{ "^%+ (%d+) Additional Stats$", "+ {0} Additional Stats" },
+	{ "^Category: (.+)$", "Category: {0}" },
+	{ "^Use specific base: (.+)$", "Use specific base: {0}" },
+	-- Stat weights of the trade search: "1.00: Full DPS"
+	{ "^(%d+%.%d+): (.+)$", "{0}: {1}" },
 }
 -- Russian names of skill gems and granted skills by the English name
 local skillNameMap

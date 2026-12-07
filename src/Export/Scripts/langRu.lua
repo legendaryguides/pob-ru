@@ -353,6 +353,14 @@ for itemType, name in pairs(itemClassesRu) do
 end
 writeFile("../Lang/ru/ItemClasses.lua", itemClassesRu, "Item data")
 
+-- Currency names (trade window: currency list, prices) by the English name of Data/CurrencyNames
+local currencyRu = { }
+for id, englishName in pairs(LoadModule("../Data/CurrencyNames")) do
+	local row = dat("BaseItemTypes"):GetRow("Id", id)
+	currencyRu[englishName] = row and ru("BaseItemTypes", row, "Name") or nil
+end
+writeFile("../Lang/ru/Currency.lua", currencyRu, "Item data")
+
 -- Unique names: Words list 6; Text2 is the display name (Russian in the Russian table)
 local uniquesRu = { }
 for row in dat("Words"):Rows() do

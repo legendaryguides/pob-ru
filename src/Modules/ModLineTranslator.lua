@@ -311,6 +311,10 @@ local function choose(candidates, context, text)
 			pool = kept
 		end
 	end
+	-- The trade site says whether its stat is local ("(Local)")
+	if #pool > 1 and context and context.isLocal ~= nil then
+		keep(function(c) return c.isLocal == context.isLocal end)
+	end
 	if #pool > 1 and context and context.order then
 		keep(function(c) return c.order == context.order end)
 	end
@@ -500,7 +504,8 @@ local function newTranslator(scopeName, reverse)
 	end
 
 	-- Translates lines[start] (and following lines if the modifier spans several).
-	-- context (optional): { order = statOrder known for the line, isLocalCapable = item is a weapon/armour/shield }
+	-- context (optional): { order = statOrder known for the line, isLocalCapable = item is a weapon/armour/shield,
+	--   isLocal = the stat is known to be local or not (trade site "(Local)"), checked first }
 	-- Returns the Russian lines and how many English lines they replace, or nil.
 	function translator.translate(lines, start, context)
 		local first = lines[start]:gsub("^%s+", ""):gsub("%s+$", "")

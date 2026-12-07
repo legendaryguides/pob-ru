@@ -1247,6 +1247,8 @@ Remove: anoints are completely ignored, and removed from items.]]
 	controls.maxPrice = new("EditControl"):EditControl({ "TOPLEFT", lastItemAnchor, "BOTTOMLEFT" }, { 0, 5, 70, 18 }, nil, nil, "%D")
 	controls.maxPrice.buf = self.lastMaxPrice and tostring(self.lastMaxPrice) or ""
 	controls.maxPriceType = new("DropDownControl"):DropDownControl({ "LEFT", controls.maxPrice, "RIGHT" }, { 5, 0, 150, 18 }, currencyDropdownNames, nil, "The trade site will filter out listings with other currencies,\nif anything other than \"Exalted Orb Equivalent\" is chosen and a maximum is specified.")
+	-- Russian currency names (L.currency)
+	controls.maxPriceType.labelTranslator = L and L.currency
 	controls.maxPriceType.selIndex = self.lastMaxPriceTypeIndex or 1
 	controls.maxPriceLabel = new("LabelControl"):LabelControl({ "RIGHT", controls.maxPrice, "LEFT" }, { -5, 0, 0, 16 }, "^7Max Price:")
 	updateLastAnchor(controls.maxPrice)
@@ -1472,6 +1474,8 @@ Remove: anoints are completely ignored, and removed from items.]]
 				end
 				setModSelectors(controls, nil, prefix, selectedList)
 			end, nil, true)
+		-- Russian text of the trade site stats (L.tradeStat)
+		dropdown.labelTranslator = L and L.tradeStat
 		dropdown.shown = function()
 			return not not selectedList[i - 1] or i == 1
 		end

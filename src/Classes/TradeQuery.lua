@@ -24,7 +24,7 @@ local baseSlots = { "Weapon 1", "Weapon 2", "Weapon 1 Swap", "Weapon 2 Swap", "H
 local TradeQueryClass = newClass("TradeQuery")
 
 function TradeQueryClass:FormatOAuthLoginStatus(secondsLeft)
-	return "URL copied - Login (" .. secondsLeft .. ")"
+	return Tf("URL copied - Login ({0})", secondsLeft)
 end
 
 ---@param itemsTab ItemsTab
@@ -422,7 +422,7 @@ on trade site to work on other leagues and realms)]]
 		tooltip:AddLine(16, "Sorts the weights by the stats selected multiplied by a value")
 		tooltip:AddLine(16, "Currently sorting by:")
 		for _, stat in ipairs(self.statSortSelectionList) do
-			tooltip:AddLine(16, s_format("%s: %.2f", stat.label, stat.weightMult))
+			tooltip:AddLine(16, s_format("%s: %.2f", L.ui(stat.label), stat.weightMult))
 		end
 	end
 	self.sortModes = {
@@ -572,7 +572,7 @@ Highest Weight - Displays the order retrieved from trade]]
 			end
 		end)
 		local clickTime = os.time()
-		self.charImportStatus = function() return "Logging in... (" .. m_max(0, (clickTime + 30) - os.time()) .. ")" end
+		self.charImportStatus = function() return Tf("Logging in... ({0})", m_max(0, (clickTime + 30) - os.time())) end
 	end)
 	self.controls.authenticateButton.shown = function()
 		return self.charImportMode == "AUTHENTICATION"
@@ -676,7 +676,7 @@ Highest Weight - Displays the order retrieved from trade]]
 					self:SetNotice(self.controls.pbNotice, "")
 					return
 				end
-				local msg = s_format("Rate limited. Retrying after %s seconds...",  self.backoffFinish - now)
+				local msg = Tf("Rate limited. Retrying after {0} seconds...", self.backoffFinish - now)
 				self:SetNotice(self.controls.pbNotice, colorCodes.WARNING..msg)
 				coroutine.yield()
 			end
@@ -713,7 +713,7 @@ function TradeQueryClass:SetStatWeights(previousSelectionList)
 	for _, stat in ipairs(data.powerStatList) do
 		if not stat.ignoreForItems and stat.label ~= "Name" then
 			t_insert(statList, {
-				label = "0      :  "..stat.label,
+				label = "0      :  "..L.ui(stat.label),
 				stat = {
 					label = stat.label,
 					stat = stat.stat,
@@ -724,16 +724,16 @@ function TradeQueryClass:SetStatWeights(previousSelectionList)
 		end
 	end
 
-	controls.SliderLabel = new("LabelControl"):LabelControl({ "TOPLEFT", nil, "TOPRIGHT" }, { -410, 20, 0, 16 }, "^7" .. statList[1].stat.label .. ":")
+	controls.SliderLabel = new("LabelControl"):LabelControl({ "TOPLEFT", nil, "TOPRIGHT" }, { -410, 20, 0, 16 }, "^7" .. L.ui(statList[1].stat.label) .. ":")
 	controls.Slider = new("SliderControl"):SliderControl({ "TOPLEFT", controls.SliderLabel, "TOPRIGHT" }, { 20, 0, 150, 16 }, function(value)
 		if value == 0 then
 			controls.SliderValue.label = "^7Disabled"
 			statList[sliderController.index].stat.weightMult = 0
-			statList[sliderController.index].label = s_format("%d      :  ", 0)..statList[sliderController.index].stat.label
+			statList[sliderController.index].label = s_format("%d      :  ", 0)..L.ui(statList[sliderController.index].stat.label)
 		else
 			controls.SliderValue.label = s_format("^7%.2f", 0.01 + value * 0.99)
 			statList[sliderController.index].stat.weightMult = 0.01 + value * 0.99
-			statList[sliderController.index].label = s_format("%.2f :  ", 0.01 + value * 0.99)..statList[sliderController.index].stat.label
+			statList[sliderController.index].label = s_format("%.2f :  ", 0.01 + value * 0.99)..L.ui(statList[sliderController.index].stat.label)
 		end
 	end)
 	controls.SliderValue = new("LabelControl"):LabelControl({ "TOPLEFT", controls.Slider, "TOPRIGHT" }, { 20, 0, 0, 16 }, "^7Disabled")
@@ -754,7 +754,7 @@ function TradeQueryClass:SetStatWeights(previousSelectionList)
 		for _, stat in ipairs(statList) do
 			if stat.stat.stat == statBase.stat then
 				stat.stat.weightMult = statBase.weightMult
-				stat.label = s_format("%.2f :  ", statBase.weightMult)..statBase.label
+				stat.label = s_format("%.2f :  ", statBase.weightMult)..L.ui(statBase.label)
 				if statList[sliderController.index].stat.stat == statBase.stat then
 					controls.Slider:SetVal(statBase.weightMult == 1 and 1 or statBase.weightMult - 0.01)
 				end
@@ -990,7 +990,7 @@ function TradeQueryClass:UpdateControlsWithItems(row_idx)
 	end
 	local pb_index = sortedItems[1].index
 	self.itemIndexTbl[row_idx] = pb_index
-	self.controls["priceButton".. row_idx].tooltipText = "Sorted by " .. self.itemSortSelectionList[self.pbItemSortSelectionIndex]
+	self.controls["priceButton".. row_idx].tooltipText = Tf("Sorted by {0}", L.ui(self.itemSortSelectionList[self.pbItemSortSelectionIndex]))
 	self.totalPrice[row_idx] = {
 		currency = self.resultTbl[row_idx][pb_index].currency,
 		amount = self.resultTbl[row_idx][pb_index].amount,
@@ -1317,14 +1317,14 @@ you can add them, copy the link here, and press "Price Item" to evaluate the ite
 			tooltip:AddLine(16, "^7Score Breakdown:")
 			for _, detail in ipairs(eval[1].statDetails) do
 				local color = detail.percentChange >= 0 and colorCodes.POSITIVE or colorCodes.NEGATIVE
-				tooltip:AddLine(16, s_format("  %s%s: %+.1f%%^7 (weight: %.2f)", color, detail.label, detail.percentChange, detail.weightMult))
+				tooltip:AddLine(16, "  " .. Tf("{0}{1}: {2}%^7 (weight: {3})", color, L.ui(detail.label), s_format("%+.1f", detail.percentChange), s_format("%.2f", detail.weightMult)))
 			end
 			if scorePercent then
-				tooltip:AddLine(16, s_format("  %sOverall: %+.1f%%", scoreColor, scorePercent))
+				tooltip:AddLine(16, "  " .. Tf("{0}Overall: {1}%", scoreColor, s_format("%+.1f", scorePercent)))
 			end
 			tooltip:AddSeparator(10)
 		end
-		tooltip:AddLine(16, string.format("^7Price: %s %s", result.amount, result.currency))
+		tooltip:AddLine(16, "^7" .. Tf("Price: {0}", result.amount .. " " .. result.currency))
 	end
 	controls["importButton" .. row_idx] = new("ButtonControl"):ButtonControl({ "TOPLEFT", controls["resultDropdown" .. row_idx], "TOPRIGHT" }, { 8, 0, 100, row_height }, "Import Item", function()
 		self.itemsTab:CreateDisplayItemFromRaw(self.resultTbl[row_idx][self.itemIndexTbl[row_idx]].item_string)
@@ -1369,9 +1369,9 @@ you can add them, copy the link here, and press "Price Item" to evaluate the ite
 			-- we also check the price type so we can prefer instant buyout over
 			-- whisper
 			if itemResult.whisper and (itemResult.priceType ~= "~b/o") then
-				return price and "Whisper for " .. price or "Whisper"
+				return price and Tf("Whisper for {0}", price) or T("Whisper")
 			else
-				return price and "Search for " .. price or "Search"
+				return price and Tf("Search for {0}", price) or T("Search")
 			end
 
 		end, function()

@@ -108,7 +108,8 @@ describe("TradeQuery", function ()
 	it("fits the OAuth clipboard status inside the login button", function()
 		local status = mock_tradeQuery:FormatOAuthLoginStatus(60)
 
-		assert.are.equals("URL copied - Login (60)", status)
+		-- Russian status (Tf), it still has to fit the button
+		assert.are.equals("Ссылка скопирована - вход (60)", status)
 		assert.is_true(DrawStringWidth(16, "VAR", status) <= 188)
 	end)
 
