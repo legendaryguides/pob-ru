@@ -195,6 +195,13 @@ describe("TestLang", function()
 		assert.is_truthy(list[1].detail:find("ур. 90", 1, true) and not list[1].detail:find("Standard", 1, true))
 	end)
 
+	it("translates toast messages line by line", function()
+		-- Main draws each line through L.uiLine; the message itself stays English
+		assert.are.equal("Обновлений нет", L.uiLine("No update available"))
+		assert.are.equal("У вас последняя версия.", L.uiLine("You are running the latest version."))
+		assert.are.equal("Расчёт отчёта о силе... (45%)", L.uiLine("Building Power Report... (45%)"))
+	end)
+
 	it("translates build warnings with names and numbers", function()
 		-- The warnings tooltip passes each line through L.uiLine
 		assert.are.equal("Распределено слишком много очков пассивных умений", L.uiLine("You have too many passive points allocated"))

@@ -1006,7 +1006,11 @@ function ImportTabClass:ImportPassiveTreeAndJewels(charData)
 	end
 	self.build.configTab.varControls["resistancePenalty"]:SetSel(resistancePenaltyIndex)
 	self.build.buildFlag = true
-	main:SetWindowTitleSubtext(string.format("%s (%s, %s, %s)", self.build.buildName, charData.name, charData.class, charData.league))
+	local className = L.ascendancyName(charData.class)
+	if className == charData.class then
+		className = L.className(charData.class)
+	end
+	main:SetWindowTitleSubtext(string.format("%s (%s, %s, %s)", self.build.buildName, charData.name, className, charData.league))
 end
 
 local SOCKET_GROUP_REIMPORT_KEY_SEPARATOR = "\31"

@@ -135,4 +135,15 @@ describe("TestTreeRu", function()
 		text = table.concat(text, "\n")
 		assert.is_truthy(text:find("Помазание '" .. L.nodeName(node) .. "'", 1, true), text)
 	end)
+
+	it("puts the Russian class name into the window title", function()
+		local setSubtext = main.SetWindowTitleSubtext
+		local title
+		main.SetWindowTitleSubtext = function(_, text) title = text end
+		build.spec:SelectClass(build.spec.tree.classNameMap["Ranger"])
+		build.spec:SetWindowTitleWithBuildClass()
+		main.SetWindowTitleSubtext = setSubtext
+		assert.is_truthy(title:find("(" .. L.className("Ranger") .. ")", 1, true), title)
+		assert.is_true(hasCyrillic(L.className("Ranger")))
+	end)
 end)

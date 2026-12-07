@@ -773,6 +773,14 @@ return {
 	["Upgraded"] = "Улучшенный",
 	["Boss Item"] = "Предмет босса",
 	["Corruption"] = "Осквернение",
+	-- Toast messages (Modules/Main.lua draws them line by line with L.uiLine)
+	["Update check failed!"] = "Не удалось проверить обновления!",
+	["No update available"] = "Обновлений нет",
+	["You are running the latest version."] = "У вас последняя версия.",
+	["An update has been downloaded and is ready"] = "Обновление скачано и готово",
+	["to be applied."] = "к установке.",
+	["Building Power Report..."] = "Расчёт отчёта о силе...",
+	["Building Power Report... ({0}%)"] = "Расчёт отчёта о силе... ({0}%)",
 	-- Anoint window (Classes/NotableDBControl.lua, ItemsTab:AppendAnointTooltip)
 	["Emotions"] = "Эмоции",
 	["No notables found that match those filters."] = "Нет значимых умений под эти фильтры.",

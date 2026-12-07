@@ -293,7 +293,7 @@ function TreeTabClass:TreeTab(build)
 
 		local message = percent and string.format("Building Power Report... (%d%%)", percent) or "Building Power Report..."
 
-		self.controls.powerReportList.label = message
+		self.controls.powerReportList.label = L.uiLine(message)
 		self.lastProgressToastUpdate = now
 		local toastIndex = findToastIndex("^Building Power Report")
 		if toastIndex then

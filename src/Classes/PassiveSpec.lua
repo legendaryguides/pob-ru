@@ -2646,7 +2646,8 @@ function PassiveSpecClass:RestoreUndoState(state, treeVersion)
 end
 
 function PassiveSpecClass:SetWindowTitleWithBuildClass()
-	main:SetWindowTitleSubtext(string.format("%s (%s)", self.build.buildName, self.curAscendClassId == 0 and self.curClassName or self.curAscendClassName))
+	-- Russian class or ascendancy name (the title bar takes UTF-8)
+	main:SetWindowTitleSubtext(string.format("%s (%s)", self.build.buildName, self.curAscendClassId == 0 and L.className(self.curClassName) or L.ascendancyName(self.curAscendClassName)))
 end
 
 --- Adds a line to or replaces a node given a line to add/replace with
