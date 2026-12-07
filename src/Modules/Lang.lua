@@ -456,6 +456,58 @@ function L.ascendancyName(name)
 	return name and ascendancies and ascendancies[name] or name
 end
 
+local ruMinions = lazyLang("Minions")  -- generated: PoB minion id (data.minions key) -> Russian name
+-- Name of a minion or spectre by its data.minions id; the English name when unknown
+function L.minionName(id, minionData)
+	local name = id and ruMinions()[id]
+	if name then
+		return name
+	end
+	minionData = minionData or (id and data and data.minions and data.minions[id])
+	return minionData and minionData.name or id
+end
+
+-- Russian minion name by the English one (labels that hold only the name: minion lists whose
+-- label goes into nameSpec, "Spectre: <name>"); other texts as captions (L.ui)
+local minionByEnglish
+function L.minionNameByEnglish(name)
+	if type(name) ~= "string" then
+		return name
+	end
+	if not minionByEnglish then
+		minionByEnglish = { }
+		for id, minionData in pairs(data and data.minions or { }) do
+			if minionData.name and not minionByEnglish[minionData.name] then
+				minionByEnglish[minionData.name] = ruMinions()[id]
+			end
+		end
+	end
+	return minionByEnglish[name] or L.ui(name)
+end
+
+-- "Spectre: <name>" / "Companion: <name>" (skill and gem names of bound minions) with the game's
+-- own template, the gem name "Призрак: {0}"; nil for other texts
+local minionGems = {
+	Spectre = "Metadata/Items/Gems/SkillGemSummonSpectre",
+	Companion = "Metadata/Items/Gems/SkillGemSummonBeast",
+}
+function L.minionSkillLabel(text)
+	if type(text) ~= "string" then
+		return nil
+	end
+	local kind, name = text:match("^(%a+): (.+)$")
+	local gemData = kind and minionGems[kind] and data and data.gems and data.gems[minionGems[kind]]
+	if not gemData then
+		return nil
+	end
+	local russian = L.minionNameByEnglish(name)
+	local template = L.gemName(gemData)
+	if template:find("{0}", 1, true) then
+		return (template:gsub("{0}", function() return russian end))
+	end
+	return L.T(kind .. ": ") .. russian
+end
+
 local ruCurrency = lazyLang("Currency")  -- generated: English currency item name -> Russian
 -- Currency item name (the currency list of the trade search); prices keep the trade site's short
 -- ids ("5 divine"), as the Russian client writes them too. Other captions go through L.ui.

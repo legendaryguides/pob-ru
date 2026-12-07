@@ -195,6 +195,25 @@ describe("TestLang", function()
 		assert.is_truthy(list[1].detail:find("ур. 90", 1, true) and not list[1].detail:find("Standard", 1, true))
 	end)
 
+	it("shows Russian minion and spectre names, keeping nameSpec English", function()
+		-- Lang/ru/Minions.lua (langRu, MonsterVarieties)
+		local zombie = L.minionName("RaisedZombie")
+		assert.is_true(hasCyrillic(zombie), zombie)
+		local spectreId = "Metadata/Monsters/LeagueAbyss/Lightless/MorayClanCasterSpectre"
+		local moray = data.minions[spectreId]
+		assert.is_true(hasCyrillic(L.minionName(spectreId)))
+		assert.are.equal(L.minionName(spectreId), L.minionNameByEnglish(moray.name))
+		-- "Spectre: <name>" with the game's gem template "Призрак: {0}"
+		assert.are.equal("Призрак: " .. L.minionName(spectreId), L.minionSkillLabel("Spectre: " .. moray.name))
+		assert.is_nil(L.minionSkillLabel("Fireball"))
+		-- The minion list shows the name through labelTranslator; its label stays English
+		build:RefreshSkillSelectControls(build.controls, 1, "")
+		assert.are.equal(L.minionNameByEnglish, build.controls.mainSkillMinion.labelTranslator)
+		-- Minion library: rows and search in Russian
+		local list = new("MinionListControl"):MinionListControl(nil, { 0, 0, 100, 100 }, data, { spectreId }, nil)
+		assert.are.equal(L.minionName(spectreId), list:GetRowValue(1, 1, spectreId))
+	end)
+
 	it("translates toast messages line by line", function()
 		-- Main draws each line through L.uiLine; the message itself stays English
 		assert.are.equal("Обновлений нет", L.uiLine("No update available"))

@@ -57,7 +57,9 @@ end
 
 function MinionSearchListClass:DoesEntryMatchFilters(searchStr, minionId, filterMode)
 	if filterMode == 1 or filterMode == 3 then
-		local err, match = PCall(string.matchOrPattern, self.data.minions[minionId].name:lower(), searchStr)
+		-- English and Russian name
+		local minion = self.data.minions[minionId]
+		local err, match = PCall(string.matchOrPattern, minion.name:lower() .. "\n" .. utf8.lower(L.minionName(minionId, minion)), searchStr)
 		if not err and match then
 			return true
 		end
@@ -65,7 +67,8 @@ function MinionSearchListClass:DoesEntryMatchFilters(searchStr, minionId, filter
 	if filterMode == 2 or filterMode == 3 then
 		for _, skillId in ipairs(self.data.minions[minionId].skillList) do
 			if self.data.skills[skillId] then
-				local err, match = PCall(string.matchOrPattern, self.data.skills[skillId].name:lower(), searchStr)
+				local skill = self.data.skills[skillId]
+				local err, match = PCall(string.matchOrPattern, skill.name:lower() .. "\n" .. utf8.lower(L.skill(skill, "name")), searchStr)
 				if not err and match then
 					return true
 				end
@@ -76,7 +79,7 @@ function MinionSearchListClass:DoesEntryMatchFilters(searchStr, minionId, filter
 end
 
 function MinionSearchListClass:ListFilterChanged(buf, filterMode)
-	local searchStr = buf:lower():gsub("[%-%.%+%[%]%$%^%%%?%*]", "%%%0")
+	local searchStr = utf8.lower(buf):gsub("[%-%.%+%[%]%$%^%%%?%*]", "%%%0")
 	if searchStr:match("%S") then
 		local filteredList = { }
 		for _, minionId in pairs(self.unfilteredList) do
@@ -133,6 +136,11 @@ function MinionSearchListClass:sortSourceList()
 					valueA = (minionA.fireResist or 0) + (minionA.coldResist or 0) + (minionA.lightningResist or 0) + (minionA.chaosResist or 0)
 					valueB = (minionB.fireResist or 0) + (minionB.coldResist or 0) + (minionB.lightningResist or 0) + (minionB.chaosResist or 0)
 				end
+			end
+			if sortOption.field == "name" then
+				-- By the Russian name (the list shows it)
+				valueA = utf8.lower(L.minionName(a, minionA))
+				valueB = utf8.lower(L.minionName(b, minionB))
 			end
 			if valueA == valueB then
 				return minionA.name < minionB.name

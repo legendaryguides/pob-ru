@@ -2063,6 +2063,8 @@ end
 
 -- Refresh the set of controls used to select main group/skill/minion
 function buildMode:RefreshSkillSelectControls(controls, mainGroup, suffix)
+	-- Minion names in Russian when shown; the label itself stays English (it goes into nameSpec)
+	controls.mainSkillMinion.labelTranslator = L.minionNameByEnglish
 	controls.mainSocketGroup.selIndex = mainGroup
 	wipeTable(controls.mainSocketGroup.list)
 	for i, socketGroup in pairs(self.skillsTab.socketGroupList) do
@@ -2090,8 +2092,11 @@ function buildMode:RefreshSkillSelectControls(controls, mainGroup, suffix)
 			local explodeSourceName = explodeSource and (explodeSource.name or explodeSource.dn)
 			local colourCoded = explodeSourceName and ("From "..colorCodes[explodeSource.rarity or "NORMAL"]..explodeSourceName)
 			local displayName = self.calcsTab.calcs.getActiveSkillDisplayName(activeSkill)
-			if displayName == activeSkill.activeEffect.grantedEffect.name and not displayName:match("^Companion:") and not displayName:match("^Spectre:") then
-				-- Russian skill name (minion skills keep the "Companion: <name>" form)
+			if displayName:match("^Companion:") or displayName:match("^Spectre:") then
+				-- "Призрак: <name>" (game template and monster name)
+				displayName = L.minionSkillLabel(displayName) or displayName
+			elseif displayName == activeSkill.activeEffect.grantedEffect.name then
+				-- Russian skill name
 				displayName = L.skill(activeSkill.activeEffect.grantedEffect, "name")
 			end
 			t_insert(controls.mainSkill.list, { val = i, label = colourCoded or displayName })

@@ -47,7 +47,7 @@ end
 function MinionListClass:GetRowValue(column, index, minionId)
 	local minion = self.data.minions[minionId]
 	if column == 1 then
-		return minion.name
+		return L.minionName(minionId, minion)
 	end
 end
 
@@ -59,7 +59,7 @@ function MinionListClass:AddValueTooltip(tooltip, index, minionId)
 		local lightningResist = self.showCompanionStats and minion.companionLightningResist or minion.lightningResist
 		local chaosResist = self.showCompanionStats and minion.companionChaosResist or minion.chaosResist
 		tooltip.center = true
-		tooltip:AddLine(20, "^7"..minion.name, "FONTIN SC")
+		tooltip:AddLine(20, "^7"..L.minionName(minionId, minion), "FONTIN SC")
 		tooltip.center = false
 		tooltip:AddSeparator(10)
 		tooltip:AddLine(14, s_format("^7Spectre Reservation: %s%d", colorCodes.SPIRIT, tostring(minion.spectreReservation)))

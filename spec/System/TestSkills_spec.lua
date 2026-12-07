@@ -822,10 +822,11 @@ describe("TestSkills", function()
 		assert.is_true(skillNames["Companion: Lightless Moray"])
 
 		build:RefreshSkillSelectControls(build.controls, 1, "")
-		assert.are.equals("Companion: Lightless Abomination", build.controls.mainSkill.list[1].label)
+		-- The list shows the Russian label (game template "Компаньон: {0}"); SkillDPS names stay English
+		assert.are.equals(L.minionSkillLabel("Companion: Lightless Abomination"), build.controls.mainSkill.list[1].label)
 
 		build:RefreshSkillSelectControls(build.controls, 2, "")
-		assert.are.equals("Companion: Lightless Moray", build.controls.mainSkill.list[1].label)
+		assert.are.equals(L.minionSkillLabel("Companion: Lightless Moray"), build.controls.mainSkill.list[1].label)
 	end)
 
 	it("Inspiring Ally only mirrors companion damage, not generic minion damage", function()

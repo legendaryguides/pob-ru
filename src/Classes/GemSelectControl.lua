@@ -93,7 +93,8 @@ end
 -- name; texts that are not a gem name (spectres, item skills, "") stay as they are
 function GemSelectClass:SetText(text, notify)
 	local gemData = type(text) == "string" and gemForEnglishName(text)
-	self.EditControl:SetText(gemData and displayName(gemData) or text, notify)
+	-- "Spectre: <monster>" is not a gem name: the game template with the Russian monster name
+	self.EditControl:SetText(gemData and displayName(gemData) or L.minionSkillLabel(text) or text, notify)
 end
 
 function GemSelectClass:CalcOutputWithThisGem(calcFunc, gemData, useFullDPS, fastCalcOptions)

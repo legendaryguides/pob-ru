@@ -361,6 +361,25 @@ for id, englishName in pairs(LoadModule("../Data/CurrencyNames")) do
 end
 writeFile("../Lang/ru/Currency.lua", currencyRu, "Item data")
 
+-- Minion and spectre names (MonsterVarieties.Name, as Scripts/minions.lua writes the English
+-- name), keyed by the PoB minion id: "#monster <VarietyId> [<Id>]" / "#spectre ..." of
+-- Export/Minions/*.txt; without an id (or with "#") the id is the variety id
+local minionsRu = { }
+for _, file in ipairs({ "Minions", "Spectres" }) do
+	for line in io.lines("Minions/" .. file .. ".txt") do
+		local args = line:match("^#monster%s+(.-)%s*$") or line:match("^#spectre%s+(.-)%s*$")
+		if args then
+			local varietyId, id = args:match("^(%S+)%s*(%S*)")
+			if id == "" or id == "#" then
+				id = varietyId
+			end
+			local row = dat("MonsterVarieties"):GetRow("Id", varietyId)
+			minionsRu[id] = row and ru("MonsterVarieties", row, "Name") or nil
+		end
+	end
+end
+writeFile("../Lang/ru/Minions.lua", minionsRu, "Monster data")
+
 -- Unique names: Words list 6; Text2 is the display name (Russian in the Russian table)
 local uniquesRu = { }
 for row in dat("Words"):Rows() do

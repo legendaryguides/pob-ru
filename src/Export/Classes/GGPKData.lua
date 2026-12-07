@@ -195,6 +195,7 @@ function GGPKClass:GetRuDatFiles()
 		"ItemClassCategories",
 		"ItemClasses",
 		"Mods",
+		"MonsterVarieties",
 		"PassiveSkills",
 		"SupportGemFamily",
 		"Words",
