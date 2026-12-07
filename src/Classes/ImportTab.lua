@@ -147,7 +147,7 @@ function ImportTabClass:ImportTab(build)
 	self.controls.generateCodeCopy = new("ButtonControl"):ButtonControl({ "LEFT", self.controls.generateCodeOut, "RIGHT" }, { 8, 0, 60, 20 }, "Copy", function()
 		Copy(self.controls.generateCodeOut.buf)
 		self.controls.generateCodeOut:SetText("")
-	end)
+	end):GrowForTranslation()
 	self.controls.generateCodeCopy.enabled = function()
 		return #self.controls.generateCodeOut.buf > 0
 	end
@@ -373,6 +373,10 @@ function ImportTabClass:ImportTab(build)
 	self.controls.buildPlannerTreeLabel = new("LabelControl"):LabelControl({ "TOPLEFT", self.controls.buildPlannerBuildName, "BOTTOMLEFT" }, { 0, 8, 0, 16 }, "^7Tree")
 	self.controls.buildPlannerSkillLabel = new("LabelControl"):LabelControl({ "TOPLEFT", self.controls.buildPlannerBuildName, "BOTTOMLEFT" }, { 188, 8, 0, 16 }, "^7Skill")
 	self.controls.buildPlannerItemLabel = new("LabelControl"):LabelControl({ "TOPLEFT", self.controls.buildPlannerBuildName, "BOTTOMLEFT" }, { 376, 8, 0, 16 }, "^7Item")
+	-- Column headers: a translation may take the width of the drop-down below
+	self.controls.buildPlannerTreeLabel.maxTextWidth = 180
+	self.controls.buildPlannerSkillLabel.maxTextWidth = 180
+	self.controls.buildPlannerItemLabel.maxTextWidth = 180
 	self.controls.buildPlannerSpec = new("DropDownControl"):DropDownControl({ "TOPLEFT", self.controls.buildPlannerTreeLabel, "BOTTOMLEFT" }, { 0, 2, 180, 20 }, {}, function(index, value)
 		self.exportSpecIndex = value.key
 		updateBuildPlannerPath()
@@ -438,6 +442,7 @@ function ImportTabClass:ImportTab(build)
 		return self.controls.poe2ExportPath.buf and self.controls.poe2ExportPath.buf ~= ""
 	end
 	self.controls.poe2ExportSave.tooltipText = "^7Writes a single file containing the three sets picked above."
+	self.controls.poe2ExportSave:GrowForTranslation()
 	self.controls.poe2ExportSaveAll = new("ButtonControl"):ButtonControl({ "LEFT", self.controls.poe2ExportSave, "RIGHT" }, { 8, 0, 140, 20 }, "Export All Loadouts", function()
 		local path = self.controls.poe2ExportPath.buf
 		local loadouts = BuildExportPoE2.GetLoadouts(self.build)
@@ -475,6 +480,7 @@ function ImportTabClass:ImportTab(build)
 		return self.controls.poe2ExportPath.buf and self.controls.poe2ExportPath.buf ~= ""
 	end
 	self.controls.poe2ExportSaveAll.tooltipText = "^7Exports one file per loadout. The loadout name is appended to each filename."
+	self.controls.poe2ExportSaveAll:GrowForTranslation()
 
 	-- validate the status of the api the first time
 	self:RefreshAuthStatus()

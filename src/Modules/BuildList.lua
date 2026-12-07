@@ -58,10 +58,12 @@ function listMode:Init(selBuildName, subPath)
 	self.controls.copy = new("ButtonControl"):ButtonControl({ "LEFT", self.controls.open, "RIGHT" }, { 8, 0, 60, 20 }, "Copy", function()
 		self.controls.buildList:RenameBuild(self.controls.buildList.selValue, true)
 	end)
+	self.controls.copy:GrowForTranslation()
 	self.controls.copy.enabled = function() return self.controls.buildList.selValue ~= nil end
 	self.controls.rename = new("ButtonControl"):ButtonControl({ "LEFT", self.controls.copy, "RIGHT" }, { 8, 0, 60, 20 }, "Rename", function()
 		self.controls.buildList:RenameBuild(self.controls.buildList.selValue)
 	end)
+	self.controls.rename:GrowForTranslation()
 	self.controls.rename.enabled = function() return self.controls.buildList.selValue ~= nil end
 	self.controls.delete = new("ButtonControl"):ButtonControl({ "LEFT", self.controls.rename, "RIGHT" }, { 8, 0, 60, 20 }, "Delete", function()
 		self.controls.buildList:DeleteBuild(self.controls.buildList.selValue)

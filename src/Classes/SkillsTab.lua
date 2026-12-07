@@ -179,6 +179,8 @@ function SkillsTabClass:SkillsTab(build)
 		updateWeaponSet(2, state)
 	end)
 	for set, control in ipairs({ self.controls.set1Enabled, self.controls.set2Enabled }) do
+		-- A longer translation moves the box (and the row after it) to the right
+		control:GrowForTranslation()
 		control.label = function()
 			local valid = true
 			if self.displayGroup then
@@ -213,6 +215,7 @@ function SkillsTabClass:SkillsTab(build)
 		self:AddUndoState()
 		self.build.buildFlag = true
 	end)
+	self.controls.groupEnabled:GrowForTranslation()
 	self.controls.groupEnabled.tooltipFunc = function(tooltip)
 		if tooltip:CheckForUpdate(self.build.outputRevision, self.displayGroup) then
 			if self.displayGroup then
@@ -232,6 +235,8 @@ function SkillsTabClass:SkillsTab(build)
 		self.build.buildFlag = true
 	end)
 	self.controls.groupCountLabel = new("LabelControl"):LabelControl({ "LEFT", self.controls.includeInFullDPS, "RIGHT" }, { 16, 0, 0, 16 }, "Count:")
+	-- The edit box after it moves for a longer translation
+	self.controls.groupCountLabel:GrowForTranslation()
 	self.controls.groupCountLabel.shown = function()
 		return self.displayGroup.source ~= nil
 	end
@@ -279,6 +284,18 @@ which comes from the following sources:]]
 	self.controls.gemCorruptHeader = new("LabelControl"):LabelControl({ "BOTTOMLEFT", self.gemSlots[1].corruptLevel, "TOPLEFT" }, { 0, -2, 0, 16 }, "^7Corrupt:")
 	self.controls.gemEnableHeader = new("LabelControl"):LabelControl({ "BOTTOMLEFT", self.gemSlots[1].enabled, "TOPLEFT" }, { -16, -2, 0, 16 }, "^7Enabled:")
 	self.controls.gemCountHeader = new("LabelControl"):LabelControl({ "BOTTOMLEFT", self.gemSlots[1].count, "TOPLEFT" }, { 18, -2, 0, 16 }, "^7Count:")
+	-- Column headers, left to right: a translation may take the room up to the next header
+	-- (the last one, over the 140 px drop-down, has that width)
+	local headers = { "gemNameHeader", "gemLevelHeader", "gemQualityHeader", "gemEnableHeader", "gemCountHeader", "gemCorruptHeader" }
+	for i, name in ipairs(headers) do
+		local nextHeader = self.controls[headers[i + 1]]
+		self.controls[name].maxTextWidth = function(control)
+			if not nextHeader then
+				return 140
+			end
+			return nextHeader:GetPos() - control:GetPos() - 6
+		end
+	end
 	return self
 end
 

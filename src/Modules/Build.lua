@@ -131,6 +131,9 @@ function buildMode:Init(dbFileName, buildName, buildXML, convertBuild, importLin
 	local function buildNameConditional()
 		return self.anchorTopBarRight:GetPos() < 900
 	end
+	-- The build name after them takes the room that is left
+	self.controls.save:GrowForTranslation()
+	self.controls.saveAs:GrowForTranslation()
 	self.controls.buildName = new("Control"):Control({ "LEFT", self.controls.saveAs, "RIGHT" }, { 4, 36, 0, 20 })
 	self.controls.buildName.width = function(control)
 		local limit = buildNameConditional() and 203 or

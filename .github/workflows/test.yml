@@ -48,6 +48,12 @@ jobs:
           LUA_PATH: ../runtime/lua/?.lua;../runtime/lua/?/init.lua;./?.lua
           RU_REPORT_PATH: ../ru-report.txt
         run: cd src; luajit ../tools/ci/ru-translation.lua
+      - name: Check the layout of the Russian captions
+        if: always()
+        env:
+          LUA_PATH: ../runtime/lua/?.lua;../runtime/lua/?/init.lua;./?.lua
+          RU_LAYOUT_STRICT: 1
+        run: cd src; luajit ../tools/ci/ru-layout.lua
       - name: Upload the coverage report
         if: always()
         uses: actions/upload-artifact@v4

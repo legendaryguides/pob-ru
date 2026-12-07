@@ -468,6 +468,7 @@ return {
 	["Copy"] = "Копировать",
 	["Delete"] = "Удалить",
 	["Rename"] = "Переименовать",
+	["short:Rename"] = "Переимен.",
 	["Open"] = "Открыть",
 	["New"] = "Создать",
 	["New Folder"] = "Новая папка",
@@ -501,7 +502,7 @@ return {
 	["About"] = "О программе",
 	["Update Ready"] = "Обновление готово",
 	["Update Available"] = "Доступно обновление",
-	["Dev Mode"] = "Режим разработчика",
+	["Dev Mode"] = "Разработка",
 	["Change Settings Path"] = "Сменить папку настроек",
 	["Connection Protocol"] = "Протокол соединения",
 	["Changes which protocol is used when downloading updates and importing builds."] = "Протокол, который используется при загрузке обновлений и импорте билдов.",
@@ -2628,7 +2629,7 @@ the "Releases" section of the GitHub page.]] ] = [[
 	["Calculation Mode"] = "Режим расчёта",
 	["Aura and Buff Skills"] = "Ауры и баффы",
 	["Combat Buffs"] = "Боевые баффы",
-	["Curses and Debuffs"] = "Проклятия и дебаффы",
+	["Curses and Debuffs"] = "Проклятия, дебаффы",
 
 	-- Calculation breakdown lines (Modules/Calc*.lua), numbers as {0}, {1}... (L.uiLine)
 	["{0} ^8(base)"] = "{0} ^8(база)",

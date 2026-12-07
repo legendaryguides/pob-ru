@@ -158,7 +158,7 @@ function TreeTabClass:TreeTab(build)
 			main:ClosePopup()
 		end)
 		main:OpenPopup(470, 100, "Reset Tree", controls, nil, "edit", "cancel")
-	end)
+	end):GrowForTranslation()
 
 	-- Tree Version Dropdown
 	self.treeVersions = { }
@@ -388,7 +388,7 @@ function TreeTabClass:Draw(viewPort, inputEvents)
 	local rightMargin = 10
 	local widthFirstLineControls = self.controls.specSelect.width + 8
 								+ self.controls.compareCheck.width + self.controls.compareCheck.x
-								+ self.controls.reset.width + self.controls.reset.x
+								+ self.controls.reset:GetProperty("width") + self.controls.reset.x
 								+ self.controls.versionText.width() + self.controls.versionText.x
 								+ self.controls.versionSelect.width + self.controls.versionSelect.x
 								+ (self.isComparing and (self.controls.compareSelect.width + self.controls.compareSelect.x) or 0)

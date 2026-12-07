@@ -22,6 +22,7 @@ function SkillSetListClass:SkillSetListControl(anchor, rect, skillsTab)
 	self.controls.copy = new("ButtonControl"):ButtonControl({ "BOTTOMLEFT", self, "TOP" }, { 2, -4, 60, 18 }, "Copy", function()
 		self:CopySkillSet(self.selValue)
 	end)
+	self.controls.copy:GrowForTranslation(84)
 	self.controls.copy.enabled = function()
 		return self.selValue ~= nil
 	end
@@ -35,6 +36,7 @@ function SkillSetListClass:SkillSetListControl(anchor, rect, skillsTab)
 	self.controls.rename = new("ButtonControl"):ButtonControl({ "BOTTOMRIGHT", self, "TOP" }, { -2, -4, 60, 18 }, "Rename", function()
 		self:RenameSkillSet(self.selValue)
 	end)
+	self.controls.rename:GrowForTranslation(84)
 	self.controls.rename.enabled = function()
 		return self.selValue ~= nil
 	end

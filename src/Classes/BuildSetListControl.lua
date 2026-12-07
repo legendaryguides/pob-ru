@@ -21,6 +21,8 @@ function BuildSetListClass:BuildSetListControl(anchor, rect, buildMode)
 		function()
 			self:RenameLoadout(self.selValue.title)
 		end)
+	-- Five buttons take the whole width of the list: a short translation (UI.lua "short:Rename")
+	self.controls.rename.shortLabel = true
 	self.controls.rename.enabled = function()
 		return self.selValue ~= nil
 	end

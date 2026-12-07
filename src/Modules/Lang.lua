@@ -685,21 +685,38 @@ uiLineUncached = function(text)
 	return indent .. russian:gsub("{(%d+)}", function(i) return numbers[tonumber(i) + 1] or "" end)
 end
 
--- Font size for a text that has to fit a fixed width (a column for labels), and the vertical
--- offset that keeps it centred
+-- Font size for a text that has to fit a fixed width (a column for labels, a button), and the
+-- vertical offset that keeps it centred. The size goes down to minSize (default: 60% of the
+-- size, at least 9)
 local fitWidthCache = { }
-function L.fitWidth(shown, size, maxWidth, font)
-	local key = table.concat({ size, font or "VAR", maxWidth, shown }, "\0")
+function L.fitWidth(shown, size, maxWidth, font, minSize)
+	local key = table.concat({ size, font or "VAR", maxWidth, minSize or 0, shown }, "\0")
 	local fitted = fitWidthCache[key]
 	if not fitted then
 		fitted = size
-		local minSize = math.max(9, math.floor(size * 0.6))
+		minSize = minSize or math.max(9, math.floor(size * 0.6))
 		while fitted > minSize and DrawStringWidth(fitted, font or "VAR", shown) > maxWidth do
 			fitted = fitted - 1
 		end
 		fitWidthCache[key] = fitted
 	end
 	return fitted, (size - fitted) / 2
+end
+
+-- Width of a button (ButtonControl:GrowForTranslation) for its translated caption at the
+-- button's font size: not less than the English width, not more than maxWidth
+function L.buttonWidth(english, width, height, maxWidth)
+	local shown = L.ui(english)
+	if shown == english then
+		return width
+	end
+	local needed = DrawStringWidth(height - 4, "VAR", shown) + 8
+	return math.min(math.max(width, needed), maxWidth or math.huge)
+end
+
+-- Forgets the fitted sizes (tools/ci/ru-layout.lua measures with the real fonts after start)
+function L.resetFitCache()
+	fitCache, fitWidthCache = { }, { }
 end
 
 -- Phrases the code builds from a fixed text and a name: the pattern finds the parts, the

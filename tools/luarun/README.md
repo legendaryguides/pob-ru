@@ -36,6 +36,7 @@ tools/luarun/ru-report.sh   # итог в консоль, полный спис�
 ```bash
 tools/luarun/ru-check.sh                        # то же, что задание ru_translation в CI
 RU_UPDATE_BASELINE=1 tools/luarun/ru-check.sh   # пересоздать tools/ci/ru-baseline.txt
+tools/luarun/ru-layout.sh                       # раскладка: сильно сжатые и не влезающие русские подписи
 ```
 
 Подробности — в начале `tools/ci/ru-translation.lua`.

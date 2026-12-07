@@ -24,6 +24,7 @@ function SharedItemSetListClass:SharedItemSetListControl(anchor, rect, itemsTab)
 	self.controls.rename = new("ButtonControl"):ButtonControl({ "BOTTOMRIGHT", self, "TOP" }, { -2, -4, 60, 18 }, "Rename", function()
 		self:RenameSet(self.selValue)
 	end)
+	self.controls.rename:GrowForTranslation(84)
 	self.controls.rename.enabled = function()
 		return self.selValue ~= nil
 	end

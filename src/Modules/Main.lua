@@ -228,7 +228,7 @@ function main:Init()
 	end)
 	self.controls.about = new("ButtonControl"):ButtonControl({ "BOTTOMLEFT", self.anchorMain, "BOTTOMLEFT" }, { 72, 0, 68, 20 }, "About", function()
 		self:OpenAboutPopup()
-	end)
+	end):GrowForTranslation()
 	self.controls.applyUpdate = new("ButtonControl"):ButtonControl({ "BOTTOMLEFT", self.anchorMain, "BOTTOMLEFT" }, { 0, -24, 140, 20 }, "^x50E050Update Ready", function()
 		self:OpenUpdatePopup()
 	end)
@@ -462,8 +462,12 @@ function main:OnFrame()
 			SetDrawColor(1, 1, 1)
 			-- Russian text line by line (the messages stay English: code looks them up by their text)
 			local message = self.toastMessages[1]:gsub("[^\n]+", function(line) return L.uiLine(line) end)
-			DrawString(4, self.screenH - self.mainBarHeight + 8, "LEFT", 20, "VAR", message:gsub("\n.*",""))
-			DrawString(4, self.screenH - self.mainBarHeight + 28, "LEFT", 16, "VAR", message:gsub("^[^\n]*\n?",""))
+			-- A longer translation is made smaller to stay within the 308 px panel
+			local title, body = message:gsub("\n.*",""), message:gsub("^[^\n]*\n?","")
+			local titleSize, titleDy = L.fitWidth(title, 20, 300)
+			local bodySize = L.fitWidth(body, 16, 300)
+			DrawString(4, self.screenH - self.mainBarHeight + 8 + titleDy, "LEFT", titleSize, "VAR", title)
+			DrawString(4, self.screenH - self.mainBarHeight + 28, "LEFT", bodySize, "VAR", body)
 		end
 	end
 

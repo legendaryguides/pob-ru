@@ -20,6 +20,22 @@ function ButtonClass:ButtonControl(anchor, rect, label, onClick, onHover, forceT
 	return self
 end
 
+-- Lets the button grow for a translated caption that is longer than the English one, up to
+-- maxWidth (the font is made smaller past it). Only for buttons with room after them: controls
+-- anchored to the right of a button follow its size.
+function ButtonClass:GrowForTranslation(maxWidth)
+	local width = self.width
+	self.width = function()
+		local base = type(width) == "function" and width(self) or width
+		local label = self:GetProperty("label")
+		if not L or type(label) ~= "string" then
+			return base
+		end
+		return L.buttonWidth(label, base, self:GetProperty("height"), maxWidth)
+	end
+	return self
+end
+
 function ButtonClass:Click()
 	if self:IsShown() and self:IsEnabled() then
 		self.onClick()
@@ -94,13 +110,15 @@ function ButtonClass:Draw(viewPort, noTooltip)
 		DrawImageQuad(nil, x + width * 0.7, y + height * 0.2, x + width * 0.8, y + height * 0.3, x + width * 0.3, y + height * 0.8, x + width * 0.2, y + height * 0.7)
 	else
 		local overSize = self.overSizeText or 0
-		label = ui(label)
+		-- shortLabel: a shorter translation where the button has no room (UI.lua "short:<English>")
+		label = self.shortLabel and L and L.uiShort(label) or ui(label)
 		-- A translated label can be wider than the button: use a smaller font until it fits
 		local fontSize = height - 4 + overSize * 2
 		local textY = y + 2 - overSize
-		while fontSize > 10 and DrawStringWidth(fontSize, "VAR", label) > width - 4 do
-			fontSize = fontSize - 1
-			textY = textY + 0.5
+		if L then
+			local dy
+			fontSize, dy = L.fitWidth(label, fontSize, width - 4, nil, 10)
+			textY = textY + dy
 		end
 		DrawString(x + width / 2, textY, "CENTER_X", fontSize, "VAR", label)
 	end

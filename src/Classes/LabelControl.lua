@@ -31,14 +31,28 @@ function LabelClass:LabelControl(anchor, rect, label)
 	return self
 end
 
+-- The label takes the width of its translation (controls after it move) and is drawn at
+-- full size. Only for labels with room after them.
+function LabelClass:GrowForTranslation()
+	self.width = function()
+		local label = self:GetProperty("label")
+		return DrawStringWidth(self:GetProperty("height"), "VAR", L and L.ui(label) or label)
+	end
+	self.maxTextWidth = function()
+		return self:GetProperty("width")
+	end
+	return self
+end
+
 function LabelClass:Draw()
 	local x, y = self:GetPos()
 	local label = self:GetProperty("label")
 	local shown = ui(label)
 	local height = self:GetProperty("height")
-	if shown ~= label and self.maxTextWidth and L then
-		-- A caption in a column of fixed width (e.g. Configuration tab)
-		local size, dy = L.fitWidth(shown, height, self.maxTextWidth)
+	local maxTextWidth = self:GetProperty("maxTextWidth")
+	if shown ~= label and maxTextWidth and L then
+		-- A caption in a column of fixed width (e.g. Configuration tab, a column header)
+		local size, dy = L.fitWidth(shown, height, maxTextWidth)
 		if self.anchor.point and self.anchor.point:find("RIGHT") then
 			DrawString(x + self:GetSize(), y + dy, "RIGHT_X", size, "VAR", shown)
 		else

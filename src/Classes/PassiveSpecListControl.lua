@@ -21,6 +21,7 @@ function PassiveSpecListClass:PassiveSpecListControl(anchor, rect, treeTab)
 		newSpec:BuildClusterJewelGraphs()
 		self:RenameSpec(newSpec, "Copy Tree", true)
 	end)
+	self.controls.copy:GrowForTranslation(84)
 	self.controls.copy.enabled = function()
 		return self.selValue ~= nil
 	end
@@ -33,6 +34,7 @@ function PassiveSpecListClass:PassiveSpecListControl(anchor, rect, treeTab)
 	self.controls.rename = new("ButtonControl"):ButtonControl({ "BOTTOMRIGHT", self, "TOP" }, { -2, -4, 60, 18 }, "Rename", function()
 		self:RenameSpec(self.selValue, "Rename Tree")
 	end)
+	self.controls.rename:GrowForTranslation(84)
 	self.controls.rename.enabled = function()
 		return self.selValue ~= nil
 	end

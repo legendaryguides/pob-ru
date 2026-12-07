@@ -359,6 +359,7 @@ function PartyTabClass:PartyTab(build)
 		self.build.buildFlag = true
 	end)
 	self.controls.removeEffects.tooltipText = "^7Removes the effects of the supports, without removing the data\nUse \"rebuild all\" to apply the effects again"
+	self.controls.removeEffects:GrowForTranslation()
 	
 	self.controls.rebuild = new("ButtonControl"):ButtonControl({"LEFT",self.controls.removeEffects,"RIGHT"}, {8, 0, 160, theme.buttonHeight}, "^7Rebuild All", function()
 		wipeTable(self.actor)
@@ -492,6 +493,12 @@ function PartyTabClass:PartyTab(build)
 	end
 
 	self.controls.editCursesLabel = new("LabelControl"):LabelControl({"TOPLEFT",self.controls.enemyModsLabel,"BOTTOMLEFT"}, {0, 8, 0, theme.stringHeight}, "^7Curses")
+	-- Column headers: a translation may take the width of the text box below
+	for _, name in ipairs({ "editAurasLabel", "editWarcriesLabel", "editLinksLabel", "editPartyMemberStatsLabel", "enemyCondLabel", "enemyModsLabel", "editCursesLabel" }) do
+		self.controls[name].maxTextWidth = function()
+			return self.width / 2 - 16
+		end
+	end
 	self.controls.editCursesLabel.y = function()
 		return self.controls.ShowAdvanceTools.state and (self.controls.enemyMods.height() + 8) or (theme.lineCounter(self.controls.simpleEnemyMods.label) + 4)
 	end

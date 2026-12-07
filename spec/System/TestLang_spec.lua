@@ -236,4 +236,25 @@ describe("TestLang", function()
 		assert.are.equal("Превышен лимит самоцветов: Андвариус, Золотое кольцо",
 			L.uiLine("You are exceeding jewel limit with the jewel Andvarius, Gold Ring"))
 	end)
+
+	it("lets a button grow for a longer translation and fits a text into a width", function()
+		local saved = _G.DrawStringWidth
+		-- Every character half the font size wide
+		_G.DrawStringWidth = function(height, font, text)
+			return utf8.len(text) * height / 2
+		end
+		-- "Переименовать": 13 characters at 16 = 104, + 8; not more than 84
+		local rename = new("ButtonControl"):ButtonControl(nil, { 0, 0, 60, 20 }, "Rename"):GrowForTranslation(84)
+		assert.are.equal(84, rename:GetProperty("width"))
+		-- "Удалить": 7 * 8 + 8 = 64
+		local delete = new("ButtonControl"):ButtonControl(nil, { 0, 0, 60, 20 }, "Delete"):GrowForTranslation()
+		assert.are.equal(64, delete:GetProperty("width"))
+		-- Not translated: the English width
+		local plain = new("ButtonControl"):ButtonControl(nil, { 0, 0, 60, 20 }, "x"):GrowForTranslation()
+		assert.are.equal(60, plain:GetProperty("width"))
+		-- 10 characters into 50 px: size 10; the smallest size given wins over the default
+		assert.are.equal(10, (L.fitWidth("абвгдежзик", 16, 50)))
+		assert.are.equal(12, (L.fitWidth("абвгдежзик", 16, 50, nil, 12)))
+		_G.DrawStringWidth = saved
+	end)
 end)

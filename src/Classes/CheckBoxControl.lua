@@ -30,6 +30,25 @@ function CheckBoxClass:CheckBoxControl(anchor, rect, label, changeFunc, tooltipT
 	return self
 end
 
+-- For a box with its label on the left, in its x offset (a gap after the control before it):
+-- a translation longer than the offset moves the box, and the row after it, to the right
+-- instead of being made smaller
+function CheckBoxClass:GrowForTranslation()
+	local baseX = self.x
+	self.x = function()
+		local base = type(baseX) == "function" and baseX(self) or baseX
+		local english = self:GetProperty("label")
+		if not L or type(english) ~= "string" then
+			return base
+		end
+		return math.max(base, DrawStringWidth(self:GetProperty("height") - 4, "VAR", L.ui(english)) + 5)
+	end
+	self.maxTextWidth = function()
+		return self:GetProperty("x") - 5
+	end
+	return self
+end
+
 function CheckBoxClass:IsMouseOver()
 	if not self:IsShown() then
 		return false
@@ -110,10 +129,19 @@ function CheckBoxClass:Draw(viewPort, noTooltip)
 	local english = self:GetProperty("label")
 	local label = ui(english)
 	if label then
-		local textSize, dy = fit(english, label, size - 4)
-		if self.maxTextWidth and L and label ~= english then
+		local textSize, dy
+		local maxTextWidth = self:GetProperty("maxTextWidth")
+		local anchor = self.anchor
+		if maxTextWidth and L and label ~= english then
 			-- A caption in a column of fixed width (e.g. Configuration tab)
-			textSize, dy = L.fitWidth(label, size - 4, self.maxTextWidth)
+			textSize, dy = L.fitWidth(label, size - 4, maxTextWidth)
+		elseif L and label ~= english and not self.labelRight and anchor.point == "LEFT" and anchor.otherPoint == "RIGHT" and type(self:GetProperty("x")) == "number" then
+			-- The label is in the gap after the control before it: not wider than the gap (or
+			-- than the English label, where that already took more)
+			local gap = math.max(self:GetProperty("x") - 5, DrawStringWidth(size - 4, "VAR", english))
+			textSize, dy = L.fitWidth(label, size - 4, gap)
+		else
+			textSize, dy = fit(english, label, size - 4)
 		end
 		if self.labelRight then
 			DrawString(x + size + 5, y + 2 + dy, "LEFT", textSize, "VAR", label)
