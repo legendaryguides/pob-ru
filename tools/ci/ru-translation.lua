@@ -3,7 +3,8 @@
 --   locally: tools/luarun/ru-check.sh
 -- Fails (exit code 1) when:
 --   - src/Lang/ru/UI.lua has a key twice, a character the fonts do not have, or a client Id
---     that ClientStrings.lua does not have (run langRu in Dat View);
+--     that ClientStrings.lua does not have (run langRu in Dat View), or a Russian text uses a
+--     word the game does not (tools/ci/ru-terms.lua: "противник" for "враг" and so on);
 --   - a generated file in src/Lang/ru has a character the fonts do not have and
 --     Modules/LangGlyphs.lua does not replace;
 --   - a literal T("...") / Tf("...") / L.ui("...") in Classes/ or Modules/ has no key in UI.lua;
@@ -48,6 +49,7 @@ local errorGroups = {
 	"Literal T()/Tf()/L.ui() texts without a key in UI.lua",
 	"Untranslated texts that tools/ci/ru-baseline.txt does not list",
 	"Generated Lang/ru files: characters the fonts do not have (add them to Modules/LangGlyphs.lua)",
+	"UI.lua: words the game does not use (tools/ci/ru-terms.lua)",
 }
 
 -- 1. src/Lang/ru/UI.lua
@@ -78,6 +80,44 @@ end
 for key, entry in pairs(ui) do
 	if type(entry) == "table" and entry.client and not clientStrings[entry.client] then
 		addError(errorGroups[3], entry.client .. "  (" .. key .. ")")
+	end
+end
+
+-- 1a. Terms: the Russian texts of UI.lua use the words of the game (tools/ci/ru-terms.lua)
+do
+	local utf8lib = require("lua-utf8")
+	local terms = dofile("../tools/ci/ru-terms.lua")
+	local lineNumber = 0
+	for line in (uiSource .. "\n"):gmatch("([^\n]*)\n") do
+		lineNumber = lineNumber + 1
+		local literal = not line:match("^%s*%-%-") and line:match("%]%s*=%s*(\".*\")%s*,?%s*$")
+		local chunk = literal and loadstring("return " .. literal)
+		local ok, text = false, nil
+		if chunk then
+			ok, text = pcall(chunk)
+		end
+		if ok and type(text) == "string" then
+			local lower = utf8lib.lower(text)
+			for _, rule in ipairs(terms) do
+				local checked = lower
+				for _, exception in ipairs(rule.except or { }) do
+					checked = checked:gsub(exception, "")
+				end
+				local start = 1
+				while true do
+					local pos = checked:find(rule.avoid, start, true)
+					if not pos then
+						break
+					end
+					-- Only at the start of a word: no Cyrillic letter (two bytes) right before it
+					if not checked:sub(pos - 2, pos - 1):match("^[\208\209][\128-\191]$") then
+						addError(errorGroups[7], string.format("line %d: '%s' -> '%s': %s", lineNumber, rule.avoid, rule.use, text:gsub("\n", " / ")))
+						break
+					end
+					start = pos + 1
+				end
+			end
+		end
 	end
 end
 
