@@ -69,13 +69,13 @@ function ImportTabClass:ImportTab(build)
 				main:SaveSettings()
 				self:DownloadCharacterList()
 			elseif errCode and errCode ~= main.api.ERROR_NO_AUTH then
-				self.charImportStatus = colorCodes.NEGATIVE .. "Authentication failed: " .. errCode
+				self.charImportStatus = colorCodes.NEGATIVE .. Tf("Authentication failed: {0}", errCode)
 			else
 				self.charImportStatus = colorCodes.WARNING.."Not authenticated"
 			end
 		end)
 		local clickTime = os.time()
-		self.charImportStatus = function() return "Logging in... (" .. m_max(0, (clickTime + 60) - os.time()) .. ") - URL copied to clipboard" end
+		self.charImportStatus = function() return Tf("Logging in... ({0}) - URL copied to clipboard", m_max(0, (clickTime + 60) - os.time())) end
 	end)
 	self.controls.authenticateButton.shown = function()
 		return self.charImportMode == "AUTHENTICATION"
@@ -647,11 +647,11 @@ function ImportTabClass:DownloadCharacterList()
 			self.charImportMode = "GETACCOUNTNAME"
 			return
 		elseif errMsg == "Response code: 429" then
-			self.charImportStatus = function() return colorCodes.NEGATIVE.."Requests are being sent too fast, try again in " .. tostring(m_max(0, body - os.time())) .. " seconds." end
+			self.charImportStatus = function() return colorCodes.NEGATIVE..Tf("Requests are being sent too fast, try again in {0} seconds.", m_max(0, body - os.time())) end
 			self.charImportMode = "GETACCOUNTNAME"
 			return
 		elseif errMsg then
-			self.charImportStatus = colorCodes.NEGATIVE.."Error retrieving character list, try again ("..errMsg:gsub("\n"," ")..")"
+			self.charImportStatus = colorCodes.NEGATIVE..Tf("Error retrieving character list, try again ({0})", (errMsg:gsub("\n"," ")))
 			self.charImportMode = "GETACCOUNTNAME"
 			return
 		end
@@ -737,16 +737,21 @@ function ImportTabClass:BuildCharacterList(league)
 				classColor = colorCodes[charClass:upper()] or (baseClassName and colorCodes[baseClassName:upper()]) or "^7"
 			end
 
+			-- Russian class or ascendancy name (the search filter has both names)
+			local className = L.ascendancyName(charClass)
+			if className == charClass then
+				className = L.className(charClass)
+			end
 			local detail
 			if league == nil then
-				detail = string.format("%s%s ^x808080lvl %d in %s", classColor, charClass, charLvl, charLeague)
+				detail = classColor .. className .. " ^x808080" .. Tf("lvl {0} in {1}", charLvl, charLeague)
 			else
-				detail = string.format("%s%s ^x808080lvl %d", classColor, charClass, charLvl)
+				detail = classColor .. className .. " ^x808080" .. Tf("lvl {0}", charLvl)
 			end
 			t_insert(self.controls.charSelect.list, {
 				label = charName,
 				char = char,
-				searchFilter = charName.." "..charClass,
+				searchFilter = charName.." "..charClass.." "..className,
 				detail = detail
 			})
 		end
@@ -782,11 +787,11 @@ function ImportTabClass:DownloadCharacter(callback)
 				self.charImportStatus = colorCodes.WARNING.."Not authenticated"
 				return
 			elseif errMsg == "Response code: 429" then
-				self.charImportStatus = function() return colorCodes.NEGATIVE.."Requests are being sent too fast, try again in " .. tostring(m_max(0, body - os.time())) .. " seconds." end
+				self.charImportStatus = function() return colorCodes.NEGATIVE..Tf("Requests are being sent too fast, try again in {0} seconds.", m_max(0, body - os.time())) end
 				self.charImportMode = "GETACCOUNTNAME"
 				return
 			else
-				self.charImportStatus = colorCodes.NEGATIVE.."Error importing character data, try again ("..errMsg:gsub("\n"," ")..")"
+				self.charImportStatus = colorCodes.NEGATIVE..Tf("Error importing character data, try again ({0})", (errMsg:gsub("\n"," ")))
 				return
 			end
 		elseif body == "false" then

@@ -167,6 +167,34 @@ describe("TestLang", function()
 		assert.are.equal(T("Exalted Orb Equivalent"), L.currency("Exalted Orb Equivalent"))
 	end)
 
+	it("translates character import statuses and the character list", function()
+		assert.are.equal("Импорт персонажа: список персонажей получен.",
+			T("Character import status: ") .. L.ui("Character list successfully retrieved."))
+		assert.are.equal("слишком частые запросы, повторите через 30 с.",
+			Tf("Requests are being sent too fast, try again in {0} seconds.", 30))
+		local importTab = build.importTab
+		importTab.lastCharList = {
+			{ name = "Hero", class = "Ranger", level = 90, league = "Standard" },
+			{ name = "Other", class = "Deadeye", level = 12, league = "Standard" },
+		}
+		importTab:BuildCharacterList(nil)
+		local list = importTab.controls.charSelect.list
+		-- Detail without the class colour in front
+		local detail = list[1].detail:gsub("^%^x%x%x%x%x%x%x", ""):gsub("^%^%d", "")
+		assert.are.equal(L.className("Ranger") .. " ^x808080ур. 90, Standard", detail)
+		assert.is_true(hasCyrillic(L.className("Ranger")) and hasCyrillic(L.ascendancyName("Deadeye")))
+		assert.is_truthy(list[2].detail:find(L.ascendancyName("Deadeye"), 1, true))
+		assert.is_truthy(list[2].searchFilter:find("Deadeye", 1, true))
+		assert.is_truthy(list[2].searchFilter:find(L.ascendancyName("Deadeye"), 1, true))
+		-- Build code checks and message popup lines
+		assert.are.equal("^xFF0000Ссылка верна (pobb.in)", L.ui("^xFF0000URL is valid (pobb.in)"))
+		assert.are.equal("Записано файлов (3):", L.ui("Wrote 3 file(s):"))
+		assert.are.equal("^xFFAA00Внимание:^7 импорт в текущий билд сотрёт ВСЕ его данные.",
+			L.ui("^xFFAA00Warning:^7 Importing to the current build will erase ALL existing data for this build."))
+		importTab:BuildCharacterList("Standard")
+		assert.is_truthy(list[1].detail:find("ур. 90", 1, true) and not list[1].detail:find("Standard", 1, true))
+	end)
+
 	it("translates build warnings with names and numbers", function()
 		-- The warnings tooltip passes each line through L.uiLine
 		assert.are.equal("Распределено слишком много очков пассивных умений", L.uiLine("You have too many passive points allocated"))

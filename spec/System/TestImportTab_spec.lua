@@ -21,7 +21,8 @@ describe("ImportTab", function()
 		assert.True(ok, err)
 		assert.are.equals(1, #importTab.controls.charSelect.list)
 		assert.are.equals("PrivateLeagueCharacter", importTab.controls.charSelect.list[1].label)
-		assert.True(importTab.controls.charSelect.list[1].detail:match("Amazon") ~= nil)
+		-- The detail shows the Russian ascendancy name
+		assert.True(importTab.controls.charSelect.list[1].detail:find(L.ascendancyName("Amazon"), 1, true) ~= nil)
 	end)
 
 	it("falls back to the default class color for unknown character classes", function()

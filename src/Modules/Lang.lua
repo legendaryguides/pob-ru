@@ -677,6 +677,11 @@ local composites = {
 	{ "^%+ (%d+) Additional Stats$", "+ {0} Additional Stats" },
 	{ "^Category: (.+)$", "Category: {0}" },
 	{ "^Use specific base: (.+)$", "Use specific base: {0}" },
+	-- Import/export tab (Classes/ImportTab.lua); message popups show each line with L.ui
+	{ "^URL is valid %((.+)%)$", "URL is valid ({0})" },
+	{ "^Wrote (%d+) file%(s%)$", "Wrote {0} file(s)" },
+	{ "^(%d+) failed$", "{0} failed" },
+	{ "^(%d+) file%(s%) already exist$", "{0} file(s) already exist" },
 	-- Stat weights of the trade search: "1.00: Full DPS"
 	{ "^(%d+%.%d+): (.+)$", "{0}: {1}" },
 }
