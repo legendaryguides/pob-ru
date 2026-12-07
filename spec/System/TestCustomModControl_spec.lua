@@ -226,7 +226,8 @@ describe("Custom modifier controls", function()
 		end
 
 		assert.is_not_nil(customRow)
-		assert.are.equal("Custom", customRow.source)
+		-- The source column is shown in Russian; row.mod.source stays English
+		assert.are.equal("Своё", customRow.source)
 		assert.are.equal("Bossing", customRow.sourceName)
 	end)
 

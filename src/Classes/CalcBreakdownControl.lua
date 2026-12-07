@@ -388,7 +388,7 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 							total = round((total - 1) * 100)
 						end
 						if total and total ~= 0 then
-							t_insert(lines, self:FormatModValue(total, modType) .. " " .. modName:gsub("(%l)(%u)","%1 %2"))
+							t_insert(lines, self:FormatModValue(total, modType) .. " " .. self:FormatModName(modName))
 						end
 					end
 				else
@@ -418,11 +418,12 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 			row.name = self:FormatModName(row.mod.name)
 		end
 		local sourceType = row.mod.source:match("[^:]+") or ""
-		row.source = sourceType
+		-- Shown in Russian; sourceType stays English for the lookups below
+		row.source = L.ui(sourceType)
 		if not modList and not sectionData.modSource then
 			-- No modifier source specified, add the source type to the table
 			row.sourceTooltip = function(tooltip)
-				tooltip:AddLine(16, "Total from "..sourceType..":")
+				tooltip:AddLine(16, Tf("Total from {0}:", L.ui(sourceType)))
 				for _, line in ipairs(sourceTotals[sourceType]) do
 					tooltip:AddLine(14, line)
 				end
@@ -433,7 +434,7 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 			local itemId = row.mod.source:match("Item:(%d+):.+")
 			local item = build.itemsTab.items[tonumber(itemId)]
 			if item then
-				row.sourceName = colorCodes[item.rarity]..item.name
+				row.sourceName = colorCodes[item.rarity]..L.itemName(item)
 				row.sourceNameTooltip = function(tooltip)
 					local args = row.mod.sourceSlot
 					if row.mod.sourceSlot == "Jewel" and row.mod.sourceSlotNum ~= nil and build.spec.nodes[row.mod.sourceSlotNum] and build.spec.nodes[row.mod.sourceSlotNum].containJewelSocket then
@@ -448,14 +449,14 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 			if nodeId then
 				local nodeIdNumber = tonumber(nodeId)
 				local node = build.spec.nodes[nodeIdNumber] or build.spec.switchableNodes[nodeIdNumber] or build.spec.tree.nodes[nodeIdNumber]
-				row.sourceName = node.dn
+				row.sourceName = L.nodeName(node)
 				row.sourceNameNode = node
 			end
 		elseif sourceType == "Many Sources" then
 			row.sourceName = row.mod.source:match("Many Sources:(.+)")
 		elseif sourceType == "Skill" then
 			-- Extract skill name
-			row.sourceName = build.data.skills[row.mod.source:match("Skill:(.+)")].name
+			row.sourceName = L.skill(build.data.skills[row.mod.source:match("Skill:(.+)")], "name")
 		elseif sourceType == "Pantheon" then
 			row.sourceName = row.mod.source:match("Pantheon:(.+)")
 		elseif sourceType == "Spectre" then
@@ -474,7 +475,7 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 			for flags, src in pairs({[row.mod.flags] = ModFlag, [row.mod.keywordFlags] = KeywordFlag}) do
 				for name, val in pairs(src) do
 					if band(flags, val) == val then
-						t_insert(flagNames, name)
+						t_insert(flagNames, self:FormatModName(name))
 					end
 				end
 			end
@@ -488,27 +489,31 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 			for _, tag in ipairs(row.mod) do
 				local desc
 				if tag.type == "Condition" or tag.type == "ActorCondition" then
-					local cond = (tag.var or tag.varList) and ": "..(tag.neg and "Not " or "")..self:FormatVarNameOrList(tag.var, tag.varList) or ""
-					desc = (tag.actor and (tag.actor:sub(1,1):upper()..tag.actor:sub(2).." ") or "").."Condition"..cond
+					local cond = (tag.var or tag.varList) and ": "..(tag.neg and T("Not ") or "")..self:FormatVarNameOrList(tag.var, tag.varList) or ""
+					desc = (tag.actor and (self:FormatModName(tag.actor:sub(1,1):upper()..tag.actor:sub(2)).." ") or "")..T("Condition")..cond
 				elseif tag.type == "Multiplier" then
 					local base = tag.base and (self:FormatModBase(row.mod, tag.base).." + "..math.abs(row.mod.value).." ") or baseVal
-					desc = base.."per "..(tag.div and (tag.div.." ") or "")..self:FormatVarNameOrList(tag.var, tag.varList)
+					desc = base..T("per ")..(tag.div and (tag.div.." ") or "")..self:FormatVarNameOrList(tag.var, tag.varList)
 					baseVal = ""
 				elseif tag.type == "PerStat" then
 					local base = tag.base and (self:FormatModBase(row.mod, tag.base).." + "..math.abs(row.mod.value).." ") or baseVal
-					desc = base.."per "..(tag.div or 1).." "..(tag.actor and (tag.actor.." ") or "")..self:FormatVarNameOrList(tag.stat, tag.statList)
+					desc = base..T("per ")..(tag.div or 1).." "..(tag.actor and (self:FormatModName(tag.actor).." ") or "")..self:FormatVarNameOrList(tag.stat, tag.statList)
 					baseVal = ""
 				elseif tag.type == "PercentStat" then
 					local finalPercent = (row.mod.value * ((tag.percent or 1) / 100)) * 100
 					local base = tag.base and (self:FormatModBase(row.mod, tag.base).." + "..math.abs(finalPercent).." ") or self:FormatModBase(row.mod, finalPercent)
-					desc = base.."% of "..(tag.actor and (tag.actor.." ") or "")..self:FormatVarNameOrList(tag.percentVar or tag.stat, tag.statList)
+					desc = base..T("% of ")..(tag.actor and (self:FormatModName(tag.actor).." ") or "")..self:FormatVarNameOrList(tag.percentVar or tag.stat, tag.statList)
 					baseVal = ""
 				elseif tag.type == "MultiplierThreshold" or tag.type == "StatThreshold" then
-					desc = "If "..self:FormatVarNameOrList(tag.var or tag.stat, tag.varList or tag.statList)..(tag.upper and " <= " or " >= ")..(tag.thresholdPercent and tag.thresholdPercent.."% " or "")..(tag.threshold or self:FormatModName(tag.thresholdVar or tag.thresholdStat))
+					desc = T("If ")..self:FormatVarNameOrList(tag.var or tag.stat, tag.varList or tag.statList)..(tag.upper and " <= " or " >= ")..(tag.thresholdPercent and tag.thresholdPercent.."% " or "")..(tag.threshold or self:FormatModName(tag.thresholdVar or tag.thresholdStat))
 				elseif tag.type == "SkillName" then
-					desc = "Skill: "..(tag.skillNameList and table.concat(tag.skillNameList, " / ") or tag.skillName)
+					local names = { }
+					for _, name in ipairs(tag.skillNameList or { tag.skillName }) do
+						t_insert(names, L.translateName(name) or name)
+					end
+					desc = T("Skill: ")..table.concat(names, " / ")
 				elseif tag.type == "SkillId" then
-					desc = "Skill: "..build.data.skills[tag.skillId].name
+					desc = T("Skill: ")..L.skill(build.data.skills[tag.skillId], "name")
 				elseif tag.type == "SkillType" then
 					if tag.skillTypeList then
 						local typeNames = { }
@@ -516,26 +521,26 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 							local formattedSkillType = self:FormatModName(SkillTypeName[skillType] or tostring(skillType))
 							t_insert(typeNames, formattedSkillType)
 						end
-						desc = "Skill type: "..(tag.neg and "Not " or "")..table.concat(typeNames, " / ")
+						desc = T("Skill type: ")..(tag.neg and T("Not ") or "")..table.concat(typeNames, " / ")
 					else
-						desc = "Skill type: "..(tag.neg and "Not " or "")..self:FormatModName(SkillTypeName[tag.skillType])
+						desc = T("Skill type: ")..(tag.neg and T("Not ") or "")..self:FormatModName(SkillTypeName[tag.skillType])
 					end
 				elseif tag.type == "GemTag" then
-					desc = "Gem tag: "..(tag.neg and "Not " or "")..self:FormatVarNameOrList(tag.gemTag, tag.gemTagList)
+					desc = T("Gem tag: ")..(tag.neg and T("Not ") or "")..self:FormatVarNameOrList(tag.gemTag, tag.gemTagList)
 				elseif tag.type == "BaseFlag" then
-					desc = "Base flag: "..(tag.neg and "Not " or "")..self:FormatModName(tostring(tag.baseFlag))
+					desc = T("Base flag: ")..(tag.neg and T("Not ") or "")..self:FormatModName(tostring(tag.baseFlag))
 				elseif tag.type == "SlotNumber" then
-					desc = "When in slot #"..tag.num
+					desc = Tf("When in slot #{0}", tag.num)
 				elseif tag.type == "GlobalEffect" then
 					desc = self:FormatModName(tag.effectType)
 				elseif tag.type == "Limit" then
 					if tag.neg then
-						desc = "Limited to "..(tag.limitVar and "-"..self:FormatModName(tag.limitVar) or self:FormatModBase(row.mod, -tag.limit))
+						desc = T("Limited to ")..(tag.limitVar and "-"..self:FormatModName(tag.limitVar) or self:FormatModBase(row.mod, -tag.limit))
 					else
-						desc = "Limited to "..(tag.limitVar and self:FormatModName(tag.limitVar) or self:FormatModBase(row.mod, tag.limit))
+						desc = T("Limited to ")..(tag.limitVar and self:FormatModName(tag.limitVar) or self:FormatModBase(row.mod, tag.limit))
 					end
 				elseif tag.type == "MonsterTag" then
-					desc = "Monster Tag: "..(tag.monsterTagList and table.concat(tag.monsterTagList, "/") or tag.monsterTag)
+					desc = T("Monster Tag: ")..(tag.monsterTagList and table.concat(tag.monsterTagList, "/") or tag.monsterTag)
 				else
 					desc = self:FormatModName(tag.type)
 				end
@@ -547,12 +552,21 @@ function CalcBreakdownClass:AddModSection(sectionData, modList)
 	end
 end
 
+-- "WarcrySpeed" as "Warcry Speed", shown in Russian (L.modName) where UI.lua has it
 function CalcBreakdownClass:FormatModName(modName)
-	return modName:gsub("([%l%d]:?)(%u)","%1 %2"):gsub("(%l)(%d)","%1 %2")
+	local english = modName:gsub("([%l%d]:?)(%u)","%1 %2"):gsub("(%l)(%d)","%1 %2")
+	return L.modName(modName, english)
 end
 
 function CalcBreakdownClass:FormatVarNameOrList(var, varList)
-	return var and self:FormatModName(var) or self:FormatModName(table.concat(varList, " / "))
+	if var then
+		return self:FormatModName(var)
+	end
+	local names = { }
+	for _, name in ipairs(varList) do
+		t_insert(names, self:FormatModName(name))
+	end
+	return table.concat(names, " / ")
 end
 
 function CalcBreakdownClass:FormatModBase(mod, base)
@@ -561,26 +575,26 @@ end
 
 function CalcBreakdownClass:FormatModValue(value, modType)
 	if modType == "BASE" then
-		return string.format("%+g base", value)
+		return Tf("{0} base", string.format("%+g", value))
 	elseif modType == "INC" then
 		if value >= 0 then
-			return value.."% increased"
+			return Tf("{0}% increased", value)
 		else
-			return -value.."% reduced"
+			return Tf("{0}% reduced", -value)
 		end
 	elseif modType == "MORE" then
 		if value >= 0 then
-			return value.."% more"
+			return Tf("{0}% more", value)
 		else
-			return -value.."% less"
+			return Tf("{0}% less", -value)
 		end
 	elseif modType == "OVERRIDE" then
-		return "Override: "..value
+		return Tf("Override: {0}", value)
 	elseif modType == "FLAG" then
-		return value and "True" or "False"
+		return value and T("True") or T("False")
 	elseif modType == "LIST" then
 		if value.mod then
-			return "Modifier: "..self:FormatModName(value.mod.name)
+			return Tf("Modifier: {0}", self:FormatModName(value.mod.name))
 		else
 			return "?"
 		end

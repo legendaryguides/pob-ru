@@ -70,7 +70,7 @@ function PartyTabClass:PartyTab(build)
 		local width = self.width / 2 - 16
 		if width ~= self.controls.notesDesc.lastWidth then
 			self.controls.notesDesc.lastWidth = width
-			self.controls.notesDesc.label = table.concat(main:WrapString(notesDesc, theme.stringHeight, width - 50), "\n")
+			self.controls.notesDesc.label = table.concat(main:WrapString(L.ui(notesDesc), theme.stringHeight, width - 50), "\n")
 		end
 		return width
 	end

@@ -43,7 +43,9 @@ function PathClass:SetSubPath(subPath, noUndo)
 		button.shown = true
 		button.x = x
 		button.label = folder.label
-		button.width = DrawStringWidth(self.height - 8, "VAR", folder.label) + 10
+		-- The root folder ("Builds") is shown translated (ButtonControl translates labels)
+		local shown = (index == 1 and L) and L.ui(folder.label) or folder.label
+		button.width = DrawStringWidth(self.height - 8, "VAR", shown) + 10
 		button.onClick = function()
 			self:SetSubPath(folder.path)
 		end

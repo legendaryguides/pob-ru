@@ -580,8 +580,9 @@ function L.writeUiMissing(path)
 	end
 	local list = { }
 	for text in pairs(seen) do
-		-- Skip texts without words (numbers, codes) and Russian ones
-		if text:find("%a%a") and not text:find("[\208\209]") then
+		-- Skip texts without words (numbers, codes, Calcs formats like "{0:output:Armour}") and Russian ones
+		local words = text:gsub("{[^}]*}", "")
+		if words:find("%a%a") and not text:find("[\208\209]") then
 			t_insert(list, (text:gsub("\n", "\\n")))
 		end
 	end
@@ -714,6 +715,32 @@ function L.buttonWidth(english, width, height, maxWidth)
 	return math.min(math.max(width, needed), maxWidth or math.huge)
 end
 
+-- Internal names of modifiers, conditions, multipliers and flags (the modifier table of a
+-- Calcs breakdown): "modname:<Name>" in UI.lua, own texts (the game has no such texts).
+-- "Multiplier:WindDancerStacks" is translated by its parts. Untranslated names go to the
+-- report as "modname:<Name>" and are shown as english.
+function L.modName(name, english)
+	if type(name) ~= "string" then
+		return english or name
+	end
+	local russian = lookupUI("modname:" .. name)
+	if russian then
+		return russian
+	end
+	local prefix, rest = name:match("^(%a+):(.+)$")
+	if prefix then
+		local ruPrefix = lookupUI("modname:" .. prefix)
+		local ruRest = lookupUI("modname:" .. rest)
+		if ruPrefix and ruRest then
+			return ruPrefix .. ": " .. ruRest
+		end
+	end
+	if name:find("%a%a") then
+		L.uiMissing["modname:" .. name] = true
+	end
+	return english or name
+end
+
 -- Forgets the fitted sizes (tools/ci/ru-layout.lua measures with the real fonts after start)
 function L.resetFitCache()
 	fitCache, fitWidthCache = { }, { }
@@ -724,6 +751,7 @@ end
 -- "<partPrefix><part>" first, for a word that needs another case in Russian)
 local composites = {
 	{ "^Sort by (.+)$", "Sort by {0}" },
+	{ "^Socket #(%d+)$", "Socket #{0}" },
 	{ "^Minion (.+)$", "Minion {0}" },
 	{ "^Equipping this item in (.+) will give you$", "Equipping this item in {0} will give you" },
 	{ "^Removing this item from (.+) will give you$", "Removing this item from {0} will give you" },
@@ -881,11 +909,17 @@ function L.variantName(name)
 	if version then
 		return L.Tf("Pre {0}", version)
 	end
-	local head, headVersion = name:match("^(.-) %(Pre (%d[%d%.]*%a?)%)$")
+	local head, headVersion = name:match("^(.-) %(Pre (%d[%d%.]*%a?) ?%)$")
 	if head then
-		return L.Tf("{0} (Pre {1})", L.ui(head), headVersion)
+		return L.Tf("{0} (Pre {1})", L.variantName(head), headVersion)
 	end
-	return L.ui(name)
+	-- Class names (Split Personality), curses and granted skills (gem names), passive
+	-- nodes (From Nothing)
+	local className = L.className(name)
+	if className ~= name then
+		return className
+	end
+	return translateName(name) or L.nodeNameByEnglish(name) or L.ui(name)
 end
 
 -- T() of a template with {0}, {1}... replaced by the arguments: Tf("{0} sec", "1.20")

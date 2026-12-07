@@ -1616,17 +1616,22 @@ function SkillsTabClass:EnsureSocketGroupDisplaySkills(socketGroup)
 	end
 end
 
+-- Russian name of an item ("Sacred Flame, Shrine Sceptre") or a passive node that grants a skill
+local function sourceName(name)
+	return L.translateName(name) or L.nodeNameByEnglish(name) or name
+end
+
 function SkillsTabClass:AddSocketGroupTooltip(tooltip, socketGroup)
 	self:EnsureSocketGroupDisplaySkills(socketGroup)
 	if socketGroup.explodeSources then
 		for _, source in ipairs(socketGroup.explodeSources) do
-			tooltip:AddLine(18, "^7Source: " .. colorCodes[source.rarity or "NORMAL"] .. (source.name or source.dn or "???"))
+			tooltip:AddLine(18, "^7" .. T("Source: ") .. colorCodes[source.rarity or "NORMAL"] .. sourceName(source.name or source.dn or "???"))
 		end
 		return
 	end
 	local sourceSingle = socketGroup.sourceItem or socketGroup.sourceNode
 	if sourceSingle then
-		tooltip:AddLine(18, "^7Source: " .. colorCodes[sourceSingle.rarity or "NORMAL"] .. sourceSingle.name)
+		tooltip:AddLine(18, "^7" .. T("Source: ") .. colorCodes[sourceSingle.rarity or "NORMAL"] .. sourceName(sourceSingle.name))
 		tooltip:AddSeparator(10)
 	end
 	local gemShown = { }

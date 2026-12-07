@@ -237,6 +237,17 @@ describe("TestLang", function()
 			L.uiLine("You are exceeding jewel limit with the jewel Andvarius, Gold Ring"))
 	end)
 
+	it("translates unique variant names and Calcs breakdown lines", function()
+		assert.are.equal("Воин", L.variantName("Warrior"))
+		assert.are.equal("Путы времени", L.variantName("Temporal Chains"))
+		assert.are.equal("Среднее кольцо", L.variantName("Medium Ring"))
+		assert.are.equal("Уламан", L.variantName("Ulaman"))
+		assert.are.equal("Холод (до 0.2.1)", L.variantName("Cold (Pre 0.2.1 )"))
+		assert.are.equal("Гнездо #3", L.ui("Socket #3"))
+		assert.are.equal("Средний DPS всех поджогов:", L.uiLine("Average DPS for all Ignites:"))
+		assert.are.equal("^8Восстановление маны: ^780 ^8за ^72.00 с", L.uiLine("^8Mana recovered: ^780 ^8over ^72.00s"))
+	end)
+
 	it("lets a button grow for a longer translation and fits a text into a width", function()
 		local saved = _G.DrawStringWidth
 		-- Every character half the font size wide

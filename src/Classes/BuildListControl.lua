@@ -17,7 +17,8 @@ function BuildListClass:BuildListControl(anchor, rect, listMode)
 	self:ListControl(anchor, rect, 20, "VERTICAL", false, listMode.list)
 	self.listMode = listMode
 	self.colList = { 
-		{ width = function() return self:GetProperty("width") - 172 end }, 
+		-- The class column fits the longest translated class: "Мастер боевых искусств, ур. 100" (215 px)
+		{ width = function() return self:GetProperty("width") - 236 end }, 
 		{ },
 	}
 	self.showRowSeparators = true
@@ -212,11 +213,9 @@ function BuildListClass:GetRowValue(column, index, build)
 		end
 	elseif column == 2 then
 		if build.buildName then
-			return s_format("%sLevel %d %s", 
-				build.className and colorCodes[build.className:upper()] or "^7", 
-				build.level or 1, 
-				(build.ascendClassName ~= "None" and build.ascendClassName) or build.className or "?"
-			)
+			local className = (build.ascendClassName ~= "None" and build.ascendClassName and L.ascendancyName(build.ascendClassName))
+				or (build.className and L.className(build.className)) or "?"
+			return (build.className and colorCodes[build.className:upper()] or "^7") .. Tf("Level {0} {1}", build.level or 1, className)
 		else
 			return ""
 		end
