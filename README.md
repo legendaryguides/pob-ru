@@ -1,4 +1,4 @@
-# Path of Building 2 Community — русская версия
+# RUPOB - Path of Building 2 Community — русская версия
 ## Добро пожаловать в Path of Building 2 — офлайн-планировщик билдов для Path of Exile 2!
 
 > Это неофициальный перевод на русский язык программы [Path of Building 2 Community](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) от команды Path of Building Community. Оригинальный репозиторий: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
@@ -11,7 +11,7 @@
 </p>
 
 ## Скачать
-Установщик и портативную версию (zip) можно скачать на странице [релизов](https://github.com/legendaryguides/pob-ru/releases).
+Установщик и портативную версию (zip) можно скачать на странице [релизов](https://github.com/legendaryguides/ru-pob/releases).
 
 ## Возможности
 * Подробный расчёт нападения и защиты:

@@ -18,7 +18,7 @@
 param(
 	[Parameter(Mandatory = $true)][string]$Version,
 	[string]$OutDir = "dist",
-	[string]$Repo = "legendaryguides/pob-ru",
+	[string]$Repo = "legendaryguides/ru-pob",
 	# Branch the updater reads manifest.xml and files from. The "beta" checkbox in Options
 	# switches it to "beta", unchecking it back to "master", so the release workflow keeps both.
 	[string]$Branch = "master",
