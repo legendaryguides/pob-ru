@@ -11,7 +11,7 @@
 </p>
 
 ## Скачать
-Установщик и портативную версию (zip) можно скачать на странице [релизов](https://github.com/legendaryguides/ru-pob/releases).
+Установщик и портативную версию (zip) можно скачать на странице [релизов](https://github.com/legendaryguides/ru-pob/releases/latest).
 
 ## Возможности
 * Подробный расчёт нападения и защиты:
