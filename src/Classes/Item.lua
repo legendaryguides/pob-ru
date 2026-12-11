@@ -554,7 +554,7 @@ function ItemClass:ParseRaw(raw, rarity, highQuality, forcedBaseId)
 			if unidentifiedBase and not identifiedBase then
 				unidentified = true
 				self.name = "Unidentified item"
-				self.baseName = self.rawLines[l]
+				self.baseName = unidentifiedBase.name
 				self.base = unidentifiedBase
 			else
 				self.name = self.rawLines[l]
@@ -1129,6 +1129,8 @@ function ItemClass:ParseRaw(raw, rarity, highQuality, forcedBaseId)
 				end
 				local baseCandidates = data.itemBasesByName[baseName]
 				if baseCandidates then
+					-- Old base names resolve to the renamed base
+					baseName = baseCandidates[1].name
 					-- Items with variants can have multiple bases
 					self.baseLines[baseName] = {
 						line = baseName,
