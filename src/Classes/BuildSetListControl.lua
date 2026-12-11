@@ -174,13 +174,10 @@ end
 function BuildSetListClass:GetRowValue(column, index, spec)
 	if column == 1 then
 		local used = spec:CountAllocNodes()
+		local className = spec.curAscendClassName ~= "None" and L.ascendancyName(spec.curAscendClassName) or L.className(spec.curClassName)
 		return (spec.treeVersion ~= latestTreeVersion and ("[" .. treeVersions[spec.treeVersion].display .. "] ") or "")
-			.. (spec.title or "Default")
-			..
-			" (" ..
-			(spec.curAscendClassName ~= "None" and spec.curAscendClassName or spec.curClassName) ..
-			", " .. used .. " points)"
-			.. (index == self.buildMode.activeLoadout and "  ^9(Current)" or "")
+			.. Tf("{0} ({1}, {2} points)", spec.title or T("Default"), className, used)
+			.. (index == self.buildMode.activeLoadout and "  ^9" .. T("(Current)") or "")
 	end
 end
 

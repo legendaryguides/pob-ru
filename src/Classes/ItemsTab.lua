@@ -37,6 +37,27 @@ local function ruModText(item, mod)
 	return table.concat(out, "/")
 end
 
+-- Header of a rune / soul core tooltip: Russian name, limit and level requirement
+local function addRuneTooltipHeader(tooltip, name, limit, req)
+	tooltip:AddLine(16, "^7" .. L.ui(name))
+	if limit then
+		tooltip:AddLine(14, "^7" .. T("Limited to") .. ": " .. limit)
+	end
+	if req > 1 then
+		tooltip:AddLine(14, "^7" .. T("Requires: ") .. T("Level") .. " " .. req)
+	end
+end
+
+-- Russian mod lines of a rune: lines[i] shown with colours[i] (the colour of the first
+-- line of a modifier that spans several lines)
+local function addRuneTooltipLines(tooltip, lines, colours)
+	for _, group in ipairs(L.modLineGroups(lines)) do
+		for _, line in ipairs(group.lines) do
+			tooltip:AddLine(14, (colours[group.first] or colorCodes.MAGIC) .. line)
+		end
+	end
+end
+
 -- Russian affix name of a mod in the item's affix table
 local function ruAffixName(item, modId)
 	local mod = item.affixes[modId]
@@ -312,18 +333,14 @@ function ItemsTabClass:ItemsTab(build)
 		local outputCacheRevision
 		runeSlot.tooltipFunc = function(tooltip, mode, index, rune)
 			if tooltip:CheckForUpdate(rune, self.build.outputRevision) and rune.name ~= "None" then
-				tooltip:AddLine(16, "^7" .. rune.name)
-				if rune.limit then
-					tooltip:AddLine(14, "^7" .. s_format("Limited to: %d", rune.limit))
-				end
-				if rune.req > 1 then
-					tooltip:AddLine(14, "^7" .. s_format("Requires: Level %d", rune.req))
-				end
+				addRuneTooltipHeader(tooltip, rune.name, rune.limit, rune.req)
+				local lines = { }
 				for _, line in ipairs(rune.lines) do
 					if not line:match("^Bonded:") then
-						tooltip:AddLine(14, colorCodes.MAGIC .. line)
+						t_insert(lines, line)
 					end
 				end
+				addRuneTooltipLines(tooltip, lines, { })
 				if rune ~= runeSlot:GetSelValue() then
 					if outputCacheRevision ~= self.build.outputRevision then
 						outputCache = { }
@@ -844,15 +861,8 @@ holding Shift will put it in the second.]]))
 		drop.tooltipFunc = function(tooltip, mode, index, value)
 			tooltip:Clear()
 			if value and value.lines and value.lines[1] ~= "None" then
-				tooltip:AddLine(16, "^7" .. value.name)
-
-				if value.limit then
-					tooltip:AddLine(14, "^7" .. s_format("Limited to: %d", value.limit))
-				end
-
-				if value.req > 1 then
-					tooltip:AddLine(14, "^7" .. s_format("Requires: Level %d", value.req))
-				end
+				addRuneTooltipHeader(tooltip, value.name, value.limit, value.req)
+				local colours = { }
 				local lineIndex = 1
 				while lineIndex <= #value.modLines do
 					-- Match item parsing: retry unsupported text with its continuation line.
@@ -873,10 +883,11 @@ holding Shift will put it in the second.]]))
 					end
 					local colour = (modList and not extra) and colorCodes.MAGIC or colorCodes.UNSUPPORTED
 					for index = lineIndex, lineIndex + lineCount - 1 do
-						tooltip:AddLine(14, colour .. value.lines[index])
+						colours[index] = colour
 					end
 					lineIndex = lineIndex + lineCount
 				end
+				addRuneTooltipLines(tooltip, value.lines, colours)
 				-- Adding Comparison
 				local compLines = { type = "Rune" }
 				for _, line in ipairs(value.lines) do

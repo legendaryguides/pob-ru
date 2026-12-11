@@ -41,9 +41,16 @@ describe("TestItemsTab", function()
 			end
 			value.lines = case.displayLines or value.lines
 			build.itemsTab.controls.displayItemRune1.tooltipFunc(tooltip, "HOVER", 1, value)
-			assert.are.equal(#case.lines + 1, #tooltip.lines)
-			for index, line in ipairs(value.lines) do
-				assert.are.equal(case.colours[index] .. line, tooltip.lines[index + 1].text)
+			-- Russian lines (a modifier may take another number of lines), in the colour of its first line
+			local expected = { }
+			for _, group in ipairs(L.modLineGroups(value.lines)) do
+				for _, line in ipairs(group.lines) do
+					table.insert(expected, case.colours[group.first] .. line)
+				end
+			end
+			assert.are.equal(#expected + 1, #tooltip.lines)
+			for index, line in ipairs(expected) do
+				assert.are.equal(line, tooltip.lines[index + 1].text)
 			end
 		end
 		comparison:revert()
