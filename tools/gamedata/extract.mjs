@@ -82,6 +82,28 @@ function fetchLatestVersion() {
 	});
 }
 
+// The CDN refuses requests for a while (HTTP 403 from Akamai) after many downloads in a
+// row, and sometimes answers 429/5xx: wait and retry instead of failing at once.
+const RETRY_DELAYS = [15, 30, 60, 120, 180, 300];
+async function fetchWithRetry(url, options) {
+	for (let attempt = 0; ; attempt++) {
+		let response;
+		try {
+			response = await fetch(url, options);
+		} catch (err) {
+			if (attempt >= RETRY_DELAYS.length) throw err;
+			response = { ok: false, status: err.message };
+		}
+		const retryable = !response.ok && (response.status === 403 || response.status === 429 || !(response.status >= 400 && response.status < 500));
+		if (response.ok || !retryable || attempt >= RETRY_DELAYS.length) {
+			return response;
+		}
+		const delay = RETRY_DELAYS[attempt];
+		console.error(`HTTP ${response.status} for ${url}, retrying in ${delay} s (${attempt + 1} of ${RETRY_DELAYS.length})`);
+		await new Promise(resolve => setTimeout(resolve, delay * 1000));
+	}
+}
+
 async function resolveVersion(source) {
 	const match = source.match(/^cdn(?::(.+))?$/i);
 	if (!match) {
@@ -108,7 +130,7 @@ async function openCdn(version) {
 			bundle = new Uint8Array(await fs.readFile(cached));
 		} catch {
 			console.error(`Downloading ${name} ...`);
-			const response = await fetch(toCdnUrl(version, name));
+			const response = await fetchWithRetry(toCdnUrl(version, name));
 			if (!response.ok) {
 				let hint = '';
 				if (response.status === 404) {

@@ -11,11 +11,11 @@ return {
 						[2]="#"
 					}
 				},
-				text="Наносит на {0}% больше урона от чар на силовой линии"
+				text="Наносит на {0}% больше урона на силовой линии"
 			}
 		},
 		stats={
-			[1]="skill_leylines_spell_damage_+%_final"
+			[1]="skill_leylines_damage_+%_final"
 		}
 	},
 	[2]={

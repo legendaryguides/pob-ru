@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[1]={
+	[2]={
 		[1]={
 			[1]={
 				limit={
@@ -27,7 +27,7 @@ return {
 			[1]="base_number_of_frozen_locus_allowed"
 		}
 	},
-	[2]={
+	[3]={
 		[1]={
 			[1]={
 				[1]={
@@ -60,7 +60,7 @@ return {
 			[1]="base_skill_effect_duration"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -94,14 +94,14 @@ return {
 			[2]="frozen_locus_crystal_display_stat"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 		},
 		stats={
 			[1]="number_of_frozen_locus_allowed"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 		},
 		stats={

@@ -5,22 +5,6 @@ return {
 	[1]={
 		[1]={
 			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Рой наносит на {0}% болше урона за заряд Продвижения роя"
-			}
-		},
-		stats={
-			[1]="locust_dash_damage_+%_final_per_stack"
-		}
-	},
-	[2]={
-		[1]={
-			[1]={
 				[1]={
 					k="divide_by_ten_1dp_if_required",
 					v=1
@@ -38,7 +22,7 @@ return {
 			[1]="active_skill_base_area_of_effect_radius"
 		}
 	},
-	[3]={
+	[2]={
 		[1]={
 			[1]={
 				[1]={
@@ -71,7 +55,7 @@ return {
 			[1]="base_cooldown_modifiable_repeat_interval_ms"
 		}
 	},
-	[4]={
+	[3]={
 		[1]={
 			[1]={
 				limit={
@@ -87,7 +71,7 @@ return {
 			[1]="cooldown_recovery_modifiers_also_apply_to_repeat_interval"
 		}
 	},
-	[5]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -113,7 +97,7 @@ return {
 			[3]="maximum_locust_stacks"
 		}
 	},
-	[6]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -127,6 +111,22 @@ return {
 		},
 		stats={
 			[1]="locust_dash_self_hit_stun_multiplier_+%_final"
+		}
+	},
+	[6]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Рой наносит на {0}% болше урона за заряд Продвижения роя"
+			}
+		},
+		stats={
+			[1]="locust_dash_damage_+%_final_per_stack"
 		}
 	},
 	[7]={

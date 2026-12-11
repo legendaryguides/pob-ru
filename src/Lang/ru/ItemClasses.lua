@@ -24,7 +24,7 @@ return {
 	Quiver="Колчаны",
 	Ring="Кольца",
 	Sceptre="Скипетры",
-	Shield="Щиты",
+	Shield="Ростовые щиты",
 	Spear="Копья",
 	Staff="Боевые посохи",
 	Talisman="Талисманы",

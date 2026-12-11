@@ -41,21 +41,5 @@ return {
 		stats={
 			[1]="active_skill_base_area_of_effect_radius"
 		}
-	},
-	[3]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Эта атака активируется Кропилом Изувера"
-			}
-		},
-		stats={
-			[1]="skill_has_trigger_from_unique_item"
-		}
 	}
 }

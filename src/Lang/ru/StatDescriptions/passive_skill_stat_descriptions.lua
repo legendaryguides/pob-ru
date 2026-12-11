@@ -455,7 +455,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="На 30% меньше дополнительного критического урона при полном здоровье\nНа 30% больше дополнительного критического урона при малом уровне здоровья"
+				text="Наносит на 20% больше урона в течение 8 секунд, когда вы с малым количеством здоровья получаете удар от врага\nУдары по вам имеют на 50% больше бонуса критического урона"
 			}
 		},
 		stats={
@@ -660,7 +660,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Вы не можете получить лёгкое оглушение\nВы не можете совершить кувырок или бегать"
+				text="Нельзя получить лёгкое оглушение\nПолучение ударов во время спринта накапливает только 35% сильного оглушения\nПрирост скорости передвижения от спринта сокращён наполовину"
 			}
 		},
 		stats={
@@ -931,6 +931,22 @@ return {
 				limit={
 					[1]={
 						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Не постоянные уменя огня по области становятся детонаторами"
+			}
+		},
+		stats={
+			[1]="non_persistent_area_fire_skills_are_detonators"
+		}
+	},
+	[50]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
 						[2]=1
 					}
 				},
@@ -950,7 +966,7 @@ return {
 			[1]="gain_X_life_flask_charges_per_4%_life_spent"
 		}
 	},
-	[50]={
+	[52]={
 		[1]={
 			[1]={
 				limit={
@@ -979,7 +995,7 @@ return {
 			[1]="global_armour_evasion_energy_shield_+%"
 		}
 	},
-	[51]={
+	[53]={
 		[1]={
 			[1]={
 				[1]={
@@ -1012,32 +1028,7 @@ return {
 			[1]="adaptation_duration_ms"
 		}
 	},
-	[52]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Вы получаете заряд адаптации к максимальному типу стихийного урона от каждого полученного вами удара"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Вы получаете {0} зарядов адаптации к максимальному типу стихийного урона от каждого полученного вами удара"
-			}
-		},
-		stats={
-			[1]="gain_X_adaptation_matching_type_when_hit_by_elemental_damage"
-		}
-	},
-	[53]={
+	[54]={
 		[1]={
 			[1]={
 				limit={
@@ -1062,7 +1053,23 @@ return {
 			[1]="additional_combo_gain_chance_%"
 		}
 	},
-	[54]={
+	[55]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="+{0}% к максимуму сопротивлений стихиям пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="additional_maximum_all_elemental_resistances_%_while_totem_active"
+		}
+	},
+	[56]={
 		[1]={
 			[1]={
 				limit={
@@ -1078,7 +1085,7 @@ return {
 			[1]="aggravate_bleeding_when_inflicted_vs_pinned_enemy"
 		}
 	},
-	[55]={
+	[57]={
 		[1]={
 			[1]={
 				limit={
@@ -1094,9 +1101,18 @@ return {
 			[1]="arcane_surge_effect_on_self_+%_per_10%_missing_mana"
 		}
 	},
-	[57]={
+	[58]={
 		[1]={
 			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше брони от надетых сапог, пока у вас есть тотем"
+			},
+			[2]={
 				[1]={
 					k="negate",
 					v=1
@@ -1107,14 +1123,43 @@ return {
 						[2]=-1
 					}
 				},
-				text="Враги в вашем присутствии  замедляются на {0}%"
+				text="На {0}% меньше брони от надетых сапог, пока у вас есть тотем"
 			}
 		},
 		stats={
-			[1]="ascendancy_chronomancer_apex_of_the_moment_base_slow_aura_value"
+			[1]="armour_from_equipped_boots_+%_final_while_totem_active"
 		}
 	},
-	[58]={
+	[59]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше урона по редким и уникальным врагам"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="На {0}% меньше урона по редким и уникальным врагам"
+			}
+		},
+		stats={
+			[1]="ascendancy_assassin_damage_vs_rare_and_unique_enemies_+%_final"
+		}
+	},
+	[60]={
 		[1]={
 			[1]={
 				limit={
@@ -1130,7 +1175,39 @@ return {
 			[1]="ascendancy_disconnected_passives_can_be_allocated_around_allocated_keystones"
 		}
 	},
-	[59]={
+	[61]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Вы захватили кузни Калгуура и вернулись с секретами Рунной ковки:"
+			}
+		},
+		stats={
+			[1]="dummy_display_cadigans_forge"
+		}
+	},
+	[62]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Вы тайно проникли в Лабиринт Правителя, обратив его защитные механизмы себе на пользу:\n• Вызывает срабатывание ловушек с дротиками при детонации одной из ваших помех"
+			}
+		},
+		stats={
+			[1]="dummy_display_dart_traps"
+		}
+	},
+	[63]={
 		[1]={
 			[1]={
 				limit={
@@ -1146,7 +1223,7 @@ return {
 			[1]="ascendancy_gemling_charge_generator_buff_display"
 		}
 	},
-	[60]={
+	[64]={
 		[1]={
 			[1]={
 				limit={
@@ -1162,7 +1239,23 @@ return {
 			[1]="ascendancy_gemling_enable_thaumaturgy_quality_stats"
 		}
 	},
-	[61]={
+	[65]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Взорванные детонаторами умения наносят на {0}% больше урона"
+			}
+		},
+		stats={
+			[1]="ascendancy_infiltrator_damage_+%_final_if_detonated_by_detonator"
+		}
+	},
+	[66]={
 		[1]={
 			[1]={
 				limit={
@@ -1178,7 +1271,7 @@ return {
 			[1]="ascendancy_lich_consume_power_for_apparition"
 		}
 	},
-	[62]={
+	[67]={
 		[1]={
 			[1]={
 				limit={
@@ -1194,7 +1287,7 @@ return {
 			[1]="ascendancy_lich_skeletons_are_buffs_instead_of_minions"
 		}
 	},
-	[63]={
+	[68]={
 		[1]={
 			[1]={
 				limit={
@@ -1203,7 +1296,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Чары поглощают заряд энергии, если это возможно, для нанесения на {0}% больше урона"
+				text="Чары, еще не поглощавшие заряды энергии, поглощают заряд энергии, если это возможно, и наносят на {0}% больше урона"
 			},
 			[2]={
 				[1]={
@@ -1216,14 +1309,34 @@ return {
 						[2]=-1
 					}
 				},
-				text="Чары поглощают заряд энергии, если это возможно, для нанесения на {0}% меньше урона"
+				text="Чары, еще не поглощавшие заряды энергии, поглощают заряд энергии, если это возможно, и наносят на {0}% меньше урона"
 			}
 		},
 		stats={
 			[1]="ascendancy_lich_spells_consume_power_charges_for_spell_damage_+%_final"
 		}
 	},
-	[64]={
+	[69]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши удары подпитываются вампирами раз в {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="ascendancy_master_at_arms_strikes_are_vampirically_boosted_once_every_x_ms"
+		}
+	},
+	[70]={
 		[1]={
 			[1]={
 				limit={
@@ -1239,7 +1352,7 @@ return {
 			[1]="ascendancy_oracle_can_allocate_additional_oracle_only_passives_display"
 		}
 	},
-	[66]={
+	[72]={
 		[1]={
 			[1]={
 				limit={
@@ -1268,7 +1381,7 @@ return {
 			[1]="ascendancy_ritualist_damage_+%_final_vs_enemies_affected_by_blood_boil"
 		}
 	},
-	[67]={
+	[73]={
 		[1]={
 			[1]={
 				limit={
@@ -1284,7 +1397,7 @@ return {
 			[1]="ascendancy_shaman_+_spirit_per_empty_charm_slot"
 		}
 	},
-	[68]={
+	[74]={
 		[1]={
 			[1]={
 				limit={
@@ -1300,39 +1413,7 @@ return {
 			[1]="ascendancy_shaman_spell_damage_+%_final_per_2_rage"
 		}
 	},
-	[69]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Каскадные чары с {0}% шансом могут отразиться эхом"
-			}
-		},
-		stats={
-			[1]="ascendancy_spell_deja_vu_skill_echo_chance_%"
-		}
-	},
-	[70]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Повторяемые чары с {0}% шансом могут повториться"
-			}
-		},
-		stats={
-			[1]="ascendancy_spell_deja_vu_spell_%_chance_to_reoccur_an_additional_time"
-		}
-	},
-	[71]={
+	[75]={
 		[1]={
 			[1]={
 				limit={
@@ -1370,7 +1451,7 @@ return {
 			[1]="ascendancy_tactician_suppressing_fire_hit_damage_immobilisation_multiplier_+%_final"
 		}
 	},
-	[72]={
+	[76]={
 		[1]={
 			[1]={
 				limit={
@@ -1386,7 +1467,23 @@ return {
 			[1]="ascendancy_whispers_of_the_flesh_cursed_enemies_have_at_least_life_reserved_%"
 		}
 	},
-	[73]={
+	[77]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% повышение скорости атаки, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="attack_speed_+%_while_totem_active"
+		}
+	},
+	[78]={
 		[1]={
 			[1]={
 				[1]={
@@ -1406,7 +1503,39 @@ return {
 			[1]="base_rage_regeneration_rate_per_minute_%"
 		}
 	},
-	[74]={
+	[79]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение силы кровотечения за каждый недавно нанесенный вами по врагу удар, вплоть до 50%"
+			}
+		},
+		stats={
+			[1]="bleeding_magnitude_+%_for_each_time_you_have_hit_recently_up_to_50%"
+		}
+	},
+	[80]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение накладываемого вами силы кровотечения, если недавно вы поглощали кровотечение"
+			}
+		},
+		stats={
+			[1]="bleeding_magnitude_+%_if_consumed_bleeding_recently"
+		}
+	},
+	[81]={
 		[1]={
 			[1]={
 				[1]={
@@ -1457,7 +1586,32 @@ return {
 			[3]="blood_mage_life_flask_buff_duration_ms"
 		}
 	},
-	[75]={
+	[82]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Цепи молний Морской гнили наносят удар по цепи еще раз"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Цепи молний Морской гнили наносят удар по цепи еще {0} раз(-а)"
+			}
+		},
+		stats={
+			[1]="brinerot_conduit_additional_arcing_lightning_chains"
+		}
+	},
+	[84]={
 		[1]={
 			[1]={
 				limit={
@@ -1473,7 +1627,23 @@ return {
 			[1]="can_equip_staff_with_focus"
 		}
 	},
-	[76]={
+	[85]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Вы можете носить жезл с луком в руках"
+			}
+		},
+		stats={
+			[1]="can_equip_wand_with_bow"
+		}
+	},
+	[86]={
 		[1]={
 			[1]={
 				limit={
@@ -1489,7 +1659,7 @@ return {
 			[1]="can_gain_combo_from_any_attack_hit"
 		}
 	},
-	[77]={
+	[87]={
 		[1]={
 			[1]={
 				limit={
@@ -1505,7 +1675,7 @@ return {
 			[1]="can_only_spawn_blue_flame_of_chayula_remnants"
 		}
 	},
-	[78]={
+	[88]={
 		[1]={
 			[1]={
 				limit={
@@ -1521,7 +1691,7 @@ return {
 			[1]="can_only_spawn_purple_flame_of_chayula_remnants"
 		}
 	},
-	[79]={
+	[89]={
 		[1]={
 			[1]={
 				limit={
@@ -1537,7 +1707,39 @@ return {
 			[1]="can_only_spawn_red_flame_of_chayula_remnants"
 		}
 	},
-	[80]={
+	[90]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Враги не могут похищать у вас здоровье, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="cannot_be_leeched_from_while_totem_active"
+		}
+	},
+	[91]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Не может накладывать не-некротический яд на уже отравленные не-некротическим ядом цели"
+			}
+		},
+		stats={
+			[1]="cannot_poison_enemies_poisoned_by_non_necrotic_poison"
+		}
+	},
+	[93]={
 		[1]={
 			[1]={
 				limit={
@@ -1553,32 +1755,7 @@ return {
 			[1]="chance_for_extra_damage_roll_%"
 		}
 	},
-	[81]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=99
-					}
-				},
-				text="{0}% шанс при получении стихийного насыщения получить дополнительное стихийное насыщение другого типа"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]="#"
-					}
-				},
-				text="При получении стихийного насыщения дарует дополнительное стихийное насыщение другого типа"
-			}
-		},
-		stats={
-			[1]="chance_%_for_extra_infusion_on_infused_remnant_pickup"
-		}
-	},
-	[82]={
+	[94]={
 		[1]={
 			[1]={
 				limit={
@@ -1594,7 +1771,23 @@ return {
 			[1]="chance_to_generate_owl_feather_%_on_crit"
 		}
 	},
-	[83]={
+	[95]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="+{0}% к сопротивлению хаосу, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="chaos_damage_resistance_%_while_totem_active"
+		}
+	},
+	[96]={
 		[1]={
 			[1]={
 				limit={
@@ -1610,7 +1803,36 @@ return {
 			[1]="charge_skip_consume_chance_%"
 		}
 	},
-	[84]={
+	[97]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение длительности накладываемого на вас охлаждения, пока у вас есть тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение длительности накладываемого на вас охлаждения, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="chill_duration_on_self_+%_while_totem_active"
+		}
+	},
+	[98]={
 		[1]={
 			[1]={
 				limit={
@@ -1639,7 +1861,7 @@ return {
 			[1]="chill_effect_+%"
 		}
 	},
-	[85]={
+	[99]={
 		[1]={
 			[1]={
 				limit={
@@ -1668,7 +1890,7 @@ return {
 			[1]="chronomancer_damage_taken_+%_final"
 		}
 	},
-	[86]={
+	[100]={
 		[1]={
 			[1]={
 				limit={
@@ -1689,7 +1911,7 @@ return {
 			[2]="chronomancer_grant_area_of_effect_+%"
 		}
 	},
-	[87]={
+	[101]={
 		[1]={
 			[1]={
 				limit={
@@ -1705,7 +1927,43 @@ return {
 			[1]="chronomancer_take_%_of_hit_damage_4_seconds_after_being_hit"
 		}
 	},
-	[88]={
+	[102]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="+{0}% к сопротивлению холоду, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="cold_damage_resistance_%_while_totem_active"
+		}
+	},
+	[103]={
+		[1]={
+			[1]={
+				[1]={
+					k="per_minute_to_per_second_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Удаляет оскверненную кровь в размере {0}% от вашего максимума здоровья в секунду"
+			}
+		},
+		stats={
+			[1]="corrupted_blood_%_max_life_removal_per_minute"
+		}
+	},
+	[105]={
 		[1]={
 			[1]={
 				limit={
@@ -1721,7 +1979,7 @@ return {
 			[1]="created_remnants_have_%_chance_to_duplicate_pick_up_results"
 		}
 	},
-	[89]={
+	[106]={
 		[1]={
 			[1]={
 				limit={
@@ -1737,7 +1995,7 @@ return {
 			[1]="critical_chance_vs_self_is_unlucky"
 		}
 	},
-	[90]={
+	[107]={
 		[1]={
 			[1]={
 				limit={
@@ -1753,7 +2011,7 @@ return {
 			[1]="crushing_blow"
 		}
 	},
-	[91]={
+	[108]={
 		[1]={
 			[1]={
 				limit={
@@ -1787,7 +2045,7 @@ return {
 			[1]="current_energy_shield_%_as_elemental_damage_reduction"
 		}
 	},
-	[92]={
+	[109]={
 		[1]={
 			[1]={
 				limit={
@@ -1803,7 +2061,7 @@ return {
 			[1]="damage_taken_from_hits_is_unlucky"
 		}
 	},
-	[93]={
+	[110]={
 		[1]={
 			[1]={
 				limit={
@@ -1819,7 +2077,7 @@ return {
 			[1]="daze_enemies_on_block_with_shield_raised_chance_%"
 		}
 	},
-	[95]={
+	[112]={
 		[1]={
 			[1]={
 				limit={
@@ -1835,7 +2093,7 @@ return {
 			[1]="display_nearby_enemies_are_taunted"
 		}
 	},
-	[99]={
+	[116]={
 		[1]={
 			[1]={
 				limit={
@@ -1851,7 +2109,7 @@ return {
 			[1]="display_travellers_wisdom_extra_attribute_options"
 		}
 	},
-	[100]={
+	[117]={
 		[1]={
 			[1]={
 				limit={
@@ -1867,36 +2125,7 @@ return {
 			[1]="display_you_have_x_fortification"
 		}
 	},
-	[101]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="На {0}% больше скорости перезарядки энергетического щита при малом количестве энергетического щита"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="На {0}% меньше скорости перезарядки энергетического щита при малом количестве энергетического щита"
-			}
-		},
-		stats={
-			[1]="djinn_ascendancy_energy_shield_recharge_rate_+%_final_on_low_energy_shield"
-		}
-	},
-	[102]={
+	[118]={
 		[1]={
 			[1]={
 				limit={
@@ -1912,7 +2141,23 @@ return {
 			[1]="double_adaptation_effect"
 		}
 	},
-	[103]={
+	[119]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Вы нашли Мастерскую Малигаро и украли Черный яд, дарующий:"
+			}
+		},
+		stats={
+			[1]="dummy_description_black_venom_impales"
+		}
+	},
+	[120]={
 		[1]={
 			[1]={
 				limit={
@@ -1928,36 +2173,7 @@ return {
 			[1]="elemental_damage_removed_from_mana_before_life_%"
 		}
 	},
-	[104]={
-		[1]={
-			[1]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="На {0}% меньше получаемого урона от каждого типа стихии, соответствующей адаптации"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="На {0}% больше получаемого урона от каждого типа стихии, соответствующей адаптации"
-			}
-		},
-		stats={
-			[1]="ascendancy_druid_shaman_elemental_damage_taken_+%_final_per_matching_adaptation"
-		}
-	},
-	[105]={
+	[121]={
 		[1]={
 			[1]={
 				limit={
@@ -1973,7 +2189,56 @@ return {
 			[1]="elemental_skill_limit_+"
 		}
 	},
-	[106]={
+	[122]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Создаваемые улучшенными атаками расселины создают вздыбленную землю радиусом {0} м в конце расселины"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Создаваемые улучшенными атаками расселины создают вздыбленную землю радиусом {0} м в конце расселины"
+			}
+		},
+		stats={
+			[1]="empowered_attack_fissures_create_jagged_ground_base_radius"
+		}
+	},
+	[123]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Убитые вашими тотемами ближнего боя враги с {0}% шансом могут взорваться, нанеся 25% от их максимума здоровья в виде урона от огня"
+			}
+		},
+		stats={
+			[1]="enemies_killed_by_your_melee_totems_explode_for_25%_of_their_maximum_life_as_fire_chance_%"
+		}
+	},
+	[124]={
 		[1]={
 			[1]={
 				[1]={
@@ -1993,7 +2258,126 @@ return {
 			[1]="every_1_second_nearby_enemies_withered_for_X_ms"
 		}
 	},
-	[107]={
+	[125]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Накладывамая вами восприимчивость не истекает на врагах под действием стихийного состояния"
+			}
+		},
+		stats={
+			[1]="exposure_does_not_expire_on_enemies_affected_by_elemental_ailments"
+		}
+	},
+	[126]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Удары по вам имеют {0}% увеличение бонуса к критическому урону, пока у вас есть тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Удары по вам имеют {0}% уменьшение бонуса к критическому урону, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="extra_damage_taken_from_crit_+%_while_totem_active"
+		}
+	},
+	[127]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="+{0}% к сопротивлению огню пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="fire_damage_resistance_%_while_totem_active"
+		}
+	},
+	[128]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Создающие расселины умения наносят увеличенный на {0}% урон"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Создающие расселины умения наносят уменьшенный на {0}% урон"
+			}
+		},
+		stats={
+			[1]="fissure_skill_damage_+%"
+		}
+	},
+	[129]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Создающие расснлины умения имеют {0}% увеличение длительности"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Создающие расснлины умения имеют {0}% уменьшение длительности"
+			}
+		},
+		stats={
+			[1]="fissure_skill_duration_+%"
+		}
+	},
+	[130]={
 		[1]={
 			[1]={
 				limit={
@@ -2022,7 +2406,7 @@ return {
 			[1]="focus_mod_effect_+%"
 		}
 	},
-	[108]={
+	[131]={
 		[1]={
 			[1]={
 				limit={
@@ -2038,7 +2422,116 @@ return {
 			[1]="gain_X_volatility_on_inflicting_elemental_ailment"
 		}
 	},
-	[109]={
+	[132]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="На вас действует Боевой раж при максимуме зарядов Насытившегося"
+			}
+		},
+		stats={
+			[1]="gain_onslaught_while_at_maximum_stacks_of_satiated"
+		}
+	},
+	[133]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1000,
+						[2]="#"
+					}
+				},
+				text="Дарует 1 заряд Насытившегося каждую секунду, пока вы напходитесь на кровавой земле"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует 1 заряд Насытившегося каждые {0} секунд(-ы), пока вы напходитесь на кровавой земле"
+			}
+		},
+		stats={
+			[1]="gain_stack_of_satiated_every_X_ms_while_on_blood_ground"
+		}
+	},
+	[134]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует {0} свирепости, когда вы убиваете истекающего кровью врага"
+			}
+		},
+		stats={
+			[1]="gain_x_rage_on_kill_bleeding_enemy"
+		}
+	},
+	[135]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует {0} свирепости при нанесении удара в ближнем бою, если недавно вы тратили заряд ярости"
+			}
+		},
+		stats={
+			[1]="gain_x_rage_on_melee_hit_if_consumed_frenzy_charge_recently"
+		}
+	},
+	[136]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует {0} свирепости когда вы призываете тотем"
+			}
+		},
+		stats={
+			[1]="gain_x_rage_when_you_summon_a_totem"
+		}
+	},
+	[137]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Разблокирует: Контракты душ\nУникальные боссы при смерти оставляют после себя монету Просперо\nВы можете носить максимум 2 монеты Просперо"
+			}
+		},
+		stats={
+			[1]="has_ascendancy_assassin_contracts"
+		}
+	},
+	[138]={
 		[1]={
 			[1]={
 				limit={
@@ -2054,7 +2547,36 @@ return {
 			[1]="hit_damage_remove_from_mana_before_life_while_mana_higher_than_life"
 		}
 	},
-	[110]={
+	[139]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение длительности накладываемых вами поджогов, пока у вас есть тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение длительности накладываемых вами поджогов, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="ignite_duration_on_self_+%_while_totem_active"
+		}
+	},
+	[140]={
 		[1]={
 			[1]={
 				limit={
@@ -2070,7 +2592,39 @@ return {
 			[1]="immune_to_volatility_damage"
 		}
 	},
-	[111]={
+	[141]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение силы Прокола за каждый извлеченный вами Прокол за последние 8 секунд, вплоть до 40%"
+			}
+		},
+		stats={
+			[1]="impale_magnitude_+%_per_impale_extracted_last_8_seconds_up_to_40%"
+		}
+	},
+	[142]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="• Накладываемые проколы будут призрачными"
+			}
+		},
+		stats={
+			[1]="impales_are_spectral"
+		}
+	},
+	[143]={
 		[1]={
 			[1]={
 				limit={
@@ -2086,7 +2640,7 @@ return {
 			[1]="gain_elemental_archon_when_you_cast_a_spell_while_on_high_infernal_flame"
 		}
 	},
-	[112]={
+	[144]={
 		[1]={
 			[1]={
 				limit={
@@ -2102,7 +2656,7 @@ return {
 			[1]="elemental_archon_does_not_expire_while_on_high_infernal_flame"
 		}
 	},
-	[113]={
+	[145]={
 		[1]={
 			[1]={
 				limit={
@@ -2118,7 +2672,23 @@ return {
 			[1]="lose_elemental_archone_on_reaching_full_infernal_flame"
 		}
 	},
-	[114]={
+	[146]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Убитые вами враги накладывают {0}% от их Разложения на другого врага в радиусе 3 м"
+			}
+		},
+		stats={
+			[1]="inflict_%_of_killed_targets_decay_to_another_target"
+		}
+	},
+	[147]={
 		[1]={
 			[1]={
 				limit={
@@ -2134,7 +2704,39 @@ return {
 			[1]="keystone_2_companions"
 		}
 	},
-	[115]={
+	[148]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Свойства, добавляющие часть максимума энергетического щита к вашему порогу оглушения или порогу состояний вместо этого добавляют к вашему порогу оглушения или порогу состояний часть максимума маны"
+			}
+		},
+		stats={
+			[1]="keystone_add_mana_to_thresholds_instead_of_energy_shield"
+		}
+	},
+	[149]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Вы можете носить жезл с луком в руках\nНа 50% меньше бонусов, получаемых от жезла в руках"
+			}
+		},
+		stats={
+			[1]="keystone_arcane_archery"
+		}
+	},
+	[150]={
 		[1]={
 			[1]={
 				limit={
@@ -2150,7 +2752,7 @@ return {
 			[1]="keystone_bulwark"
 		}
 	},
-	[116]={
+	[151]={
 		[1]={
 			[1]={
 				limit={
@@ -2166,7 +2768,7 @@ return {
 			[1]="keystone_crimson_assault"
 		}
 	},
-	[117]={
+	[152]={
 		[1]={
 			[1]={
 				limit={
@@ -2182,7 +2784,7 @@ return {
 			[1]="keystone_crimson_dance"
 		}
 	},
-	[118]={
+	[153]={
 		[1]={
 			[1]={
 				limit={
@@ -2191,14 +2793,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="На 25% больше скорости умений, если ваша левая рука свободна, в вашей правой руке находится одноручное оружие"
+				text="Удары Парированием накладывают сильное оглушение, пока у вас нет эффекта Танца\nДает эффект Танца когда вы накладываете сильное оглушение Парированием на 2 секунды за каждый уровень угрозы монстра\nПолучаемые вами удары при использовании Парирования накладывают на вас сильное оглушение, если вы не начинали использовать Парирование в последние 0.5 секунды"
 			}
 		},
 		stats={
 			[1]="keystone_dance_with_death"
 		}
 	},
-	[119]={
+	[154]={
 		[1]={
 			[1]={
 				limit={
@@ -2214,7 +2816,23 @@ return {
 			[1]="keystone_giants_blood"
 		}
 	},
-	[120]={
+	[155]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Накладываемое вами Истощение также увеличивает получаемый урон хаосом от ударов\nВы не наносите постепенный урон"
+			}
+		},
+		stats={
+			[1]="keystone_withering_disintegration"
+		}
+	},
+	[156]={
 		[1]={
 			[1]={
 				limit={
@@ -2230,7 +2848,7 @@ return {
 			[1]="keystone_zealots_oath"
 		}
 	},
-	[121]={
+	[157]={
 		[1]={
 			[1]={
 				limit={
@@ -2246,7 +2864,7 @@ return {
 			[1]="leech_also_recovers_based_on_chaos_damage_as_well"
 		}
 	},
-	[122]={
+	[158]={
 		[1]={
 			[1]={
 				limit={
@@ -2262,7 +2880,7 @@ return {
 			[1]="life_leech_is_instant_for_empowered_attacks"
 		}
 	},
-	[123]={
+	[159]={
 		[1]={
 			[1]={
 				limit={
@@ -2291,7 +2909,23 @@ return {
 			[1]="life_mastery_nearby_enemy_life_regeneration_rate_+%"
 		}
 	},
-	[124]={
+	[160]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="+{0}% к сопротивлению молнии пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="lightning_damage_resistance_%_while_totem_active"
+		}
+	},
+	[161]={
 		[1]={
 			[1]={
 				limit={
@@ -2307,7 +2941,7 @@ return {
 			[1]="mana_regeneration_rate_modifiers_apply_to_rage_regeneration"
 		}
 	},
-	[125]={
+	[162]={
 		[1]={
 			[1]={
 				limit={
@@ -2323,7 +2957,7 @@ return {
 			[1]="maximum_block_chance_override"
 		}
 	},
-	[126]={
+	[163]={
 		[1]={
 			[1]={
 				limit={
@@ -2336,10 +2970,42 @@ return {
 			}
 		},
 		stats={
-			[1]="maximum_darkness_+%_per_capped_chaos_damage_resistance"
+			[1]="maximum_old_darkness_+%_per_capped_chaos_damage_resistance"
 		}
 	},
-	[128]={
+	[164]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши тотемы ближнего боя могут разрастаться\n\nИспользуемые разросшимися тотемами умения получают:\n• Расселины ответвляются еще раз\n• Удары наносят урон по области\n• Мощные удары с 20% шансом могут вызвать дополнительную остаточную волну"
+			}
+		},
+		stats={
+			[1]="melee_totems_are_overgrown"
+		}
+	},
+	[165]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши тотемы ближнего боя могут разрастаться\n\nИспользуемые разросшимися тотемами умения получают:\n• Расселины ответвляются еще раз\n• Удары наносят урон по области\n• Мощные удары с 25% шансом могут вызвать дополнительную остаточную волну"
+			}
+		},
+		stats={
+			[1]="melee_totems_can_be_overgrown"
+		}
+	},
+	[168]={
 		[1]={
 			[1]={
 				limit={
@@ -2355,36 +3021,23 @@ return {
 			[1]="minion_non_skill_base_elemental_damage_%_to_gain_as_chaos"
 		}
 	},
-	[129]={
+	[169]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
-						[1]=1,
+						[1]="#",
 						[2]="#"
 					}
 				},
-				text="{0}% повышение скорости передвижения при активном блокировании"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% снижение скорости передвижения при активном блокировании"
+				text="Ваши Расплавленные расселины запускают остаточную волну каждые 4 секунды"
 			}
 		},
 		stats={
-			[1]="movement_speed_penalty_+%_while_raising_shield"
+			[1]="molten_fissures_aftershock_every_4_seconds"
 		}
 	},
-	[130]={
+	[171]={
 		[1]={
 			[1]={
 				limit={
@@ -2400,7 +3053,7 @@ return {
 			[1]="multishot_critical_damage_bonus_+%_final"
 		}
 	},
-	[131]={
+	[172]={
 		[1]={
 			[1]={
 				limit={
@@ -2416,7 +3069,7 @@ return {
 			[1]="natures_sustenance_added_rage_cost"
 		}
 	},
-	[132]={
+	[173]={
 		[1]={
 			[1]={
 				limit={
@@ -2432,7 +3085,7 @@ return {
 			[1]="natures_sustenance_additional_maximum_rage"
 		}
 	},
-	[133]={
+	[174]={
 		[1]={
 			[1]={
 				limit={
@@ -2448,7 +3101,7 @@ return {
 			[1]="no_barrage_projectile_spread"
 		}
 	},
-	[134]={
+	[175]={
 		[1]={
 			[1]={
 				limit={
@@ -2541,7 +3194,103 @@ return {
 			[3]="movement_speed_penalty_+%_final_while_performing_action_if_green_support_count_highest"
 		}
 	},
-	[135]={
+	[177]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от урона в виде дополнительного урона от холода пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_cold_while_totem_active"
+		}
+	},
+	[178]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглотившие заряд ярости умения наносят {0}% от урона в виде дополнительного урона от холода"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_cold_with_skills_that_have_consumed_frenzy_charges"
+		}
+	},
+	[179]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от урона в виде дополнительного урона от огня пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_fire_while_totem_active"
+		}
+	},
+	[180]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглотившие заряд ярости умения наносят {0}% от урона в виде дополнительного урона от огня"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_fire_with_skills_that_have_consumed_frenzy_charges"
+		}
+	},
+	[181]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от урона в виде дополнительного урона от молнии пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_lightning_while_totem_active"
+		}
+	},
+	[182]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглотившие заряд ярости умения наносят {0}% от урона в виде дополнительного урона от молнии"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_lightning_with_skills_that_have_consumed_frenzy_charges"
+		}
+	},
+	[183]={
 		[1]={
 			[1]={
 				limit={
@@ -2557,7 +3306,110 @@ return {
 			[1]="ascendancy_non_unique_jewel_radius_+%"
 		}
 	},
-	[136]={
+	[184]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					},
+					[3]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ловушки, сработавшие от прерывания состояния скрытности даруют бонусы срабатывающим умениям, в зависимости от порядка активации:\n•Первая [Trap|]: {0}% увеличение урона\n•Вторая [Trap|]: {1}% увеличение шкалы накопления обездвиживания\n•Третья [Trap|]: {2}% увеличение силы не наносящих урон состояний"
+			}
+		},
+		stats={
+			[1]="first_trap_triggered_by_breaking_stealth_damage_+%",
+			[2]="second_trap_triggered_by_breaking_stealth_immobilisation_buildup_+%",
+			[3]="third_trap_triggered_by_breaking_stealth_non_damaging_ailment_effect_+%"
+		}
+	},
+	[185]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					},
+					[3]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ловушки, сработавшие от прерывания состояния скрытности даруют бонусы срабатывающим умениям, в зависимости от порядка активации:\n•Первая [Trap|]: {0}% шанс для урона от ударов оказаться удачливым\n•Вторая [Trap|]: {1}% шанс для урона от ударов оказаться удачливым\n•Третья [Trap|]: {2}% шанс для урона от ударов оказаться удачливым"
+			}
+		},
+		stats={
+			[1]="first_trap_triggered_by_breaking_stealth_lucky_damage_chance_+%",
+			[2]="second_trap_triggered_by_breaking_stealth_lucky_damage_chance_+%",
+			[3]="third_trap_triggered_by_breaking_stealth_lucky_damage_chance_+%"
+		}
+	},
+	[186]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					},
+					[3]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ловушки, сработавшие от прерывания состояния скрытности даруют бонусы в зависимости от порядка активации:\n•Первая [Trap|]: {0:+d}% к превосходящему шансу повторной зарядки\n•Вторая [Trap|]: {1:+d}% к превосходящему шансу повторной зарядки\n•Третья [Trap|]: {2:+d}% к превосходящему шансу повторной зарядки"
+			}
+		},
+		stats={
+			[1]="first_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%",
+			[2]="second_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%",
+			[3]="third_trap_triggered_by_breaking_stealth_surpassing_rearm_chance_+%"
+		}
+	},
+	[187]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Призывает дополнительную Адскую гончую"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Призывает дополнительных Адских гончих: {0}"
+			}
+		},
+		stats={
+			[1]="number_of_infernal_familiars_allowed"
+		}
+	},
+	[188]={
 		[1]={
 			[1]={
 				limit={
@@ -2573,7 +3425,7 @@ return {
 			[1]="offering_skill_target_cullable_enemies_instead"
 		}
 	},
-	[137]={
+	[189]={
 		[1]={
 			[1]={
 				limit={
@@ -2589,7 +3441,7 @@ return {
 			[1]="offerings_only_buff_you"
 		}
 	},
-	[138]={
+	[190]={
 		[1]={
 			[1]={
 				limit={
@@ -2605,7 +3457,7 @@ return {
 			[1]="oracle_hits_eventually_crit_with_critical_strike_multiplier_+%_final_per_failed_roll"
 		}
 	},
-	[139]={
+	[191]={
 		[1]={
 			[1]={
 				limit={
@@ -2634,7 +3486,7 @@ return {
 			[1]="oracle_maximum_life_+%_final"
 		}
 	},
-	[140]={
+	[192]={
 		[1]={
 			[1]={
 				limit={
@@ -2663,7 +3515,23 @@ return {
 			[1]="oracle_maximum_mana_+%_final"
 		}
 	},
-	[141]={
+	[193]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Используемые тотемами мощные умения подпитываются предками, но не чаще одного раза каждые {0} секунд(-ы) для каждого тотема"
+			}
+		},
+		stats={
+			[1]="passive_notable_hiddentotem1_melee_skills_used_by_each_totem_are_ancestrally_boosted_every_X_seconds"
+		}
+	},
+	[194]={
 		[1]={
 			[1]={
 				limit={
@@ -2692,7 +3560,7 @@ return {
 			[1]="physical_damage_+%"
 		}
 	},
-	[142]={
+	[195]={
 		[1]={
 			[1]={
 				limit={
@@ -2708,39 +3576,7 @@ return {
 			[1]="physical_spell_damage_can_pin_on_critical_hit"
 		}
 	},
-	[143]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Пригвожденные враги не могут наносить критические удары"
-			}
-		},
-		stats={
-			[1]="pinned_enemies_cannot_crit"
-		}
-	},
-	[144]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Пригвожденные враги не могут уклоняться от ваших ударов"
-			}
-		},
-		stats={
-			[1]="pinned_enemies_cannot_evade_your_attacks"
-		}
-	},
-	[146]={
+	[197]={
 		[1]={
 			[1]={
 				limit={
@@ -2756,7 +3592,23 @@ return {
 			[1]="rage_gained_on_life_flask_use"
 		}
 	},
-	[148]={
+	[199]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Поглощение заряда Ковки Красных сабель заставляет Кованый мираж отражать эхом удар"
+			}
+		},
+		stats={
+			[1]="redblade_forge_stack_consumption_creates_forged_mirage"
+		}
+	},
+	[200]={
 		[1]={
 			[1]={
 				[1]={
@@ -2789,7 +3641,7 @@ return {
 			[1]="remnants_you_create_reappear_X_ms_after_being_collected"
 		}
 	},
-	[149]={
+	[201]={
 		[1]={
 			[1]={
 				limit={
@@ -2805,7 +3657,36 @@ return {
 			[1]="sacrificing_energy_shield_does_not_interrupt_recharge"
 		}
 	},
-	[150]={
+	[202]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение длительности накладываемого вами шока, пока у вас есть тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение длительности накладываемого вами шока, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="shock_duration_on_self_+%_while_totem_active"
+		}
+	},
+	[203]={
 		[1]={
 			[1]={
 				limit={
@@ -2834,7 +3715,7 @@ return {
 			[1]="shock_effect_+%"
 		}
 	},
-	[151]={
+	[204]={
 		[1]={
 			[1]={
 				limit={
@@ -2863,7 +3744,52 @@ return {
 			[1]="skill_cost_+%_per_socketed_soul_core"
 		}
 	},
-	[152]={
+	[205]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Умения накапливают {0} славы когда вы используете подпитанное предками умение"
+			}
+		},
+		stats={
+			[1]="active_skill_generates_X_glory_per_boosted_skill_use"
+		}
+	},
+	[206]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение силы замедления от отрицательных эффектов на вас, пока у вас есть тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение силы замедления от отрицательных эффектов на вас, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="slow_potency_+%_while_totem_active"
+		}
+	},
+	[207]={
 		[1]={
 			[1]={
 				limit={
@@ -2914,7 +3840,7 @@ return {
 			[2]="ascendancy_lich_spell_damage_+%_final_when_sacrificing_energy_shield"
 		}
 	},
-	[153]={
+	[208]={
 		[1]={
 			[1]={
 				limit={
@@ -2930,7 +3856,23 @@ return {
 			[1]="start_at_zero_energy_shield"
 		}
 	},
-	[154]={
+	[209]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% к превосходящему шансу извлечь дополнительный Прокол"
+			}
+		},
+		stats={
+			[1]="surpassing_chance_%_to_extract_up_to_an_additional_impale_stack"
+		}
+	},
+	[210]={
 		[1]={
 			[1]={
 				limit={
@@ -2946,7 +3888,142 @@ return {
 			[1]="tactician_grants_aura_to_deployed_totems"
 		}
 	},
-	[155]={
+	[211]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Создает 3 Бури с на 40% меньшей прочностью\nБуря не может копировать снаряды"
+			}
+		},
+		stats={
+			[1]="tempest_of_the_mutewind_create_three_tempests"
+		}
+	},
+	[212]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Уничтоженные снарядами бури вызывают срабатывание Обледенелого удара по врагам в их радиусе"
+			}
+		},
+		stats={
+			[1]="tempest_of_the_mutewind_projectile_destroyed_tempests_release_snowball_nova"
+		}
+	},
+	[213]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=100,
+						[2]=100
+					}
+				},
+				text="Раскаленные извержения даруют заряд Ковки Красных сабель, когда они наносят удар по врагу"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Раскаленные извержения с {0}% шансом могут даровать заряд Ковки Красных сабель, когда они наносят удар по врагу"
+			}
+		},
+		stats={
+			[1]="titan_hand_eruption_%_chance_to_grant_redblade_forge_stack_on_hit"
+		}
+	},
+	[214]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Каждая единица свирепости также дарует {0}% увеличение урона тотемов"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Каждая единица свирепости также дарует {0}% уменьшение урона тотемов"
+			}
+		},
+		stats={
+			[1]="totem_damage_+%_per_rage"
+		}
+	},
+	[216]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Каждая единица свирепости также дарует {0}% увеличение накопления шкалы оглушения тотемами"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Каждая единица свирепости также дарует {0}% уменьшение накопления шкалы оглушения тотемами"
+			}
+		},
+		stats={
+			[1]="totem_stun_buildup_+%_per_rage"
+		}
+	},
+	[217]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_0dp",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши тотемы накладывают Ненасытность при нанесении удара на {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="totems_apply_ravenous_on_hit_ms"
+		}
+	},
+	[218]={
 		[1]={
 			[1]={
 				limit={
@@ -2955,14 +4032,34 @@ return {
 						[2]="#"
 					}
 				},
-				text="Нет ограничений на количество устанавливаемых вами знамен"
+				text="Ваши тотемы не могут умереть, если они были призваны недавно"
 			}
 		},
 		stats={
-			[1]="unlimited_banners_allowed"
+			[1]="totems_cannot_die_if_summoned_recently"
 		}
 	},
-	[156]={
+	[219]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши тотемы даруют Боевой раж союзникам в их присутствии, если они были призваны минимум {0} секунд(ы) назад"
+			}
+		},
+		stats={
+			[1]="totems_grant_onslaught_to_allies_in_presence_after_X_ms"
+		}
+	},
+	[220]={
 		[1]={
 			[1]={
 				limit={
@@ -2978,7 +4075,84 @@ return {
 			[1]="unravelling_cycling_buff_every_x_ms"
 		}
 	},
-	[157]={
+	[221]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение бонусов, даруемых жезлом в руках"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение бонусов, даруемых жезлом в руках"
+			}
+		},
+		stats={
+			[1]="wand_mod_effect_+%"
+		}
+	},
+	[222]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши боевые кличи заставляют ваши Расплавленные расселины вызывать остаточную волну"
+			}
+		},
+		stats={
+			[1]="warcries_cause_molten_fissures_to_aftershock"
+		}
+	},
+	[223]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="• {0:+d} к максимуму рунического барьера за каждые 5 брони и уклонения на надетом нательном доспехе"
+			}
+		},
+		stats={
+			[1]="ward_+_per_armour_and_evasion_rating_on_body_armour"
+		}
+	},
+	[224]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="• {0:+d} к максимуму рунического барьера за каждые 5 энергетического щита на надетом нательном доспехе"
+			}
+		},
+		stats={
+			[1]="ward_+_per_maximum_energy_shield_on_body_armour"
+		}
+	},
+	[225]={
 		[1]={
 			[1]={
 				limit={
@@ -2994,7 +4168,116 @@ return {
 			[1]="weapon_damage_%_granted_to_companions"
 		}
 	},
-	[158]={
+	[226]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит дополнительный урон от холода от атаки в размере {0}% от урона от холода вашего пожертвованного оружия"
+			}
+		},
+		stats={
+			[1]="weaponmaster_added_attack_damage_%_of_sacrificed_weapon_cold_damage"
+		}
+	},
+	[227]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит дополнительный урон от огня от атаки в размере {0}% от урона от огня вашего пожертвованного оружия"
+			}
+		},
+		stats={
+			[1]="weaponmaster_added_attack_damage_%_of_sacrificed_weapon_fire_damage"
+		}
+	},
+	[228]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит дополнительный уронот молнии от атаки в размере {0}% от урона от молнии вашего пожертвованного оружия"
+			}
+		},
+		stats={
+			[1]="weaponmaster_added_attack_damage_%_of_sacrificed_weapon_lightning_damage"
+		}
+	},
+	[229]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Наносящие урон атаки, которые еще не поглощали заряды выносливости, поглотят заряды выносливости, если это возможно, и нанесут на {0}% больше урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Наносящие урон атаки, которые еще не поглощали заряды выносливости, поглотят заряды выносливости, если это возможно, и нанесут на {0}% меньше урона"
+			}
+		},
+		stats={
+			[1]="weaponmaster_attacks_consume_endurance_charge_for_damage_+%_final"
+		}
+	},
+	[230]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% от брони также применяется к получаемому урону от стихий, пока у вас есть тотем"
+			}
+		},
+		stats={
+			[1]="x%_of_armour_applies_to_elemental_damage_while_totem_active"
+		}
+	},
+	[231]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="• Урон хаосом по области, наносимый при извлечении проколов, накладывает Нейротоксин"
+			}
+		},
+		stats={
+			[1]="your_impale_explosions_apply_paralysis"
+		}
+	},
+	[232]={
 		[1]={
 			[1]={
 				limit={
@@ -3010,7 +4293,28 @@ return {
 			[1]="base_phasing_without_visual"
 		}
 	},
-	[159]={
+	[233]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="!",
+						[2]=0
+					},
+					[2]={
+						[1]="!",
+						[2]=0
+					}
+				},
+				text="• Выбранное умение имеет {0}% увеличение эффективности расхода рунического барьера и не удерживает ресурсы"
+			}
+		},
+		stats={
+			[1]="infilitrator_stolen_kalguuran_skill_ward_cost_efficiency_+%",
+			[2]="infilitrator_stolen_kalguuran_skill_no_reservation"
+		}
+	},
+	[234]={
 		[1]={
 			[1]={
 				limit={
@@ -3026,7 +4330,7 @@ return {
 			[1]="lich_offering_effect_+%_per_enemy_power"
 		}
 	},
-	[160]={
+	[235]={
 		[1]={
 			[1]={
 				limit={
@@ -3051,7 +4355,7 @@ return {
 			[1]="local_jewel_display_number_of_allocated_passives_between_jewel_and_class_start"
 		}
 	},
-	[161]={
+	[236]={
 		[1]={
 			[1]={
 				limit={
@@ -3067,7 +4371,7 @@ return {
 			[1]="keystone_alternate_dexterity_bonus"
 		}
 	},
-	[162]={
+	[237]={
 		[1]={
 			[1]={
 				limit={
@@ -3083,7 +4387,7 @@ return {
 			[1]="keystone_alternate_es_recovery"
 		}
 	},
-	[163]={
+	[238]={
 		[1]={
 			[1]={
 				limit={
@@ -3099,7 +4403,7 @@ return {
 			[1]="keystone_alternate_intelligence_bonus"
 		}
 	},
-	[164]={
+	[239]={
 		[1]={
 			[1]={
 				limit={
@@ -3115,7 +4419,7 @@ return {
 			[1]="keystone_alternate_strength_bonus"
 		}
 	},
-	[165]={
+	[240]={
 		[1]={
 			[1]={
 				limit={
@@ -3131,7 +4435,7 @@ return {
 			[1]="keystone_amanamus_defiance"
 		}
 	},
-	[166]={
+	[241]={
 		[1]={
 			[1]={
 				limit={
@@ -3147,7 +4451,7 @@ return {
 			[1]="keystone_auto_invocation"
 		}
 	},
-	[167]={
+	[242]={
 		[1]={
 			[1]={
 				limit={
@@ -3163,7 +4467,7 @@ return {
 			[1]="keystone_barbed_tips"
 		}
 	},
-	[168]={
+	[243]={
 		[1]={
 			[1]={
 				limit={
@@ -3179,7 +4483,7 @@ return {
 			[1]="keystone_blind_monk"
 		}
 	},
-	[169]={
+	[244]={
 		[1]={
 			[1]={
 				limit={
@@ -3195,7 +4499,7 @@ return {
 			[1]="keystone_call_to_arms"
 		}
 	},
-	[170]={
+	[245]={
 		[1]={
 			[1]={
 				limit={
@@ -3211,7 +4515,7 @@ return {
 			[1]="keystone_charge_cycle"
 		}
 	},
-	[171]={
+	[247]={
 		[1]={
 			[1]={
 				limit={
@@ -3227,7 +4531,7 @@ return {
 			[1]="keystone_disciple_of_kitava"
 		}
 	},
-	[172]={
+	[248]={
 		[1]={
 			[1]={
 				limit={
@@ -3243,7 +4547,7 @@ return {
 			[1]="keystone_divine_flesh"
 		}
 	},
-	[173]={
+	[249]={
 		[1]={
 			[1]={
 				limit={
@@ -3259,7 +4563,7 @@ return {
 			[1]="keystone_divine_shield"
 		}
 	},
-	[174]={
+	[250]={
 		[1]={
 			[1]={
 				limit={
@@ -3275,7 +4579,7 @@ return {
 			[1]="keystone_druidic_rage"
 		}
 	},
-	[175]={
+	[251]={
 		[1]={
 			[1]={
 				limit={
@@ -3291,7 +4595,23 @@ return {
 			[1]="keystone_elemental_overload"
 		}
 	},
-	[176]={
+	[252]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ваши компаньоны используют ваши флаконы здоровья при достижении малого количества здоровья"
+			}
+		},
+		stats={
+			[1]="keystone_emergency_aid"
+		}
+	},
+	[253]={
 		[1]={
 			[1]={
 				limit={
@@ -3307,7 +4627,7 @@ return {
 			[1]="keystone_emperors_heart"
 		}
 	},
-	[177]={
+	[254]={
 		[1]={
 			[1]={
 				limit={
@@ -3323,7 +4643,7 @@ return {
 			[1]="keystone_eternal_youth"
 		}
 	},
-	[178]={
+	[255]={
 		[1]={
 			[1]={
 				limit={
@@ -3339,7 +4659,7 @@ return {
 			[1]="keystone_fire_spells_become_chaos_spells"
 		}
 	},
-	[179]={
+	[256]={
 		[1]={
 			[1]={
 				limit={
@@ -3355,7 +4675,7 @@ return {
 			[1]="keystone_focused_rage"
 		}
 	},
-	[180]={
+	[257]={
 		[1]={
 			[1]={
 				limit={
@@ -3371,7 +4691,7 @@ return {
 			[1]="keystone_glancing_blows"
 		}
 	},
-	[181]={
+	[258]={
 		[1]={
 			[1]={
 				limit={
@@ -3387,7 +4707,7 @@ return {
 			[1]="keystone_heartstopper"
 		}
 	},
-	[182]={
+	[259]={
 		[1]={
 			[1]={
 				limit={
@@ -3403,7 +4723,7 @@ return {
 			[1]="keystone_herald_of_doom"
 		}
 	},
-	[183]={
+	[260]={
 		[1]={
 			[1]={
 				limit={
@@ -3419,7 +4739,7 @@ return {
 			[1]="keystone_hex_master"
 		}
 	},
-	[184]={
+	[261]={
 		[1]={
 			[1]={
 				limit={
@@ -3435,23 +4755,7 @@ return {
 			[1]="keystone_hollow_palm_technique"
 		}
 	},
-	[185]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Когда ваши удары накладывают Прокол на врагов, другие враги возле них также получают Прокол\nНакладывает 4 дополнительных Прокола на врагов, которых вы прокалываете\nУже проколотые вами враги не могут получить Прокол в течение 4 секунд и Зов стали не может удалить с них Проколы"
-			}
-		},
-		stats={
-			[1]="keystone_impale"
-		}
-	},
-	[186]={
+	[262]={
 		[1]={
 			[1]={
 				limit={
@@ -3467,7 +4771,7 @@ return {
 			[1]="keystone_iron_grip"
 		}
 	},
-	[187]={
+	[263]={
 		[1]={
 			[1]={
 				limit={
@@ -3483,7 +4787,7 @@ return {
 			[1]="keystone_iron_will"
 		}
 	},
-	[188]={
+	[264]={
 		[1]={
 			[1]={
 				limit={
@@ -3499,7 +4803,7 @@ return {
 			[1]="keystone_kulemaks_sovereignty"
 		}
 	},
-	[189]={
+	[265]={
 		[1]={
 			[1]={
 				limit={
@@ -3515,7 +4819,7 @@ return {
 			[1]="keystone_kurgals_ambition"
 		}
 	},
-	[190]={
+	[266]={
 		[1]={
 			[1]={
 				limit={
@@ -3531,7 +4835,7 @@ return {
 			[1]="keystone_lord_of_the_wilds"
 		}
 	},
-	[191]={
+	[267]={
 		[1]={
 			[1]={
 				limit={
@@ -3547,7 +4851,7 @@ return {
 			[1]="keystone_magnetic_charge"
 		}
 	},
-	[192]={
+	[268]={
 		[1]={
 			[1]={
 				limit={
@@ -3563,7 +4867,7 @@ return {
 			[1]="keystone_mental_conditioning"
 		}
 	},
-	[193]={
+	[269]={
 		[1]={
 			[1]={
 				limit={
@@ -3579,7 +4883,7 @@ return {
 			[1]="keystone_natures_presence"
 		}
 	},
-	[194]={
+	[270]={
 		[1]={
 			[1]={
 				limit={
@@ -3595,7 +4899,7 @@ return {
 			[1]="keystone_oasis"
 		}
 	},
-	[195]={
+	[271]={
 		[1]={
 			[1]={
 				limit={
@@ -3611,7 +4915,7 @@ return {
 			[1]="keystone_precise_technique"
 		}
 	},
-	[196]={
+	[272]={
 		[1]={
 			[1]={
 				limit={
@@ -3627,7 +4931,7 @@ return {
 			[1]="keystone_prismatic_bulwark"
 		}
 	},
-	[197]={
+	[273]={
 		[1]={
 			[1]={
 				limit={
@@ -3643,7 +4947,7 @@ return {
 			[1]="keystone_quiet_might"
 		}
 	},
-	[198]={
+	[274]={
 		[1]={
 			[1]={
 				limit={
@@ -3659,7 +4963,7 @@ return {
 			[1]="keystone_runebinder"
 		}
 	},
-	[199]={
+	[275]={
 		[1]={
 			[1]={
 				limit={
@@ -3675,7 +4979,7 @@ return {
 			[1]="keystone_sacred_bastion"
 		}
 	},
-	[200]={
+	[276]={
 		[1]={
 			[1]={
 				limit={
@@ -3691,7 +4995,7 @@ return {
 			[1]="keystone_secrets_of_suffering"
 		}
 	},
-	[201]={
+	[277]={
 		[1]={
 			[1]={
 				limit={
@@ -3707,7 +5011,7 @@ return {
 			[1]="keystone_sharp_and_brittle"
 		}
 	},
-	[202]={
+	[278]={
 		[1]={
 			[1]={
 				limit={
@@ -3723,7 +5027,7 @@ return {
 			[1]="keystone_supreme_prodigy"
 		}
 	},
-	[203]={
+	[279]={
 		[1]={
 			[1]={
 				limit={
@@ -3739,7 +5043,7 @@ return {
 			[1]="keystone_tecrods_brutality"
 		}
 	},
-	[204]={
+	[280]={
 		[1]={
 			[1]={
 				limit={
@@ -3755,7 +5059,23 @@ return {
 			[1]="keystone_tempered_by_war"
 		}
 	},
-	[205]={
+	[281]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Вы можете использовать умения гранат с любым боевым оружием в правой руке\nУмения гранат требуют поглощение 10 зарядов флакона маны"
+			}
+		},
+		stats={
+			[1]="keystone_trarthan_rebellion_technique"
+		}
+	},
+	[282]={
 		[1]={
 			[1]={
 				limit={
@@ -3771,7 +5091,7 @@ return {
 			[1]="keystone_ulamans_vision"
 		}
 	},
-	[206]={
+	[283]={
 		[1]={
 			[1]={
 				limit={
@@ -3787,7 +5107,7 @@ return {
 			[1]="keystone_versatile_combatant"
 		}
 	},
-	[207]={
+	[284]={
 		[1]={
 			[1]={
 				limit={
@@ -3803,7 +5123,7 @@ return {
 			[1]="keystone_veterans_awareness"
 		}
 	},
-	[208]={
+	[285]={
 		[1]={
 			[1]={
 				limit={

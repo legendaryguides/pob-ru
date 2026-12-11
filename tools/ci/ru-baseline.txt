@@ -2,30 +2,37 @@
 # on an untranslated text that is not listed here. Rewrite: RU_UPDATE_BASELINE=1 tools/luarun/ru-check.sh
 
 == Base names (data.itemBases)
-Shrine Sceptre (Purity of Cold)
-Shrine Sceptre (Purity of Fire)
-Shrine Sceptre (Purity of Lighting)
+Conscripted Instrument
 
 == Unique names
+Aerisvane's Wings
+Horns of Bynden
+Infernoclasp
+Kingsguard
+The Dancing Mirage
 
 == Unique mod lines (selected variant)
-(0-150)% increased Effect of Jewel Socket Passive Skills\ncontaining Corrupted Magic Jewels
-+(1-3) to Level of all Wolf Pack Skills
+(13-127)% increased Effect of Jewel Socket Passive Skills\ncontaining Corrupted Magic Jewels
++(1-3) to Level of all Worldcutter Skills
++(15-25)% Surpassing chance to Pierce a target
++100% Surpassing chance to Pierce a target
 Bolts fired by Crossbow Attacks have 100% chance to not\nexpend Ammunition if you've Reloaded Recently
 Curses you inflict have infinite Duration\nCurses you inflict can affect Hexproof Enemies
 Enemies take (15-20)% increased Damage for each Elemental Ailment type among\nyour Ailments on them
-Gain 1 Explosive Rhythm every (2-3) times you use a Grenade Skill
 Glorifying the defilement of (100-8000) souls in tribute to Ulaman
 Has 4 Augment Sockets
+Ignites you inflict spread to other Enemies that
 Increases and Reductions to Mana Regeneration Rate also\napply to Energy Shield Recharge Rate
-Inflict Corrupted Blood for 5 seconds on Block, dealing 50% of\nyour maximum Life as Physical damage per second
 Legacy of Amethyst
 Legacy of Basalt
 Legacy of Bismuth
 Legacy of Diamond
 Mind Over Matter
 Passives in radius are Conquered by the Abyssals
-Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds
+UniqueCriticalsCannotConsumeImpale1
+UniqueEnemiesInPresenceMonsterPower1
+UniqueMaximumValour1
+UniqueValourAlwaysMaximum1
 
 == Affix names (prefixes and suffixes)
 
@@ -33,20 +40,107 @@ Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seco
  Cold and Fire Damage in Radius are transformed to apply to Lightning Damage
  Cold and Lightning Damage in Radius are transformed to apply to Fire Damage
  Fire and Lightning Damage in Radius are transformed to apply to Cold Damage
+(10-19)% increased bonuses gained from Shapeshifting forms
+(20-25)% more Spell Damage while wielding a Melee Weapon
+(20-30)% increased bonuses gained from Shapeshifting forms
+(43-49)% more Spell Damage with Spells that cost Life
+(71-81)% more Spell Damage with Spells that cost Life
++(12-14)% Surpassing chance to Pierce a target
++(12-18)% Surpassing chance to Pierce a target
++(15-17)% Surpassing chance to Pierce a target
++(18-20)% Surpassing chance to Pierce a target
++(21-23)% Surpassing chance to Pierce a target
++(24-26)% Surpassing chance to Pierce a target
++(25-50)% Surpassing chance to Pierce a target
++(40-60)% Surpassing chance to Pierce a target
++(51-100)% Surpassing chance to Pierce a target
 +20% to Maximum Quality
 Chill Nearby Enemies when you Block
 Increases and Reductions to
+Invocated Spells deal (17-25)% more Damage
+Invocated Spells deal (45-55)% more Damage
+Notable Passive Skills in Radius also grant +(6-9)% Surpassing chance to Pierce a target
 
 == Gem names
+Blazing Glare
+Blood Nova
+Bolstered Bulwark
+Buried Blade
+Fervent Cry
+Flesh Chunks
+Graven Stakes
+Greatwolf's Bane
+Honourbound Blade
+Impaling Blade
+Lightless Stalker
+Moonbeams
+Rapid Reposition
+Skittering Stone
+Toxic Pustules
 
 == Passive tree node names
+Avalanche
+Blade Capacitor
+Blade Transistor
+Clawed Hammer
+Congelation
+Danger Close
+Deadly Current
+Defensive Styles
 Elemental
-Physical
+First Blood
+Forged in Pain
+Formative Years
+Full Counter
+Giants Bellow
+Glaciated
+Grandstanding
+Groundbreaking
+Heat Mirage
+Lead the Crusade
+Lethal Venom
+Manifold Master
+Marked for Death
+Myriad Flurry
+Righteous Bastion
+Specialty Sapper
+Stomped
+Stopping Power
+Weapon Mastery: Bombardment
+Weapon Mastery: Consideration
+Weapon Mastery: Conviction
+Weapon Mastery: Determination
+Weapon Mastery: Malice
+Weapon Mastery: Pinpoint
+Weapon Mastery: Ruin
 
 == Passive tree stat lines
 +0.4 metres to Melee Strike Range if you've dealt a Projectile Attack Hit in the past eight seconds
++10 to Maximum Nightguard per Level
+1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30%
+1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30%
+10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds
+10% reduced Movement Speed Penalty while Blocking
+15% chance to Pierce an Enemy
+30% chance to Pierce an Enemy
+5% reduced Movement Speed Penalty while Blocking
+50% chance to Pierce an Enemy
+Base Maximum Nightguard is 100
 Central Projectile of Owl Feather-Empowered Skills leaves a trail of Soaring Ground
-Dodging can expend up to 2 Owl Feathers, granting Primal Bounty 100% more
+Conduit of the Stormy Seas also Triggers Brinerot Arc when you use a Strike within the its radius
+Conduit of the Stormy Seas creates two Conduits
+Dodging can expend up to 3 Owl Feathers, granting Primal Bounty 100% more
 Empowerment effect per additional Feather expended
 Gain a stack of Jade every second
+Grants Skill: Honourbound Blade
 Grants Skill: Queen's Procession
+If you would lose Energy Shield or Life from taking Damage, Reserve that much Nightguard instead if able
+Martial Weapons have 20% reduced Attribute Requirements
+Martial Weapons have 30% reduced Attribute Requirements
+Nightguard Reservation lasts for 5 seconds
+Non-Necrotic Poison you inflict has 50% chance to be re-inflicted as Necrotic Poison after expiring, with an unscalable duration of 16 seconds
+Raise Shield inflicts Parried on Hit
+Repeatable Attacks have 20% chance to Repeat an additional time
+Skills used by Overgrown Totems have:
+Slams have 25% chance to cause an additional Aftershock
+Your Melee Totems can be Overgrown

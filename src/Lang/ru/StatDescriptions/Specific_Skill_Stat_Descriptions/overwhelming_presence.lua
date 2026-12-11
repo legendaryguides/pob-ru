@@ -11,7 +11,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Враги в вашем присутствии имеют {0}% увеличение порога стихийных состояний"
+				text="Враги в вашем присутствии имеют на {0}% больше\nпорога стихийных состояний"
 			},
 			[2]={
 				[1]={
@@ -24,18 +24,18 @@ return {
 						[2]=-1
 					}
 				},
-				text="Враги в вашем присутствии имеют {0}% уменьшение порога стихийных состояний"
+				text="Враги в вашем присутствии имеют на {0}% меньше\nпорога стихийных состояний"
 			}
 		},
 		stats={
-			[1]="skill_overwhelming_pressure_aura_enemy_ailment_threshold_+%"
+			[1]="skill_overwhelming_pressure_aura_enemy_ailment_threshold_+%_final"
 		}
 	},
 	[2]={
 		[1]={
 		},
 		stats={
-			[1]="skill_overwhelming_pressure_aura_enemy_ailment_threshold_+%_to_apply"
+			[1]="skill_overwhelming_pressure_aura_enemy_ailment_threshold_+%_final_to_apply"
 		}
 	},
 	[3]={
@@ -47,7 +47,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Враги в вашем присутствии имеют {0}% увеличение порога оглушения"
+				text="Враги в вашем присутствии имеют на {0}% больше порога оглушения"
 			},
 			[2]={
 				[1]={
@@ -60,18 +60,18 @@ return {
 						[2]=-1
 					}
 				},
-				text="Враги в вашем присутствии имеют {0}% уменьшение порога оглушения"
+				text="Враги в вашем присутствии имеют на {0}% меньше порога оглушения"
 			}
 		},
 		stats={
-			[1]="skill_overwhelming_pressure_aura_enemy_stun_threshold_+%"
+			[1]="skill_overwhelming_pressure_aura_enemy_stun_threshold_+%_final"
 		}
 	},
 	[4]={
 		[1]={
 		},
 		stats={
-			[1]="skill_overwhelming_pressure_aura_enemy_stun_threshold_+%_to_apply"
+			[1]="skill_overwhelming_pressure_aura_enemy_stun_threshold_+%_final_to_apply"
 		}
 	}
 }

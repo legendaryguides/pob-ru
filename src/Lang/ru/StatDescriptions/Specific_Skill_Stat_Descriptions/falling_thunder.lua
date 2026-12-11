@@ -42,7 +42,7 @@ return {
 			[1]="active_skill_base_area_of_effect_radius"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -71,7 +71,7 @@ return {
 			[1]="lightning_strike_damage_+%_final_per_power_charge"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -100,7 +100,7 @@ return {
 			[1]="lightning_strike_damage_+%_final_when_charged"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={

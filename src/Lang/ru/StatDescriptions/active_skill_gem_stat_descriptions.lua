@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[2]={
+	[3]={
 		[1]={
 			[1]={
 				limit={
@@ -18,7 +18,7 @@ return {
 			[1]="active_skill_has_%_standard_scaling_attack_damage"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -39,7 +39,7 @@ return {
 			[2]="off_hand_weapon_maximum_physical_damage"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -60,7 +60,7 @@ return {
 			[2]="off_hand_maximum_added_fire_damage_per_15_shield_armour"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -81,7 +81,7 @@ return {
 			[2]="off_hand_maximum_added_fire_damage_per_15_shield_evasion"
 		}
 	},
-	[6]={
+	[7]={
 		[1]={
 			[1]={
 				limit={
@@ -102,7 +102,28 @@ return {
 			[2]="off_hand_maximum_added_physical_damage_per_15_shield_armour_and_evasion_rating"
 		}
 	},
-	[7]={
+	[8]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="От {0} до {1} дополнительного физического урона за каждые 5 брони или уклонения на щите"
+			}
+		},
+		stats={
+			[1]="off_hand_minimum_added_physical_damage_per_5_shield_armour_and_evasion_rating",
+			[2]="off_hand_maximum_added_physical_damage_per_5_shield_armour_and_evasion_rating"
+		}
+	},
+	[9]={
 		[1]={
 			[1]={
 				limit={
@@ -123,7 +144,7 @@ return {
 			[2]="off_hand_weapon_maximum_fire_damage"
 		}
 	},
-	[8]={
+	[10]={
 		[1]={
 			[1]={
 				[1]={
@@ -143,7 +164,7 @@ return {
 			[1]="off_hand_base_weapon_attack_duration_ms"
 		}
 	},
-	[9]={
+	[11]={
 		[1]={
 			[1]={
 				limit={
@@ -164,7 +185,7 @@ return {
 			[2]="off_hand_weapon_maximum_cold_damage"
 		}
 	},
-	[10]={
+	[12]={
 		[1]={
 			[1]={
 				limit={
@@ -185,7 +206,7 @@ return {
 			[2]="global_maximum_added_physical_damage"
 		}
 	},
-	[11]={
+	[13]={
 		[1]={
 			[1]={
 				limit={
@@ -206,7 +227,7 @@ return {
 			[2]="global_maximum_added_fire_damage"
 		}
 	},
-	[12]={
+	[14]={
 		[1]={
 			[1]={
 				limit={
@@ -227,7 +248,7 @@ return {
 			[2]="global_maximum_added_cold_damage"
 		}
 	},
-	[13]={
+	[15]={
 		[1]={
 			[1]={
 				limit={
@@ -248,7 +269,7 @@ return {
 			[2]="global_maximum_added_lightning_damage"
 		}
 	},
-	[14]={
+	[16]={
 		[1]={
 			[1]={
 				limit={
@@ -269,7 +290,7 @@ return {
 			[2]="global_maximum_added_chaos_damage"
 		}
 	},
-	[15]={
+	[17]={
 		[1]={
 			[1]={
 				limit={
@@ -298,7 +319,7 @@ return {
 			[1]="active_skill_attack_damage_+%_final"
 		}
 	},
-	[16]={
+	[18]={
 		[1]={
 			[1]={
 				limit={
@@ -327,7 +348,7 @@ return {
 			[1]="supplementary_stat_container_attack_speed_+%_final"
 		}
 	},
-	[17]={
+	[19]={
 		[1]={
 			[1]={
 				[1]={
@@ -360,7 +381,7 @@ return {
 			[1]="active_skill_attack_damage_final_permyriad"
 		}
 	},
-	[18]={
+	[20]={
 		[1]={
 			[1]={
 				limit={
@@ -389,7 +410,7 @@ return {
 			[1]="active_skill_damage_+%_final"
 		}
 	},
-	[19]={
+	[21]={
 		[1]={
 			[1]={
 				limit={
@@ -405,7 +426,7 @@ return {
 			[1]="active_skill_minion_damage_+%_final"
 		}
 	},
-	[20]={
+	[22]={
 		[1]={
 			[1]={
 				[1]={
@@ -425,7 +446,7 @@ return {
 			[1]="active_skill_minion_physical_damage_+%_final"
 		}
 	},
-	[21]={
+	[23]={
 		[1]={
 			[1]={
 				limit={
@@ -454,7 +475,7 @@ return {
 			[1]="active_skill_physical_damage_+%_final"
 		}
 	},
-	[22]={
+	[24]={
 		[1]={
 			[1]={
 				limit={
@@ -483,7 +504,7 @@ return {
 			[1]="physical_damage_+%_per_frenzy_charge"
 		}
 	},
-	[23]={
+	[25]={
 		[1]={
 			[1]={
 				limit={
@@ -508,7 +529,7 @@ return {
 			[1]="base_number_of_zombies_allowed"
 		}
 	},
-	[24]={
+	[26]={
 		[1]={
 			[1]={
 				limit={
@@ -533,7 +554,7 @@ return {
 			[1]="base_number_of_spectres_allowed"
 		}
 	},
-	[25]={
+	[27]={
 		[1]={
 			[1]={
 				limit={
@@ -558,7 +579,7 @@ return {
 			[1]="base_number_of_skeletons_allowed"
 		}
 	},
-	[26]={
+	[28]={
 		[1]={
 			[1]={
 				limit={
@@ -583,7 +604,7 @@ return {
 			[1]="number_of_wolves_allowed"
 		}
 	},
-	[27]={
+	[29]={
 		[1]={
 			[1]={
 				limit={
@@ -608,7 +629,7 @@ return {
 			[1]="virtual_number_of_wolves_allowed"
 		}
 	},
-	[28]={
+	[30]={
 		[1]={
 			[1]={
 				limit={
@@ -633,7 +654,7 @@ return {
 			[1]="base_number_of_raging_spirits_allowed"
 		}
 	},
-	[29]={
+	[31]={
 		[1]={
 			[1]={
 				limit={
@@ -662,7 +683,7 @@ return {
 			[1]="base_aura_area_of_effect_+%"
 		}
 	},
-	[30]={
+	[32]={
 		[1]={
 			[1]={
 				limit={
@@ -691,7 +712,7 @@ return {
 			[1]="aura_effect_+%"
 		}
 	},
-	[31]={
+	[33]={
 		[1]={
 			[1]={
 				limit={
@@ -707,7 +728,7 @@ return {
 			[1]="tornado_maximum_number_of_hits"
 		}
 	},
-	[32]={
+	[34]={
 		[1]={
 			[1]={
 				[1]={
@@ -727,7 +748,7 @@ return {
 			[1]="offering_skill_effect_duration_per_corpse"
 		}
 	},
-	[33]={
+	[35]={
 		[1]={
 			[1]={
 				[1]={
@@ -747,7 +768,7 @@ return {
 			[1]="base_buff_duration_ms_+_per_removable_endurance_charge"
 		}
 	},
-	[34]={
+	[36]={
 		[1]={
 			[1]={
 				limit={
@@ -776,7 +797,7 @@ return {
 			[1]="buff_duration_+%"
 		}
 	},
-	[35]={
+	[37]={
 		[1]={
 			[1]={
 				limit={
@@ -805,7 +826,7 @@ return {
 			[1]="skill_effect_duration_+%"
 		}
 	},
-	[36]={
+	[38]={
 		[1]={
 			[1]={
 				limit={
@@ -821,7 +842,7 @@ return {
 			[1]="display_minion_base_maximum_life"
 		}
 	},
-	[37]={
+	[39]={
 		[1]={
 			[1]={
 				limit={
@@ -850,7 +871,7 @@ return {
 			[1]="active_skill_area_damage_+%_final"
 		}
 	},
-	[38]={
+	[40]={
 		[1]={
 			[1]={
 				limit={
@@ -875,7 +896,68 @@ return {
 			[1]="base_number_of_golems_allowed"
 		}
 	},
-	[39]={
+	[41]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="{0:+d} секунда к длительности тотема"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0:+d} секунд(-ы) к длительности тотема"
+			},
+			[3]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Длительность тотема - {0} секунда"
+			},
+			[4]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность тотема - {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="base_totem_duration"
+		}
+	},
+	[42]={
 		[1]={
 			[1]={
 				limit={
@@ -884,14 +966,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="{0:+d} к максимальному количеству установленных тотемов-баллист"
+				text="{0:+d} к лимиту тотемов-баллист"
 			}
 		},
 		stats={
-			[1]="attack_skills_additional_ballista_totems_allowed"
+			[1]="additional_ballista_totems_allowed"
 		}
 	},
-	[40]={
+	[43]={
 		[1]={
 			[1]={
 				limit={
@@ -916,7 +998,7 @@ return {
 			[1]="base_number_of_totems_allowed"
 		}
 	},
-	[41]={
+	[44]={
 		[1]={
 			[1]={
 				limit={
@@ -932,7 +1014,7 @@ return {
 			[1]="eye_of_winter_base_explosion_shards"
 		}
 	},
-	[42]={
+	[45]={
 		[1]={
 			[1]={
 				[1]={
@@ -965,7 +1047,7 @@ return {
 			[1]="base_sigil_repeat_frequency_ms"
 		}
 	},
-	[43]={
+	[46]={
 		[1]={
 			[1]={
 				limit={
@@ -994,7 +1076,7 @@ return {
 			[1]="sigil_repeat_frequency_+%"
 		}
 	},
-	[44]={
+	[47]={
 		[1]={
 			[1]={
 				limit={
@@ -1010,7 +1092,23 @@ return {
 			[1]="additive_cast_speed_modifiers_apply_to_sigil_repeat_frequency"
 		}
 	},
-	[45]={
+	[48]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Размещенные атаки не расходуют ману"
+			}
+		},
+		stats={
+			[1]="attacks_do_not_cost_mana"
+		}
+	},
+	[49]={
 		[1]={
 			[1]={
 				limit={
@@ -1044,7 +1142,7 @@ return {
 			[2]="animate_item_maximum_level_requirement"
 		}
 	},
-	[46]={
+	[50]={
 		[1]={
 			[1]={
 				limit={
@@ -1060,7 +1158,7 @@ return {
 			[1]="accuracy_rating"
 		}
 	},
-	[47]={
+	[51]={
 		[1]={
 			[1]={
 				limit={
@@ -1089,7 +1187,7 @@ return {
 			[1]="accuracy_rating_+%"
 		}
 	},
-	[48]={
+	[52]={
 		[1]={
 			[1]={
 				limit={
@@ -1118,7 +1216,7 @@ return {
 			[1]="active_skill_attack_damage_+%_final_with_two_handed_weapon"
 		}
 	},
-	[49]={
+	[53]={
 		[1]={
 			[1]={
 				limit={
@@ -1147,55 +1245,7 @@ return {
 			[1]="active_skill_attack_speed_+%_final_with_two_handed_weapon"
 		}
 	},
-	[50]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% урона от холода становится уроном от огня"
-			}
-		},
-		stats={
-			[1]="active_skill_base_cold_damage_%_to_convert_to_fire"
-		}
-	},
-	[51]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Преобразует {0}% урона от огня в урон хаосом"
-			}
-		},
-		stats={
-			[1]="active_skill_base_fire_damage_%_to_convert_to_chaos"
-		}
-	},
-	[52]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Преобразует {0}% урона от молнии в урон хаосом"
-			}
-		},
-		stats={
-			[1]="active_skill_base_lightning_damage_%_to_convert_to_chaos"
-		}
-	},
-	[53]={
+	[54]={
 		[1]={
 			[1]={
 				limit={
@@ -1211,7 +1261,7 @@ return {
 			[1]="active_skill_base_physical_damage_%_to_gain_as_cold"
 		}
 	},
-	[54]={
+	[55]={
 		[1]={
 			[1]={
 				limit={
@@ -1227,99 +1277,7 @@ return {
 			[1]="active_skill_base_physical_damage_%_to_gain_as_lightning"
 		}
 	},
-	[55]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% физического урона становится уроном хаосом"
-			}
-		},
-		stats={
-			[1]="active_skill_base_physical_damage_%_to_convert_to_chaos"
-		}
-	},
 	[56]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					},
-					[2]={
-						[1]=0,
-						[2]=0
-					}
-				},
-				text="{0}% физического урона становится уроном от холода"
-			}
-		},
-		stats={
-			[1]="active_skill_base_physical_damage_%_to_convert_to_cold",
-			[2]="active_skill_display_suppress_physical_to_cold_damage_conversion"
-		}
-	},
-	[57]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% физического урона становится уроном от огня"
-			}
-		},
-		stats={
-			[1]="active_skill_base_physical_damage_%_to_convert_to_fire"
-		}
-	},
-	[58]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% физического урона становится уроном от молнии"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]="#",
-						[2]=1
-					}
-				},
-				text="Преобразует -{0}% of физического урона в урон от молнии"
-			},
-			[3]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Преобразует {0}% of физического урона в урон от молнии"
-			}
-		},
-		stats={
-			[1]="active_skill_base_physical_damage_%_to_convert_to_lightning"
-		}
-	},
-	[59]={
 		[1]={
 			[1]={
 				limit={
@@ -1344,7 +1302,7 @@ return {
 			[1]="active_skill_base_stored_corpse_cost"
 		}
 	},
-	[60]={
+	[57]={
 		[1]={
 			[1]={
 				limit={
@@ -1369,7 +1327,7 @@ return {
 			[1]="active_skill_brands_allowed_on_enemy_+"
 		}
 	},
-	[61]={
+	[58]={
 		[1]={
 			[1]={
 				limit={
@@ -1394,7 +1352,7 @@ return {
 			[1]="active_skill_cast_speed_+%_applies_to_attack_speed_at_%_of_original_value"
 		}
 	},
-	[62]={
+	[59]={
 		[1]={
 			[1]={
 				limit={
@@ -1423,7 +1381,7 @@ return {
 			[1]="active_skill_cast_speed_+%_final"
 		}
 	},
-	[63]={
+	[60]={
 		[1]={
 			[1]={
 				limit={
@@ -1452,7 +1410,36 @@ return {
 			[1]="active_skill_critical_strike_chance_+%_final"
 		}
 	},
-	[64]={
+	[61]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Наложенные вами с помощью этого умения поджоги наносят урон на {0}% быстрее"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Наложенные вами с помощью этого умения поджоги наносят урон на {0}% медленнее"
+			}
+		},
+		stats={
+			[1]="active_skill_faster_burn_%_final"
+		}
+	},
+	[62]={
 		[1]={
 			[1]={
 				limit={
@@ -1485,7 +1472,7 @@ return {
 			[1]="active_skill_poison_duration_+%_final"
 		}
 	},
-	[65]={
+	[63]={
 		[1]={
 			[1]={
 				limit={
@@ -1514,7 +1501,7 @@ return {
 			[1]="active_skill_quality_damage_+%_final"
 		}
 	},
-	[66]={
+	[64]={
 		[1]={
 			[1]={
 				limit={
@@ -1543,7 +1530,7 @@ return {
 			[1]="active_skill_quality_duration_+%_final"
 		}
 	},
-	[67]={
+	[65]={
 		[1]={
 			[1]={
 				limit={
@@ -1559,7 +1546,7 @@ return {
 			[1]="add_power_charge_on_kill_%_chance"
 		}
 	},
-	[68]={
+	[66]={
 		[1]={
 			[1]={
 				[1]={
@@ -1579,23 +1566,7 @@ return {
 			[1]="additional_base_critical_strike_chance"
 		}
 	},
-	[69]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Увеличения и уменьшения длительности существования мин также действуют на длительность положительного эффекта этого умения"
-			}
-		},
-		stats={
-			[1]="additive_mine_duration_modifiers_apply_to_buff_effect_duration"
-		}
-	},
-	[70]={
+	[67]={
 		[1]={
 			[1]={
 				[1]={
@@ -1628,7 +1599,7 @@ return {
 			[1]="alt_attack_container_main_hand_base_weapon_attack_duration_ms"
 		}
 	},
-	[71]={
+	[68]={
 		[1]={
 			[1]={
 				[1]={
@@ -1648,7 +1619,7 @@ return {
 			[1]="alt_attack_container_main_hand_weapon_critical_strike_chance"
 		}
 	},
-	[72]={
+	[69]={
 		[1]={
 			[1]={
 				limit={
@@ -1669,7 +1640,7 @@ return {
 			[2]="alt_attack_container_main_hand_weapon_maximum_cold_damage"
 		}
 	},
-	[73]={
+	[70]={
 		[1]={
 			[1]={
 				limit={
@@ -1690,7 +1661,7 @@ return {
 			[2]="alt_attack_container_main_hand_weapon_maximum_lightning_damage"
 		}
 	},
-	[74]={
+	[71]={
 		[1]={
 			[1]={
 				limit={
@@ -1711,7 +1682,7 @@ return {
 			[2]="alt_attack_container_main_hand_weapon_maximum_physical_damage"
 		}
 	},
-	[75]={
+	[72]={
 		[1]={
 			[1]={
 				limit={
@@ -1740,36 +1711,7 @@ return {
 			[1]="ancestor_totem_buff_effect_+%"
 		}
 	},
-	[76]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% увеличение области активации"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% уменьшение области активации"
-			}
-		},
-		stats={
-			[1]="ancestor_totem_parent_activation_range_+%"
-		}
-	},
-	[77]={
+	[73]={
 		[1]={
 			[1]={
 				limit={
@@ -1798,7 +1740,7 @@ return {
 			[1]="arc_chain_hit_damage_+%_final"
 		}
 	},
-	[78]={
+	[74]={
 		[1]={
 			[1]={
 				limit={
@@ -1827,7 +1769,7 @@ return {
 			[1]="area_damage_+%"
 		}
 	},
-	[79]={
+	[75]={
 		[1]={
 			[1]={
 				limit={
@@ -1856,7 +1798,7 @@ return {
 			[1]="area_of_effect_+%_while_dead"
 		}
 	},
-	[80]={
+	[76]={
 		[1]={
 			[1]={
 				limit={
@@ -1890,7 +1832,7 @@ return {
 			[2]="quality_display_arsonist_is_gem"
 		}
 	},
-	[81]={
+	[77]={
 		[1]={
 			[1]={
 				limit={
@@ -1919,7 +1861,7 @@ return {
 			[1]="attack_and_cast_speed_+%"
 		}
 	},
-	[82]={
+	[78]={
 		[1]={
 			[1]={
 				limit={
@@ -1948,7 +1890,7 @@ return {
 			[1]="attack_and_cast_speed_+%_during_onslaught"
 		}
 	},
-	[83]={
+	[79]={
 		[1]={
 			[1]={
 				limit={
@@ -1969,7 +1911,7 @@ return {
 			[2]="attack_maximum_added_chaos_damage"
 		}
 	},
-	[84]={
+	[80]={
 		[1]={
 			[1]={
 				limit={
@@ -1990,7 +1932,7 @@ return {
 			[2]="attack_maximum_added_cold_damage"
 		}
 	},
-	[85]={
+	[81]={
 		[1]={
 			[1]={
 				limit={
@@ -2011,7 +1953,7 @@ return {
 			[2]="attack_maximum_added_fire_damage"
 		}
 	},
-	[86]={
+	[82]={
 		[1]={
 			[1]={
 				limit={
@@ -2032,7 +1974,7 @@ return {
 			[2]="attack_maximum_added_lightning_damage"
 		}
 	},
-	[87]={
+	[83]={
 		[1]={
 			[1]={
 				limit={
@@ -2053,7 +1995,23 @@ return {
 			[2]="attack_maximum_added_physical_damage"
 		}
 	},
-	[88]={
+	[84]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Повышения скорости атаки применяются к бонусу критического урона"
+			}
+		},
+		stats={
+			[1]="attack_speed_+%_applies_to_critical_bonus"
+		}
+	},
+	[85]={
 		[1]={
 			[1]={
 				limit={
@@ -2082,7 +2040,7 @@ return {
 			[1]="attack_speed_+%"
 		}
 	},
-	[89]={
+	[86]={
 		[1]={
 			[1]={
 				limit={
@@ -2111,7 +2069,7 @@ return {
 			[1]="attack_speed_+%_granted_from_skill"
 		}
 	},
-	[90]={
+	[87]={
 		[1]={
 			[1]={
 				limit={
@@ -2120,7 +2078,7 @@ return {
 						[2]=99
 					}
 				},
-				text="{0}% шанс ослепить врагов"
+				text="{0}% шанс ослепить врагов при нанесении удара"
 			},
 			[2]={
 				limit={
@@ -2129,14 +2087,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Ослепляет врагов"
+				text="Ослепляет врагов при нанесении удара"
 			}
 		},
 		stats={
 			[1]="attacks_chance_to_blind_on_hit_%"
 		}
 	},
-	[91]={
+	[88]={
 		[1]={
 			[1]={
 				limit={
@@ -2161,7 +2119,7 @@ return {
 			[1]="avoid_interruption_while_using_this_skill_%"
 		}
 	},
-	[92]={
+	[89]={
 		[1]={
 			[1]={
 				[1]={
@@ -2181,7 +2139,7 @@ return {
 			[1]="ball_lightning_base_hit_frequency_ms"
 		}
 	},
-	[93]={
+	[90]={
 		[1]={
 			[1]={
 				limit={
@@ -2206,7 +2164,7 @@ return {
 			[1]="base_added_cooldown_count"
 		}
 	},
-	[94]={
+	[91]={
 		[1]={
 			[1]={
 				limit={
@@ -2235,7 +2193,7 @@ return {
 			[1]="base_aura_area_of_effect_+%"
 		}
 	},
-	[95]={
+	[92]={
 		[1]={
 			[1]={
 				[1]={
@@ -2268,27 +2226,7 @@ return {
 			[1]="base_blackhole_tick_rate_ms"
 		}
 	},
-	[96]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Поражает врагов каждые {0} сек."
-			}
-		},
-		stats={
-			[1]="base_blade_vortex_hit_rate_ms"
-		}
-	},
-	[97]={
+	[93]={
 		[1]={
 			[1]={
 				limit={
@@ -2317,7 +2255,7 @@ return {
 			[1]="base_bleed_duration_+%"
 		}
 	},
-	[98]={
+	[94]={
 		[1]={
 			[1]={
 				limit={
@@ -2346,7 +2284,7 @@ return {
 			[1]="base_cast_speed_+%"
 		}
 	},
-	[99]={
+	[95]={
 		[1]={
 			[1]={
 				limit={
@@ -2393,7 +2331,7 @@ return {
 			[2]="always_freeze"
 		}
 	},
-	[100]={
+	[96]={
 		[1]={
 			[1]={
 				limit={
@@ -2418,7 +2356,7 @@ return {
 			[1]="base_chance_to_shock_%"
 		}
 	},
-	[101]={
+	[97]={
 		[1]={
 			[1]={
 				limit={
@@ -2447,7 +2385,7 @@ return {
 			[1]="base_cost_+%"
 		}
 	},
-	[102]={
+	[98]={
 		[1]={
 			[1]={
 				limit={
@@ -2476,7 +2414,7 @@ return {
 			[1]="base_critical_strike_multiplier_+"
 		}
 	},
-	[103]={
+	[99]={
 		[1]={
 			[1]={
 				limit={
@@ -2505,7 +2443,27 @@ return {
 			[1]="base_curse_duration_+%"
 		}
 	},
-	[104]={
+	[100]={
+		[1]={
+			[1]={
+				[1]={
+					k="per_minute_to_per_second",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Накладывает зарядов Разложения в секунду: {0}"
+			}
+		},
+		stats={
+			[1]="base_decay_to_inflict_per_minute"
+		}
+	},
+	[101]={
 		[1]={
 			[1]={
 				limit={
@@ -2521,7 +2479,7 @@ return {
 			[1]="base_global_chance_to_knockback_%"
 		}
 	},
-	[105]={
+	[102]={
 		[1]={
 			[1]={
 				limit={
@@ -2550,7 +2508,7 @@ return {
 			[1]="base_killed_monster_dropped_item_rarity_+%"
 		}
 	},
-	[106]={
+	[103]={
 		[1]={
 			[1]={
 				limit={
@@ -2566,7 +2524,7 @@ return {
 			[1]="base_knockback_distance"
 		}
 	},
-	[107]={
+	[104]={
 		[1]={
 			[1]={
 				limit={
@@ -2595,7 +2553,7 @@ return {
 			[1]="base_life_cost_+%"
 		}
 	},
-	[108]={
+	[105]={
 		[1]={
 			[1]={
 				limit={
@@ -2624,7 +2582,7 @@ return {
 			[1]="base_life_gain_per_target"
 		}
 	},
-	[109]={
+	[106]={
 		[1]={
 			[1]={
 				limit={
@@ -2653,7 +2611,7 @@ return {
 			[1]="base_life_reservation_+%"
 		}
 	},
-	[110]={
+	[107]={
 		[1]={
 			[1]={
 				limit={
@@ -2682,7 +2640,7 @@ return {
 			[1]="base_mana_cost_-%"
 		}
 	},
-	[111]={
+	[108]={
 		[1]={
 			[1]={
 				limit={
@@ -2711,27 +2669,7 @@ return {
 			[1]="base_mana_reservation_+%"
 		}
 	},
-	[112]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Базовое время взрыва мины {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="base_mine_detonation_time_ms"
-		}
-	},
-	[113]={
+	[109]={
 		[1]={
 			[1]={
 				limit={
@@ -2747,7 +2685,7 @@ return {
 			[1]="base_modifiers_to_number_of_projectiles_instead_apply_to_repeats"
 		}
 	},
-	[114]={
+	[110]={
 		[1]={
 			[1]={
 				limit={
@@ -2763,7 +2701,7 @@ return {
 			[1]="base_number_of_arrows"
 		}
 	},
-	[115]={
+	[111]={
 		[1]={
 			[1]={
 				limit={
@@ -2788,7 +2726,7 @@ return {
 			[1]="base_number_of_bone_offerings_allowed"
 		}
 	},
-	[116]={
+	[112]={
 		[1]={
 			[1]={
 				limit={
@@ -2813,7 +2751,7 @@ return {
 			[1]="base_number_of_champions_of_light_allowed"
 		}
 	},
-	[117]={
+	[113]={
 		[1]={
 			[1]={
 				limit={
@@ -2838,7 +2776,7 @@ return {
 			[1]="base_number_of_fissures"
 		}
 	},
-	[118]={
+	[114]={
 		[1]={
 			[1]={
 				limit={
@@ -2863,7 +2801,7 @@ return {
 			[1]="base_number_of_pain_offerings_allowed"
 		}
 	},
-	[119]={
+	[115]={
 		[1]={
 			[1]={
 				limit={
@@ -2888,7 +2826,7 @@ return {
 			[1]="base_number_of_power_offerings_allowed"
 		}
 	},
-	[120]={
+	[116]={
 		[1]={
 			[1]={
 				limit={
@@ -2913,7 +2851,7 @@ return {
 			[1]="base_number_of_relics_allowed"
 		}
 	},
-	[121]={
+	[117]={
 		[1]={
 			[1]={
 				limit={
@@ -2938,7 +2876,7 @@ return {
 			[1]="base_number_of_skeletal_constructs_allowed"
 		}
 	},
-	[122]={
+	[118]={
 		[1]={
 			[1]={
 				limit={
@@ -2967,7 +2905,7 @@ return {
 			[1]="base_poison_duration_+%"
 		}
 	},
-	[123]={
+	[119]={
 		[1]={
 			[1]={
 				limit={
@@ -2996,7 +2934,7 @@ return {
 			[1]="base_projectile_speed_+%"
 		}
 	},
-	[124]={
+	[120]={
 		[1]={
 			[1]={
 				limit={
@@ -3012,7 +2950,7 @@ return {
 			[1]="base_reduce_enemy_cold_resistance_%"
 		}
 	},
-	[125]={
+	[121]={
 		[1]={
 			[1]={
 				limit={
@@ -3028,7 +2966,7 @@ return {
 			[1]="base_reduce_enemy_fire_resistance_%"
 		}
 	},
-	[126]={
+	[122]={
 		[1]={
 			[1]={
 				limit={
@@ -3044,7 +2982,7 @@ return {
 			[1]="base_reduce_enemy_lightning_resistance_%"
 		}
 	},
-	[127]={
+	[123]={
 		[1]={
 			[1]={
 				limit={
@@ -3073,7 +3011,7 @@ return {
 			[1]="base_reservation_efficiency_+%"
 		}
 	},
-	[128]={
+	[124]={
 		[1]={
 			[1]={
 				limit={
@@ -3102,7 +3040,7 @@ return {
 			[1]="base_reservation_+%"
 		}
 	},
-	[129]={
+	[125]={
 		[1]={
 			[1]={
 				limit={
@@ -3131,7 +3069,7 @@ return {
 			[1]="base_skill_area_of_effect_+%"
 		}
 	},
-	[130]={
+	[126]={
 		[1]={
 			[1]={
 				limit={
@@ -3147,7 +3085,7 @@ return {
 			[1]="base_skill_cannot_generate_energy"
 		}
 	},
-	[131]={
+	[127]={
 		[1]={
 			[1]={
 				limit={
@@ -3176,7 +3114,7 @@ return {
 			[1]="base_stun_duration_+%"
 		}
 	},
-	[132]={
+	[128]={
 		[1]={
 			[1]={
 				limit={
@@ -3192,7 +3130,7 @@ return {
 			[1]="base_use_life_in_place_of_mana"
 		}
 	},
-	[133]={
+	[129]={
 		[1]={
 			[1]={
 				limit={
@@ -3221,7 +3159,7 @@ return {
 			[1]="base_weapon_trap_rotation_speed_+%"
 		}
 	},
-	[134]={
+	[130]={
 		[1]={
 			[1]={
 				[1]={
@@ -3241,7 +3179,7 @@ return {
 			[1]="base_weapon_trap_total_rotation_%"
 		}
 	},
-	[135]={
+	[131]={
 		[1]={
 			[1]={
 				limit={
@@ -3257,7 +3195,7 @@ return {
 			[1]="berserk_base_rage_loss_per_second"
 		}
 	},
-	[136]={
+	[132]={
 		[1]={
 			[1]={
 				limit={
@@ -3282,7 +3220,7 @@ return {
 			[1]="bladefall_blade_left_in_ground_for_every_X_volleys"
 		}
 	},
-	[137]={
+	[133]={
 		[1]={
 			[1]={
 				limit={
@@ -3307,7 +3245,7 @@ return {
 			[1]="bladefall_number_of_volleys"
 		}
 	},
-	[138]={
+	[134]={
 		[1]={
 			[1]={
 				limit={
@@ -3336,7 +3274,7 @@ return {
 			[1]="blades_left_in_ground_+%_final_if_not_hand_cast"
 		}
 	},
-	[139]={
+	[135]={
 		[1]={
 			[1]={
 				limit={
@@ -3352,7 +3290,7 @@ return {
 			[1]="blasphemy_base_spirit_reservation_per_socketed_curse"
 		}
 	},
-	[140]={
+	[136]={
 		[1]={
 			[1]={
 				limit={
@@ -3381,23 +3319,7 @@ return {
 			[1]="blind_duration_+%"
 		}
 	},
-	[141]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Создает дополнительных шипов, если недавно вы меняли стойку: {0}"
-			}
-		},
-		stats={
-			[1]="blood_spears_additional_number_of_spears_if_changed_stance_recently"
-		}
-	},
-	[142]={
+	[137]={
 		[1]={
 			[1]={
 				limit={
@@ -3426,36 +3348,7 @@ return {
 			[1]="blood_spears_base_number_of_spears"
 		}
 	},
-	[143]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="На {0}% больше урона в стойке крови"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="На {0}% меньше урона в стойке крови"
-			}
-		},
-		stats={
-			[1]="blood_spears_damage_+%_final_in_blood_stance"
-		}
-	},
-	[144]={
+	[138]={
 		[1]={
 			[1]={
 				limit={
@@ -3476,7 +3369,7 @@ return {
 			[2]="bone_spear_maximum_added_attack_physical_damage_taken"
 		}
 	},
-	[145]={
+	[139]={
 		[1]={
 			[1]={
 				limit={
@@ -3497,7 +3390,7 @@ return {
 			[2]="bone_spear_maximum_damage_threshold"
 		}
 	},
-	[146]={
+	[140]={
 		[1]={
 			[1]={
 				limit={
@@ -3526,32 +3419,36 @@ return {
 			[1]="burn_damage_+%"
 		}
 	},
-	[147]={
+	[141]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
-						[2]=99
-					}
-				},
-				text="{0}% шанс при наложении отравления отравить также ближайшего врага"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
 						[2]="#"
 					}
 				},
-				text="При наложении отравления также отравляет ближайшего врага"
+				text="Приспешник имеет на {0}% больше скорости сотворения чар за каждое отдельное размещенное умение"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Приспешник имеет на {0}% меньше скорости сотворения чар за каждое отдельное размещенное умение"
 			}
 		},
 		stats={
-			[1]="chance_%_when_poison_to_also_poison_another_enemy"
+			[1]="cast_speed_+%_final_per_skill_socketed_into_minion_gem"
 		}
 	},
-	[148]={
+	[142]={
 		[1]={
 			[1]={
 				limit={
@@ -3567,7 +3464,7 @@ return {
 			[1]="chance_to_double_stun_duration_%"
 		}
 	},
-	[149]={
+	[143]={
 		[1]={
 			[1]={
 				limit={
@@ -3583,7 +3480,7 @@ return {
 			[1]="chance_to_fork_extra_projectile_%"
 		}
 	},
-	[150]={
+	[144]={
 		[1]={
 			[1]={
 				limit={
@@ -3608,7 +3505,7 @@ return {
 			[1]="chance_to_fortify_on_melee_hit_+%"
 		}
 	},
-	[151]={
+	[145]={
 		[1]={
 			[1]={
 				limit={
@@ -3633,23 +3530,7 @@ return {
 			[1]="chance_to_gain_frenzy_charge_on_killing_frozen_enemy_%"
 		}
 	},
-	[152]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0}% шанс бросить 1 дополнительную мину при броске мин"
-			}
-		},
-		stats={
-			[1]="chance_to_place_an_additional_mine_%"
-		}
-	},
-	[153]={
+	[146]={
 		[1]={
 			[1]={
 				limit={
@@ -3674,7 +3555,7 @@ return {
 			[1]="chance_to_scorch_%"
 		}
 	},
-	[154]={
+	[147]={
 		[1]={
 			[1]={
 				limit={
@@ -3703,7 +3584,7 @@ return {
 			[1]="chaos_damage_+%"
 		}
 	},
-	[155]={
+	[148]={
 		[1]={
 			[1]={
 				limit={
@@ -3732,7 +3613,7 @@ return {
 			[1]="chill_duration_+%"
 		}
 	},
-	[156]={
+	[149]={
 		[1]={
 			[1]={
 				limit={
@@ -3761,7 +3642,7 @@ return {
 			[1]="chill_effect_+%"
 		}
 	},
-	[157]={
+	[150]={
 		[1]={
 			[1]={
 				limit={
@@ -3790,7 +3671,7 @@ return {
 			[1]="circle_of_power_skill_cost_mana_cost_+%"
 		}
 	},
-	[158]={
+	[151]={
 		[1]={
 			[1]={
 				limit={
@@ -3819,7 +3700,7 @@ return {
 			[1]="cold_ailment_effect_+%"
 		}
 	},
-	[159]={
+	[152]={
 		[1]={
 			[1]={
 				limit={
@@ -3848,7 +3729,7 @@ return {
 			[1]="cold_damage_+%"
 		}
 	},
-	[160]={
+	[153]={
 		[1]={
 			[1]={
 				limit={
@@ -3864,7 +3745,7 @@ return {
 			[1]="consecrated_ground_effect_+%"
 		}
 	},
-	[161]={
+	[154]={
 		[1]={
 			[1]={
 				limit={
@@ -3893,7 +3774,7 @@ return {
 			[1]="consecrated_ground_enemy_damage_taken_+%"
 		}
 	},
-	[162]={
+	[155]={
 		[1]={
 			[1]={
 				limit={
@@ -3922,7 +3803,7 @@ return {
 			[1]="consecrated_ground_area_+%"
 		}
 	},
-	[163]={
+	[156]={
 		[1]={
 			[1]={
 				limit={
@@ -3947,7 +3828,7 @@ return {
 			[1]="contagion_spread_on_hit_affected_enemy_%"
 		}
 	},
-	[164]={
+	[157]={
 		[1]={
 			[1]={
 				limit={
@@ -3976,7 +3857,7 @@ return {
 			[1]="conversation_trap_converted_enemy_damage_+%"
 		}
 	},
-	[165]={
+	[158]={
 		[1]={
 			[1]={
 				limit={
@@ -4005,7 +3886,7 @@ return {
 			[1]="conversion_trap_converted_enemies_chance_to_taunt_on_hit_%"
 		}
 	},
-	[166]={
+	[159]={
 		[1]={
 			[1]={
 				limit={
@@ -4021,7 +3902,7 @@ return {
 			[1]="corpse_erruption_base_maximum_number_of_geyers"
 		}
 	},
-	[167]={
+	[160]={
 		[1]={
 			[1]={
 				limit={
@@ -4050,7 +3931,7 @@ return {
 			[1]="cremation_fires_projectiles_faster_+%_final"
 		}
 	},
-	[168]={
+	[161]={
 		[1]={
 			[1]={
 				limit={
@@ -4079,7 +3960,7 @@ return {
 			[1]="critical_hit_damaging_ailment_effect_+%"
 		}
 	},
-	[169]={
+	[162]={
 		[1]={
 			[1]={
 				limit={
@@ -4095,7 +3976,7 @@ return {
 			[1]="critical_multiplier_+%_per_100_max_es_on_shield"
 		}
 	},
-	[170]={
+	[163]={
 		[1]={
 			[1]={
 				limit={
@@ -4124,7 +4005,7 @@ return {
 			[1]="critical_strike_chance_+%"
 		}
 	},
-	[171]={
+	[164]={
 		[1]={
 			[1]={
 				limit={
@@ -4140,7 +4021,7 @@ return {
 			[1]="curse_ignores_curse_limit"
 		}
 	},
-	[172]={
+	[165]={
 		[1]={
 			[1]={
 				limit={
@@ -4169,7 +4050,23 @@ return {
 			[1]="cyclone_max_stages_movement_speed_+%"
 		}
 	},
-	[173]={
+	[166]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Приспешники наносят на {0}% больше урона за каждое отдельное размещенное умение"
+			}
+		},
+		stats={
+			[1]="damage_+%_final_per_skill_socketed_into_minion_gem"
+		}
+	},
+	[167]={
 		[1]={
 			[1]={
 				limit={
@@ -4198,7 +4095,7 @@ return {
 			[1]="damage_over_time_+%"
 		}
 	},
-	[174]={
+	[168]={
 		[1]={
 			[1]={
 				limit={
@@ -4227,7 +4124,7 @@ return {
 			[1]="damage_+%"
 		}
 	},
-	[175]={
+	[169]={
 		[1]={
 			[1]={
 				limit={
@@ -4256,7 +4153,7 @@ return {
 			[1]="damage_+%_per_endurance_charge"
 		}
 	},
-	[176]={
+	[170]={
 		[1]={
 			[1]={
 				limit={
@@ -4285,7 +4182,7 @@ return {
 			[1]="damage_+%_per_frenzy_charge"
 		}
 	},
-	[177]={
+	[171]={
 		[1]={
 			[1]={
 				limit={
@@ -4314,7 +4211,7 @@ return {
 			[1]="damage_+%_per_power_charge"
 		}
 	},
-	[178]={
+	[172]={
 		[1]={
 			[1]={
 				limit={
@@ -4343,7 +4240,7 @@ return {
 			[1]="damage_+%_vs_enemies_on_full_life"
 		}
 	},
-	[179]={
+	[173]={
 		[1]={
 			[1]={
 				limit={
@@ -4372,7 +4269,7 @@ return {
 			[1]="damage_+%_vs_enemies_per_freeze_shock_ignite"
 		}
 	},
-	[180]={
+	[174]={
 		[1]={
 			[1]={
 				limit={
@@ -4401,7 +4298,7 @@ return {
 			[1]="damage_+%_vs_frozen_enemies"
 		}
 	},
-	[181]={
+	[175]={
 		[1]={
 			[1]={
 				limit={
@@ -4430,7 +4327,7 @@ return {
 			[1]="damage_+%_on_full_energy_shield"
 		}
 	},
-	[182]={
+	[176]={
 		[1]={
 			[1]={
 				limit={
@@ -4459,7 +4356,7 @@ return {
 			[1]="damage_+%_when_on_full_life"
 		}
 	},
-	[183]={
+	[177]={
 		[1]={
 			[1]={
 				limit={
@@ -4488,7 +4385,7 @@ return {
 			[1]="damage_+%_when_on_low_life"
 		}
 	},
-	[184]={
+	[178]={
 		[1]={
 			[1]={
 				limit={
@@ -4517,7 +4414,7 @@ return {
 			[1]="damage_vs_cursed_enemies_per_enemy_curse_+%"
 		}
 	},
-	[185]={
+	[179]={
 		[1]={
 			[1]={
 				limit={
@@ -4533,7 +4430,7 @@ return {
 			[1]="damage_vs_enemies_on_low_life_+%"
 		}
 	},
-	[186]={
+	[180]={
 		[1]={
 			[1]={
 				[1]={
@@ -4553,7 +4450,7 @@ return {
 			[1]="dash_grants_phasing_after_use_ms"
 		}
 	},
-	[187]={
+	[181]={
 		[1]={
 			[1]={
 				[1]={
@@ -4573,7 +4470,7 @@ return {
 			[1]="display_base_intensity_loss"
 		}
 	},
-	[188]={
+	[182]={
 		[1]={
 			[1]={
 				limit={
@@ -4589,7 +4486,7 @@ return {
 			[1]="display_consume_corpse_storage_limit"
 		}
 	},
-	[189]={
+	[183]={
 		[1]={
 			[1]={
 				limit={
@@ -4605,7 +4502,7 @@ return {
 			[1]="display_frost_fury_additive_cast_speed_modifiers_apply_to_fire_speed"
 		}
 	},
-	[190]={
+	[184]={
 		[1]={
 			[1]={
 				limit={
@@ -4621,7 +4518,7 @@ return {
 			[1]="divine_tempest_base_number_of_nearby_enemies_to_zap"
 		}
 	},
-	[191]={
+	[185]={
 		[1]={
 			[1]={
 				limit={
@@ -4637,7 +4534,7 @@ return {
 			[1]="dot_multiplier_+"
 		}
 	},
-	[192]={
+	[186]={
 		[1]={
 			[1]={
 				limit={
@@ -4666,7 +4563,7 @@ return {
 			[1]="elemental_damage_+%"
 		}
 	},
-	[193]={
+	[187]={
 		[1]={
 			[1]={
 				limit={
@@ -4778,21 +4675,18 @@ return {
 			[2]="empower_barrage_number_of_barrage_repeats_per_frenzy_charge"
 		}
 	},
-	[194]={
+	[188]={
 		[1]={
 			[1]={
 				[1]={
 					k="negate",
 					v=1
 				},
+				["gem_quality"]=true,
 				limit={
 					[1]={
 						[1]="#",
 						[2]=-1
-					},
-					[2]={
-						[1]=0,
-						[2]=0
 					}
 				},
 				text="Повторы наносят на {0:+d}% больше урона"
@@ -4801,10 +4695,6 @@ return {
 				limit={
 					[1]={
 						[1]=1,
-						[2]="#"
-					},
-					[2]={
-						[1]="#",
 						[2]="#"
 					}
 				},
@@ -4819,21 +4709,32 @@ return {
 					[1]={
 						[1]="#",
 						[2]=-1
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
 					}
 				},
 				text="Повторы наносят на {0}% больше урона"
 			}
 		},
 		stats={
-			[1]="empower_barrage_damage_-%_final_with_repeated_projectiles",
-			[2]="quality_display_barrage_is_gem"
+			[1]="empower_barrage_damage_-%_final_with_repeated_projectiles"
 		}
 	},
-	[195]={
+	[189]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Удерживает {0} духа за каждое размещенное умение знамен"
+			}
+		},
+		stats={
+			[1]="enduring_legacy_base_spirit_reservation_per_socketed_banner"
+		}
+	},
+	[190]={
 		[1]={
 			[1]={
 				limit={
@@ -4849,7 +4750,7 @@ return {
 			[1]="enemy_phys_reduction_%_penalty_vs_hit"
 		}
 	},
-	[196]={
+	[191]={
 		[1]={
 			[1]={
 				limit={
@@ -4874,7 +4775,7 @@ return {
 			[1]="ethereal_knives_blade_left_in_ground_for_every_X_projectiles"
 		}
 	},
-	[197]={
+	[192]={
 		[1]={
 			[1]={
 				limit={
@@ -4890,7 +4791,7 @@ return {
 			[1]="faster_bleed_%"
 		}
 	},
-	[198]={
+	[193]={
 		[1]={
 			[1]={
 				limit={
@@ -4919,7 +4820,7 @@ return {
 			[1]="faster_burn_%"
 		}
 	},
-	[199]={
+	[194]={
 		[1]={
 			[1]={
 				limit={
@@ -4935,7 +4836,7 @@ return {
 			[1]="faster_poison_%"
 		}
 	},
-	[200]={
+	[195]={
 		[1]={
 			[1]={
 				limit={
@@ -4964,7 +4865,7 @@ return {
 			[1]="fire_damage_+%"
 		}
 	},
-	[201]={
+	[196]={
 		[1]={
 			[1]={
 				limit={
@@ -4993,28 +4894,7 @@ return {
 			[1]="firestorm_explosion_area_of_effect_+%"
 		}
 	},
-	[202]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Дарует связанной цели от {0} до {1} дополнительного урона от огня"
-			}
-		},
-		stats={
-			[1]="flame_link_minimum_fire_damage",
-			[2]="flame_link_maximum_fire_damage"
-		}
-	},
-	[203]={
+	[198]={
 		[1]={
 			[1]={
 				limit={
@@ -5030,7 +4910,7 @@ return {
 			[1]="flame_link_added_fire_damage_from_life_%"
 		}
 	},
-	[204]={
+	[199]={
 		[1]={
 			[1]={
 				limit={
@@ -5059,7 +4939,7 @@ return {
 			[1]="fortify_duration_+%"
 		}
 	},
-	[205]={
+	[200]={
 		[1]={
 			[1]={
 				limit={
@@ -5088,7 +4968,7 @@ return {
 			[1]="freeze_duration_+%"
 		}
 	},
-	[206]={
+	[201]={
 		[1]={
 			[1]={
 				limit={
@@ -5104,7 +4984,7 @@ return {
 			[1]="freezing_bolt_chill_maximum_magnitude_override"
 		}
 	},
-	[207]={
+	[202]={
 		[1]={
 			[1]={
 				limit={
@@ -5129,7 +5009,7 @@ return {
 			[1]="galvanic_field_beam_frequency_+%"
 		}
 	},
-	[208]={
+	[203]={
 		[1]={
 			[1]={
 				limit={
@@ -5154,7 +5034,7 @@ return {
 			[1]="galvanic_field_maximum_number_of_spheres"
 		}
 	},
-	[209]={
+	[204]={
 		[1]={
 			[1]={
 				limit={
@@ -5170,7 +5050,7 @@ return {
 			[1]="global_chance_to_blind_on_hit_%"
 		}
 	},
-	[210]={
+	[205]={
 		[1]={
 			[1]={
 				limit={
@@ -5191,7 +5071,7 @@ return {
 			[2]="global_maximum_added_chaos_damage"
 		}
 	},
-	[211]={
+	[206]={
 		[1]={
 			[1]={
 				limit={
@@ -5212,7 +5092,7 @@ return {
 			[2]="global_maximum_added_cold_damage"
 		}
 	},
-	[212]={
+	[207]={
 		[1]={
 			[1]={
 				limit={
@@ -5233,7 +5113,7 @@ return {
 			[2]="global_maximum_added_fire_damage"
 		}
 	},
-	[213]={
+	[208]={
 		[1]={
 			[1]={
 				limit={
@@ -5254,7 +5134,7 @@ return {
 			[2]="global_maximum_added_lightning_damage"
 		}
 	},
-	[214]={
+	[209]={
 		[1]={
 			[1]={
 				limit={
@@ -5275,7 +5155,7 @@ return {
 			[2]="global_maximum_added_physical_damage"
 		}
 	},
-	[215]={
+	[210]={
 		[1]={
 			[1]={
 				limit={
@@ -5304,7 +5184,7 @@ return {
 			[1]="golem_buff_effect_+%"
 		}
 	},
-	[216]={
+	[211]={
 		[1]={
 			[1]={
 				[1]={
@@ -5324,7 +5204,7 @@ return {
 			[1]="herald_of_thunder_bolt_base_frequency"
 		}
 	},
-	[217]={
+	[212]={
 		[1]={
 			[1]={
 				limit={
@@ -5353,7 +5233,7 @@ return {
 			[1]="hit_damage_+%"
 		}
 	},
-	[218]={
+	[213]={
 		[1]={
 			[1]={
 				[1]={
@@ -5373,7 +5253,7 @@ return {
 			[1]="hydro_sphere_base_pulse_frequency_ms"
 		}
 	},
-	[219]={
+	[214]={
 		[1]={
 			[1]={
 				limit={
@@ -5402,7 +5282,7 @@ return {
 			[1]="hydro_sphere_pulse_frequency_+%"
 		}
 	},
-	[220]={
+	[215]={
 		[1]={
 			[1]={
 				limit={
@@ -5440,7 +5320,7 @@ return {
 			[2]="frozen_locus_stat_suppression"
 		}
 	},
-	[221]={
+	[216]={
 		[1]={
 			[1]={
 				limit={
@@ -5456,7 +5336,7 @@ return {
 			[1]="ice_ambusher_initial_stack_count"
 		}
 	},
-	[222]={
+	[217]={
 		[1]={
 			[1]={
 				[1]={
@@ -5476,7 +5356,7 @@ return {
 			[1]="ice_ambusher_stack_decay_rate_ms"
 		}
 	},
-	[223]={
+	[218]={
 		[1]={
 			[1]={
 				limit={
@@ -5505,7 +5385,7 @@ return {
 			[1]="ignite_duration_+%"
 		}
 	},
-	[224]={
+	[219]={
 		[1]={
 			[1]={
 				limit={
@@ -5534,7 +5414,7 @@ return {
 			[1]="intensity_loss_frequency_while_moving_+%"
 		}
 	},
-	[225]={
+	[220]={
 		[1]={
 			[1]={
 				limit={
@@ -5550,7 +5430,7 @@ return {
 			[1]="kinetic_wand_base_number_of_zig_zags"
 		}
 	},
-	[226]={
+	[221]={
 		[1]={
 			[1]={
 				limit={
@@ -5579,7 +5459,7 @@ return {
 			[1]="knockback_distance_+%"
 		}
 	},
-	[227]={
+	[222]={
 		[1]={
 			[1]={
 				limit={
@@ -5608,7 +5488,7 @@ return {
 			[1]="lightning_ailment_effect_+%"
 		}
 	},
-	[228]={
+	[223]={
 		[1]={
 			[1]={
 				limit={
@@ -5637,7 +5517,7 @@ return {
 			[1]="lightning_damage_+%"
 		}
 	},
-	[229]={
+	[224]={
 		[1]={
 			[1]={
 				[1]={
@@ -5657,7 +5537,7 @@ return {
 			[1]="lightning_tower_trap_base_interval_duration_ms"
 		}
 	},
-	[230]={
+	[225]={
 		[1]={
 			[1]={
 				limit={
@@ -5673,7 +5553,7 @@ return {
 			[1]="lingering_illusion_clone_base_maximum_life_%_of_owner_maximum_life"
 		}
 	},
-	[231]={
+	[226]={
 		[1]={
 			[1]={
 				limit={
@@ -5689,7 +5569,7 @@ return {
 			[1]="magma_orb_%_chance_to_big_explode_instead_of_chaining"
 		}
 	},
-	[232]={
+	[227]={
 		[1]={
 			[1]={
 				limit={
@@ -5718,7 +5598,7 @@ return {
 			[1]="maim_effect_+%"
 		}
 	},
-	[233]={
+	[228]={
 		[1]={
 			[1]={
 				limit={
@@ -5739,7 +5619,7 @@ return {
 			[2]="main_hand_weapon_maximum_chaos_damage"
 		}
 	},
-	[234]={
+	[229]={
 		[1]={
 			[1]={
 				limit={
@@ -5760,7 +5640,7 @@ return {
 			[2]="main_hand_weapon_maximum_cold_damage"
 		}
 	},
-	[235]={
+	[230]={
 		[1]={
 			[1]={
 				limit={
@@ -5781,7 +5661,7 @@ return {
 			[2]="main_hand_weapon_maximum_fire_damage"
 		}
 	},
-	[236]={
+	[231]={
 		[1]={
 			[1]={
 				limit={
@@ -5802,7 +5682,7 @@ return {
 			[2]="main_hand_weapon_maximum_lightning_damage"
 		}
 	},
-	[237]={
+	[232]={
 		[1]={
 			[1]={
 				limit={
@@ -5823,7 +5703,7 @@ return {
 			[2]="main_hand_weapon_maximum_physical_damage"
 		}
 	},
-	[238]={
+	[233]={
 		[1]={
 			[1]={
 				limit={
@@ -5852,7 +5732,7 @@ return {
 			[1]="mana_gain_per_target"
 		}
 	},
-	[239]={
+	[234]={
 		[1]={
 			[1]={
 				limit={
@@ -5881,7 +5761,7 @@ return {
 			[1]="maximum_life_+%_for_corpses_you_create"
 		}
 	},
-	[240]={
+	[235]={
 		[1]={
 			[1]={
 				limit={
@@ -5906,7 +5786,7 @@ return {
 			[1]="melee_attack_number_of_spirit_strikes"
 		}
 	},
-	[241]={
+	[236]={
 		[1]={
 			[1]={
 				limit={
@@ -5935,7 +5815,7 @@ return {
 			[1]="melee_damage_+%"
 		}
 	},
-	[242]={
+	[237]={
 		[1]={
 			[1]={
 				limit={
@@ -5964,7 +5844,7 @@ return {
 			[1]="melee_damage_vs_bleeding_enemies_+%"
 		}
 	},
-	[243]={
+	[238]={
 		[1]={
 			[1]={
 				limit={
@@ -5993,123 +5873,7 @@ return {
 			[1]="melee_physical_damage_+%"
 		}
 	},
-	[244]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% увеличение области срабатывания мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% уменьшение области срабатывания мины"
-			}
-		},
-		stats={
-			[1]="mine_detonation_radius_+%"
-		}
-	},
-	[245]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% повышение скорости взрыва мин"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% снижение скорости взрыва мин"
-			}
-		},
-		stats={
-			[1]="mine_detonation_speed_+%"
-		}
-	},
-	[246]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% увеличение времени существования мин"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% уменьшение времени существования мин"
-			}
-		},
-		stats={
-			[1]="mine_duration_+%"
-		}
-	},
-	[247]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% повышение скорости броска мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% снижение скорости броска мины"
-			}
-		},
-		stats={
-			[1]="mine_laying_speed_+%"
-		}
-	},
-	[248]={
+	[239]={
 		[1]={
 			[1]={
 				limit={
@@ -6125,7 +5889,7 @@ return {
 			[1]="minion_chance_to_deal_double_damage_%"
 		}
 	},
-	[249]={
+	[240]={
 		[1]={
 			[1]={
 				limit={
@@ -6141,7 +5905,7 @@ return {
 			[1]="minion_elemental_resistance_%"
 		}
 	},
-	[250]={
+	[241]={
 		[1]={
 			[1]={
 				limit={
@@ -6157,7 +5921,7 @@ return {
 			[1]="modifiers_to_number_of_projectiles_instead_apply_to_number_of_targets_projectile_pierces"
 		}
 	},
-	[251]={
+	[242]={
 		[1]={
 			[1]={
 				limit={
@@ -6173,7 +5937,7 @@ return {
 			[1]="modifiers_to_number_of_projectiles_instead_apply_to_splitting"
 		}
 	},
-	[252]={
+	[243]={
 		[1]={
 			[1]={
 				limit={
@@ -6202,7 +5966,7 @@ return {
 			[1]="non_curse_aura_effect_+%"
 		}
 	},
-	[253]={
+	[244]={
 		[1]={
 			[1]={
 				limit={
@@ -6227,7 +5991,7 @@ return {
 			[1]="number_of_additional_arrows"
 		}
 	},
-	[254]={
+	[245]={
 		[1]={
 			[1]={
 				limit={
@@ -6261,7 +6025,7 @@ return {
 			[2]="number_of_additional_projectiles"
 		}
 	},
-	[255]={
+	[246]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -6306,32 +6070,7 @@ return {
 			[1]="number_of_chains"
 		}
 	},
-	[256]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Можно установить дополнительных мин: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Можно установить дополнительных мин: {0}"
-			}
-		},
-		stats={
-			[1]="number_of_additional_remote_mines_allowed"
-		}
-	},
-	[257]={
+	[247]={
 		[1]={
 			[1]={
 				limit={
@@ -6356,32 +6095,7 @@ return {
 			[1]="number_of_additional_traps_allowed"
 		}
 	},
-	[258]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Бросает 1 дополнительную ловушку"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Бросает дополнительных ловушек: {0}"
-			}
-		},
-		stats={
-			[1]="number_of_additional_traps_to_throw"
-		}
-	},
-	[259]={
+	[248]={
 		[1]={
 			[1]={
 				limit={
@@ -6406,7 +6120,7 @@ return {
 			[1]="number_of_animated_weapons_allowed"
 		}
 	},
-	[260]={
+	[249]={
 		[1]={
 			[1]={
 				limit={
@@ -6422,7 +6136,7 @@ return {
 			[1]="number_of_projectiles_cannot_be_modified"
 		}
 	},
-	[261]={
+	[250]={
 		[1]={
 			[1]={
 				limit={
@@ -6447,7 +6161,7 @@ return {
 			[1]="base_number_of_reapers_allowed"
 		}
 	},
-	[262]={
+	[251]={
 		[1]={
 			[1]={
 				limit={
@@ -6468,7 +6182,7 @@ return {
 			[2]="off_hand_maximum_added_physical_damage_per_15_shield_armour"
 		}
 	},
-	[263]={
+	[252]={
 		[1]={
 			[1]={
 				limit={
@@ -6489,7 +6203,7 @@ return {
 			[2]="off_hand_maximum_added_physical_damage_per_5_shield_armour"
 		}
 	},
-	[264]={
+	[253]={
 		[1]={
 			[1]={
 				[1]={
@@ -6522,7 +6236,7 @@ return {
 			[1]="orb_of_storms_base_bolt_frequency_ms"
 		}
 	},
-	[265]={
+	[254]={
 		[1]={
 			[1]={
 				[1]={
@@ -6555,7 +6269,7 @@ return {
 			[1]="orb_of_storms_base_channelling_bolt_frequency_ms"
 		}
 	},
-	[266]={
+	[255]={
 		[1]={
 			[1]={
 				limit={
@@ -6580,7 +6294,7 @@ return {
 			[1]="orb_of_storms_base_maximum_number_of_orbs"
 		}
 	},
-	[267]={
+	[256]={
 		[1]={
 			[1]={
 				[1]={
@@ -6600,7 +6314,7 @@ return {
 			[1]="phys_cascade_trap_base_interval_duration_ms"
 		}
 	},
-	[268]={
+	[257]={
 		[1]={
 			[1]={
 				limit={
@@ -6629,7 +6343,7 @@ return {
 			[1]="physical_damage_+%"
 		}
 	},
-	[269]={
+	[258]={
 		[1]={
 			[1]={
 				limit={
@@ -6658,7 +6372,7 @@ return {
 			[1]="placing_traps_cooldown_recovery_+%"
 		}
 	},
-	[270]={
+	[259]={
 		[1]={
 			[1]={
 				limit={
@@ -6674,7 +6388,7 @@ return {
 			[1]="poison_duration_is_skill_duration"
 		}
 	},
-	[271]={
+	[260]={
 		[1]={
 			[1]={
 				limit={
@@ -6703,7 +6417,7 @@ return {
 			[1]="precision_grants_area_of_effect_+%_final"
 		}
 	},
-	[272]={
+	[261]={
 		[1]={
 			[1]={
 				[1]={
@@ -6736,7 +6450,7 @@ return {
 			[1]="prismatic_rain_beam_base_frequency_ms"
 		}
 	},
-	[273]={
+	[262]={
 		[1]={
 			[1]={
 				limit={
@@ -6761,7 +6475,7 @@ return {
 			[1]="projectile_base_number_of_targets_to_pierce"
 		}
 	},
-	[274]={
+	[263]={
 		[1]={
 			[1]={
 				limit={
@@ -6790,7 +6504,7 @@ return {
 			[1]="projectile_damage_+%"
 		}
 	},
-	[275]={
+	[264]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -6816,7 +6530,7 @@ return {
 			[1]="projectile_number_to_split"
 		}
 	},
-	[276]={
+	[265]={
 		[1]={
 			[1]={
 				limit={
@@ -6832,7 +6546,7 @@ return {
 			[1]="projectiles_fork"
 		}
 	},
-	[277]={
+	[266]={
 		[1]={
 			[1]={
 				limit={
@@ -6879,7 +6593,7 @@ return {
 			[2]="projectile_return_%_chance"
 		}
 	},
-	[278]={
+	[267]={
 		[1]={
 			[1]={
 				limit={
@@ -6900,7 +6614,7 @@ return {
 			[2]="quick_guard_damage_absorb_limit"
 		}
 	},
-	[279]={
+	[268]={
 		[1]={
 			[1]={
 				limit={
@@ -6925,7 +6639,7 @@ return {
 			[1]="rain_of_arrows_additional_sequences"
 		}
 	},
-	[280]={
+	[269]={
 		[1]={
 			[1]={
 				limit={
@@ -6941,7 +6655,7 @@ return {
 			[1]="reave_additional_max_stacks"
 		}
 	},
-	[281]={
+	[270]={
 		[1]={
 			[1]={
 				[1]={
@@ -6966,7 +6680,7 @@ return {
 			[2]="reaver_enrage_decay_rate_increase_+%_final"
 		}
 	},
-	[282]={
+	[271]={
 		[1]={
 			[1]={
 				limit={
@@ -6982,7 +6696,7 @@ return {
 			[1]="reduce_enemy_chaos_resistance_%"
 		}
 	},
-	[283]={
+	[272]={
 		[1]={
 			[1]={
 				limit={
@@ -6998,7 +6712,7 @@ return {
 			[1]="regenerate_x_life_over_1_second_on_skill_use_or_trigger"
 		}
 	},
-	[284]={
+	[273]={
 		[1]={
 			[1]={
 				limit={
@@ -7014,7 +6728,7 @@ return {
 			[1]="ritual_of_power_maximum_number_of_rituals"
 		}
 	},
-	[285]={
+	[274]={
 		[1]={
 			[1]={
 				limit={
@@ -7043,7 +6757,7 @@ return {
 			[1]="seismic_trap_frequency_+%"
 		}
 	},
-	[286]={
+	[275]={
 		[1]={
 			[1]={
 				limit={
@@ -7072,7 +6786,7 @@ return {
 			[1]="shock_duration_+%"
 		}
 	},
-	[287]={
+	[276]={
 		[1]={
 			[1]={
 				limit={
@@ -7088,7 +6802,7 @@ return {
 			[1]="skill_base_chaos_damage_%_maximum_energy_shield"
 		}
 	},
-	[288]={
+	[277]={
 		[1]={
 			[1]={
 				limit={
@@ -7104,7 +6818,23 @@ return {
 			[1]="skill_base_chaos_damage_%_maximum_life"
 		}
 	},
-	[289]={
+	[278]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Накладывает {0} оскверненной крови"
+			}
+		},
+		stats={
+			[1]="skill_corrupted_blood_amount_to_apply"
+		}
+	},
+	[279]={
 		[1]={
 			[1]={
 				limit={
@@ -7133,7 +6863,7 @@ return {
 			[1]="skill_cross_slash_triggered_summon_+_wolves_if_rare"
 		}
 	},
-	[290]={
+	[280]={
 		[1]={
 			[1]={
 				limit={
@@ -7162,7 +6892,7 @@ return {
 			[1]="skill_cross_slash_triggered_summon_+_wolves_if_unique"
 		}
 	},
-	[291]={
+	[281]={
 		[1]={
 			[1]={
 				[1]={
@@ -7182,7 +6912,7 @@ return {
 			[1]="skill_raging_spirit_per_x_radius"
 		}
 	},
-	[292]={
+	[282]={
 		[1]={
 			[1]={
 				limit={
@@ -7207,7 +6937,7 @@ return {
 			[1]="skill_raging_spirits_max_per_action"
 		}
 	},
-	[293]={
+	[283]={
 		[1]={
 			[1]={
 				limit={
@@ -7223,7 +6953,27 @@ return {
 			[1]="snapping_adder_chance_to_release_projectile_when_hit_%"
 		}
 	},
-	[294]={
+	[284]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Пульсирует каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="solar_orb_base_pulse_frequency_ms"
+		}
+	},
+	[285]={
 		[1]={
 			[1]={
 				limit={
@@ -7244,7 +6994,7 @@ return {
 			[2]="soulfeast_take_%_maximum_energy_shield_as_chaos_damage"
 		}
 	},
-	[295]={
+	[286]={
 		[1]={
 			[1]={
 				[1]={
@@ -7277,7 +7027,7 @@ return {
 			[1]="spear_wall_cm_per_spear"
 		}
 	},
-	[296]={
+	[287]={
 		[1]={
 			[1]={
 				limit={
@@ -7302,7 +7052,7 @@ return {
 			[1]="spectral_spiral_weapon_base_number_of_bounces"
 		}
 	},
-	[297]={
+	[288]={
 		[1]={
 			[1]={
 				[1]={
@@ -7322,7 +7072,7 @@ return {
 			[1]="spell_cast_time_added_to_cooldown_if_triggered"
 		}
 	},
-	[298]={
+	[289]={
 		[1]={
 			[1]={
 				limit={
@@ -7351,23 +7101,7 @@ return {
 			[1]="spell_damage_+%"
 		}
 	},
-	[299]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Духовный сосуд наносит на {0}% больше урона за каждое отдельное размещенное умение"
-			}
-		},
-		stats={
-			[1]="spirit_vessel_damage_+%_final_per_skill_socketed_in_meta_gem"
-		}
-	},
-	[300]={
+	[290]={
 		[1]={
 			[1]={
 				limit={
@@ -7383,7 +7117,7 @@ return {
 			[1]="static_strike_number_of_beam_targets"
 		}
 	},
-	[301]={
+	[291]={
 		[1]={
 			[1]={
 				limit={
@@ -7414,7 +7148,7 @@ return {
 			[4]="storm_blade_maximum_lightning_damage_from_es_%"
 		}
 	},
-	[302]={
+	[292]={
 		[1]={
 			[1]={
 				limit={
@@ -7430,7 +7164,7 @@ return {
 			[1]="storm_blade_damage_+%_final_with_two_hand_weapon"
 		}
 	},
-	[303]={
+	[293]={
 		[1]={
 			[1]={
 				limit={
@@ -7446,7 +7180,7 @@ return {
 			[1]="active_skill_display_does_intensity_stuff"
 		}
 	},
-	[304]={
+	[294]={
 		[1]={
 			[1]={
 				limit={
@@ -7475,7 +7209,7 @@ return {
 			[1]="support_trap_damage_+%_final"
 		}
 	},
-	[305]={
+	[295]={
 		[1]={
 			[1]={
 				limit={
@@ -7504,7 +7238,7 @@ return {
 			[1]="tempest_bell_area_of_effect_+%_final_per_1_unit_of_knockback"
 		}
 	},
-	[306]={
+	[296]={
 		[1]={
 			[1]={
 				limit={
@@ -7520,7 +7254,7 @@ return {
 			[1]="tempest_bell_physical_damage_%_as_elemental_per_ailment"
 		}
 	},
-	[307]={
+	[297]={
 		[1]={
 			[1]={
 				limit={
@@ -7549,7 +7283,7 @@ return {
 			[1]="tornado_only_primary_duration_+%"
 		}
 	},
-	[308]={
+	[298]={
 		[1]={
 			[1]={
 				limit={
@@ -7574,125 +7308,7 @@ return {
 			[1]="tornado_shot_num_of_secondary_projectiles"
 		}
 	},
-	[309]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					},
-					[2]={
-						[1]=0,
-						[2]=0
-					}
-				},
-				text="{0:+d} секунда к итоговому времени атаки"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					},
-					[2]={
-						[1]=0,
-						[2]=0
-					}
-				},
-				text="{0:+d} секунд(-ы) к итоговому времени атаки"
-			},
-			[3]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=0,
-						[2]=0
-					},
-					[2]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="вплоть до {1:+d} секунды к итоговому времени атаки в зависимости от пройденного расстояния"
-			},
-			[4]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=0,
-						[2]=0
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="вплоть до {1:+d} секунд(-ы) к итоговому времени атаки в зависимости от пройденного расстояния"
-			},
-			[5]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				[2]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0:+d} секунда к итоговому времени атаки плюс вплоть до\n{1:+d} секунд(-ы) в зависимости от пройденного расстояния"
-			},
-			[6]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				[2]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0:+d} секунд(-ы) к итоговому времени атаки плюс вплоть до\n{1:+d} секунд(-ы) в зависимости от пройденного расстояния"
-			}
-		},
-		stats={
-			[1]="total_attack_time_+_ms",
-			[2]="skill_added_attack_time_by_distance_ms"
-		}
-	},
-	[310]={
+	[299]={
 		[1]={
 			[1]={
 				[1]={
@@ -7725,7 +7341,7 @@ return {
 			[1]="total_cast_time_+_ms"
 		}
 	},
-	[311]={
+	[300]={
 		[1]={
 			[1]={
 				limit={
@@ -7741,7 +7357,7 @@ return {
 			[1]="totems_explode_on_death_for_%_life_as_physical"
 		}
 	},
-	[312]={
+	[301]={
 		[1]={
 			[1]={
 				[1]={
@@ -7761,7 +7377,7 @@ return {
 			[1]="totems_regenerate_%_life_per_minute"
 		}
 	},
-	[313]={
+	[302]={
 		[1]={
 			[1]={
 				limit={
@@ -7790,7 +7406,7 @@ return {
 			[1]="trap_damage_+%"
 		}
 	},
-	[314]={
+	[303]={
 		[1]={
 			[1]={
 				limit={
@@ -7819,36 +7435,7 @@ return {
 			[1]="trap_duration_+%"
 		}
 	},
-	[315]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% повышение скорости броска ловушки"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% снижение скорости броска ловушки"
-			}
-		},
-		stats={
-			[1]="trap_throwing_speed_+%"
-		}
-	},
-	[316]={
+	[304]={
 		[1]={
 			[1]={
 				limit={
@@ -7877,7 +7464,7 @@ return {
 			[1]="trap_trigger_radius_+%"
 		}
 	},
-	[317]={
+	[305]={
 		[1]={
 			[1]={
 				limit={
@@ -7893,7 +7480,7 @@ return {
 			[1]="unearth_base_corpse_level"
 		}
 	},
-	[318]={
+	[306]={
 		[1]={
 			[1]={
 				limit={
@@ -7918,7 +7505,7 @@ return {
 			[1]="vaal_lightning_arrow_number_of_redirects"
 		}
 	},
-	[319]={
+	[307]={
 		[1]={
 			[1]={
 				limit={
@@ -7934,7 +7521,7 @@ return {
 			[1]="vaal_lightning_arrow_fork_and_chain_modifiers_apply_to_number_of_redirects"
 		}
 	},
-	[320]={
+	[308]={
 		[1]={
 			[1]={
 				[1]={
@@ -7967,7 +7554,7 @@ return {
 			[1]="vaal_storm_call_base_delay_ms"
 		}
 	},
-	[321]={
+	[309]={
 		[1]={
 			[1]={
 				limit={
@@ -7983,7 +7570,7 @@ return {
 			[1]="volatile_dead_base_number_of_corpses_to_consume"
 		}
 	},
-	[322]={
+	[310]={
 		[1]={
 			[1]={
 				limit={
@@ -7999,7 +7586,7 @@ return {
 			[1]="volatile_dead_max_cores_allowed"
 		}
 	},
-	[323]={
+	[311]={
 		[1]={
 			[1]={
 				limit={
@@ -8024,7 +7611,7 @@ return {
 			[1]="volcanic_fissure_base_maximum_number_of_fissures"
 		}
 	},
-	[324]={
+	[312]={
 		[1]={
 			[1]={
 				limit={
@@ -8053,7 +7640,7 @@ return {
 			[1]="warcry_speed_+%"
 		}
 	},
-	[325]={
+	[313]={
 		[1]={
 			[1]={
 				limit={
@@ -8082,7 +7669,7 @@ return {
 			[1]="weapon_elemental_damage_+%"
 		}
 	},
-	[326]={
+	[314]={
 		[1]={
 			[1]={
 				limit={
@@ -8111,7 +7698,7 @@ return {
 			[1]="weapon_trap_rotation_speed_+%_if_dual_wielding"
 		}
 	},
-	[327]={
+	[315]={
 		[1]={
 			[1]={
 				[1]={

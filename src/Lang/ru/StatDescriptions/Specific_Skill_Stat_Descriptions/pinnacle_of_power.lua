@@ -15,6 +15,26 @@ return {
 						[2]="#"
 					}
 				},
+				text="Длительность положительного эффекта - {0} секунд(ы)"
+			}
+		},
+		stats={
+			[1]="elemental_power_buff_base_duration_ms"
+		}
+	},
+	[3]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
 				text="Положительный эффект длится {0} секунды за каждый поглощенный заряд энергии"
 			}
 		},
@@ -22,7 +42,7 @@ return {
 			[1]="elemental_power_buff_duration_per_power_charge_ms"
 		}
 	},
-	[2]={
+	[4]={
 		[1]={
 			[1]={
 				limit={

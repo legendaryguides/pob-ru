@@ -106,5 +106,12 @@ return {
 		stats={
 			[1]="skill_effect_duration"
 		}
+	},
+	[6]={
+		[1]={
+		},
+		stats={
+			[1]="virtual_rapid_assault_attached_spear_limit"
+		}
 	}
 }

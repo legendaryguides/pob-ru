@@ -19,10 +19,51 @@ return {
 			}
 		},
 		stats={
-			[1]="base_secondary_skill_effect_duration"
+			[1]="base_cooldown_modifiable_repeat_interval_ms"
 		}
 	},
 	[2]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Призывает {0} жука за каждый поглощенный труп"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Призывает {0} жуков за каждый поглощенный труп"
+			}
+		},
+		stats={
+			[1]="skill_specific_stat_description_mode"
+		}
+	},
+	[3]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Свойства скорости перезарядки умения также влияют\nна частоту и поглощения трупов"
+			}
+		},
+		stats={
+			[1]="cooldown_recovery_modifiers_also_apply_to_repeat_interval"
+		}
+	},
+	[4]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -67,36 +108,11 @@ return {
 			[1]="maximum_corpse_beetles_allowed"
 		}
 	},
-	[3]={
+	[5]={
 		[1]={
 		},
 		stats={
-			[1]="secondary_skill_effect_duration"
-		}
-	},
-	[4]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Призывает {0} жука за каждый поглощенный труп"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Призывает {0} жуков за каждый поглощенный труп"
-			}
-		},
-		stats={
-			[1]="skill_specific_stat_description_mode"
+			[1]="virtual_cooldown_modifiable_repeat_interval_ms"
 		}
 	}
 }

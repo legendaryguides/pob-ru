@@ -37,6 +37,18 @@ return {
 		name="Власть молний",
 		tagString="Молния"
 	},
+	["Metadata/Items/Gems/SkillGemAdditionalRemnantSupport"]={
+		gemFamily="Изобильные сгустки",
+		gemType="Поддержка",
+		name="Изобильные сгустки I",
+		tagString="Сгусток"
+	},
+	["Metadata/Items/Gems/SkillGemAdditionalRemnantTwoSupport"]={
+		gemFamily="Изобильные сгустки",
+		gemType="Поддержка",
+		name="Изобильные сгустки II",
+		tagString="Сгусток"
+	},
 	["Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport"]={
 		gemFamily="Гранаты-липучки",
 		gemType="Поддержка",
@@ -112,12 +124,12 @@ return {
 		gemFamily="Десятина Аманаму",
 		gemType="Поддержка",
 		name="Десятина Аманаму",
-		tagString="Династический, Приспешник, Постоянное"
+		tagString="Династический"
 	},
 	["Metadata/Items/Gems/SkillGemAmbrosiaSupport"]={
 		gemFamily="Амброзия",
 		gemType="Поддержка",
-		name="Амброзия"
+		name="Амброзия I"
 	},
 	["Metadata/Items/Gems/SkillGemAmbrosiaSupportTwo"]={
 		gemFamily="Амброзия",
@@ -125,9 +137,9 @@ return {
 		name="Амброзия II"
 	},
 	["Metadata/Items/Gems/SkillGemAmbushSupport"]={
-		gemFamily="Засада",
+		gemFamily="Поиск уязвимости",
 		gemType="Поддержка",
-		name="Засада"
+		name="Поиск уязвимости"
 	},
 	["Metadata/Items/Gems/SkillGemAmmoConservationSupport"]={
 		gemFamily="Сохранение боеприпаса",
@@ -144,7 +156,7 @@ return {
 	["Metadata/Items/Gems/SkillGemAmmoConservationSupportThree"]={
 		gemFamily="Сохранение боеприпаса",
 		gemType="Поддержка",
-		name="Сохранение боеприпаса III",
+		name="Отмеренное сохранение боеприпаса",
 		tagString="Боеприпас, Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemAmmoConservationSupportTwo"]={
@@ -153,20 +165,38 @@ return {
 		name="Сохранение боеприпаса II",
 		tagString="Боеприпас, Снаряд"
 	},
+	["Metadata/Items/Gems/SkillGemAmplificationSupport"]={
+		gemFamily="Усиление",
+		gemType="Поддержка",
+		name="Усиление",
+		tagString="Молния"
+	},
+	["Metadata/Items/Gems/SkillGemAncestralAdvantageSupport"]={
+		gemFamily="Преимущество предков",
+		gemType="Поддержка",
+		name="Преимущество предков",
+		tagString="Атака, Ближний бой"
+	},
 	["Metadata/Items/Gems/SkillGemAncestralAidSupport"]={
-		gemFamily="Зов предков",
+		gemFamily="Подпитанный удар",
 		gemType="Поддержка",
 		name="Помощь предков",
 		tagString="Атака, Ближний бой, Удар, Условие"
 	},
 	["Metadata/Items/Gems/SkillGemAncestralCallSupport"]={
-		gemFamily="Зов предков",
+		gemFamily="Подпитанный удар",
 		gemType="Поддержка",
 		name="Зов предков I",
 		tagString="Атака, Ближний бой, Удар"
 	},
+	["Metadata/Items/Gems/SkillGemAncestralCallSupportThree"]={
+		gemFamily="Подпитанный удар",
+		gemType="Поддержка",
+		name="Помощь Ахваны",
+		tagString="Атака, Ближний бой, Удар"
+	},
 	["Metadata/Items/Gems/SkillGemAncestralCallSupportTwo"]={
-		gemFamily="Зов предков",
+		gemFamily="Подпитанный удар",
 		gemType="Поддержка",
 		name="Зов предков II",
 		tagString="Атака, Ближний бой, Удар"
@@ -174,8 +204,14 @@ return {
 	["Metadata/Items/Gems/SkillGemAncestralCry"]={
 		gemType="Боевой клич",
 		name="Клич предков",
-		tagString="Атака, Полож. эффект, Область, Ближний бой, Мощный удар, Снаряд, Активатор, Огонь, Длится, Кольцо, Условие",
+		tagString="Атака, Полож. эффект, Активатор, Ближний бой, Мощный удар, Снаряд, Область, Огонь, Длится, Кольцо, Условие",
 		weaponRequirements="Любое боевое оружие ближнего боя или без оружия"
+	},
+	["Metadata/Items/Gems/SkillGemAncestralInfernoSupport"]={
+		gemFamily="Кулак войны",
+		gemType="Поддержка",
+		name="Пожарище предков",
+		tagString="Чары, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemAncestralSpriits"]={
 		gemType="Приспешник",
@@ -185,7 +221,13 @@ return {
 	["Metadata/Items/Gems/SkillGemAncestralWarriorTotem"]={
 		gemType="Тотем",
 		name="Тотем-воин предков",
-		tagString="Атака, Область, Ближний бой, Длится, Условие, Мета-камень",
+		tagString="Атака, Ближний бой, Область, Длится, Условие, Мета-камень",
+		weaponRequirements="Одноручная булава, Двуручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemAnchorDrop"]={
+		gemType="Атака",
+		name="Падение якоря",
+		tagString="Активатор, Ближний бой, Мощный удар, Область, Длится",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemAncientGifts"]={
@@ -204,7 +246,7 @@ return {
 	["Metadata/Items/Gems/SkillGemApocalypse"]={
 		gemType="Полож. эффект",
 		name="Апокалипсис",
-		tagString="Чары, Область, Активатор, Молния, Холод, Огонь, Длится, Условие, Буря"
+		tagString="Чары, Активатор, Область, Молния, Холод, Огонь, Длится, Условие, Буря"
 	},
 	["Metadata/Items/Gems/SkillGemArakaalisLustSupport"]={
 		gemFamily="Похоть Аракаали",
@@ -229,6 +271,11 @@ return {
 		name="Цепь молний",
 		tagString="Снаряд, Молния, Цепь, Повторяемое"
 	},
+	["Metadata/Items/Gems/SkillGemArcaneParry"]={
+		gemType="Полож. эффект",
+		name="Колдовское парирование",
+		tagString="Атака, Постоянное, Активатор, Ближний бой, Область, Физический, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemArcaneSurgeSupport"]={
 		gemFamily="Колдовской выброс",
 		gemType="Поддержка",
@@ -243,7 +290,7 @@ return {
 	["Metadata/Items/Gems/SkillGemArchonOfChayula"]={
 		gemType="Полож. эффект",
 		name="Архонт Чаюлы",
-		tagString="Атака, Область, Активатор, Физический, Хаос, Длится, Условие, Буря",
+		tagString="Атака, Активатор, Область, Непрерывное, Физический, Хаос, Длится, Условие, Буря",
 		weaponRequirements="Любое боевое оружие"
 	},
 	["Metadata/Items/Gems/SkillGemArcticArmour"]={
@@ -251,20 +298,31 @@ return {
 		name="Северная броня",
 		tagString="Чары, Постоянное, Непрерывное, Холод, Стадии"
 	},
+	["Metadata/Items/Gems/SkillGemArcticCyclone"]={
+		gemType="Атака",
+		name="Северный вихрь",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится, Поддерживаемое, Ветер",
+		weaponRequirements="Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemArcticTomb"]={
+		gemType="Полож. эффект",
+		name="Северный свод",
+		tagString="Чары, Постоянное, Активатор, Область, Холод, Стадии"
+	},
 	["Metadata/Items/Gems/SkillGemArmourBreakSupport"]={
-		gemFamily="Разрушение брони",
+		gemFamily="Разрушительная выносливость",
 		gemType="Поддержка",
-		name="Разрушение брони I",
+		name="Разрушение брони",
 		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemArmourBreakSupportThree"]={
-		gemFamily="Разрушение брони",
+		gemFamily="Разрушительная выносливость",
 		gemType="Поддержка",
 		name="Разрушение брони III",
 		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemArmourBreakSupportTwo"]={
-		gemFamily="Разрушение брони",
+		gemFamily="Разрушительная выносливость",
 		gemType="Поддержка",
 		name="Разрушение брони II",
 		tagString="Физический"
@@ -272,7 +330,7 @@ return {
 	["Metadata/Items/Gems/SkillGemArmourBreaker"]={
 		gemType="Атака",
 		name="Разрушитель брони",
-		tagString="Область, Ближний бой, Удар, Физический",
+		tagString="Ближний бой, Удар, Область, Физический",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemArmourDemolisherSupport"]={
@@ -289,7 +347,13 @@ return {
 		gemFamily="Взрыв брони",
 		gemType="Поддержка",
 		name="Взрыв брони",
-		tagString="Атака, Боевой клич, Область, Активатор, Огонь, Расплата"
+		tagString="Атака, Боевой клич, Активатор, Область, Огонь, Расплата"
+	},
+	["Metadata/Items/Gems/SkillGemArmourImplosionSupport"]={
+		gemFamily="Взрыв брони",
+		gemType="Поддержка",
+		name="Имплозия брони",
+		tagString="Атака, Боевой клич, Активатор, Область, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemArmourPiercingRounds"]={
 		gemType="Атака",
@@ -302,10 +366,15 @@ return {
 		gemType="Поддержка",
 		name="На длину руки"
 	},
+	["Metadata/Items/Gems/SkillGemArohonguiBloodMoon"]={
+		gemType="Чары",
+		name="Кровавая луна Арохонгуи",
+		tagString="Активатор, Снаряд, Область, Физический, Холод, Длится, Повторяемое, Фрагмент"
+	},
 	["Metadata/Items/Gems/SkillGemArtilleryBallista"]={
 		gemType="Атака",
 		name="Артиллерийская баллиста",
-		tagString="Тотем, Область, Снаряд, Непрерывное, Длится",
+		tagString="Тотем, Снаряд, Область, Непрерывное, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyAlignFate"]={
@@ -316,23 +385,44 @@ return {
 	["Metadata/Items/Gems/SkillGemAscendancyBleedingConcoction"]={
 		gemType="Атака",
 		name="Кровопускающая смесь",
-		tagString="Область, Снаряд, Физический",
+		tagString="Снаряд, Область, Физический",
 		weaponRequirements="Без оружия"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyBloodstalker"]={
+		gemType="Чары",
+		name="Кровавый охотник",
+		tagString="Атака, Активатор, Снаряд, Область, Длится",
+		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles"]={
 		gemType="Приспешник",
 		name="Злословие Келари",
 		tagString="Постоянное, Приказ, Длится"
 	},
-	["Metadata/Items/Gems/SkillGemAscendancyElementalExpression"]={
+	["Metadata/Items/Gems/SkillGemAscendancyCovenantOfBeidat"]={
 		gemType="Чары",
+		name="Договор Беидата",
+		tagString="Область, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr"]={
+		gemType="Чары",
+		name="Договор Гхорра",
+		tagString="Приспешник, Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash"]={
+		gemType="Чары",
+		name="Договор К'Таш",
+		tagString="Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyElementalExpression"]={
+		gemType="Атака",
 		name="Выход стихии",
-		tagString="Область, Снаряд, Активатор, Молния, Холод, Огонь, Цепь"
+		tagString="Активатор, Снаряд, Область, Молния, Холод, Огонь, Цепь"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyElementalStorm"]={
 		gemType="Чары",
 		name="Стихийная буря",
-		tagString="Область, Активатор, Молния, Холод, Огонь, Длится, Сфера"
+		tagString="Активатор, Область, Молния, Холод, Огонь, Длится, Сфера"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyEncasedInJade"]={
 		gemType="Чары",
@@ -342,13 +432,13 @@ return {
 	["Metadata/Items/Gems/SkillGemAscendancyExplosiveConcoction"]={
 		gemType="Атака",
 		name="Взрывная смесь",
-		tagString="Область, Снаряд, Огонь",
+		tagString="Снаряд, Область, Огонь",
 		weaponRequirements="Без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyFulminatingConcoction"]={
 		gemType="Атака",
 		name="Гремучая смесь",
-		tagString="Область, Снаряд, Молния",
+		tagString="Снаряд, Область, Молния",
 		weaponRequirements="Без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyGemlingVirtuousBarrier"]={
@@ -374,13 +464,23 @@ return {
 	["Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction"]={
 		gemType="Атака",
 		name="Кислотная смесь",
-		tagString="Область, Снаряд, Физический",
+		tagString="Снаряд, Область, Физический, Длится, Расплата",
 		weaponRequirements="Без оружия"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyReleaseDarts"]={
+		gemType="Атака",
+		name="Ловушки с дротиками",
+		tagString="Активатор, Снаряд"
+	},
+	["Metadata/Items/Gems/SkillGemAscendancyScapegoat"]={
+		gemType="Полож. эффект",
+		name="Козёл отпущения",
+		tagString="Постоянное, Активатор, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction"]={
 		gemType="Атака",
 		name="Раскалывающая смесь",
-		tagString="Область, Снаряд, Холод",
+		tagString="Снаряд, Область, Холод",
 		weaponRequirements="Без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn"]={
@@ -391,7 +491,7 @@ return {
 	["Metadata/Items/Gems/SkillGemAscendancySummonInfernalHound"]={
 		gemType="Приспешник",
 		name="Призыв адской гончей",
-		tagString="Компаньон, Постоянное, Огонь"
+		tagString="Постоянное, Приказ, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn"]={
 		gemType="Приспешник",
@@ -406,12 +506,17 @@ return {
 	["Metadata/Items/Gems/SkillGemAscendancyTriggerElementalSurge"]={
 		gemType="Атака",
 		name="Всплеск стихии",
-		tagString="Область, Активатор, Молния, Холод, Огонь"
+		tagString="Активатор, Область, Молния, Холод, Огонь, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemAscendancyUnboundAvatar"]={
 		gemType="Полож. эффект",
 		name="Воплощение безудержности",
 		tagString="Молния, Холод, Огонь, Длится, Условие"
+	},
+	["Metadata/Items/Gems/SkillGemAssassinsMark"]={
+		gemType="Метка",
+		name="Метка убийцы",
+		tagString="Длится"
 	},
 	["Metadata/Items/Gems/SkillGemAstralProjectionSupport"]={
 		gemFamily="Астральная проекция",
@@ -423,6 +528,12 @@ return {
 		gemType="Поддержка",
 		name="Кровопускание Аталуи",
 		tagString="Династический, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemAtmosphericManaSupport"]={
+		gemFamily="Воздушная мана",
+		gemType="Поддержка",
+		name="Воздушная мана",
+		tagString="Полож. эффект, Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemAttrition"]={
 		gemType="Полож. эффект",
@@ -466,7 +577,7 @@ return {
 	["Metadata/Items/Gems/SkillGemBallLightning"]={
 		gemType="Чары",
 		name="Шаровая молния",
-		tagString="Область, Снаряд, Непрерывное, Молния, Длится, Цепь, Повторяемое"
+		tagString="Снаряд, Область, Непрерывное, Молния, Длится, Цепь, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemBarbsSupport"]={
 		gemFamily="Колючки",
@@ -494,7 +605,7 @@ return {
 	["Metadata/Items/Gems/SkillGemBarrage"]={
 		gemType="Чары",
 		name="Очередь",
-		tagString="Полож. эффект, Длится",
+		tagString="Полож. эффект",
 		weaponRequirements="Копьё, Лук"
 	},
 	["Metadata/Items/Gems/SkillGemBarrierInvocation"]={
@@ -502,29 +613,50 @@ return {
 		name="Вызов барьера",
 		tagString="Постоянное, Активатор, Вызов, Мета-камень"
 	},
+	["Metadata/Items/Gems/SkillGemBastionOfLight"]={
+		gemType="Полож. эффект",
+		name="Бастион света",
+		tagString="Постоянное, Область, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemBattershoutSupport"]={
 		gemFamily="Крушащий крик",
 		gemType="Поддержка",
 		name="Крушащий крик",
-		tagString="Боевой клич, Область, Активатор, Физический, Расплата"
+		tagString="Боевой клич, Активатор, Область, Физический, Расплата"
+	},
+	["Metadata/Items/Gems/SkillGemBatwingBrume"]={
+		gemType="Атака",
+		name="Летучий морок",
+		tagString="Ближний бой, Область, Непрерывное, Физический, Длится, Буря",
+		weaponRequirements="Кинжал"
 	},
 	["Metadata/Items/Gems/SkillGemBearFuryOfTheMountain"]={
 		gemType="Атака",
 		name="Ярость горы",
-		tagString="Превращение, Медведь, Область, Ближний бой, Мощный удар, Непрерывное, Длится, Поддерживаемое",
+		tagString="Превращение, Медведь, Ближний бой, Мощный удар, Область, Непрерывное, Огонь, Длится, Поддерживаемое",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemBearMaul"]={
 		gemType="Атака",
 		name="Трёпка",
-		tagString="Превращение, Медведь, Область, Ближний бой, Удар",
+		tagString="Превращение, Медведь, Ближний бой, Удар, Область",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemBearRampage"]={
 		gemType="Атака",
 		name="Буйство",
-		tagString="Превращение, Медведь, Область, Ближний бой, Мощный удар, Непрерывное, Поддерживаемое, Смещение",
+		tagString="Превращение, Медведь, Ближний бой, Мощный удар, Область, Непрерывное, Поддерживаемое, Смещение",
 		weaponRequirements="Талисман"
+	},
+	["Metadata/Items/Gems/SkillGemBeetleSwarm"]={
+		gemType="Приспешник",
+		name="Жучиный рой",
+		tagString="Постоянное, Приказ, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemBeguilingShadesSupport"]={
+		gemFamily="Обманчивые тени",
+		gemType="Поддержка",
+		name="Обманчивые тени"
 	},
 	["Metadata/Items/Gems/SkillGemBeheadSupport"]={
 		gemFamily="Обезглавливание",
@@ -558,7 +690,7 @@ return {
 	["Metadata/Items/Gems/SkillGemBiddingSupportThree"]={
 		gemFamily="Приказ",
 		gemType="Поддержка",
-		name="Приказание III",
+		name="Воля хозяина",
 		tagString="Приспешник, Приказ"
 	},
 	["Metadata/Items/Gems/SkillGemBiddingSupportTwo"]={
@@ -582,12 +714,42 @@ return {
 	["Metadata/Items/Gems/SkillGemBitterDead"]={
 		gemType="Чары",
 		name="Стылые трупы",
-		tagString="Область, Холод, Повторяемое"
+		tagString="Область, Холод, Длится, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemBlackPowderBlitzReservation"]={
 		gemType="Полож. эффект",
 		name="Взрыв чёрного пороха",
 		tagString="Постоянное, Область, Физический, Огонь, Детонатор, Смещение"
+	},
+	["Metadata/Items/Gems/SkillGemBladeConduit"]={
+		gemType="Атака",
+		name="Проводящий клинок",
+		tagString="Меч, Область, Молния, Длится, Кольцо",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemBladeEruptionSupport"]={
+		gemFamily="Извержение клинков",
+		gemType="Поддержка",
+		name="Извержение клинков",
+		tagString="Атака, Активатор, Ближний бой, Непрерывное, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemBladeOfNight"]={
+		gemType="Атака",
+		name="Клинок ночи",
+		tagString="Активатор, Ближний бой, Удар, Область, Длится, Сгусток",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemBladePlunge"]={
+		gemType="Атака",
+		name="Прокол земли",
+		tagString="Меч, Активатор, Ближний бой, Область, Непрерывное, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemBladeVortex"]={
+		gemType="Атака",
+		name="Вихрь клинков",
+		tagString="Область, Непрерывное, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Кинжал"
 	},
 	["Metadata/Items/Gems/SkillGemBlasphemy"]={
 		gemType="Полож. эффект",
@@ -599,6 +761,17 @@ return {
 		gemType="Поддержка",
 		name="Жгучие критические удары",
 		tagString="Атака, Огонь, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemBlazingGlare"]={
+		gemType="Чары",
+		name="Blazing Glare",
+		tagString="Активатор, Область, Огонь, Кольцо"
+	},
+	["Metadata/Items/Gems/SkillGemBlazingVortex"]={
+		gemType="Атака",
+		name="Пылающий вихрь",
+		tagString="Снаряд, Область, Физический, Длится, Повторяемое, Ветер",
+		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemBleedSupport"]={
 		gemFamily="Кровотечение",
@@ -624,18 +797,23 @@ return {
 		name="Кровотечение II",
 		tagString="Физический"
 	},
+	["Metadata/Items/Gems/SkillGemBlessingOfLunaris"]={
+		gemType="Чары",
+		name="Благословение Лунарис",
+		tagString="Полож. эффект, Активатор, Область, Холод, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemBlindSupport"]={
 		gemFamily="Ослепление",
 		gemType="Поддержка",
-		name="Ослепление I"
+		name="Внезапная атака"
 	},
 	["Metadata/Items/Gems/SkillGemBlindSupportTwo"]={
 		gemFamily="Ослепление",
 		gemType="Поддержка",
-		name="Ослепление II"
+		name="Сила ослепления"
 	},
 	["Metadata/Items/Gems/SkillGemBlindsideSupport"]={
-		gemFamily="Удар врасплох",
+		gemFamily="Удар исподтишка",
 		gemType="Поддержка",
 		name="Удар врасплох"
 	},
@@ -644,10 +822,21 @@ return {
 		name="Скачок",
 		tagString="Чары, Постоянное, Смещение"
 	},
+	["Metadata/Items/Gems/SkillGemBlinkSandPlayer"]={
+		gemType="Полож. эффект",
+		name="Песчаный скачок",
+		tagString="Чары, Смещение"
+	},
 	["Metadata/Items/Gems/SkillGemBloodBoil"]={
 		gemType="Полож. эффект",
 		name="Кипящая кровь",
 		tagString="Постоянное, Область, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemBloodCoatingSupport"]={
+		gemFamily="Кровавое опустошение",
+		gemType="Поддержка",
+		name="Кровавое опустошение",
+		tagString="Атака, Ближний бой, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemBloodFountainSupport"]={
 		gemFamily="Купель",
@@ -655,10 +844,15 @@ return {
 		name="Купель крови",
 		tagString="Тотем"
 	},
+	["Metadata/Items/Gems/SkillGemBloodHarvestReservation"]={
+		gemType="Полож. эффект",
+		name="Пирующий клинок",
+		tagString="Постоянное, Физический, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemBloodHunt"]={
 		gemType="Атака",
 		name="Кровавая охота",
-		tagString="Область, Ближний бой, Удар, Физический, Расплата",
+		tagString="Ближний бой, Удар, Область, Физический, Расплата",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemBloodMagicSupport"]={
@@ -666,10 +860,38 @@ return {
 		gemType="Поддержка",
 		name="Жизнеотвод"
 	},
+	["Metadata/Items/Gems/SkillGemBloodNovaSupport"]={
+		gemFamily="Преданность Севиры",
+		gemType="Поддержка",
+		name="Преданность Севиры",
+		tagString="Династический, Атака, Активатор, Область, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemBloodRage"]={
+		gemType="Полож. эффект",
+		name="Кровавый угар",
+		tagString="Условие"
+	},
+	["Metadata/Items/Gems/SkillGemBloodRageSupport"]={
+		gemFamily="Свирепость",
+		gemType="Поддержка",
+		name="Жажда крови",
+		tagString="Атака, Ближний бой"
+	},
+	["Metadata/Items/Gems/SkillGemBloodSacrifice"]={
+		gemType="Полож. эффект",
+		name="Кровавое жертвоприношение",
+		tagString="Длится"
+	},
 	["Metadata/Items/Gems/SkillGemBloodhoundsMark"]={
 		gemType="Метка",
 		name="Метка кровавой гончей",
-		tagString="Атака, Область, Активатор, Физический, Длится, Расплата"
+		tagString="Атака, Активатор, Область, Физический, Длится, Расплата"
+	},
+	["Metadata/Items/Gems/SkillGemBloodiedBlade"]={
+		gemType="Атака",
+		name="Окровавленный клинок",
+		tagString="Меч, Ближний бой, Удар, Область, Физический, Поддерживаемое",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemBloodlustSupport"]={
 		gemFamily="Кровожадность",
@@ -677,38 +899,61 @@ return {
 		name="Кровожадность",
 		tagString="Атака, Ближний бой, Физический"
 	},
+	["Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame"]={
+		gemType="Атака",
+		name="Заряженное пламя",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Молния, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemBlueflameBracersFrostfire"]={
+		gemType="Чары",
+		name="Морозное пламя",
+		tagString="Полож. эффект, Постоянное, Активатор, Холод, Огонь, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemBoneBlast"]={
 		gemType="Чары",
 		name="Костяной взрыв",
-		tagString="Область, Физический, Длится, Повторяемое"
+		tagString="Область, Физический, Длится, Повторяемое, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemBoneCage"]={
 		gemType="Чары",
 		name="Костяная клетка",
-		tagString="Область, Физический, Длится, Кольцо, Повторяемое"
+		tagString="Область, Физический, Длится, Кольцо, Повторяемое, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemBoneOffering"]={
 		gemType="Приспешник",
 		name="Подношение костей",
-		tagString="Полож. эффект, Область, Физический, Длится"
+		tagString="Полож. эффект, Область, Физический, Длится, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemBoneShrapnelSupport"]={
 		gemFamily="Костяная шрапнель",
 		gemType="Поддержка",
 		name="Костяная шрапнель",
 		secondaryEffectName="Bone Shrapnel Explosion",
-		tagString="Область, Активатор, Физический"
+		tagString="Чары, Активатор, Область, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemBoneSpireSupport"]={
+		gemFamily="Упрёк Темноустов",
+		gemType="Поддержка",
+		name="Упрёк Темноустов",
+		secondaryEffectName="Bone Spire",
+		tagString="Династический, Чары, Активатор, Область, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemBoneshatter"]={
 		gemType="Атака",
 		name="Дробление костей",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Одноручная булава, Двуручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemBonespearField"]={
+		gemType="Атака",
+		name="Поле костяных копий",
+		tagString="Ближний бой, Область, Непрерывное, Физический, Длится, Помеха, Кость",
+		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemBonestorm"]={
 		gemType="Чары",
 		name="Буря костей",
-		tagString="Область, Снаряд, Физический, Поддерживаемое"
+		tagString="Снаряд, Область, Физический, Поддерживаемое, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemBoundlessEnergySupport"]={
 		gemFamily="Безграничная энергия",
@@ -723,7 +968,7 @@ return {
 	["Metadata/Items/Gems/SkillGemBountySupport"]={
 		gemFamily="Щедрость",
 		gemType="Поддержка",
-		name="Щедрость I"
+		name="Щедрость"
 	},
 	["Metadata/Items/Gems/SkillGemBountySupportTwo"]={
 		gemFamily="Щедрость",
@@ -734,7 +979,7 @@ return {
 		gemFamily="Терновник",
 		gemType="Поддержка",
 		name="Терновник",
-		tagString="Атака, Область, Ближний бой, Мощный удар, Активатор, Физический, Помеха, Растение"
+		tagString="Атака, Активатор, Ближний бой, Мощный удар, Область, Физический, Длится, Помеха, Растение"
 	},
 	["Metadata/Items/Gems/SkillGemBranchingFissuresSupport"]={
 		gemFamily="Расселины",
@@ -758,10 +1003,22 @@ return {
 		name="Разрыв повелителя Разлома",
 		tagString="Династический, Молния, Холод"
 	},
+	["Metadata/Items/Gems/SkillGemBreakingPinSupport"]={
+		gemFamily="Ломающее пригвождение",
+		gemType="Поддержка",
+		name="Ломающее пригвождение",
+		tagString="Физический"
+	},
 	["Metadata/Items/Gems/SkillGemBriarpatch"]={
 		gemType="Полож. эффект",
 		name="Колючие кусты",
 		tagString="Чары, Постоянное, Область, Непрерывное, Физический, Длится, Растение"
+	},
+	["Metadata/Items/Gems/SkillGemBrinerotConduit"]={
+		gemType="Атака",
+		name="Проводник штормовых морей",
+		tagString="Активатор, Ближний бой, Снаряд, Область, Молния, Длится, Цепь",
+		weaponRequirements="Любое боевое оружие ближнего боя, кроме талисманов"
 	},
 	["Metadata/Items/Gems/SkillGemBrinkSupport"]={
 		gemFamily="Порог",
@@ -790,7 +1047,7 @@ return {
 	["Metadata/Items/Gems/SkillGemBrutalitySupportThree"]={
 		gemFamily="Жестокость",
 		gemType="Поддержка",
-		name="Жестокость III",
+		name="Чистая жестокость",
 		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemBrutalitySupportTwo"]={
@@ -804,6 +1061,11 @@ return {
 		gemType="Поддержка",
 		name="Мозг Изувера",
 		tagString="Династический, Приспешник"
+	},
+	["Metadata/Items/Gems/SkillGemBunkerbuster"]={
+		gemType="Чары",
+		name="Брандер",
+		tagString="Область, Физический, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemBurgeonSupport"]={
 		gemFamily="Разрастание",
@@ -822,7 +1084,17 @@ return {
 		gemType="Поддержка",
 		name="Пылающее начертание",
 		secondaryEffectName="Burning Inscription",
-		tagString="Область, Активатор, Огонь"
+		tagString="Активатор, Область, Огонь, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemByrnabasTornadoCold"]={
+		gemType="Полож. эффект",
+		name="Творец бури",
+		tagString="Чары, Постоянное, Активатор, Область, Непрерывное, Холод, Длится, Буря"
+	},
+	["Metadata/Items/Gems/SkillGemByrnabasTornadoLightning"]={
+		gemType="Полож. эффект",
+		name="Творец бури",
+		tagString="Чары, Постоянное, Активатор, Область, Непрерывное, Молния, Длится, Буря"
 	},
 	["Metadata/Items/Gems/SkillGemCadenceSupport"]={
 		gemFamily="Ритм",
@@ -830,11 +1102,27 @@ return {
 		name="Ритм",
 		tagString="Атака"
 	},
+	["Metadata/Items/Gems/SkillGemCadigansMasterwork"]={
+		gemType="Полож. эффект",
+		name="Шедевр Кадигана",
+		tagString="Постоянное"
+	},
+	["Metadata/Items/Gems/SkillGemCalculatedTrapsSupport"]={
+		gemFamily="Рассчитанные ловушки",
+		gemType="Поддержка",
+		name="Рассчитанные ловушки",
+		tagString="Ловушка"
+	},
 	["Metadata/Items/Gems/SkillGemCaltropsSupport"]={
 		gemFamily="Кальтропы",
 		gemType="Поддержка",
 		name="Кальтропы",
-		tagString="Атака, Область, Снаряд, Активатор, Длится, Помеха"
+		tagString="Атака, Активатор, Снаряд, Область, Длится, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemCandlemakersIncinerate"]={
+		gemType="Чары",
+		name="Испепеление свечедела",
+		tagString="Область, Непрерывное, Огонь, Длится, Поддерживаемое"
 	},
 	["Metadata/Items/Gems/SkillGemCannibalismSupport"]={
 		gemFamily="Каннибализм",
@@ -907,19 +1195,25 @@ return {
 		gemFamily="Разряд стихий",
 		gemType="Поддержка",
 		name="Катализирующие стихии",
-		tagString="Чары, Область, Активатор, Молния, Холод, Огонь"
+		tagString="Чары, Атака, Активатор, Область, Молния, Холод, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemCatharsisSupport"]={
 		gemFamily="Катарсис",
 		gemType="Поддержка",
 		name="Катарсис",
-		tagString="Физический, Хаос, Условие"
+		tagString="Условие"
 	},
 	["Metadata/Items/Gems/SkillGemCathasBrillianceSupport"]={
 		gemFamily="Пылающий легион",
 		gemType="Поддержка",
 		name="Великолепие Каты",
 		tagString="Династический, Приспешник, Область, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemChainReactionSupport"]={
+		gemFamily="Цепная реакция",
+		gemType="Поддержка",
+		name="Цепная реакция",
+		tagString="Ловушка"
 	},
 	["Metadata/Items/Gems/SkillGemChainSupport"]={
 		gemFamily="Удар по цепи",
@@ -948,7 +1242,7 @@ return {
 	["Metadata/Items/Gems/SkillGemChaosSpearTriggerChaosSurge"]={
 		gemType="Атака",
 		name="Всплеск хаоса",
-		tagString="Область, Активатор, Хаос"
+		tagString="Активатор, Область, Хаос, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemChaosbolt"]={
 		gemType="Чары",
@@ -962,9 +1256,9 @@ return {
 		tagString="Чары, Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemChargeInhibitionSupport"]={
-		gemFamily="Ингибитор",
+		gemFamily="Ингибитор зарядов",
 		gemType="Поддержка",
-		name="Ингибитор",
+		name="Ингибитор зарядов",
 		tagString="Чары"
 	},
 	["Metadata/Items/Gems/SkillGemChargeProfusionSupport"]={
@@ -986,7 +1280,7 @@ return {
 		gemFamily="Заряженная метка",
 		gemType="Поддержка",
 		name="Заряженная метка",
-		tagString="Чары, Область, Активатор, Метка, Длится"
+		tagString="Чары, Активатор, Область, Метка, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemChargedShotsSupport"]={
 		gemFamily="Заряженные выстрелы",
@@ -1000,6 +1294,12 @@ return {
 		name="Заряженные выстрелы II",
 		tagString="Атака, Снаряд"
 	},
+	["Metadata/Items/Gems/SkillGemChargedSlash"]={
+		gemType="Атака",
+		name="Заряженный разрез",
+		tagString="Меч, Ближний бой, Удар, Снаряд, Область, Молния",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemChargedStaff"]={
 		gemType="Чары",
 		name="Заряженный посох",
@@ -1010,6 +1310,21 @@ return {
 		gemFamily="Щедрость",
 		gemType="Поддержка",
 		name="Щедрый оберег"
+	},
+	["Metadata/Items/Gems/SkillGemChayulaClone"]={
+		gemType="Приспешник",
+		name="Хранитель Пламени",
+		tagString="Компаньон, Постоянное, Мета-камень"
+	},
+	["Metadata/Items/Gems/SkillGemChayulaCloneBodySwap"]={
+		gemType="Чары",
+		name="Путь Спящего",
+		tagString="Область, Хаос, Смещение"
+	},
+	["Metadata/Items/Gems/SkillGemChayulasGrasp"]={
+		gemType="Чары",
+		name="Хватка Чаюлы",
+		tagString="Область, Физический, Хаос, Длится, Помеха, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemChillingIceSupport"]={
 		gemFamily="Очаг холода",
@@ -1041,6 +1356,11 @@ return {
 		name="Стычка",
 		tagString="Атака, Ближний бой"
 	},
+	["Metadata/Items/Gems/SkillGemCloakOfDarkness"]={
+		gemType="Полож. эффект",
+		name="Вуаль тьмы",
+		tagString="Постоянное"
+	},
 	["Metadata/Items/Gems/SkillGemCloseCombatSupport"]={
 		gemFamily="Бой вплотную",
 		gemType="Поддержка",
@@ -1053,16 +1373,33 @@ return {
 		name="Бой вплотную II",
 		tagString="Атака"
 	},
+	["Metadata/Items/Gems/SkillGemCloudOfVipersSupport"]={
+		gemFamily="Облако гадюк",
+		gemType="Поддержка",
+		name="Облако гадюк",
+		tagString="Чары, Атака, Активатор, Область, Непрерывное, Физический, Длится, Повторяемое"
+	},
 	["Metadata/Items/Gems/SkillGemClusterGrenade"]={
 		gemType="Атака",
 		name="Кластерная граната",
-		tagString="Область, Снаряд, Граната, Огонь",
+		tagString="Снаряд, Область, Граната, Огонь",
 		weaponRequirements="Самострел"
+	},
+	["Metadata/Items/Gems/SkillGemClusterTrap"]={
+		gemType="Атака",
+		name="Кассетная ловушка",
+		tagString="Активатор, Ловушка, Снаряд, Область, Физический, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemCobraLash"]={
+		gemType="Атака",
+		name="Бросок кобры",
+		tagString="Снаряд, Хаос",
+		weaponRequirements="Кинжал"
 	},
 	["Metadata/Items/Gems/SkillGemCoilingBolts"]={
 		gemType="Чары",
 		name="Петляющие снаряды",
-		tagString="Снаряд, Хаос, Повторяемое"
+		tagString="Снаряд, Физический, Хаос, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemColdExposureSupport"]={
 		gemFamily="Восприимчивость к холоду",
@@ -1070,16 +1407,16 @@ return {
 		name="Восприимчивость к холоду",
 		tagString="Холод, Длится"
 	},
+	["Metadata/Items/Gems/SkillGemColdInhibitionSupport"]={
+		gemFamily="Ингибитор насыщения",
+		gemType="Поддержка",
+		name="Ингибитор холода",
+		tagString="Холод"
+	},
 	["Metadata/Items/Gems/SkillGemColdMasterySupport"]={
 		gemFamily="Мастерство",
 		gemType="Поддержка",
 		name="Мастерство холода",
-		tagString="Холод"
-	},
-	["Metadata/Items/Gems/SkillGemColdPenetrationSupport"]={
-		gemFamily="Пронизывающий холод",
-		gemType="Поддержка",
-		name="Пронизывающий холод",
 		tagString="Холод"
 	},
 	["Metadata/Items/Gems/SkillGemCombatFrenzy"]={
@@ -1088,7 +1425,7 @@ return {
 		tagString="Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemCombatReloadSupport"]={
-		gemFamily="Два ствола, Быстрые атаки",
+		gemFamily="Два ствола",
 		gemType="Поддержка",
 		name="Нападение Раты",
 		tagString="Династический, Боеприпас, Снаряд"
@@ -1105,10 +1442,31 @@ return {
 		name="Финальный удар II",
 		tagString="Атака, Ближний бой, Удар, Условие"
 	},
+	["Metadata/Items/Gems/SkillGemCombustionSupport"]={
+		gemFamily="Сжигание",
+		gemType="Поддержка",
+		name="Сжигание",
+		tagString="Огонь, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemComet"]={
 		gemType="Чары",
 		name="Комета",
 		tagString="Область, Холод, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemCommandSquireLeapSlam"]={
+		gemType="Приказ",
+		name="Rapid Reposition",
+		tagString="Область, Смещение"
+	},
+	["Metadata/Items/Gems/SkillGemCommandSquireShieldWall"]={
+		gemType="Приказ",
+		name="Bolstered Bulwark",
+		tagString="Область"
+	},
+	["Metadata/Items/Gems/SkillGemCommandSquireWarcry"]={
+		gemType="Боевой клич",
+		name="Fervent Cry",
+		tagString="Приказ, Область"
 	},
 	["Metadata/Items/Gems/SkillGemCommandmentSupport"]={
 		gemFamily="Повеление",
@@ -1133,6 +1491,11 @@ return {
 		name="Сокращение длительности II",
 		tagString="Длится"
 	},
+	["Metadata/Items/Gems/SkillGemConcealSupport"]={
+		gemFamily="Укрытие",
+		gemType="Поддержка",
+		name="Укрытие"
+	},
 	["Metadata/Items/Gems/SkillGemConcentratedAreaSupport"]={
 		gemFamily="Средоточие",
 		gemType="Поддержка",
@@ -1153,13 +1516,18 @@ return {
 		gemFamily="Сотрясающие руны",
 		gemType="Поддержка",
 		name="Сотрясающие руны",
-		tagString="Атака, Область, Ближний бой, Мощный удар, Активатор"
+		tagString="Атака, Активатор, Ближний бой, Мощный удар, Область"
 	},
 	["Metadata/Items/Gems/SkillGemConcussiveSpellsSupport"]={
 		gemFamily="Сотрясающие чары",
 		gemType="Поддержка",
 		name="Сотрясающие чары",
 		tagString="Чары, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemConcussiveTrap"]={
+		gemType="Атака",
+		name="Сотрясающая ловушка",
+		tagString="Активатор, Ловушка, Область, Длится, Расплата, Помеха, Ветер"
 	},
 	["Metadata/Items/Gems/SkillGemConductiveRunes"]={
 		gemType="Атака",
@@ -1176,6 +1544,11 @@ return {
 		gemType="Чары",
 		name="Инфекция",
 		tagString="Область, Хаос, Длится, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemContingencyPlan"]={
+		gemType="Полож. эффект",
+		name="Запасной план",
+		tagString="Ловушка, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemControlledDestructionSupport"]={
 		gemFamily="Контролируемое разрушение",
@@ -1220,6 +1593,11 @@ return {
 		gemType="Поддержка",
 		name="Сохранение трупов"
 	},
+	["Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud"]={
+		gemType="Чары",
+		name="Разложение",
+		tagString="Активатор, Область, Огонь, Хаос, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemCorrosion"]={
 		gemFamily="Коррозия",
 		gemType="Поддержка",
@@ -1230,19 +1608,19 @@ return {
 		gemFamily="Оскверняющий клич",
 		gemType="Поддержка",
 		name="Оскверняющий клич I",
-		tagString="Боевой клич, Активатор, Физический, Длится"
+		tagString="Боевой клич, Активатор, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemCorruptingCrySupportThree"]={
 		gemFamily="Оскверняющий клич",
 		gemType="Поддержка",
 		name="Пакт Паквате",
-		tagString="Династический, Боевой клич, Активатор, Физический, Длится"
+		tagString="Династический, Боевой клич, Активатор, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemCorruptingCrySupportTwo"]={
 		gemFamily="Оскверняющий клич",
 		gemType="Поддержка",
 		name="Оскверняющий клич II",
-		tagString="Боевой клич, Активатор, Физический, Длится"
+		tagString="Боевой клич, Активатор, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemCracklingBarrierSupport"]={
 		gemFamily="Искрящий барьер",
@@ -1260,7 +1638,7 @@ return {
 		gemFamily="Кратер",
 		gemType="Поддержка",
 		name="Кратер",
-		tagString="Атака, Область, Ближний бой, Активатор, Огонь, Длится"
+		tagString="Атака, Активатор, Ближний бой, Область, Огонь, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemCrazedMinionsSupport"]={
 		gemFamily="Шальные приспешники",
@@ -1268,11 +1646,17 @@ return {
 		name="Шальные приспешники",
 		tagString="Приспешник, Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemCrazedMinionsTwoSupport"]={
+		gemFamily="Шальные приспешники",
+		gemType="Поддержка",
+		name="Край вечного хлада",
+		tagString="Приспешник, Постоянное"
+	},
 	["Metadata/Items/Gems/SkillGemCreepingChillSupport"]={
 		gemFamily="Ползучий хлад",
 		gemType="Поддержка",
 		name="Ползучий хлад",
-		tagString="Область, Активатор, Холод"
+		tagString="Активатор, Область, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemCrescendoSupport"]={
 		gemFamily="Крещендо",
@@ -1283,7 +1667,7 @@ return {
 	["Metadata/Items/Gems/SkillGemCrescendoSupportThree"]={
 		gemFamily="Крещендо",
 		gemType="Поддержка",
-		name="Крещендо III",
+		name="Крещендо предков",
 		tagString="Атака, Ближний бой, Удар"
 	},
 	["Metadata/Items/Gems/SkillGemCrescendoSupportTwo"]={
@@ -1295,13 +1679,18 @@ return {
 	["Metadata/Items/Gems/SkillGemCrossbowRequiem"]={
 		gemType="Атака",
 		name="Реквием",
-		tagString="Область, Боеприпас, Снаряд, Холод, Условие",
+		tagString="Боеприпас, Снаряд, Область, Холод, Условие",
 		weaponRequirements="Самострел"
+	},
+	["Metadata/Items/Gems/SkillGemCrushingEarth"]={
+		gemType="Чары",
+		name="Сокрушающая земля",
+		tagString="Снаряд, Область, Физический, Длится, Поддерживаемое, Стадии"
 	},
 	["Metadata/Items/Gems/SkillGemCrushingFear"]={
 		gemType="Атака",
 		name="Сокрушающий страх",
-		tagString="Область, Ближний бой, Удар, Физический, Хаос",
+		tagString="Ближний бой, Удар, Область, Физический, Хаос",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemCrystallineShardsSupport"]={
@@ -1312,7 +1701,7 @@ return {
 	["Metadata/Items/Gems/SkillGemCullTheWeak"]={
 		gemType="Атака",
 		name="Добивание слабых",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemCullingStrikeSupport"]={
@@ -1339,6 +1728,31 @@ return {
 		name="Кульминация II",
 		tagString="Атака, Ближний бой, Условие"
 	},
+	["Metadata/Items/Gems/SkillGemCulturalBannerEzomyte"]={
+		gemType="Полож. эффект",
+		name="Эзомитский штандарт",
+		tagString="Постоянное, Область, Аура, Мета-камень"
+	},
+	["Metadata/Items/Gems/SkillGemCulturalBannerKalguur"]={
+		gemType="Атака",
+		name="Калгууранский штандарт",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Молния, Длится, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemCulturalBannerKarui"]={
+		gemType="Атака",
+		name="Штандарт каруи",
+		tagString="Полож. эффект, Постоянное, Активатор, Ближний бой, Мощный удар, Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemCulturalBannerMaraketh"]={
+		gemType="Атака",
+		name="Маракетский штандарт",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemCulturalBannerVaal"]={
+		gemType="Чары",
+		name="Штандарт ваал",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Физический, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemCurseEffectSupport"]={
 		gemFamily="Возвышенное проклятие",
 		gemType="Поддержка",
@@ -1351,11 +1765,27 @@ return {
 		name="Проклятая земля",
 		tagString="Проклятие"
 	},
+	["Metadata/Items/Gems/SkillGemCurtainCall"]={
+		gemType="Чары",
+		name="Занавес",
+		tagString="Активатор, Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemCyclone"]={
+		gemType="Атака",
+		name="Вихрь",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится, Поддерживаемое, Ветер",
+		weaponRequirements="Парные мечи, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemDancingMirages"]={
+		gemType="Чары",
+		name="Танцующие миражи",
+		tagString="Полож. эффект, Постоянное"
+	},
 	["Metadata/Items/Gems/SkillGemDangerousResolveSupport"]={
 		gemFamily="Смертоносная решимость",
 		gemType="Поддержка",
 		name="Смертоносная решимость",
-		tagString="Атака, Область, Активатор, Физический, Поддерживаемое, Стадии"
+		tagString="Атака, Активатор, Область, Физический, Поддерживаемое, Стадии"
 	},
 	["Metadata/Items/Gems/SkillGemDanseMacabreSupport"]={
 		gemFamily="Пляска смерти",
@@ -1371,7 +1801,13 @@ return {
 	["Metadata/Items/Gems/SkillGemDarkEffigy"]={
 		gemType="Тотем",
 		name="Тёмное чучело",
-		tagString="Чары, Область, Снаряд, Хаос, Длится"
+		tagString="Чары, Снаряд, Область, Хаос, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemDarkTortureSupport"]={
+		gemFamily="Тёмная пытка",
+		gemType="Поддержка",
+		name="Тёмная пытка",
+		tagString="Атака, Ближний бой"
 	},
 	["Metadata/Items/Gems/SkillGemDauntlessSupport"]={
 		gemFamily="Бесстрашие",
@@ -1385,14 +1821,19 @@ return {
 		name="Оцепенение",
 		tagString="Атака, Физический"
 	},
+	["Metadata/Items/Gems/SkillGemDeadRinger"]={
+		gemType="Приспешник",
+		name="Колокольчик мёртвых",
+		tagString="Компаньон, Постоянное, Нежить, Мета-камень"
+	},
 	["Metadata/Items/Gems/SkillGemDeadlyCurrentSupport"]={
 		gemFamily="Скачущее напряжение",
 		gemType="Поддержка",
 		name="Скачущее напряжение",
-		tagString="Чары, Снаряд, Активатор, Молния, Цепь"
+		tagString="Чары, Атака, Активатор, Снаряд, Молния, Цепь"
 	},
 	["Metadata/Items/Gems/SkillGemDeadlyHeraldsSupport"]={
-		gemFamily="Смертоносные Вестники",
+		gemFamily="Смертоносный вестник",
 		gemType="Поддержка",
 		name="Смертоносный вестник",
 		tagString="Вестник"
@@ -1401,6 +1842,12 @@ return {
 		gemFamily="Обжигающее пламя",
 		gemType="Поддержка",
 		name="Обжигающее пламя I",
+		tagString="Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree"]={
+		gemFamily="Обжигающее пламя",
+		gemType="Поддержка",
+		name="Обжигающее пламя III",
 		tagString="Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo"]={
@@ -1421,11 +1868,25 @@ return {
 		name="Смертельный яд II",
 		tagString="Хаос"
 	},
+	["Metadata/Items/Gems/SkillGemDeatheaterSupport"]={
+		gemFamily="Поедатель смерти",
+		gemType="Поддержка",
+		name="Поедатель смерти"
+	},
 	["Metadata/Items/Gems/SkillGemDeathmarchSupport"]={
 		gemFamily="Марш смерти",
 		gemType="Поддержка",
 		name="Марш смерти",
 		tagString="Приспешник, Постоянное"
+	},
+	["Metadata/Items/Gems/SkillGemDeathsFurySupport"]={
+		gemFamily="Внутренняя ярость",
+		gemType="Поддержка",
+		name="Внутренняя ярость"
+	},
+	["Metadata/Items/Gems/SkillGemDecaySupport"]={
+		gemType="Поддержка",
+		name="Тлен"
 	},
 	["Metadata/Items/Gems/SkillGemDecayingHexSupport"]={
 		gemFamily="Разлагающая порча",
@@ -1444,6 +1905,11 @@ return {
 		gemType="Поддержка",
 		name="Глубокие порезы II",
 		tagString="Физический"
+	},
+	["Metadata/Items/Gems/SkillGemDefensiveStanceSupport"]={
+		gemFamily="Оборонительная стойка",
+		gemType="Поддержка",
+		name="Защитная стойка"
 	},
 	["Metadata/Items/Gems/SkillGemDefianceBanner"]={
 		gemType="Знамя",
@@ -1471,7 +1937,7 @@ return {
 		gemFamily="Задержка срабатывания",
 		gemType="Поддержка",
 		name="Задержка срабатывания",
-		tagString="Помеха"
+		tagString="Ловушка, Помеха"
 	},
 	["Metadata/Items/Gems/SkillGemDeliberationSupport"]={
 		gemFamily="Целеустремлённость",
@@ -1483,15 +1949,26 @@ return {
 		name="Форма демона",
 		tagString="Полож. эффект"
 	},
+	["Metadata/Items/Gems/SkillGemDemonMagus"]={
+		gemType="Приспешник",
+		name="Демон-маг",
+		tagString="Компаньон, Постоянное, Мета-камень"
+	},
 	["Metadata/Items/Gems/SkillGemDerangeSupport"]={
 		gemFamily="Разлад",
 		gemType="Поддержка",
-		name="Разлад"
+		name="Разлад",
+		tagString="Чары"
 	},
 	["Metadata/Items/Gems/SkillGemDespair"]={
 		gemType="Чары",
 		name="Отчаяние",
 		tagString="Область, Хаос, Длится, Проклятие, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemDetonate"]={
+		gemType="Ловушка",
+		name="Детонация",
+		tagString="Детонатор"
 	},
 	["Metadata/Items/Gems/SkillGemDetonateDead"]={
 		gemType="Чары",
@@ -1506,12 +1983,12 @@ return {
 	["Metadata/Items/Gems/SkillGemDetonateMinion"]={
 		gemType="Атака",
 		name="Взрыв приспешника",
-		tagString="Область, Огонь"
+		tagString="Область, Огонь, Детонатор"
 	},
 	["Metadata/Items/Gems/SkillGemDetonatingArrow"]={
 		gemType="Атака",
 		name="Взрывная стрела",
-		tagString="Область, Снаряд, Огонь, Поддерживаемое, Детонатор, Стадии, Повторяемое",
+		tagString="Снаряд, Область, Огонь, Поддерживаемое, Детонатор, Стадии, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemDiallasDesireSupport"]={
@@ -1540,14 +2017,31 @@ return {
 	["Metadata/Items/Gems/SkillGemDisengage"]={
 		gemType="Атака",
 		name="Отступление",
-		tagString="Область, Ближний бой, Удар, Смещение",
+		tagString="Ближний бой, Удар, Область, Смещение",
 		weaponRequirements="Копьё"
+	},
+	["Metadata/Items/Gems/SkillGemDismemberSupport"]={
+		gemFamily="Расчленение",
+		gemType="Поддержка",
+		name="Расчленение I",
+		tagString="Атака, Активатор, Снаряд, Область, Физический, Фрагмент"
+	},
+	["Metadata/Items/Gems/SkillGemDismemberSupportTwo"]={
+		gemFamily="Расчленение",
+		gemType="Поддержка",
+		name="Расчленение II",
+		tagString="Атака, Активатор, Снаряд, Область, Физический, Фрагмент"
 	},
 	["Metadata/Items/Gems/SkillGemDoedresUndoingSupport"]={
 		gemFamily="Проклятая земля",
 		gemType="Поддержка",
 		name="Пагуба Доэдре",
-		tagString="Династический, Чары, Область, Активатор, Хаос, Проклятие"
+		tagString="Династический, Чары, Активатор, Область, Хаос, Проклятие"
+	},
+	["Metadata/Items/Gems/SkillGemDominate"]={
+		gemType="Чары",
+		name="Подчинение",
+		tagString="Приспешник, Активатор, Область, Длится, Проклятие, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemDoubleBarrelSupport"]={
 		gemFamily="Два ствола",
@@ -1578,21 +2072,38 @@ return {
 		name="Знамя страха",
 		tagString="Полож. эффект, Постоянное, Область, Аура, Длится, Условие"
 	},
+	["Metadata/Items/Gems/SkillGemDuplicity"]={
+		gemType="Атака",
+		name="Доппельгангер",
+		tagString="Активатор, Ближний бой, Область, Длится, Поддерживаемое, Сгусток",
+		weaponRequirements="Кинжал и парирующий щит, парные кинжалы"
+	},
 	["Metadata/Items/Gems/SkillGemDurabilitySupport"]={
 		gemFamily="Прочность",
 		gemType="Поддержка",
-		name="Прочность"
+		name="Прочность I"
+	},
+	["Metadata/Items/Gems/SkillGemDurabilityTwoSupport"]={
+		gemFamily="Прочность",
+		gemType="Поддержка",
+		name="Прочность II"
 	},
 	["Metadata/Items/Gems/SkillGemEarthquake"]={
 		gemType="Атака",
 		name="Землетрясение",
-		tagString="Область, Ближний бой, Мощный удар, Длится",
+		tagString="Ближний бой, Мощный удар, Область",
 		weaponRequirements="Одноручная булава, Двуручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemEarthrend"]={
+		gemType="Атака",
+		name="Разрез земли",
+		tagString="Меч, Активатор, Ближний бой, Область, Непрерывное, Длится",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemEarthshatter"]={
 		gemType="Атака",
 		name="Разлом земли",
-		tagString="Область, Ближний бой, Мощный удар, Длится",
+		tagString="Ближний бой, Мощный удар, Область, Длится",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemEchoingCrySupport"]={
@@ -1600,6 +2111,18 @@ return {
 		gemType="Поддержка",
 		name="Отдающийся крик",
 		tagString="Боевой клич, Область, Условие"
+	},
+	["Metadata/Items/Gems/SkillGemEchoingStrikes"]={
+		gemType="Чары",
+		name="Отдающиеся удары",
+		tagString="Полож. эффект, Меч, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemEclipse"]={
+		gemType="Чары",
+		name="Затмение",
+		tagString="Полож. эффект, Условие",
+		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemEfficiencySupport"]={
 		gemFamily="Эффективность",
@@ -1626,8 +2149,13 @@ return {
 	["Metadata/Items/Gems/SkillGemElectrocutingArrow"]={
 		gemType="Атака",
 		name="Стрела-проводник",
-		tagString="Область, Снаряд, Молния, Длится, Повторяемое",
+		tagString="Снаряд, Область, Молния, Длится, Повторяемое",
 		weaponRequirements="Лук"
+	},
+	["Metadata/Items/Gems/SkillGemElectrocutionTrap"]={
+		gemType="Атака",
+		name="Электризующая ловушка",
+		tagString="Активатор, Ловушка, Область, Молния, Помеха"
 	},
 	["Metadata/Items/Gems/SkillGemElementalArmamentSupport"]={
 		gemFamily="Стихийное оружие",
@@ -1638,7 +2166,7 @@ return {
 	["Metadata/Items/Gems/SkillGemElementalArmamentSupportThree"]={
 		gemFamily="Стихийное оружие",
 		gemType="Поддержка",
-		name="Стихийное оружие III",
+		name="Слияние стихий",
 		tagString="Атака"
 	},
 	["Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo"]={
@@ -1662,7 +2190,7 @@ return {
 		gemFamily="Разряд стихий",
 		gemType="Поддержка",
 		name="Разряд стихий",
-		tagString="Чары, Область, Активатор, Молния, Холод, Огонь, Расплата"
+		tagString="Чары, Активатор, Область, Молния, Холод, Огонь, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemElementalFocusSupport"]={
 		gemFamily="Концентрация стихий",
@@ -1674,10 +2202,16 @@ return {
 		name="Вызов стихии",
 		tagString="Постоянное, Активатор, Молния, Холод, Огонь, Вызов, Мета-камень"
 	},
+	["Metadata/Items/Gems/SkillGemElementalPenetrationSupport"]={
+		gemFamily="Пронизывающие стихии",
+		gemType="Поддержка",
+		name="Пронизывающие стихии",
+		tagString="Молния, Холод, Огонь"
+	},
 	["Metadata/Items/Gems/SkillGemElementalSundering"]={
 		gemType="Атака",
 		name="Стихийный раскол",
-		tagString="Область, Ближний бой, Молния, Холод, Огонь, Кольцо, Расплата",
+		tagString="Ближний бой, Область, Молния, Холод, Огонь, Кольцо, Расплата",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemElementalWeakness"]={
@@ -1688,7 +2222,7 @@ return {
 	["Metadata/Items/Gems/SkillGemEmberFusillade"]={
 		gemType="Чары",
 		name="Янтарный шквал",
-		tagString="Область, Снаряд, Огонь, Длится, Повторяемое"
+		tagString="Снаряд, Область, Огонь, Длится, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemEmbitterSupport"]={
 		gemFamily="Охлаждение",
@@ -1699,7 +2233,6 @@ return {
 	["Metadata/Items/Gems/SkillGemEmergencyReload"]={
 		gemType="Полож. эффект",
 		name="Экстренная перезарядка",
-		tagString="Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemEmpoweredCullSupport"]={
@@ -1707,17 +2240,33 @@ return {
 		gemType="Поддержка",
 		name="Умышленное убийство"
 	},
+	["Metadata/Items/Gems/SkillGemEmpoweredMedallion"]={
+		gemType="Полож. эффект",
+		name="Усиливающий медальон",
+		tagString="Чары, Длится, Поддерживаемое, Стадии"
+	},
 	["Metadata/Items/Gems/SkillGemEmpoweredSparksSupport"]={
 		gemFamily="Заряженные искры",
 		gemType="Поддержка",
-		name="Заряженные искры I",
-		tagString="Снаряд, Активатор, Молния, Длится"
+		name="Заряженные искры",
+		tagString="Активатор, Снаряд, Молния, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemEmpoweredSparksSupportTwo"]={
+		gemFamily="Заряженные искры",
+		gemType="Поддержка",
+		name="Полярные искры",
+		tagString="Активатор, Снаряд, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemEncroachingGroundSupport"]={
 		gemFamily="Охватывающая земля",
 		gemType="Поддержка",
 		name="Охватывающая земля",
 		tagString="Область"
+	},
+	["Metadata/Items/Gems/SkillGemEnduringLegacyReservation"]={
+		gemType="Полож. эффект",
+		name="Долговечное наследие",
+		tagString="Постоянное, Мета-камень"
 	},
 	["Metadata/Items/Gems/SkillGemEnergyCapacitorSupport"]={
 		gemFamily="Накопитель энергии",
@@ -1746,6 +2295,18 @@ return {
 		name="Слабость",
 		tagString="Область, Длится, Проклятие, Повторяемое"
 	},
+	["Metadata/Items/Gems/SkillGemEngage"]={
+		gemType="Атака",
+		name="Наступление",
+		tagString="Меч, Ближний бой, Удар, Область, Расплата",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemEngulfInDarknessFromHitWithChaosSkillsPlayer"]={
+		gemType="Атака",
+		name="Погружение во тьму",
+		tagString="Активатор, Область, Длится, Сгусток",
+		weaponRequirements="Любое боевое оружие, без оружия"
+	},
 	["Metadata/Items/Gems/SkillGemEnragedWarcrySupport"]={
 		gemFamily="Яростный крик",
 		gemType="Поддержка",
@@ -1767,7 +2328,13 @@ return {
 		gemFamily="Электризация",
 		gemType="Поддержка",
 		name="Гром Эонира",
-		tagString="Династический, Чары, Область, Активатор, Молния"
+		tagString="Династический, Чары, Активатор, Область, Молния"
+	},
+	["Metadata/Items/Gems/SkillGemErodingSandsSupport"]={
+		gemFamily="Истирающие пески",
+		gemType="Поддержка",
+		name="Истирающие пески",
+		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemEscalatingPoisonSupport"]={
 		gemFamily="Нарастающий яд",
@@ -1775,10 +2342,15 @@ return {
 		name="Нарастающий яд",
 		tagString="Хаос"
 	},
+	["Metadata/Items/Gems/SkillGemEscalatingTotemsSupport"]={
+		gemType="Поддержка",
+		name="Растущие тотемы",
+		tagString="Тотем"
+	},
 	["Metadata/Items/Gems/SkillGemEscapeShot"]={
 		gemType="Атака",
 		name="Выстрел с отскоком",
-		tagString="Область, Снаряд, Активатор, Холод",
+		tagString="Активатор, Снаряд, Область, Холод, Фрагмент",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemEshsProwessSupport"]={
@@ -1804,6 +2376,11 @@ return {
 		name="Жатва сущности",
 		tagString="Приспешник, Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemEternalManaTempest"]={
+		gemType="Чары",
+		name="Вечная буря маны",
+		tagString="Полож. эффект, Активатор, Молния, Буря"
+	},
 	["Metadata/Items/Gems/SkillGemEternalMarch"]={
 		gemType="Чары",
 		name="Вечный марш",
@@ -1820,10 +2397,27 @@ return {
 		name="Вечная ярость",
 		tagString="Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemEternalScreams"]={
+		gemType="Чары",
+		name="Вечные крики",
+		tagString="Активатор, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemEtherealKnives"]={
+		gemType="Атака",
+		name="Бесплотные ножи",
+		tagString="Снаряд, Физический, Хаос",
+		weaponRequirements="Кинжал"
+	},
 	["Metadata/Items/Gems/SkillGemExciseSupport"]={
 		gemFamily="Дарует перезарядку",
 		gemType="Поддержка",
 		name="Рассечение"
+	},
+	["Metadata/Items/Gems/SkillGemExcisionSupport"]={
+		gemFamily="Прокол",
+		gemType="Поддержка",
+		name="Отсекание",
+		tagString="Атака, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemExecrateSupport"]={
 		gemFamily="Дарует перезарядку",
@@ -1852,7 +2446,7 @@ return {
 		tagString="Чары, Область"
 	},
 	["Metadata/Items/Gems/SkillGemExpanseSupport"]={
-		gemFamily="Дарует перезарядку",
+		gemFamily="Дарует перезарядку, Расширенная область действия",
 		gemType="Поддержка",
 		name="Широкий охват",
 		tagString="Область"
@@ -1860,7 +2454,7 @@ return {
 	["Metadata/Items/Gems/SkillGemExplodingPoisonToad"]={
 		gemType="Атака",
 		name="Взрывная болотная жаба",
-		tagString="Область, Активатор, Физический, Хаос"
+		tagString="Активатор, Область, Физический, Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemExploitWeaknessSupport"]={
 		gemFamily="Брешь",
@@ -1871,37 +2465,43 @@ return {
 	["Metadata/Items/Gems/SkillGemExplosiveGrenade"]={
 		gemType="Атака",
 		name="Взрывная граната",
-		tagString="Область, Снаряд, Граната, Огонь, Детонатор",
+		tagString="Снаряд, Область, Граната, Огонь, Детонатор",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemExplosiveGrowthSupport"]={
 		gemFamily="Ускоренный рост",
 		gemType="Поддержка",
 		name="Ускоренный рост",
-		tagString="Чары, Область, Активатор, Растение"
+		tagString="Чары, Атака, Активатор, Область, Физический, Растение"
 	},
 	["Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo"]={
 		gemFamily="Ускоренный рост",
 		gemType="Поддержка",
-		name="Ускоренный рост II",
-		tagString="Чары, Область, Активатор, Растение"
+		name="Злокачественный рост",
+		tagString="Чары, Атака, Активатор, Область, Физический, Растение"
+	},
+	["Metadata/Items/Gems/SkillGemExplosiveRetreatSupport"]={
+		gemFamily="Взрывное отступление",
+		gemType="Поддержка",
+		name="Взрывное отступление",
+		tagString="Атака, Активатор, Снаряд, Область, Физический, Огонь, Детонатор"
 	},
 	["Metadata/Items/Gems/SkillGemExplosiveShot"]={
 		gemType="Атака",
 		name="Взрывной выстрел",
-		tagString="Область, Боеприпас, Снаряд, Огонь, Детонатор",
+		tagString="Боеприпас, Снаряд, Область, Огонь, Детонатор",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemExplosiveSpear"]={
 		gemType="Атака",
 		name="Взрывное копьё",
-		tagString="Область, Снаряд, Огонь, Длится, Детонатор, Повторяемое",
+		tagString="Снаряд, Область, Огонь, Длится, Детонатор, Повторяемое",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemExplosiveTransmutation"]={
 		gemType="Полож. эффект",
 		name="Взрывное преображение",
-		tagString="Чары, Постоянное, Область, Активатор, Физический, Молния, Холод, Огонь, Хаос"
+		tagString="Чары, Постоянное, Активатор, Область, Физический, Молния, Холод, Огонь, Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemExposingCrySupport"]={
 		gemFamily="Клич восприимчивости",
@@ -1912,7 +2512,7 @@ return {
 	["Metadata/Items/Gems/SkillGemExsanguinate"]={
 		gemType="Чары",
 		name="Обескровливание",
-		tagString="Физический, Длится, Цепь, Повторяемое"
+		tagString="Физический, Цепь, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemExtractionSupport"]={
 		gemFamily="Извлечение",
@@ -1928,25 +2528,31 @@ return {
 	["Metadata/Items/Gems/SkillGemFallingThunder"]={
 		gemType="Атака",
 		name="Раскаты грома",
-		tagString="Область, Ближний бой, Мощный удар, Снаряд, Молния",
+		tagString="Ближний бой, Мощный удар, Снаряд, Область, Молния",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemFanTheFlamesSupport"]={
 		gemFamily="Раздувшееся пламя",
 		gemType="Поддержка",
-		name="Раздувшееся пламя",
-		tagString="Атака, Область, Активатор, Огонь"
+		name="Раздувшееся пламя I",
+		tagString="Чары, Атака, Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo"]={
 		gemFamily="Раздувшееся пламя",
 		gemType="Поддержка",
 		name="Раздувшееся пламя II",
-		tagString="Атака, Область, Активатор, Огонь"
+		tagString="Чары, Атака, Активатор, Область, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemFangsOfAgnar"]={
+		gemType="Атака",
+		name="Клыки Агнара",
+		tagString="Меч, Ближний бой, Мощный удар, Область, Холод, Длится",
+		weaponRequirements="Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemFangsOfFrost"]={
 		gemType="Атака",
 		name="Ледяные клыки",
-		tagString="Область, Ближний бой, Удар, Холод",
+		tagString="Ближний бой, Удар, Область, Холод, Длится",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemFarCombatSupport"]={
@@ -1999,7 +2605,7 @@ return {
 		gemFamily="Пламенная смерть",
 		gemType="Поддержка",
 		name="Пламенная смерть",
-		tagString="Чары, Область, Активатор, Огонь"
+		tagString="Чары, Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemFireExposureSupport"]={
 		gemFamily="Восприимчивость к огню",
@@ -2007,16 +2613,16 @@ return {
 		name="Восприимчивость к огню",
 		tagString="Огонь, Длится"
 	},
+	["Metadata/Items/Gems/SkillGemFireInhibitionSupport"]={
+		gemFamily="Ингибитор насыщения",
+		gemType="Поддержка",
+		name="Ингибитор огня",
+		tagString="Огонь"
+	},
 	["Metadata/Items/Gems/SkillGemFireMasterySupport"]={
 		gemFamily="Мастерство",
 		gemType="Поддержка",
 		name="Мастерство огня",
-		tagString="Огонь"
-	},
-	["Metadata/Items/Gems/SkillGemFirePenetrationSupport"]={
-		gemFamily="Пронизывающий жар",
-		gemType="Поддержка",
-		name="Пронизывающий жар I",
 		tagString="Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo"]={
@@ -2025,15 +2631,20 @@ return {
 		name="Пронизывающий жар II",
 		tagString="Огонь"
 	},
+	["Metadata/Items/Gems/SkillGemFireTrap"]={
+		gemType="Атака",
+		name="Огненная ловушка",
+		tagString="Активатор, Ловушка, Область, Огонь, Детонатор, Помеха"
+	},
 	["Metadata/Items/Gems/SkillGemFireball"]={
 		gemType="Чары",
 		name="Огненный шар",
-		tagString="Область, Снаряд, Огонь, Повторяемое"
+		tagString="Снаряд, Область, Огонь, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemFirebolt"]={
 		gemType="Чары",
 		name="Огненный снаряд",
-		tagString="Область, Снаряд, Огонь, Повторяемое"
+		tagString="Снаряд, Область, Огонь, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemFirestorm"]={
 		gemType="Чары",
@@ -2044,7 +2655,7 @@ return {
 		gemFamily="Кулак войны",
 		gemType="Поддержка",
 		name="Кулак Калгуура",
-		tagString="Атака, Область, Ближний бой, Мощный удар, Активатор, Физический, Длится"
+		tagString="Атака, Активатор, Ближний бой, Мощный удар, Область, Физический, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemFistOfWarSupport"]={
 		gemFamily="Кулак войны",
@@ -2064,11 +2675,16 @@ return {
 		name="Кулак войны II",
 		tagString="Атака, Ближний бой, Мощный удар"
 	},
+	["Metadata/Items/Gems/SkillGemFlameEffigy"]={
+		gemType="Тотем",
+		name="Горящее чучело",
+		tagString="Чары, Снаряд, Область, Огонь, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemFlamePillarSupport"]={
 		gemFamily="Столп огня",
 		gemType="Поддержка",
 		name="Столп огня",
-		tagString="Область, Активатор, Огонь"
+		tagString="Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemFlameWall"]={
 		gemType="Чары",
@@ -2081,15 +2697,20 @@ return {
 		tagString="Область, Огонь, Поддерживаемое, Кольцо, Стадии"
 	},
 	["Metadata/Items/Gems/SkillGemFlamepierceSupport"]={
-		gemFamily="Пронзание пламени",
+		gemFamily="Честолюбие Невинности",
 		gemType="Поддержка",
-		name="Пронзание пламени",
-		tagString="Снаряд, Огонь"
+		name="Честолюбие Невинности",
+		tagString="Династический, Снаряд, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemFlamewalker"]={
+		gemType="Полож. эффект",
+		name="Огнеход",
+		tagString="Постоянное, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemFlashGrenade"]={
 		gemType="Атака",
 		name="Ослепляющая граната",
-		tagString="Область, Снаряд, Граната",
+		tagString="Снаряд, Область, Граната",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemFleetingRemnantsSupport"]={
@@ -2107,7 +2728,7 @@ return {
 	["Metadata/Items/Gems/SkillGemFlickerStrike"]={
 		gemType="Атака",
 		name="Внезапный удар",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemFlukeSupport"]={
@@ -2128,10 +2749,16 @@ return {
 		name="Наведённое проклятие",
 		tagString="Проклятие"
 	},
+	["Metadata/Items/Gems/SkillGemFontofAngerSupport"]={
+		gemFamily="Купель",
+		gemType="Поддержка",
+		name="Купель гнева",
+		tagString="Тотем"
+	},
 	["Metadata/Items/Gems/SkillGemForgeHammer"]={
 		gemType="Атака",
 		name="Молот кузни",
-		tagString="Область, Ближний бой, Мощный удар, Огонь, Длится",
+		tagString="Ближний бой, Мощный удар, Область, Огонь, Длится",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemForkSupport"]={
@@ -2143,26 +2770,26 @@ return {
 	["Metadata/Items/Gems/SkillGemFortifyingCry"]={
 		gemType="Боевой клич",
 		name="Укрепляющий клич",
-		tagString="Атака, Область, Ближний бой, Активатор, Физический, Длится, Кольцо",
+		tagString="Атака, Активатор, Ближний бой, Область, Физический, Длится, Кольцо",
 		weaponRequirements="Щит с бронёй"
 	},
 	["Metadata/Items/Gems/SkillGemFragmentationRounds"]={
 		gemType="Атака",
 		name="Осколочные снаряды",
-		tagString="Область, Боеприпас, Снаряд, Расплата, Слияние",
+		tagString="Боеприпас, Снаряд, Область, Расплата, Слияние",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemFragmentsOfThePast"]={
 		gemType="Атака",
 		name="Фрагменты прошлого",
-		tagString="Область, Снаряд, Активатор, Непрерывное, Холод, Длится",
+		tagString="Активатор, Снаряд, Область, Непрерывное, Холод, Длится, Фрагмент",
 		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemFreezeForkSupport"]={
-		gemFamily="Морозное разветвление",
+		gemFamily="Сожаление Греха",
 		gemType="Поддержка",
-		name="Морозное разветвление",
-		tagString="Снаряд, Холод"
+		name="Сожаление Греха",
+		tagString="Династический, Снаряд, Холод"
 	},
 	["Metadata/Items/Gems/SkillGemFreezeSupport"]={
 		gemFamily="Заморозка",
@@ -2178,7 +2805,7 @@ return {
 	["Metadata/Items/Gems/SkillGemFreezingSalvo"]={
 		gemType="Атака",
 		name="Замораживающий залп",
-		tagString="Область, Снаряд, Холод, Повторяемое",
+		tagString="Снаряд, Область, Холод, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemFreezingShards"]={
@@ -2186,26 +2813,37 @@ return {
 		name="Морозные осколки",
 		tagString="Снаряд, Холод, Повторяемое"
 	},
+	["Metadata/Items/Gems/SkillGemFreezingTrap"]={
+		gemType="Атака",
+		name="Замораживающая ловушка",
+		tagString="Активатор, Ловушка, Снаряд, Область, Холод, Помеха, Фрагмент"
+	},
 	["Metadata/Items/Gems/SkillGemFrenziedRiposteSupport"]={
-		gemFamily="Резкий ответ",
+		gemFamily="Яростное парирование",
 		gemType="Поддержка",
 		name="Яростное парирование",
 		tagString="Атака"
 	},
+	["Metadata/Items/Gems/SkillGemFrenzyOnDismemberSupport"]={
+		gemFamily="Яростное расчленение",
+		gemType="Поддержка",
+		name="Яростное расчленение",
+		tagString="Атака, Ближний бой, Физический"
+	},
 	["Metadata/Items/Gems/SkillGemFreshClipSupport"]={
 		gemFamily="Сменный магазин",
 		gemType="Поддержка",
-		name="Сменный магазин I"
+		name="Сменный магазин"
 	},
 	["Metadata/Items/Gems/SkillGemFreshClipSupportTwo"]={
 		gemFamily="Сменный магазин",
 		gemType="Поддержка",
-		name="Сменный магазин II"
+		name="Быстрый магазин"
 	},
 	["Metadata/Items/Gems/SkillGemFrostBolt"]={
 		gemType="Чары",
 		name="Морозный шар",
-		tagString="Область, Снаряд, Холод, Повторяемое"
+		tagString="Снаряд, Область, Холод, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemFrostBomb"]={
 		gemType="Чары",
@@ -2215,7 +2853,7 @@ return {
 	["Metadata/Items/Gems/SkillGemFrostDarts"]={
 		gemType="Чары",
 		name="Морозные иглы",
-		tagString="Область, Снаряд, Холод, Расплата, Повторяемое"
+		tagString="Снаряд, Область, Холод, Расплата, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemFrostWall"]={
 		gemType="Чары",
@@ -2236,24 +2874,29 @@ return {
 	["Metadata/Items/Gems/SkillGemFrozenLocus"]={
 		gemType="Атака",
 		name="Направленная заморозка",
-		tagString="Область, Ближний бой, Холод, Длится",
+		tagString="Ближний бой, Область, Холод, Длится",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemFrozenSpiteSupport"]={
 		gemFamily="Замёрзший гнев",
 		gemType="Поддержка",
 		name="Замёрзший гнев",
-		tagString="Область, Снаряд, Активатор, Холод"
+		tagString="Активатор, Снаряд, Область, Холод, Фрагмент"
 	},
 	["Metadata/Items/Gems/SkillGemFulmination"]={
 		gemType="Полож. эффект",
 		name="Громы и молнии",
 		tagString="Постоянное, Аура, Молния"
 	},
+	["Metadata/Items/Gems/SkillGemFungalTerrain"]={
+		gemType="Чары",
+		name="Грибная поросль",
+		tagString="Область, Физический, Длится, Помеха"
+	},
 	["Metadata/Items/Gems/SkillGemFuriousSlam"]={
 		gemType="Атака",
 		name="Яростный удар",
-		tagString="Превращение, Медведь, Область, Ближний бой, Мощный удар",
+		tagString="Превращение, Медведь, Ближний бой, Мощный удар, Область, Длится",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemFuturePast"]={
@@ -2266,11 +2909,21 @@ return {
 		name="Электризующее поле",
 		tagString="Чары, Область, Непрерывное, Молния, Длится, Цепь, Сфера"
 	},
-	["Metadata/Items/Gems/SkillGemGalvanicShards"]={
+	["Metadata/Items/Gems/SkillGemGalvanicRounds"]={
 		gemType="Атака",
-		name="Электризующие осколки",
-		tagString="Боеприпас, Снаряд, Молния, Цепь, Слияние",
+		name="Электризующие снаряды",
+		tagString="Боеприпас, Снаряд, Область, Молния",
 		weaponRequirements="Самострел"
+	},
+	["Metadata/Items/Gems/SkillGemGalvanisingBladesSupport"]={
+		gemFamily="Побуждающие клинки I",
+		gemType="Поддержка",
+		name="Побуждающие клинки I"
+	},
+	["Metadata/Items/Gems/SkillGemGalvanisingBladesSupportTwo"]={
+		gemFamily="Побуждающие клинки I",
+		gemType="Поддержка",
+		name="Побуждающие клинки II"
 	},
 	["Metadata/Items/Gems/SkillGemGambleshotSupport"]={
 		gemFamily="Выстрел наудачу",
@@ -2279,7 +2932,7 @@ return {
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemGarukhansResolveSupport"]={
-		gemFamily="Решимость Гарухан",
+		gemFamily="Финальный удар",
 		gemType="Поддержка",
 		name="Решимость Гарухан",
 		tagString="Династический, Атака, Условие"
@@ -2287,13 +2940,13 @@ return {
 	["Metadata/Items/Gems/SkillGemGasArrow"]={
 		gemType="Атака",
 		name="Газовая стрела",
-		tagString="Область, Снаряд, Огонь, Хаос, Длится, Повторяемое",
+		tagString="Снаряд, Область, Огонь, Хаос, Длится, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemGatheringStorm"]={
 		gemType="Атака",
 		name="Грядущая буря",
-		tagString="Область, Ближний бой, Молния, Длится, Поддерживаемое, Смещение",
+		tagString="Ближний бой, Область, Молния, Длится, Поддерживаемое, Смещение",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemGelidPalm"]={
@@ -2305,7 +2958,12 @@ return {
 	["Metadata/Items/Gems/SkillGemGeminiSurge"]={
 		gemType="Атака",
 		name="Всплеск Близнецов",
-		tagString="Область, Активатор, Холод, Огонь"
+		tagString="Активатор, Область, Холод, Огонь, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemGeyser"]={
+		gemType="Чары",
+		name="Гейзер",
+		tagString="Активатор, Область, Непрерывное, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemGhostDance"]={
 		gemType="Полож. эффект",
@@ -2315,19 +2973,19 @@ return {
 	["Metadata/Items/Gems/SkillGemGlacialBolt"]={
 		gemType="Атака",
 		name="Леденящий болт",
-		tagString="Область, Боеприпас, Снаряд, Холод, Длится",
+		tagString="Боеприпас, Снаряд, Область, Холод, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemGlacialCascade"]={
 		gemType="Атака",
 		name="Ледяной каскад",
-		tagString="Область, Ближний бой, Холод, Расплата",
+		tagString="Ближний бой, Область, Холод, Расплата",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemGlacialLance"]={
 		gemType="Атака",
 		name="Леденящее копьё",
-		tagString="Область, Снаряд, Холод, Длится, Повторяемое",
+		tagString="Снаряд, Область, Холод, Длится, Повторяемое",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemGlacierSupport"]={
@@ -2335,10 +2993,38 @@ return {
 		gemType="Поддержка",
 		name="Ледник"
 	},
+	["Metadata/Items/Gems/SkillGemGladiatorsProwess"]={
+		gemType="Атака",
+		name="Отвага гладиатора",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Парные мечи"
+	},
+	["Metadata/Items/Gems/SkillGemGloryOnKillSupport"]={
+		gemFamily="Славная резня",
+		gemType="Поддержка",
+		name="Славная резня"
+	},
 	["Metadata/Items/Gems/SkillGemGorgeSupport"]={
 		gemFamily="Пресыщение",
 		gemType="Поддержка",
 		name="Пресыщение"
+	},
+	["Metadata/Items/Gems/SkillGemGougeSupport"]={
+		gemFamily="Выкалывание",
+		gemType="Поддержка",
+		name="Выкалывание",
+		tagString="Атака, Активатор, Снаряд, Область, Физический, Фрагмент"
+	},
+	["Metadata/Items/Gems/SkillGemGravenStakes"]={
+		gemType="Атака",
+		name="Graven Stakes",
+		tagString="Боеприпас, Снаряд, Область, Физический",
+		weaponRequirements="Самострел"
+	},
+	["Metadata/Items/Gems/SkillGemGrimBargain"]={
+		gemType="Полож. эффект",
+		name="Мрачная сделка",
+		tagString="Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemGrimFeast"]={
 		gemType="Полож. эффект",
@@ -2350,34 +3036,58 @@ return {
 		name="Мрачные столпы",
 		tagString="Область, Холод, Длится, Кольцо"
 	},
+	["Metadata/Items/Gems/SkillGemGroundingRodSupport"]={
+		gemFamily="Заземляющий стержень",
+		gemType="Поддержка",
+		name="Заземляющий стержень",
+		tagString="Атака, Активатор, Область, Молния"
+	},
+	["Metadata/Items/Gems/SkillGemGrowingStormsSupport"]={
+		gemFamily="Расширенная область действия",
+		gemType="Поддержка",
+		name="Растущая буря",
+		tagString="Область, Буря"
+	},
 	["Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport"]={
 		gemFamily="Жертвенное подношение",
 		gemType="Поддержка",
 		name="Отсечение Гвателитзи",
 		tagString="Династический"
 	},
+	["Metadata/Items/Gems/SkillGemGuillotineDrop"]={
+		gemType="Атака",
+		name="Гильотина",
+		tagString="Ближний бой, Мощный удар, Область, Физический, Длится",
+		weaponRequirements="Любое боевое оружие"
+	},
 	["Metadata/Items/Gems/SkillGemHaemocrystalsSupport"]={
 		gemFamily="Гемокристаллы",
 		gemType="Поддержка",
 		name="Гемокристаллы",
-		tagString="Атака, Область, Активатор, Физический"
+		tagString="Атака, Активатор, Снаряд, Область, Физический, Фрагмент"
+	},
+	["Metadata/Items/Gems/SkillGemHaemorrhage"]={
+		gemType="Атака",
+		name="Кровоизлияние",
+		tagString="Меч, Ближний бой, Удар, Область, Физический, Расплата",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemHailstormRounds"]={
 		gemType="Атака",
 		name="Град снарядов",
-		tagString="Область, Боеприпас, Снаряд, Непрерывное, Холод",
+		tagString="Боеприпас, Снаряд, Область, Непрерывное, Холод",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemHammerOfTheGods"]={
 		gemType="Атака",
 		name="Молот богов",
-		tagString="Область, Ближний бой, Мощный удар, Длится, Условие",
+		tagString="Ближний бой, Мощный удар, Область, Длится, Условие",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemHandOfChayula"]={
 		gemType="Атака",
 		name="Длань Чаюлы",
-		tagString="Область, Ближний бой, Удар, Хаос, Мета-камень",
+		tagString="Ближний бой, Удар, Область, Хаос, Мета-камень",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemHarbingerOfMadness"]={
@@ -2395,7 +3105,7 @@ return {
 		gemFamily="Прочные тотемы",
 		gemType="Поддержка",
 		name="Забота Тахоа",
-		tagString="Династический, Тотем, Область, Активатор, Физический"
+		tagString="Династический, Тотем, Активатор, Область, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemHardyTotemsSupportTwo"]={
 		gemFamily="Прочные тотемы",
@@ -2407,7 +3117,7 @@ return {
 		gemFamily="Проклятая земля",
 		gemType="Поддержка",
 		name="Взрыв Хайоши",
-		tagString="Династический, Чары, Область, Активатор, Физический, Молния, Холод, Огонь, Хаос, Проклятие"
+		tagString="Династический, Чары, Активатор, Область, Физический, Молния, Холод, Огонь, Хаос, Проклятие"
 	},
 	["Metadata/Items/Gems/SkillGemHealingRunesSupport"]={
 		gemFamily="Исцеляющие руны",
@@ -2449,7 +3159,7 @@ return {
 		tagString="Атака"
 	},
 	["Metadata/Items/Gems/SkillGemHeightenedChargesSupport"]={
-		gemFamily="Удвоение",
+		gemFamily="Возвышенные заряды",
 		gemType="Поддержка",
 		name="Возвышенные заряды"
 	},
@@ -2466,15 +3176,21 @@ return {
 		tagString="Династический, Полож. эффект, Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemHeraldOfAsh"]={
-		gemType="Полож. эффект",
+		gemType="Атака",
 		name="Вестник пепла",
-		tagString="Постоянное, Область, Огонь, Длится, Вестник",
+		tagString="Полож. эффект, Постоянное, Область, Огонь, Вестник",
 		weaponRequirements="Любое боевое оружие"
 	},
 	["Metadata/Items/Gems/SkillGemHeraldOfBlood"]={
 		gemType="Полож. эффект",
 		name="Вестник крови",
 		tagString="Атака, Постоянное, Область, Физический, Вестник, Расплата",
+		weaponRequirements="Любое боевое оружие"
+	},
+	["Metadata/Items/Gems/SkillGemHeraldOfChayula"]={
+		gemType="Полож. эффект",
+		name="Вестник Чаюлы",
+		tagString="Атака, Постоянное, Область, Хаос, Вестник, Расплата",
 		weaponRequirements="Любое боевое оружие"
 	},
 	["Metadata/Items/Gems/SkillGemHeraldOfIce"]={
@@ -2532,7 +3248,7 @@ return {
 	["Metadata/Items/Gems/SkillGemHisWinnowingFlame"]={
 		gemType="Чары",
 		name="Его овеивающее пламя",
-		tagString="Область, Активатор, Огонь, Расплата"
+		tagString="Активатор, Область, Огонь, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemHitAndRunSupport"]={
 		gemFamily="Удар с разбега",
@@ -2555,19 +3271,29 @@ return {
 	["Metadata/Items/Gems/SkillGemHollowResonance"]={
 		gemType="Атака",
 		name="Полый резонанс",
-		tagString="Область, Активатор",
+		tagString="Активатор, Область",
 		weaponRequirements="Любое боевое оружие ближнего боя, кроме талисманов"
 	},
 	["Metadata/Items/Gems/SkillGemHollowShell"]={
 		gemType="Чары",
 		name="Пустая оболочка",
-		tagString="Полож. эффект, Область, Кольцо"
+		tagString="Полож. эффект, Область, Длится, Кольцо"
 	},
 	["Metadata/Items/Gems/SkillGemHolyDescentSupport"]={
 		gemFamily="Священное сошествие",
 		gemType="Поддержка",
 		name="Священное сошествие",
 		tagString="Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemHolyflameLink"]={
+		gemType="Связь",
+		name="Священно-пламенная связь",
+		tagString="Чары, Полож. эффект, Огонь, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemHonourboundBlade"]={
+		gemType="Атака",
+		name="Honourbound Blade",
+		tagString="Активатор, Ближний бой, Область"
 	},
 	["Metadata/Items/Gems/SkillGemHourglassSupport"]={
 		gemFamily="Дарует перезарядку",
@@ -2583,24 +3309,30 @@ return {
 	["Metadata/Items/Gems/SkillGemHyenaCackle"]={
 		gemType="Приспешник",
 		name="Хохочущие спутники",
-		tagString="Компаньон, Постоянное, Физический"
+		tagString="Компаньон, Постоянное, Физический, Стая"
+	},
+	["Metadata/Items/Gems/SkillGemHyrrisDrawSupport"]={
+		gemFamily="Дополнительные снаряды",
+		gemType="Поддержка",
+		name="Натяг Хайрри",
+		tagString="Династический, Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemIceBiteSupport"]={
 		gemFamily="Укус льда",
 		gemType="Поддержка",
 		name="Укус льда I",
-		tagString="Боевой клич, Холод, Длится"
+		tagString="Боевой клич, Полож. эффект, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemIceBiteSupportTwo"]={
 		gemFamily="Укус льда",
 		gemType="Поддержка",
 		name="Укус льда II",
-		tagString="Боевой клич, Холод, Длится"
+		tagString="Боевой клич, Полож. эффект, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemIceFragments"]={
 		gemType="Атака",
 		name="Куски льда",
-		tagString="Область, Снаряд, Активатор, Холод"
+		tagString="Активатор, Снаряд, Область, Холод, Фрагмент"
 	},
 	["Metadata/Items/Gems/SkillGemIceNova"]={
 		gemType="Чары",
@@ -2610,7 +3342,7 @@ return {
 	["Metadata/Items/Gems/SkillGemIceShards"]={
 		gemType="Атака",
 		name="Ледяные осколки",
-		tagString="Область, Боеприпас, Снаряд, Непрерывное, Холод, Помеха",
+		tagString="Боеприпас, Снаряд, Область, Непрерывное, Холод, Длится, Помеха",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemIceShot"]={
@@ -2622,13 +3354,13 @@ return {
 	["Metadata/Items/Gems/SkillGemIceStrike"]={
 		gemType="Атака",
 		name="Ледяной удар",
-		tagString="Область, Ближний бой, Удар, Холод",
+		tagString="Ближний бой, Удар, Область, Холод",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemIceTippedArrows"]={
 		gemType="Чары",
 		name="Льдистые стрелы",
-		tagString="Атака, Полож. эффект, Область, Снаряд, Активатор, Холод, Длится",
+		tagString="Атака, Полож. эффект, Активатор, Снаряд, Область, Холод, Длится, Фрагмент",
 		weaponRequirements="Копьё, Лук"
 	},
 	["Metadata/Items/Gems/SkillGemIcestorm"]={
@@ -2641,6 +3373,11 @@ return {
 		gemType="Поддержка",
 		name="Сосулька"
 	},
+	["Metadata/Items/Gems/SkillGemIdleHands"]={
+		gemType="Полож. эффект",
+		name="Свободные руки",
+		tagString="Постоянное"
+	},
 	["Metadata/Items/Gems/SkillGemIgniteDurationSupport"]={
 		gemFamily="Вечное пламя",
 		gemType="Поддержка",
@@ -2648,9 +3385,9 @@ return {
 		tagString="Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemIgniteDurationSupportThree"]={
-		gemFamily="Вечное пламя",
+		gemFamily="Пекло",
 		gemType="Поддержка",
-		name="Вечное пламя III",
+		name="Пекло",
 		tagString="Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo"]={
@@ -2681,13 +3418,13 @@ return {
 		gemFamily="Жертвенность",
 		gemType="Поддержка",
 		name="Жертвенность",
-		tagString="Огонь, Расплата"
+		tagString="Огонь, Длится, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemImpactShockwaveSupport"]={
 		gemFamily="Ударная волна",
 		gemType="Поддержка",
 		name="Ударная волна",
-		tagString="Атака, Область, Ближний бой, Удар"
+		tagString="Атака, Ближний бой, Удар, Область"
 	},
 	["Metadata/Items/Gems/SkillGemImpaleSupport"]={
 		gemFamily="Прокол",
@@ -2695,11 +3432,35 @@ return {
 		name="Прокол",
 		tagString="Атака, Физический"
 	},
+	["Metadata/Items/Gems/SkillGemImpalingBladeSupport"]={
+		gemFamily="Прокалывающий клинок",
+		gemType="Поддержка",
+		name="Прокалывающий клинок I",
+		tagString="Атака, Активатор, Ближний бой, Удар, Область"
+	},
+	["Metadata/Items/Gems/SkillGemImpalingBladeSupportThree"]={
+		gemFamily="Прокалывающий клинок",
+		gemType="Поддержка",
+		name="Прокалывающий клинок III",
+		tagString="Атака, Активатор, Ближний бой, Удар, Область"
+	},
+	["Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo"]={
+		gemFamily="Прокалывающий клинок",
+		gemType="Поддержка",
+		name="Прокалывающий клинок II",
+		tagString="Атака, Активатор, Ближний бой, Удар, Область"
+	},
 	["Metadata/Items/Gems/SkillGemImpendingDoomSupport"]={
 		gemFamily="Обречённость",
 		gemType="Поддержка",
 		name="Обречённость",
-		tagString="Чары, Область, Активатор, Хаос"
+		tagString="Чары, Активатор, Область, Хаос"
+	},
+	["Metadata/Items/Gems/SkillGemImpendingDoomTwoSupport"]={
+		gemFamily="Обречённость",
+		gemType="Поддержка",
+		name="Надвигающийся рок",
+		tagString="Чары, Активатор, Область, Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemImpurity"]={
 		gemType="Полож. эффект",
@@ -2709,7 +3470,7 @@ return {
 	["Metadata/Items/Gems/SkillGemIncendiaryShot"]={
 		gemType="Атака",
 		name="Поджигающий выстрел",
-		tagString="Область, Боеприпас, Снаряд, Огонь, Слияние",
+		tagString="Боеприпас, Снаряд, Область, Огонь, Слияние",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemIncinerate"]={
@@ -2746,12 +3507,18 @@ return {
 	["Metadata/Items/Gems/SkillGemInevitableCriticalsSupport"]={
 		gemFamily="Неотвратимые критические удары",
 		gemType="Поддержка",
-		name="Неотвратимые критические удары I"
+		name="Неотвратимые критические удары"
 	},
 	["Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo"]={
 		gemFamily="Неотвратимые критические удары",
 		gemType="Поддержка",
 		name="Неотвратимые критические удары II"
+	},
+	["Metadata/Items/Gems/SkillGemInfernalEmpowermentSupport"]={
+		gemFamily="Адское улучшение",
+		gemType="Поддержка",
+		name="Адское улучшение",
+		tagString="Атака, Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemInfernalLegionSupport"]={
 		gemFamily="Пылающий легион",
@@ -2771,10 +3538,21 @@ return {
 		name="Пылающий легион II",
 		tagString="Приспешник, Область, Огонь"
 	},
+	["Metadata/Items/Gems/SkillGemInfernalStep"]={
+		gemType="Атака",
+		name="Адский шаг",
+		tagString="Меч, Ближний бой, Удар, Область, Огонь",
+		weaponRequirements="Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemInfernallCry"]={
-		gemType="Боевой клич",
+		gemType="Атака",
 		name="Клич преисподней",
-		tagString="Область, Активатор, Огонь, Длится, Кольцо"
+		tagString="Боевой клич, Активатор, Область, Огонь, Длится, Кольцо"
+	},
+	["Metadata/Items/Gems/SkillGemInfusionInhibitionSupport"]={
+		gemFamily="Ингибитор насыщения",
+		gemType="Поддержка",
+		name="Ингибитор насыщения"
 	},
 	["Metadata/Items/Gems/SkillGemInnervateSupport"]={
 		gemFamily="Возбуждение",
@@ -2788,27 +3566,54 @@ return {
 		name="Интенсивная агония",
 		tagString="Чары, Длится"
 	},
+	["Metadata/Items/Gems/SkillGemIntimidate"]={
+		gemType="Боевой клич",
+		name="Устрашение",
+		tagString="Атака, Активатор, Ближний бой, Область, Кольцо"
+	},
 	["Metadata/Items/Gems/SkillGemIntoTheBreach"]={
 		gemType="Полож. эффект",
 		name="Проход в Разлом",
 		tagString="Постоянное, Сгусток"
+	},
+	["Metadata/Items/Gems/SkillGemIntoTheShadows"]={
+		gemType="Чары",
+		name="Укрытие в тенях",
+		tagString="Активатор, Область, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemIronWard"]={
 		gemType="Полож. эффект",
 		name="Железный барьер",
 		tagString="Постоянное, Область, Физический, Кольцо"
 	},
+	["Metadata/Items/Gems/SkillGemIzarosPrototype"]={
+		gemType="Тотем",
+		name="Прототип Изаро",
+		tagString="Область, Длится, Кольцо"
+	},
+	["Metadata/Items/Gems/SkillGemJaggedEdge"]={
+		gemType="Полож. эффект",
+		name="Зазубренная кромка",
+		tagString="Постоянное, Длится",
+		weaponRequirements="Любое боевое оружие ближнего боя"
+	},
 	["Metadata/Items/Gems/SkillGemJaggedGroundSupport"]={
 		gemFamily="Вздыбленная земля",
 		gemType="Поддержка",
-		name="Вздыбленная земля I",
-		tagString="Атака, Область, Ближний бой, Мощный удар, Длится"
+		name="Вздыбленная земля",
+		tagString="Атака, Ближний бой, Мощный удар, Область, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo"]={
 		gemFamily="Вздыбленная земля",
 		gemType="Поддержка",
-		name="Вздыбленная земля II",
-		tagString="Атака, Область, Ближний бой, Мощный удар, Длится"
+		name="Тектоническая земля",
+		tagString="Атака, Ближний бой, Мощный удар, Область, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemJaggedGroundThreeSupport"]={
+		gemFamily="Вздыбленная земля",
+		gemType="Поддержка",
+		name="Неустойчивая земля",
+		tagString="Атака, Ближний бой, Мощный удар"
 	},
 	["Metadata/Items/Gems/SkillGemKalisasCrescendoSupport"]={
 		gemFamily="Крещендо Калисы",
@@ -2831,8 +3636,14 @@ return {
 	["Metadata/Items/Gems/SkillGemKillingPalm"]={
 		gemType="Атака",
 		name="Смертельная длань",
-		tagString="Область, Ближний бой, Удар, Физический",
+		tagString="Ближний бой, Удар, Область, Физический",
 		weaponRequirements="Боевой посох"
+	},
+	["Metadata/Items/Gems/SkillGemKineticOverload"]={
+		gemType="Атака",
+		name="Кинетическая перегрузка",
+		tagString="Ближний бой, Область, Физический, Поддерживаемое",
+		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemKnockbackSupport"]={
 		gemFamily="Отбрасывание",
@@ -2843,7 +3654,7 @@ return {
 		gemFamily="Воздушная волна",
 		gemType="Поддержка",
 		name="Воздушная волна",
-		tagString="Область, Активатор"
+		tagString="Активатор, Область"
 	},
 	["Metadata/Items/Gems/SkillGemKulemaksDominionSupport"]={
 		gemFamily="Господство Кулемака",
@@ -2852,7 +3663,7 @@ return {
 		tagString="Династический"
 	},
 	["Metadata/Items/Gems/SkillGemKurgalsLeashSupport"]={
-		gemFamily="Чернокровные",
+		gemFamily="Поводок Каргала",
 		gemType="Поддержка",
 		name="Поводок Каргала",
 		tagString="Династический, Приспешник, Хаос"
@@ -2883,13 +3694,18 @@ return {
 	["Metadata/Items/Gems/SkillGemLeapSlam"]={
 		gemType="Атака",
 		name="Наскок",
-		tagString="Область, Ближний бой, Мощный удар, Смещение, Расплата",
+		tagString="Ближний бой, Мощный удар, Область, Смещение, Расплата",
 		weaponRequirements="Одноручная булава, Двуручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemLeechBearer"]={
+		gemType="Полож. эффект",
+		name="Вместилище крови",
+		tagString="Постоянное, Область, Физический, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemLeylines"]={
 		gemType="Полож. эффект",
 		name="Силовые линии",
-		tagString="Постоянное, Область, Длится"
+		tagString="Постоянное, Область"
 	},
 	["Metadata/Items/Gems/SkillGemLifeFlaskSupport"]={
 		gemFamily="Щедрость",
@@ -2919,10 +3735,15 @@ return {
 		gemType="Поддержка",
 		name="Вытягивание жизни"
 	},
+	["Metadata/Items/Gems/SkillGemLightlessStalker"]={
+		gemType="Чары",
+		name="Lightless Stalker",
+		tagString="Приспешник, Постоянное, Активатор, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemLightningArrow"]={
 		gemType="Атака",
 		name="Стрела молнии",
-		tagString="Область, Снаряд, Молния, Цепь, Повторяемое",
+		tagString="Снаряд, Область, Молния, Цепь, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemLightningBolt"]={
@@ -2933,7 +3754,7 @@ return {
 	["Metadata/Items/Gems/SkillGemLightningConduit"]={
 		gemType="Чары",
 		name="Проводник молнии",
-		tagString="Область, Молния"
+		tagString="Область, Молния, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemLightningExposureSupport"]={
 		gemFamily="Восприимчивость к молнии",
@@ -2941,34 +3762,38 @@ return {
 		name="Восприимчивость к молнии",
 		tagString="Молния, Длится"
 	},
+	["Metadata/Items/Gems/SkillGemLightningInhibitionSupport"]={
+		gemFamily="Ингибитор насыщения",
+		gemType="Поддержка",
+		name="Ингибитор молнии",
+		tagString="Молния"
+	},
 	["Metadata/Items/Gems/SkillGemLightningMasterySupport"]={
 		gemFamily="Мастерство",
 		gemType="Поддержка",
 		name="Мастерство молнии",
 		tagString="Молния"
 	},
-	["Metadata/Items/Gems/SkillGemLightningPenetrationSupport"]={
-		gemFamily="Пронизывающие молнии",
-		gemType="Поддержка",
-		name="Пронизывающие молнии",
-		tagString="Молния"
-	},
 	["Metadata/Items/Gems/SkillGemLightningRod"]={
 		gemType="Атака",
 		name="Громоотвод",
-		tagString="Область, Снаряд, Непрерывное, Молния, Длится, Повторяемое",
+		tagString="Снаряд, Область, Непрерывное, Молния, Длится, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemLightningSpear"]={
 		gemType="Атака",
 		name="Копьё молнии",
-		tagString="Область, Снаряд, Молния, Повторяемое",
+		tagString="Снаряд, Область, Молния, Повторяемое",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemLightningWarp"]={
 		gemType="Чары",
 		name="Грозовой переход",
 		tagString="Область, Молния, Длится, Сгусток, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemLiguriumSelfSacrifice"]={
+		gemType="Полож. эффект",
+		name="Самопожертвование"
 	},
 	["Metadata/Items/Gems/SkillGemLingeringIllusion"]={
 		gemType="Полож. эффект",
@@ -2983,14 +3808,14 @@ return {
 	["Metadata/Items/Gems/SkillGemLivingLightningSupport"]={
 		gemFamily="Живая молния",
 		gemType="Поддержка",
-		name="Живая молния",
-		tagString="Приспешник, Активатор, Молния, Длится"
+		name="Живая молния I",
+		tagString="Чары, Атака, Активатор, Ближний бой, Молния, Длится, Цепь"
 	},
 	["Metadata/Items/Gems/SkillGemLivingLightningSupportTwo"]={
 		gemFamily="Живая молния",
 		gemType="Поддержка",
 		name="Живая молния II",
-		tagString="Приспешник, Активатор, Молния, Длится"
+		tagString="Чары, Атака, Активатор, Ближний бой, Молния, Длится, Цепь"
 	},
 	["Metadata/Items/Gems/SkillGemLockdownSupport"]={
 		gemFamily="Обездвиживание",
@@ -3016,13 +3841,25 @@ return {
 	["Metadata/Items/Gems/SkillGemLunarAssault"]={
 		gemType="Атака",
 		name="Лунное нападение",
-		tagString="Превращение, Волколак, Область, Ближний бой, Удар, Холод",
+		tagString="Превращение, Волколак, Ближний бой, Удар, Область, Холод",
 		weaponRequirements="Талисман"
+	},
+	["Metadata/Items/Gems/SkillGemLunarBombardmentSupport"]={
+		gemFamily="Лунная бомбардировка",
+		gemType="Поддержка",
+		name="Лунная бомбардировка",
+		tagString="Атака, Активатор, Область, Холод"
+	},
+	["Metadata/Items/Gems/SkillGemLundarasGaleSupport"]={
+		gemFamily="Порыв Лундары",
+		gemType="Поддержка",
+		name="Порыв Лундары",
+		tagString="Чары, Активатор, Снаряд, Область, Физический, Длится, Ветер, Буря"
 	},
 	["Metadata/Items/Gems/SkillGemMagmaBarrier"]={
 		gemType="Полож. эффект",
 		name="Магматический барьер",
-		tagString="Атака, Постоянное, Область, Ближний бой, Активатор, Огонь",
+		tagString="Атака, Постоянное, Активатор, Ближний бой, Область, Огонь",
 		weaponRequirements="Любой щит"
 	},
 	["Metadata/Items/Gems/SkillGemMagneticRemnantsSupport"]={
@@ -3033,7 +3870,7 @@ return {
 	["Metadata/Items/Gems/SkillGemMagneticSalvo"]={
 		gemType="Атака",
 		name="Магнетический залп",
-		tagString="Область, Снаряд, Молния",
+		tagString="Снаряд, Область, Молния",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemMagnifiedAreaSupport"]={
@@ -3064,6 +3901,12 @@ return {
 		name="Злость",
 		tagString="Постоянное, Аура, Длится"
 	},
+	["Metadata/Items/Gems/SkillGemMaligarosPerfection"]={
+		gemType="Атака",
+		name="Извлечение Малигаро",
+		tagString="Снаряд, Область, Физический, Поддерживаемое",
+		weaponRequirements="Любое боевое оружие"
+	},
 	["Metadata/Items/Gems/SkillGemManaDrain"]={
 		gemType="Чары",
 		name="Вытягивание маны"
@@ -3072,7 +3915,13 @@ return {
 		gemFamily="Вспышка маны",
 		gemType="Поддержка",
 		name="Вспышка маны",
-		tagString="Чары, Область, Активатор, Огонь"
+		tagString="Чары, Атака, Активатор, Область, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemManaFlareTwoSupport"]={
+		gemFamily="Вспышка маны",
+		gemType="Поддержка",
+		name="Взрыв маны",
+		tagString="Чары, Атака, Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemManaFlaskSupport"]={
 		gemFamily="Щедрость",
@@ -3113,15 +3962,15 @@ return {
 		weaponRequirements="Любое боевое оружие ближнего боя"
 	},
 	["Metadata/Items/Gems/SkillGemMantraOfDestruction"]={
-		gemType="Полож. эффект",
+		gemType="Чары",
 		name="Мантра разрушения",
-		tagString="Хаос, Длится, Условие",
+		tagString="Полож. эффект, Хаос, Условие",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemMarkForDeathSupport"]={
 		gemFamily="Метка смерти",
 		gemType="Поддержка",
-		name="Метка смерти",
+		name="Метка смерти I",
 		tagString="Метка, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemMarkForDeathSupportTwo"]={
@@ -3133,7 +3982,7 @@ return {
 	["Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport"]={
 		gemFamily="Метка вытягивания",
 		gemType="Поддержка",
-		name="Метка вытягивания",
+		name="Метка вытягивания I",
 		tagString="Метка"
 	},
 	["Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo"]={
@@ -3158,6 +4007,12 @@ return {
 		gemFamily="Свирепость",
 		gemType="Поддержка",
 		name="Неистовство Медведя",
+		tagString="Династический, Атака, Ближний бой"
+	},
+	["Metadata/Items/Gems/SkillGemMeginordsPrideSupport"]={
+		gemFamily="Гордость Мегинорда",
+		gemType="Поддержка",
+		name="Гордость Мегинорда",
 		tagString="Династический, Атака, Ближний бой"
 	},
 	["Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport"]={
@@ -3247,19 +4102,25 @@ return {
 	["Metadata/Items/Gems/SkillGemMoltenBlast"]={
 		gemType="Атака",
 		name="Магмовый взрыв",
-		tagString="Область, Снаряд, Огонь",
+		tagString="Снаряд, Область, Огонь",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemMoltenCrash"]={
 		gemType="Атака",
 		name="Расплавленное сокрушение",
-		tagString="Превращение, Медведь, Область, Ближний бой, Мощный удар, Смещение",
+		tagString="Превращение, Медведь, Ближний бой, Мощный удар, Область, Огонь, Длится, Смещение",
 		weaponRequirements="Талисман"
+	},
+	["Metadata/Items/Gems/SkillGemMoltenForge"]={
+		gemType="Атака",
+		name="Расплавленная кузница",
+		tagString="Активатор, Ближний бой, Мощный удар, Область, Непрерывное, Огонь, Длится",
+		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemMoltenShower"]={
 		gemType="Атака",
 		name="Расплавленный ливень",
-		tagString="Область, Снаряд, Активатор, Огонь"
+		tagString="Активатор, Снаряд, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemMomentumSupport"]={
 		gemFamily="Разбег",
@@ -3284,6 +4145,22 @@ return {
 		tagString="Граната, Длится, Мета-камень",
 		weaponRequirements="Самострел"
 	},
+	["Metadata/Items/Gems/SkillGemMountainsWake"]={
+		gemType="Атака",
+		name="Пробуждение горы",
+		tagString="Активатор, Ближний бой, Мощный удар, Область, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemMountedCharge"]={
+		gemType="Знамя",
+		name="Колесница освободителя",
+		tagString="Атака, Ближний бой, Область, Физический, Длится, Поддерживаемое, Смещение, Условие"
+	},
+	["Metadata/Items/Gems/SkillGemMultiTrapSupport"]={
+		gemFamily="Дополнительные ловушки",
+		gemType="Поддержка",
+		name="Дополнительные ловушки",
+		tagString="Ловушка"
+	},
 	["Metadata/Items/Gems/SkillGemMultishotSupport"]={
 		gemFamily="Дополнительные снаряды",
 		gemType="Поддержка",
@@ -3299,8 +4176,13 @@ return {
 	["Metadata/Items/Gems/SkillGemMusterSupport"]={
 		gemFamily="Сборище",
 		gemType="Поддержка",
-		name="Сборище",
-		tagString="Приспешник"
+		name="Сборище"
+	},
+	["Metadata/Items/Gems/SkillGemMutewindTempest"]={
+		gemType="Атака",
+		name="Буря снежных вершин",
+		tagString="Активатор, Ближний бой, Область, Холод, Длится",
+		weaponRequirements="Любое боевое оружие ближнего боя, кроме талисманов"
 	},
 	["Metadata/Items/Gems/SkillGemMysticismSupport"]={
 		gemFamily="Мистицизм",
@@ -3320,11 +4202,23 @@ return {
 		name="Нейронная перегрузка",
 		tagString="Молния"
 	},
+	["Metadata/Items/Gems/SkillGemNgamahusFireSupport"]={
+		gemFamily="Кулак войны",
+		gemType="Поддержка",
+		name="Огонь Нгамаху",
+		tagString="Династический, Чары, Огонь"
+	},
 	["Metadata/Items/Gems/SkillGemNightfallShieldThrow"]={
 		gemType="Атака",
 		name="Парящая полночь",
-		tagString="Область, Ближний бой, Мощный удар, Снаряд, Физический, Холод, Смещение",
+		tagString="Ближний бой, Мощный удар, Снаряд, Область, Физический, Холод, Смещение",
 		weaponRequirements="Любой щит"
+	},
+	["Metadata/Items/Gems/SkillGemNightmare"]={
+		gemType="Атака",
+		name="Кошмар",
+		tagString="Ближний бой, Удар, Область, Длится, Условие",
+		weaponRequirements="Кинжал"
 	},
 	["Metadata/Items/Gems/SkillGemNimbleReloadSupport"]={
 		gemFamily="Ловкая перезарядка",
@@ -3335,7 +4229,7 @@ return {
 	["Metadata/Items/Gems/SkillGemNovaProjectilesSupport"]={
 		gemFamily="Кольцо снарядов",
 		gemType="Поддержка",
-		name="Кольцо снарядов I",
+		name="Кольцо снарядов",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport"]={
@@ -3344,23 +4238,33 @@ return {
 		name="Кольцо снарядов II",
 		tagString="Снаряд"
 	},
+	["Metadata/Items/Gems/SkillGemNullTrap"]={
+		gemType="Атака",
+		name="Ловушка пустоты",
+		tagString="Активатор, Ловушка, Область, Хаос, Длится, Сгусток, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemOakswornFlame"]={
+		gemType="Полож. эффект",
+		name="Пламя Старого дуба",
+		tagString="Постоянное, Область, Огонь"
+	},
 	["Metadata/Items/Gems/SkillGemOilBarrage"]={
 		gemType="Атака",
 		name="Масляная очередь",
-		tagString="Превращение, Виверна, Область, Снаряд, Непрерывное, Поддерживаемое",
+		tagString="Превращение, Виверна, Снаряд, Область, Непрерывное, Длится, Поддерживаемое",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemOilGrenade"]={
 		gemType="Атака",
 		name="Масляная граната",
-		tagString="Область, Снаряд, Граната, Огонь, Длится",
+		tagString="Снаряд, Область, Граната, Огонь, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemOisinsOathSupport"]={
 		gemFamily="Похищение маны",
 		gemType="Поддержка",
 		name="Клятва Исина",
-		tagString="Династический, Чары"
+		tagString="Династический"
 	},
 	["Metadata/Items/Gems/SkillGemOlrothsConvictionSupport"]={
 		gemFamily="Убеждённость Олрота",
@@ -3374,6 +4278,18 @@ return {
 		name="Гордыня Олрота",
 		tagString="Династический"
 	},
+	["Metadata/Items/Gems/SkillGemOpenWoundSupport"]={
+		gemFamily="Открытая рана",
+		gemType="Поддержка",
+		name="Открытая рана",
+		tagString="Физический"
+	},
+	["Metadata/Items/Gems/SkillGemOpenWoundSupportTwo"]={
+		gemFamily="Открытая рана",
+		gemType="Поддержка",
+		name="Открытая рана II",
+		tagString="Физический"
+	},
 	["Metadata/Items/Gems/SkillGemOpeningMoveSupport"]={
 		gemFamily="Первый ход",
 		gemType="Поддержка",
@@ -3384,10 +4300,16 @@ return {
 		name="Сфера бурь",
 		tagString="Область, Непрерывное, Молния, Длится, Цепь, Сфера, Сгусток, Повторяемое"
 	},
-	["Metadata/Items/Gems/SkillGemOverchargeSupport"]={
-		gemFamily="Перегрузка",
+	["Metadata/Items/Gems/SkillGemOverchannelSupport"]={
+		gemFamily="Переподдержание",
 		gemType="Поддержка",
-		name="Перегрузка",
+		name="Переподдержание",
+		tagString="Активатор, Поддерживаемое"
+	},
+	["Metadata/Items/Gems/SkillGemOverchargeSupport"]={
+		gemFamily="Усиление",
+		gemType="Поддержка",
+		name="Переусиление",
 		tagString="Молния"
 	},
 	["Metadata/Items/Gems/SkillGemOverextendSupport"]={
@@ -3395,6 +4317,12 @@ return {
 		gemType="Поддержка",
 		name="Перенапряжение",
 		tagString="Атака"
+	},
+	["Metadata/Items/Gems/SkillGemOverpoweringFurySupport"]={
+		gemFamily="Одолевающая ярость",
+		gemType="Поддержка",
+		name="Одолевающая ярость",
+		tagString="Боевой клич, Физический, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemOverreachSupport"]={
 		gemFamily="Расширенная область действия",
@@ -3413,9 +4341,33 @@ return {
 		tagString="Полож. эффект, Область, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemParry"]={
-		gemType="Атака",
+		gemType="Блокирование",
 		name="Парирование",
-		tagString="Ближний бой, Физический, Длится, Поддерживаемое"
+		tagString="Атака, Ближний бой, Область, Физический, Длится, Поддерживаемое"
+	},
+	["Metadata/Items/Gems/SkillGemParryArmourBreakSupport"]={
+		gemFamily="Разбивающее парирование",
+		gemType="Поддержка",
+		name="Разбивающее парирование",
+		tagString="Физический"
+	},
+	["Metadata/Items/Gems/SkillGemParryDagger"]={
+		gemType="Блокирование",
+		name="Парирование",
+		tagString="Атака, Ближний бой, Область, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemParrySword"]={
+		gemType="Блокирование",
+		name="Парирование",
+		tagString="Атака, Меч, Ближний бой, Область, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemParrySwordTwoHand"]={
+		gemType="Блокирование",
+		name="Парирование",
+		tagString="Атака, Меч, Ближний бой, Область, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemPayloadSupport"]={
 		gemFamily="Боезаряд",
@@ -3423,16 +4375,28 @@ return {
 		name="Боезаряд",
 		tagString="Граната"
 	},
+	["Metadata/Items/Gems/SkillGemPerfectDraw"]={
+		gemType="Атака",
+		name="Идеальный натяг",
+		tagString="Меч, Ближний бой, Область, Хаос, Поддерживаемое, Смещение",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemPerfectEnduranceSupport"]={
 		gemFamily="Исключительная выносливость",
 		gemType="Поддержка",
 		name="Исключительная выносливость",
 		tagString="Поддерживаемое"
 	},
+	["Metadata/Items/Gems/SkillGemPerfectSquall"]={
+		gemType="Атака",
+		name="Идеальный шквал",
+		tagString="Снаряд, Область, Непрерывное, Длится, Поддерживаемое, Повторяемое, Ветер",
+		weaponRequirements="Лук"
+	},
 	["Metadata/Items/Gems/SkillGemPerfectStrike"]={
 		gemType="Атака",
 		name="Совершенный удар",
-		tagString="Область, Ближний бой, Удар, Огонь, Поддерживаемое",
+		tagString="Ближний бой, Удар, Область, Огонь, Поддерживаемое",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemPerfectionSupport"]={
@@ -3440,10 +4404,16 @@ return {
 		gemType="Поддержка",
 		name="Совершенство"
 	},
+	["Metadata/Items/Gems/SkillGemPerforate"]={
+		gemType="Атака",
+		name="Перфорация",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Физический, Длится",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemPermafrostBolts"]={
 		gemType="Атака",
 		name="Болты вечной мерзлоты",
-		tagString="Область, Боеприпас, Снаряд, Холод, Слияние",
+		tagString="Боеприпас, Снаряд, Область, Холод, Слияние",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemPerpetualCharge"]={
@@ -3466,10 +4436,16 @@ return {
 		gemType="Поддержка",
 		name="Постоянная земля II"
 	},
+	["Metadata/Items/Gems/SkillGemPestilentVolley"]={
+		gemType="Атака",
+		name="Моровой залп",
+		tagString="Снаряд, Область, Хаос, Длится, Расплата",
+		weaponRequirements="Кинжал"
+	},
 	["Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer"]={
 		gemType="Атака",
 		name="Фантомная стрела",
-		tagString="Область, Снаряд, Огонь, Длится, Повторяемое",
+		tagString="Снаряд, Область, Огонь, Длится, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemPhysicalMasterySupport"]={
@@ -3505,7 +4481,7 @@ return {
 	["Metadata/Items/Gems/SkillGemPinSupport"]={
 		gemFamily="Пригвождение",
 		gemType="Поддержка",
-		name="Пригвождение I",
+		name="Пригвождение",
 		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemPinSupportThree"]={
@@ -3525,6 +4501,12 @@ return {
 		name="Вершина мощи",
 		tagString="Полож. эффект, Молния, Холод, Огонь, Длится, Условие"
 	},
+	["Metadata/Items/Gems/SkillGemPinnedSupport"]={
+		gemFamily="Пригвождён",
+		gemType="Поддержка",
+		name="Пригвождённость",
+		tagString="Физический"
+	},
 	["Metadata/Items/Gems/SkillGemPinpointCritical"]={
 		gemFamily="Точечные критические удары",
 		gemType="Поддержка",
@@ -3535,23 +4517,41 @@ return {
 		name="Носитель чумы",
 		tagString="Постоянное, Область, Физический, Хаос, Кольцо"
 	},
+	["Metadata/Items/Gems/SkillGemPlannedFuseSupport"]={
+		gemFamily="Длинный запал",
+		gemType="Поддержка",
+		name="Ручной взрыватель",
+		tagString="Граната"
+	},
 	["Metadata/Items/Gems/SkillGemPlasmaBlast"]={
 		gemType="Атака",
 		name="Плазменный заряд",
-		tagString="Область, Боеприпас, Снаряд, Молния, Поддерживаемое",
+		tagString="Боеприпас, Снаряд, Область, Молния, Поддерживаемое",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefault1HMace"]={
 		gemType="Атака",
 		name="Удар булавой",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Одноручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemPlayerDefault1HSword"]={
+		gemType="Атака",
+		name="Удар мечом",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится",
+		weaponRequirements="Одноручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefault2HMace"]={
 		gemType="Атака",
 		name="Удар булавой",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Двуручная булава"
+	},
+	["Metadata/Items/Gems/SkillGemPlayerDefault2HSword"]={
+		gemType="Атака",
+		name="Удар мечом",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится",
+		weaponRequirements="Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultBow"]={
 		gemType="Атака",
@@ -3565,53 +4565,77 @@ return {
 		tagString="Боеприпас, Снаряд",
 		weaponRequirements="Самострел"
 	},
+	["Metadata/Items/Gems/SkillGemPlayerDefaultDagger"]={
+		gemType="Атака",
+		name="Удар кинжалом",
+		tagString="Ближний бой, Удар, Область",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemPlayerDefaultDaggerDagger"]={
+		gemType="Атака",
+		name="Удар кинжалом",
+		tagString="Ближний бой, Удар, Область",
+		weaponRequirements="Кинжал"
+	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher"]={
 		gemType="Атака",
 		name="Граната",
-		tagString="Область, Снаряд, Граната, Физический, Длится",
+		tagString="Снаряд, Область, Граната, Физический, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace"]={
 		gemType="Атака",
 		name="Удар булавой",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff"]={
 		gemType="Атака",
 		name="Удар посохом",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultSpear"]={
 		gemType="Атака",
 		name="Удар копьём",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand"]={
 		gemType="Атака",
 		name="Удар копьём",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow"]={
 		gemType="Атака",
 		name="Бросок копья",
-		tagString="Область, Снаряд, Повторяемое",
+		tagString="Снаряд, Область, Повторяемое",
 		weaponRequirements="Копьё"
+	},
+	["Metadata/Items/Gems/SkillGemPlayerDefaultSwordShield"]={
+		gemType="Атака",
+		name="Удар мечом",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится",
+		weaponRequirements="Одноручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemPlayerDefaultSwordSword"]={
+		gemType="Атака",
+		name="Удар мечом",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemPoisonBurstArrow"]={
 		gemType="Атака",
 		name="Ядовитая взрывная стрела",
-		tagString="Область, Снаряд, Хаос, Длится, Повторяемое",
+		tagString="Снаряд, Область, Хаос, Длится, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemPoisonSporesSupport"]={
 		gemFamily="Ядовитые споры",
 		gemType="Поддержка",
 		name="Ядовитые споры",
-		tagString="Атака, Полож. эффект, Область, Активатор, Физический, Хаос, Длится, Растение"
+		tagString="Атака, Полож. эффект, Активатор, Область, Физический, Хаос, Длится, Растение"
 	},
 	["Metadata/Items/Gems/SkillGemPoisonSupport"]={
 		gemFamily="Отравление",
@@ -3631,6 +4655,11 @@ return {
 		name="Отравление II",
 		tagString="Хаос"
 	},
+	["Metadata/Items/Gems/SkillGemPoisonTrap"]={
+		gemType="Атака",
+		name="Отравляющая ловушка",
+		tagString="Активатор, Ловушка, Область, Огонь, Хаос, Длится, Помеха"
+	},
 	["Metadata/Items/Gems/SkillGemPotentExposureSupport"]={
 		gemFamily="Сильная восприимчивость",
 		gemType="Поддержка",
@@ -3647,10 +4676,15 @@ return {
 		name="Питание веризием",
 		tagString="Повторяемое"
 	},
+	["Metadata/Items/Gems/SkillGemPowertread"]={
+		gemType="Полож. эффект",
+		name="Энергетические линии",
+		tagString="Постоянное, Область"
+	},
 	["Metadata/Items/Gems/SkillGemPracticalMagicSupport"]={
 		gemFamily="Практическая магия",
 		gemType="Поддержка",
-		name="Практическая магия I",
+		name="Практическая магия",
 		tagString="Чары, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo"]={
@@ -3685,7 +4719,7 @@ return {
 	["Metadata/Items/Gems/SkillGemPrimalStrikes"]={
 		gemType="Атака",
 		name="Первобытные удары",
-		tagString="Область, Ближний бой, Удар, Молния, Расплата",
+		tagString="Ближний бой, Удар, Область, Молния, Расплата",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemProfaneRitual"]={
@@ -3696,43 +4730,43 @@ return {
 	["Metadata/Items/Gems/SkillGemProfanitySupport"]={
 		gemFamily="Нечестивость",
 		gemType="Поддержка",
-		name="Нечестивость I",
+		name="Нечестивость",
 		tagString="Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemProfanitySupportTwo"]={
 		gemFamily="Нечестивость",
 		gemType="Поддержка",
-		name="Нечестивость II",
+		name="Повсеместная нечестивость",
 		tagString="Хаос"
 	},
 	["Metadata/Items/Gems/SkillGemProjectileAccelerationSupport"]={
 		gemFamily="Скорость снарядов",
 		gemType="Поддержка",
-		name="Ускорение cнарядов I",
+		name="Ускорение cнарядов",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemProjectileAccelerationSupportThree"]={
 		gemFamily="Скорость снарядов",
 		gemType="Поддержка",
-		name="Ускорение cнарядов III",
+		name="Баллистика",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemProjectileAccelerationSupportTwo"]={
 		gemFamily="Скорость снарядов",
 		gemType="Поддержка",
-		name="Ускорение cнарядов II",
+		name="Форма призрака",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemProjectileDecelerationSupport"]={
 		gemFamily="Скорость снарядов",
 		gemType="Поддержка",
-		name="Замедление снарядов I",
+		name="Тяжёлые снаряды I",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemProjectileDecelerationSupportTwo"]={
 		gemFamily="Скорость снарядов",
 		gemType="Поддержка",
-		name="Замедление снарядов II",
+		name="Тяжёлые снаряды II",
 		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemProlongedDurationSupport"]={
@@ -3747,8 +4781,14 @@ return {
 		name="Продление II",
 		tagString="Длится"
 	},
+	["Metadata/Items/Gems/SkillGemProlongedElectrocutionSupport"]={
+		gemFamily="Длительная электризация",
+		gemType="Поддержка",
+		name="Длительная электризация",
+		tagString="Молния"
+	},
 	["Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport"]={
-		gemFamily="Прототип",
+		gemFamily="Прототип семнадцать",
 		gemType="Поддержка",
 		name="Прототип семнадцать",
 		tagString="Династический"
@@ -3758,6 +4798,18 @@ return {
 		gemType="Поддержка",
 		name="Прорыв",
 		tagString="Атака, Ближний бой"
+	},
+	["Metadata/Items/Gems/SkillGemPuppetMasterSupport"]={
+		gemFamily="Кукловод",
+		gemType="Поддержка",
+		name="Кукловод I",
+		tagString="Полож. эффект, Постоянное"
+	},
+	["Metadata/Items/Gems/SkillGemPuppetMasterTwoSupport"]={
+		gemFamily="Кукловод",
+		gemType="Поддержка",
+		name="Кукловод II",
+		tagString="Полож. эффект, Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemPurityOfFire"]={
 		gemType="Полож. эффект",
@@ -3792,11 +4844,27 @@ return {
 		name="Погоня II",
 		tagString="Атака, Ближний бой"
 	},
+	["Metadata/Items/Gems/SkillGemPyromanticPact"]={
+		gemType="Полож. эффект",
+		name="Пиромантический пакт",
+		tagString="Постоянное, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemQuenchSupport"]={
+		gemFamily="Утоление",
+		gemType="Поддержка",
+		name="Утоление",
+		tagString="Область, Холод, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemQuillburstSupport"]={
 		gemFamily="Взрыв игл",
 		gemType="Поддержка",
 		name="Взрыв игл",
-		tagString="Атака, Область, Ближний бой, Активатор, Физический"
+		tagString="Атака, Активатор, Ближний бой, Область, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemRadiance"]={
+		gemType="Полож. эффект",
+		name="Сияние",
+		tagString="Постоянное, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemRageSupport"]={
 		gemFamily="Свирепость",
@@ -3827,7 +4895,7 @@ return {
 		name="Разъярение II"
 	},
 	["Metadata/Items/Gems/SkillGemRagingCrySupport"]={
-		gemFamily="Свирепый клич",
+		gemFamily="Яростный крик",
 		gemType="Поддержка",
 		name="Свирепый клич",
 		tagString="Боевой клич"
@@ -3835,29 +4903,40 @@ return {
 	["Metadata/Items/Gems/SkillGemRagingSpirits"]={
 		gemType="Полож. эффект",
 		name="Неистовые духи",
-		tagString="Приспешник, Постоянное, Огонь, Длится"
+		tagString="Приспешник, Постоянное, Огонь, Длится, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemRainOfArrows"]={
 		gemType="Атака",
 		name="Ливень стрел",
-		tagString="Область, Снаряд, Непрерывное",
+		tagString="Снаряд, Область, Непрерывное",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemRainOfBlades"]={
 		gemType="Атака",
 		name="Дождь клинков",
-		tagString="Полож. эффект, Область, Активатор, Длится",
+		tagString="Полож. эффект, Активатор, Область, Длится",
 		weaponRequirements="Любое боевое оружие"
+	},
+	["Metadata/Items/Gems/SkillGemRainOfSteel"]={
+		gemType="Атака",
+		name="Дождь из стали",
+		tagString="Меч, Активатор, Ближний бой, Снаряд, Область, Непрерывное, Длится, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemRaiseHusk"]={
+		gemType="Приспешник",
+		name="Поднятие оболочки",
+		tagString="Активатор, Физический, Длится, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemRaiseZombie"]={
 		gemType="Приспешник",
 		name="Поднятие зомби",
-		tagString="Физический, Длится"
+		tagString="Физический, Длится, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemRake"]={
 		gemType="Атака",
 		name="Выпад",
-		tagString="Область, Ближний бой, Удар, Физический",
+		tagString="Ближний бой, Удар, Область, Физический",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemRakiatasFlowSupport"]={
@@ -3869,7 +4948,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRapidAssault"]={
 		gemType="Атака",
 		name="Стремительное нападение",
-		tagString="Область, Ближний бой, Удар, Физический, Длится",
+		tagString="Ближний бой, Удар, Область, Физический, Длится",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemRapidAttacksSupport"]={
@@ -3881,7 +4960,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRapidAttacksSupportThree"]={
 		gemFamily="Быстрые атаки",
 		gemType="Поддержка",
-		name="Быстрые атаки III",
+		name="Остервенелые быстрые атаки",
 		tagString="Атака"
 	},
 	["Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo"]={
@@ -3899,7 +4978,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRapidCastingSupportThree"]={
 		gemFamily="Быстрое сотворение",
 		gemType="Поддержка",
-		name="Быстрое сотворение III",
+		name="Смешанное быстрое сотворение",
 		tagString="Чары"
 	},
 	["Metadata/Items/Gems/SkillGemRapidCastingSupportTwo"]={
@@ -3941,6 +5020,24 @@ return {
 		name="Повторное взведение II",
 		tagString="Помеха"
 	},
+	["Metadata/Items/Gems/SkillGemRedbladeForge"]={
+		gemType="Атака",
+		name="Кузня Расплавленного",
+		tagString="Активатор, Область, Огонь, Длится",
+		weaponRequirements="Любое боевое оружие ближнего боя, кроме талисманов"
+	},
+	["Metadata/Items/Gems/SkillGemRedirection"]={
+		gemType="Блокирование",
+		name="Перенаправление",
+		tagString="Атака, Ближний бой, Область, Физический, Длится, Поддерживаемое",
+		weaponRequirements="Боевой посох"
+	},
+	["Metadata/Items/Gems/SkillGemReflection"]={
+		gemType="Чары",
+		name="Отражение",
+		tagString="Меч",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemRefractionSupport"]={
 		gemFamily="Преломление",
 		gemType="Поддержка",
@@ -3950,7 +5047,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRefractionSupportThree"]={
 		gemFamily="Преломление",
 		gemType="Поддержка",
-		name="Преломление III",
+		name="Подчинение",
 		tagString="Полож. эффект, Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemRefractionSupportTwo"]={
@@ -3976,6 +5073,11 @@ return {
 		name="Укреплённые тотемы II",
 		tagString="Тотем"
 	},
+	["Metadata/Items/Gems/SkillGemReleaseToxins"]={
+		gemType="Атака",
+		name="Высвобождение токсинов",
+		tagString="Активатор, Область, Огонь, Хаос, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemRelentlessRageSupport"]={
 		gemFamily="Неослабная свирепость",
 		gemType="Поддержка",
@@ -3984,7 +5086,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRemnantPotencySupport"]={
 		gemFamily="Мощные останки",
 		gemType="Поддержка",
-		name="Сила сгустков I",
+		name="Сила сгустков",
 		tagString="Сгусток"
 	},
 	["Metadata/Items/Gems/SkillGemRemnantPotencySupportThree"]={
@@ -3996,7 +5098,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo"]={
 		gemFamily="Мощные останки",
 		gemType="Поддержка",
-		name="Сила сгустков II",
+		name="Резонанс сгустков",
 		tagString="Сгусток"
 	},
 	["Metadata/Items/Gems/SkillGemRemnantsOfKalguur"]={
@@ -4010,15 +5112,37 @@ return {
 		name="Разрушительный финал",
 		tagString="Атака, Ближний бой, Удар"
 	},
+	["Metadata/Items/Gems/SkillGemRendingDash"]={
+		gemType="Атака",
+		name="Разрывающий рывок",
+		tagString="Меч, Ближний бой, Область, Физический, Смещение, Расплата",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemReprieveSupport"]={
+		gemFamily="Передышка",
+		gemType="Поддержка",
+		name="Передышка",
+		tagString="Активатор, Область, Длится, Кольцо"
+	},
 	["Metadata/Items/Gems/SkillGemRepulsion"]={
 		gemType="Чары",
 		name="Отталкивание",
-		tagString="Атака, Область, Активатор, Физический, Длится, Проклятие, Повторяемое"
+		tagString="Атака, Активатор, Область, Физический, Длится, Проклятие, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemResilientShadesSupport"]={
+		gemFamily="Стойкие тени",
+		gemType="Поддержка",
+		name="Стойкие тени I"
+	},
+	["Metadata/Items/Gems/SkillGemResilientShadesSupportTwo"]={
+		gemFamily="Стойкие тени",
+		gemType="Поддержка",
+		name="Стойкие тени II"
 	},
 	["Metadata/Items/Gems/SkillGemResonatingShield"]={
-		gemType="Атака",
+		gemType="Блокирование",
 		name="Резонирующий щит",
-		tagString="Область, Ближний бой, Непрерывное, Физический, Поддерживаемое",
+		tagString="Атака, Ближний бой, Область, Непрерывное, Физический, Поддерживаемое",
 		weaponRequirements="Щит с бронёй"
 	},
 	["Metadata/Items/Gems/SkillGemRetaliateSupport"]={
@@ -4065,10 +5189,10 @@ return {
 	["Metadata/Items/Gems/SkillGemRighteousDescent"]={
 		gemType="Атака",
 		name="Праведное нисхождение",
-		tagString="Область, Ближний бой, Мощный удар, Физический, Молния, Смещение"
+		tagString="Ближний бой, Мощный удар, Область, Физический, Молния, Смещение"
 	},
 	["Metadata/Items/Gems/SkillGemRigwaldsFerocitySupport"]={
-		gemFamily="Свирепость Ригвальда",
+		gemFamily="Быстрые атаки",
 		gemType="Поддержка",
 		name="Свирепость Ригвальда",
 		tagString="Династический, Атака"
@@ -4093,13 +5217,13 @@ return {
 	["Metadata/Items/Gems/SkillGemRollingMagma"]={
 		gemType="Атака",
 		name="Ползучая магма",
-		tagString="Превращение, Виверна, Область, Снаряд, Огонь, Детонатор",
+		tagString="Превращение, Виверна, Снаряд, Область, Огонь, Детонатор",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemRollingSlam"]={
 		gemType="Атака",
 		name="Крутящий удар",
-		tagString="Область, Ближний бой, Мощный удар",
+		tagString="Ближний бой, Мощный удар, Область",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemRomirasRequitalSupport"]={
@@ -4111,7 +5235,7 @@ return {
 	["Metadata/Items/Gems/SkillGemRuneforgedBladesSupport"]={
 		gemType="Поддержка",
 		name="Руннокованые клинки",
-		tagString="Атака, Снаряд, Активатор, Расплата"
+		tagString="Атака, Активатор, Снаряд, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemRunicExtractionSupport"]={
 		gemFamily="Рунное извлечение",
@@ -4126,9 +5250,9 @@ return {
 		tagString="Атака, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemRunicReprieve"]={
-		gemType="Чары",
+		gemType="Блокирование",
 		name="Рунное отведение",
-		tagString="Поддерживаемое"
+		tagString="Чары, Поддерживаемое"
 	},
 	["Metadata/Items/Gems/SkillGemRunicTempering"]={
 		gemType="Поддерживаемое",
@@ -4178,6 +5302,30 @@ return {
 		name="Шквал",
 		tagString="Атака, Снаряд"
 	},
+	["Metadata/Items/Gems/SkillGemSandCoatedSupport"]={
+		gemFamily="Испещрённость песком",
+		gemType="Поддержка",
+		name="Песок и смерть",
+		tagString="Атака, Ближний бой, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemSandScour"]={
+		gemType="Атака",
+		name="Песчаное очищение",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Длится, Поддерживаемое",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemSandblast"]={
+		gemType="Атака",
+		name="Песчаный взрыв",
+		tagString="Меч, Ближний бой, Удар, Область, Непрерывное, Физический, Длится, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemSandstormSupport"]={
+		gemFamily="Песчаная буря",
+		gemType="Поддержка",
+		name="Песчаная буря",
+		tagString="Молния"
+	},
 	["Metadata/Items/Gems/SkillGemSanguineRevelry"]={
 		gemType="Полож. эффект",
 		name="Багровый пир",
@@ -4191,7 +5339,7 @@ return {
 	["Metadata/Items/Gems/SkillGemScatteringCalamity"]={
 		gemType="Чары",
 		name="Его разметающее бедствие",
-		tagString="Область, Снаряд, Молния, Длится, Повторяемое"
+		tagString="Снаряд, Область, Молния, Длится, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemScavengedPlating"]={
 		gemType="Полож. эффект",
@@ -4203,6 +5351,11 @@ return {
 		gemType="Поддержка",
 		name="Очищающее пламя",
 		tagString="Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemScrapCollector"]={
+		gemType="Полож. эффект",
+		name="Собиратель обломков",
+		tagString="Постоянное, Сгусток"
 	},
 	["Metadata/Items/Gems/SkillGemSecondWindSupport"]={
 		gemFamily="Второе дыхание",
@@ -4218,6 +5371,12 @@ return {
 		gemFamily="Второе дыхание",
 		gemType="Поддержка",
 		name="Второе дыхание II"
+	},
+	["Metadata/Items/Gems/SkillGemSeethingMetal"]={
+		gemType="Атака",
+		name="Бурлящий металл",
+		tagString="Полож. эффект, Меч, Постоянное, Активатор, Снаряд, Область, Длится",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemSeismicCry"]={
 		gemType="Боевой клич",
@@ -4236,16 +5395,73 @@ return {
 		name="Сердце серафима",
 		tagString="Династический, Полож. эффект, Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemSerpentBearer"]={
+		gemType="Полож. эффект",
+		name="Змееносец",
+		tagString="Постоянное, Активатор, Область, Физический, Хаос, Кольцо"
+	},
+	["Metadata/Items/Gems/SkillGemSevirasHungerSupport"]={
+		gemFamily="Подпитанный удар",
+		gemType="Поддержка",
+		name="Голод Сайласа",
+		tagString="Династический, Атака, Ближний бой, Удар"
+	},
+	["Metadata/Items/Gems/SkillGemSevirasMaliceSupport"]={
+		gemFamily="Кусачий мороз",
+		gemType="Поддержка",
+		name="Злоба Севиры",
+		tagString="Династический, Расплата"
+	},
+	["Metadata/Items/Gems/SkillGemSevirasWrathSupport"]={
+		gemFamily="Лунная бомбардировка",
+		gemType="Поддержка",
+		name="Greatwolf's Bane",
+		tagString="Династический, Атака, Активатор, Область, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemShadowAssault"]={
+		gemType="Атака",
+		name="Нападение из тени",
+		tagString="Ближний бой, Удар, Область, Длится",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemShadowExtraction"]={
+		gemType="Атака",
+		name="Извлечение тени",
+		tagString="Ближний бой, Удар, Область, Длится",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemShadowIllusion"]={
+		gemType="Атака",
+		name="Теневая иллюзия",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Длится",
+		weaponRequirements="Любое боевое оружие, без оружия"
+	},
+	["Metadata/Items/Gems/SkillGemShadowstepReservation"]={
+		gemType="Полож. эффект",
+		name="Теневой шаг",
+		tagString="Чары, Длится, Смещение"
+	},
+	["Metadata/Items/Gems/SkillGemShardOfWinter"]={
+		gemType="Чары",
+		name="Осколок зимы",
+		tagString="Активатор, Снаряд, Область, Холод, Длится, Повторяемое, Фрагмент"
+	},
 	["Metadata/Items/Gems/SkillGemShardScavenger"]={
 		gemType="Полож. эффект",
 		name="Собиратель осколков",
 		tagString="Постоянное, Физический, Молния, Холод, Огонь, Длится",
 		weaponRequirements="Самострел"
 	},
+	["Metadata/Items/Gems/SkillGemSharpenedBladesSupport"]={
+		gemFamily="Заострённые клинки",
+		gemType="Поддержка",
+		name="Заострённые клинки",
+		tagString="Атака, Ближний бой, Физический"
+	},
 	["Metadata/Items/Gems/SkillGemShatteringPalm"]={
 		gemType="Атака",
 		name="Раскалывающая длань",
-		tagString="Область, Ближний бой, Удар, Активатор, Холод",
+		tagString="Активатор, Ближний бой, Удар, Область, Холод",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemShatteringSpite"]={
@@ -4255,27 +5471,38 @@ return {
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemShieldBlock"]={
-		gemType="Атака",
+		gemType="Блокирование",
 		name="Поднять щит",
-		tagString="Область, Ближний бой, Физический, Поддерживаемое",
+		tagString="Атака, Ближний бой, Область, Физический, Поддерживаемое",
 		weaponRequirements="Щит с бронёй"
 	},
 	["Metadata/Items/Gems/SkillGemShieldCharge"]={
-		gemType="Атака",
+		gemType="Блокирование",
 		name="Удар щитом",
-		tagString="Область, Ближний бой, Физический, Поддерживаемое, Смещение",
+		tagString="Атака, Ближний бой, Область, Физический, Поддерживаемое, Смещение",
 		weaponRequirements="Щит с бронёй"
+	},
+	["Metadata/Items/Gems/SkillGemShieldThrowParryDash"]={
+		gemType="Атака",
+		name="Бросок щита",
+		tagString="Снаряд"
 	},
 	["Metadata/Items/Gems/SkillGemShieldWall"]={
 		gemType="Атака",
 		name="Стена щитов",
-		tagString="Область, Ближний бой, Физический, Длится",
+		tagString="Ближний бой, Область, Физический, Длится",
 		weaponRequirements="Щит с бронёй"
+	},
+	["Metadata/Items/Gems/SkillGemShockAndAwe"]={
+		gemType="Чары",
+		name="Шок и трепет",
+		tagString="Атака, Полож. эффект, Меч, Снаряд, Молния, Длится, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemShockConductionSupport"]={
 		gemFamily="Проводник шока",
 		gemType="Поддержка",
-		name="Проводник шока",
+		name="Проводник шока I",
 		tagString="Область, Молния"
 	},
 	["Metadata/Items/Gems/SkillGemShockConductionSupportTwo"]={
@@ -4287,7 +5514,7 @@ return {
 	["Metadata/Items/Gems/SkillGemShockGrenade"]={
 		gemType="Атака",
 		name="Электрическая граната",
-		tagString="Область, Снаряд, Граната, Молния, Длится",
+		tagString="Снаряд, Область, Граната, Молния, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemShockSupport"]={
@@ -4296,16 +5523,16 @@ return {
 		name="Шок",
 		tagString="Молния"
 	},
-	["Metadata/Items/Gems/SkillGemShockburstRounds"]={
+	["Metadata/Items/Gems/SkillGemShockburstShards"]={
 		gemType="Атака",
-		name="Электровспышечные снаряды",
-		tagString="Область, Боеприпас, Снаряд, Молния, Расплата",
+		name="Электровспышечные осколки",
+		tagString="Боеприпас, Снаряд, Молния, Цепь, Расплата, Слияние",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemShockchainArrow"]={
 		gemType="Атака",
 		name="Стрела цепной молнии",
-		tagString="Область, Снаряд, Молния, Цепь, Расплата, Повторяемое",
+		tagString="Снаряд, Область, Молния, Длится, Цепь, Расплата, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemShockingLeapSupport"]={
@@ -4318,12 +5545,12 @@ return {
 		gemFamily="Электромагнетизм",
 		gemType="Поддержка",
 		name="Электромагнетизм",
-		tagString="Чары, Область, Активатор, Непрерывное, Молния, Расплата"
+		tagString="Чары, Атака, Активатор, Область, Непрерывное, Молния, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemShockwaveTotem"]={
 		gemType="Атака",
 		name="Сотрясающий тотем",
-		tagString="Тотем, Область, Ближний бой, Мощный удар, Длится, Кольцо",
+		tagString="Тотем, Ближний бой, Мощный удар, Область, Длится, Кольцо",
 		weaponRequirements="Любое боевое оружие"
 	},
 	["Metadata/Items/Gems/SkillGemShortFuseSupport"]={
@@ -4336,17 +5563,40 @@ return {
 		gemType="Поддержка",
 		name="Короткий запал II"
 	},
+	["Metadata/Items/Gems/SkillGemShrapnelTrap"]={
+		gemType="Атака",
+		name="Ловушка со шрапнелью",
+		tagString="Активатор, Ловушка, Область, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemShroud"]={
+		gemType="Атака",
+		name="Покров",
+		tagString="Ближний бой, Область, Длится, Смещение",
+		weaponRequirements="Кинжал"
+	},
 	["Metadata/Items/Gems/SkillGemSiegeBallista"]={
 		gemType="Атака",
 		name="Осадная баллиста",
-		tagString="Тотем, Область, Снаряд, Непрерывное, Огонь, Длится, Повторяемое",
+		tagString="Тотем, Снаряд, Область, Непрерывное, Огонь, Длится, Повторяемое",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemSiegeCascade"]={
 		gemType="Атака",
 		name="Осадный залп",
-		tagString="Область, Боеприпас, Снаряд, Непрерывное",
+		tagString="Боеприпас, Снаряд, Область, Непрерывное",
 		weaponRequirements="Самострел"
+	},
+	["Metadata/Items/Gems/SkillGemSiegeOfSands"]={
+		gemType="Атака",
+		name="Песчаная осада",
+		tagString="Меч, Ближний бой, Область, Поддерживаемое, Стадии",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemSiegeOfTime"]={
+		gemType="Чары",
+		name="Осада времени",
+		tagString="Атака, Меч, Активатор, Ближний бой, Область, Длится, Поддерживаемое, Стадии",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemSigilOfLife"]={
 		gemType="Чары",
@@ -4366,48 +5616,71 @@ return {
 	["Metadata/Items/Gems/SkillGemSiphoningStrike"]={
 		gemType="Атака",
 		name="Вытягивающий удар",
-		tagString="Область, Ближний бой, Удар, Молния, Расплата",
+		tagString="Ближний бой, Удар, Область, Молния, Расплата",
 		weaponRequirements="Боевой посох"
+	},
+	["Metadata/Items/Gems/SkillGemSirensScales"]={
+		gemType="Полож. эффект",
+		name="Чешуя сирены",
+		tagString="Постоянное, Физический, Холод"
+	},
+	["Metadata/Items/Gems/SkillGemSittingDuckSupport"]={
+		gemFamily="Удобная мишень",
+		gemType="Поддержка",
+		name="Удобная мишень",
+		tagString="Физический"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalArsonist"]={
 		gemType="Приспешник",
 		name="Скелет-поджигатель",
-		tagString="Постоянное, Огонь, Детонатор"
+		tagString="Постоянное, Огонь, Детонатор, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalBrute"]={
 		gemType="Приспешник",
 		name="Скелет-громила",
-		tagString="Боевой клич, Постоянное, Физический, Расплата"
+		tagString="Боевой клич, Постоянное, Физический, Расплата, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalCleric"]={
 		gemType="Приспешник",
 		name="Скелет-клерик",
-		tagString="Постоянное"
+		tagString="Постоянное, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalFrostMage"]={
 		gemType="Приспешник",
 		name="Скелет-маг льда",
-		tagString="Постоянное, Холод"
+		tagString="Постоянное, Холод, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalReaver"]={
 		gemType="Приспешник",
 		name="Скелет-разоритель",
-		tagString="Постоянное, Физический"
+		tagString="Постоянное, Физический, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalSniper"]={
 		gemType="Приспешник",
 		name="Скелет-снайпер",
-		tagString="Постоянное, Физический, Огонь, Хаос"
+		tagString="Постоянное, Физический, Огонь, Хаос, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalStormMage"]={
 		gemType="Приспешник",
 		name="Скелет-маг молний",
-		tagString="Постоянное, Молния"
+		tagString="Постоянное, Молния, Нежить"
 	},
 	["Metadata/Items/Gems/SkillGemSkeletalWarrior"]={
 		gemType="Приспешник",
 		name="Приспешник скелет-воин",
-		tagString="Постоянное, Физический"
+		tagString="Постоянное, Физический, Нежить"
+	},
+	["Metadata/Items/Gems/SkillGemSkewer"]={
+		gemType="Атака",
+		name="Пронзание",
+		tagString="Меч, Ближний бой, Удар, Физический, Смещение",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
+	["Metadata/Items/Gems/SkillGemSkitterbotsSupport"]={
+		gemFamily="Мехаботы",
+		gemType="Поддержка",
+		name="Мехаботы",
+		tagString="Ловушка"
 	},
 	["Metadata/Items/Gems/SkillGemSkitteringStoneSupport"]={
 		gemFamily="Ходячий камень",
@@ -4424,7 +5697,7 @@ return {
 	["Metadata/Items/Gems/SkillGemSkyfall"]={
 		gemType="Чары",
 		name="Падение небес",
-		tagString="Приспешник, Область, Физический, Холод, Условие, Повторяемое"
+		tagString="Приспешник, Область, Физический, Холод, Длится, Условие, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemSlamAftershocksSupport"]={
 		gemFamily="Остаточная волна",
@@ -4432,8 +5705,14 @@ return {
 		name="Тектонические удары",
 		tagString="Атака, Ближний бой, Мощный удар"
 	},
+	["Metadata/Items/Gems/SkillGemSlicingWinds"]={
+		gemType="Чары",
+		name="Секущие ветра",
+		tagString="Атака, Полож. эффект, Меч, Область, Физический, Длится, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemSlowPotencySupport"]={
-		gemFamily="Обуза",
+		gemFamily="Сила замедления",
 		gemType="Поддержка",
 		name="Сила замедления",
 		tagString="Чары"
@@ -4441,7 +5720,7 @@ return {
 	["Metadata/Items/Gems/SkillGemSmashToSmithereens"]={
 		gemType="Атака",
 		name="Разбивание в щепки",
-		tagString="Область, Активатор, Огонь",
+		tagString="Активатор, Область, Огонь",
 		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemSnap"]={
@@ -4452,7 +5731,7 @@ return {
 	["Metadata/Items/Gems/SkillGemSnipe"]={
 		gemType="Атака",
 		name="Прицельный выстрел",
-		tagString="Область, Снаряд, Холод, Поддерживаемое, Расплата, Повторяемое",
+		tagString="Снаряд, Область, Холод, Поддерживаемое, Расплата, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemSnipersMark"]={
@@ -4465,10 +5744,27 @@ return {
 		name="Сфера солнца",
 		tagString="Область, Непрерывное, Огонь, Длится, Сфера, Повторяемое"
 	},
+	["Metadata/Items/Gems/SkillGemSoleraisSpiteSupport"]={
+		gemFamily="Гневность Солераи",
+		gemType="Поддержка",
+		name="Гневность Солераи",
+		tagString="Династический, Чары, Активатор, Область, Огонь, Длится"
+	},
 	["Metadata/Items/Gems/SkillGemSorceryWard"]={
 		gemType="Чары",
 		name="Чародейский барьер",
 		tagString="Полож. эффект, Постоянное, Молния, Холод, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemSoulCrystal"]={
+		gemType="Приспешник",
+		name="Кристалл души: {0}",
+		tagString="Компаньон, Постоянное, Нежить",
+		weaponRequirements="Нерождённый лич"
+	},
+	["Metadata/Items/Gems/SkillGemSoulExtraction"]={
+		gemType="Чары",
+		name="Извлечение души",
+		tagString="Область, Непрерывное, Хаос, Длится, Поддерживаемое"
 	},
 	["Metadata/Items/Gems/SkillGemSoulOffering"]={
 		gemType="Приспешник",
@@ -4494,17 +5790,29 @@ return {
 	["Metadata/Items/Gems/SkillGemSpearOfSolaris"]={
 		gemType="Атака",
 		name="Копьё Солярис",
-		tagString="Область, Снаряд, Непрерывное, Огонь, Условие",
+		tagString="Снаряд, Область, Непрерывное, Огонь, Условие",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemSpearfield"]={
 		gemType="Атака",
 		name="Поле копий",
-		tagString="Область, Ближний бой, Непрерывное, Длится, Помеха",
+		tagString="Ближний бой, Область, Непрерывное, Длится, Помеха",
 		weaponRequirements="Копьё"
 	},
+	["Metadata/Items/Gems/SkillGemSpectralStaggershotSupport"]={
+		gemFamily="Призрачные снаряды",
+		gemType="Поддержка",
+		name="Призрачная пальба",
+		tagString="Атака, Снаряд"
+	},
+	["Metadata/Items/Gems/SkillGemSpectralTwinshotSupport"]={
+		gemFamily="Призрачные снаряды",
+		gemType="Поддержка",
+		name="Призрачный обстрел",
+		tagString="Атака, Снаряд"
+	},
 	["Metadata/Items/Gems/SkillGemSpectralVolleySupport"]={
-		gemFamily="Призрачный залп",
+		gemFamily="Призрачные снаряды",
 		gemType="Поддержка",
 		name="Призрачный залп",
 		tagString="Атака, Снаряд"
@@ -4542,6 +5850,17 @@ return {
 		name="Сосуд духа",
 		tagString="Компаньон, Постоянное, Мета-камень"
 	},
+	["Metadata/Items/Gems/SkillGemSpiritsOfSolerai"]={
+		gemType="Чары",
+		name="Духи Солераи",
+		tagString="Полож. эффект, Постоянное, Область, Огонь, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemSplinteringIceSupport"]={
+		gemFamily="Крошащийся лёд",
+		gemType="Поддержка",
+		name="Крошащийся лёд",
+		tagString="Чары, Атака, Активатор, Снаряд, Область, Холод, Фрагмент"
+	},
 	["Metadata/Items/Gems/SkillGemSplinteringTotemSupport"]={
 		gemFamily="Управление тотемами",
 		gemType="Поддержка",
@@ -4554,6 +5873,11 @@ return {
 		name="Расщепляющийся тотем II",
 		tagString="Тотем"
 	},
+	["Metadata/Items/Gems/SkillGemSquireCompanion"]={
+		gemType="Приспешник",
+		name="Призыв оруженосца",
+		tagString="Компаньон, Постоянное, Мета-камень"
+	},
 	["Metadata/Items/Gems/SkillGemStaffConsecrate"]={
 		gemType="Чары",
 		name="Освящение",
@@ -4562,26 +5886,26 @@ return {
 	["Metadata/Items/Gems/SkillGemStaggeringPalm"]={
 		gemType="Атака",
 		name="Оглушающая длань",
-		tagString="Полож. эффект, Область, Ближний бой, Удар, Снаряд, Физический, Длится, Ветер",
+		tagString="Полож. эффект, Ближний бой, Удар, Снаряд, Область, Физический, Длится, Ветер",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemStampede"]={
 		gemType="Атака",
 		name="Натиск",
-		tagString="Область, Ближний бой, Мощный удар, Длится, Смещение",
+		tagString="Ближний бой, Мощный удар, Область, Длится, Смещение",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemStarbornOnslaught"]={
 		gemType="Атака",
 		name="Звёздный прорыв",
-		tagString="Область, Ближний бой, Мощный удар, Физический, Холод, Длится",
+		tagString="Ближний бой, Мощный удар, Область, Физический, Холод, Длится, Условие",
 		weaponRequirements="Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemStaticShocksSupport"]={
 		gemFamily="Статический шок",
 		gemType="Поддержка",
 		name="Статический шок",
-		tagString="Чары, Область, Активатор, Непрерывное, Молния, Длится"
+		tagString="Чары, Атака, Активатор, Область, Непрерывное, Молния, Длится, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemSteadfastSupport"]={
 		gemFamily="Устойчивость",
@@ -4609,30 +5933,35 @@ return {
 		gemFamily="Топотун",
 		gemType="Поддержка",
 		name="Топотун",
-		tagString="Атака, Область, Активатор"
+		tagString="Атака, Активатор, Область"
+	},
+	["Metadata/Items/Gems/SkillGemStoneWard"]={
+		gemType="Полож. эффект",
+		name="Каменный барьер",
+		tagString="Постоянное"
 	},
 	["Metadata/Items/Gems/SkillGemStormLance"]={
 		gemType="Атака",
 		name="Штормовое копьё",
-		tagString="Область, Снаряд, Непрерывное, Молния, Длится, Повторяемое",
+		tagString="Снаряд, Область, Непрерывное, Молния, Длится, Повторяемое",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemStormWave"]={
 		gemType="Атака",
 		name="Штормовая волна",
-		tagString="Область, Ближний бой, Молния",
+		tagString="Ближний бой, Область, Молния",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemStormblastBolts"]={
 		gemType="Атака",
 		name="Штормовой болт",
-		tagString="Область, Боеприпас, Снаряд, Молния, Длится",
+		tagString="Боеприпас, Снаряд, Область, Молния, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemStormcallerArrow"]={
 		gemType="Атака",
 		name="Стрела призыва бури",
-		tagString="Область, Снаряд, Молния, Длится, Повторяемое",
+		tagString="Снаряд, Область, Молния, Длится, Повторяемое",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemStormchainSupport"]={
@@ -4646,6 +5975,12 @@ return {
 		gemType="Поддержка",
 		name="Пламя бури",
 		tagString="Молния, Огонь"
+	},
+	["Metadata/Items/Gems/SkillGemStormhunt"]={
+		gemType="Атака",
+		name="Охота в бурю",
+		tagString="Волколак, Активатор, Ближний бой, Удар, Область, Непрерывное, Молния, Длится, Поддерживаемое, Буря",
+		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport"]={
 		gemFamily="Компактные снаряды",
@@ -4667,12 +6002,18 @@ return {
 	["Metadata/Items/Gems/SkillGemStunSupportThree"]={
 		gemFamily="Оглушение",
 		gemType="Поддержка",
-		name="Оглушение III"
+		name="Беспрестанное оглушение"
 	},
 	["Metadata/Items/Gems/SkillGemStunSupportTwo"]={
 		gemFamily="Оглушение",
 		gemType="Поддержка",
 		name="Оглушение II"
+	},
+	["Metadata/Items/Gems/SkillGemStunforgedSupport"]={
+		gemFamily="Пламенное оглушение",
+		gemType="Поддержка",
+		name="Пламенное оглушение",
+		tagString="Атака, Ближний бой, Удар"
 	},
 	["Metadata/Items/Gems/SkillGemStyrnsFerocitySupport"]={
 		gemFamily="Разрушение брони",
@@ -4686,6 +6027,12 @@ return {
 		name="Гора Стирна",
 		tagString="Династический"
 	},
+	["Metadata/Items/Gems/SkillGemSulphiteGrenade"]={
+		gemType="Атака",
+		name="Сульфитовая граната",
+		tagString="Снаряд, Область, Граната, Молния, Длится",
+		weaponRequirements="Самострел"
+	},
 	["Metadata/Items/Gems/SkillGemSummonBeast"]={
 		gemType="Приспешник",
 		name="Компаньон: {0}",
@@ -4694,30 +6041,40 @@ return {
 	["Metadata/Items/Gems/SkillGemSummonSpectre"]={
 		gemType="Приспешник",
 		name="Призрак: {0}",
-		tagString="Постоянное"
+		tagString="Постоянное, Нежить"
+	},
+	["Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu"]={
+		gemType="Чары",
+		name="Дух Нгамаху",
+		tagString="Полож. эффект, Постоянное, Область, Огонь, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemSunder"]={
 		gemType="Атака",
 		name="Раскол",
-		tagString="Область, Ближний бой, Мощный удар, Длится, Расплата",
+		tagString="Ближний бой, Мощный удар, Область, Длится, Расплата",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemSuperchargedSlam"]={
 		gemType="Атака",
 		name="Сверхмощный удар",
-		tagString="Область, Ближний бой, Мощный удар, Поддерживаемое, Стадии",
+		tagString="Ближний бой, Мощный удар, Область, Поддерживаемое, Стадии",
 		weaponRequirements="Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemSupportBurstingPlague"]={
 		gemFamily="Вспышка чумы",
 		gemType="Поддержка",
 		name="Вспышка чумы",
-		tagString="Область, Активатор, Физический, Хаос"
+		tagString="Активатор, Область, Физический, Хаос, Расплата"
 	},
 	["Metadata/Items/Gems/SkillGemSupportingFire"]={
 		gemType="Приспешник",
 		name="Огневая поддержка",
 		tagString="Постоянное"
+	},
+	["Metadata/Items/Gems/SkillGemSuspendInTime"]={
+		gemType="Активатор",
+		name="Застывание во времени",
+		tagString="Область, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemSwiftAfflictionSupport"]={
 		gemFamily="Стремительный недуг",
@@ -4728,7 +6085,7 @@ return {
 	["Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree"]={
 		gemFamily="Стремительный недуг",
 		gemType="Поддержка",
-		name="Стремительный недуг III",
+		name="Острый недуг",
 		tagString="Длится"
 	},
 	["Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo"]={
@@ -4736,6 +6093,12 @@ return {
 		gemType="Поддержка",
 		name="Стремительный недуг II",
 		tagString="Длится"
+	},
+	["Metadata/Items/Gems/SkillGemSwordEviscerate"]={
+		gemType="Атака",
+		name="Потрошение",
+		tagString="Меч, Ближний бой, Удар, Область, Физический, Условие",
+		weaponRequirements="Одноручный меч, Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemSyzygySupport"]={
 		gemFamily="Сизигия",
@@ -4760,6 +6123,12 @@ return {
 		name="Кадильница Тангмазу",
 		tagString="Династический, Приспешник, Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemTasaliosCharge"]={
+		gemType="Атака",
+		name="Раж Тасалио",
+		tagString="Ближний бой, Удар, Область, Физический, Холод, Расплата",
+		weaponRequirements="Копьё"
+	},
 	["Metadata/Items/Gems/SkillGemTasaliosRhythmSupport"]={
 		gemFamily="Совершенство",
 		gemType="Поддержка",
@@ -4772,6 +6141,12 @@ return {
 		name="Разрыв",
 		tagString="Атака, Ближний бой, Физический"
 	},
+	["Metadata/Items/Gems/SkillGemTearThroughReality"]={
+		gemType="Атака",
+		name="Прорыв сквозь реальность",
+		tagString="Меч, Ближний бой, Область, Огонь, Хаос, Длится",
+		weaponRequirements="Одноручный меч, Двуручный меч"
+	},
 	["Metadata/Items/Gems/SkillGemTecrodsRevengeSupport"]={
 		gemFamily="Последний вздох",
 		gemType="Поддержка",
@@ -4781,19 +6156,19 @@ return {
 	["Metadata/Items/Gems/SkillGemTemperWeapon"]={
 		gemType="Атака",
 		name="Закалка",
-		tagString="Полож. эффект, Область, Ближний бой, Активатор, Огонь, Поддерживаемое",
+		tagString="Полож. эффект, Активатор, Ближний бой, Область, Огонь, Поддерживаемое",
 		weaponRequirements="Любое боевое оружие ближнего боя, кроме талисманов"
 	},
 	["Metadata/Items/Gems/SkillGemTempestBell"]={
 		gemType="Атака",
 		name="Колокол бури",
-		tagString="Область, Ближний бой, Непрерывное, Длится, Условие",
+		tagString="Ближний бой, Область, Непрерывное, Длится, Условие",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemTempestFlurry"]={
 		gemType="Атака",
 		name="Шквал бури",
-		tagString="Область, Ближний бой, Удар, Молния",
+		tagString="Ближний бой, Удар, Область, Молния",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemTempestuousTempoSupport"]={
@@ -4826,7 +6201,7 @@ return {
 	["Metadata/Items/Gems/SkillGemTheStarsAnswer"]={
 		gemType="Чары",
 		name="Звёздный вердикт",
-		tagString="Полож. эффект, Область, Активатор, Физический, Холод, Длится"
+		tagString="Полож. эффект, Активатор, Область, Физический, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemThornskinSupport"]={
 		gemFamily="Шипастая кожа",
@@ -4848,19 +6223,24 @@ return {
 	["Metadata/Items/Gems/SkillGemThrillOfTheKillSupport"]={
 		gemFamily="Азарт убийства",
 		gemType="Поддержка",
-		name="Азарт убийства",
-		tagString="Атака, Молния, Длится"
+		name="Азарт убийства I",
+		tagString="Молния, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo"]={
 		gemFamily="Азарт убийства",
 		gemType="Поддержка",
 		name="Азарт убийства II",
-		tagString="Атака, Молния, Длится"
+		tagString="Молния, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemThunderousImpact"]={
+		gemType="Атака",
+		name="Громовой удар",
+		tagString="Активатор, Ближний бой, Мощный удар, Область, Молния, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemThunderousLeap"]={
 		gemType="Атака",
 		name="Грозовой скачок",
-		tagString="Область, Ближний бой, Мощный удар, Молния, Детонатор, Смещение",
+		tagString="Ближний бой, Мощный удар, Область, Молния, Детонатор, Смещение",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemThunderstorm"]={
@@ -4885,18 +6265,17 @@ return {
 	["Metadata/Items/Gems/SkillGemTirelessSupport"]={
 		gemFamily="Неутомимость",
 		gemType="Поддержка",
-		name="Неутомимость",
-		tagString="Боевой клич"
+		name="Неутомимость"
 	},
 	["Metadata/Items/Gems/SkillGemTornado"]={
 		gemType="Чары",
 		name="Торнадо",
-		tagString="Область, Физический, Длится, Ветер, Буря"
+		tagString="Область, Физический, Молния, Холод, Огонь, Длится, Ветер, Буря"
 	},
 	["Metadata/Items/Gems/SkillGemTornadoShot"]={
 		gemType="Атака",
 		name="Вихрь стрел",
-		tagString="Область, Снаряд, Физический, Длится, Повторяемое, Ветер",
+		tagString="Снаряд, Область, Физический, Длится, Повторяемое, Ветер",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemToxicDomain"]={
@@ -4908,30 +6287,86 @@ return {
 	["Metadata/Items/Gems/SkillGemToxicGrenade"]={
 		gemType="Атака",
 		name="Газовая граната",
-		tagString="Область, Снаряд, Граната, Огонь, Хаос, Длится",
+		tagString="Снаряд, Область, Граната, Огонь, Хаос, Длится",
 		weaponRequirements="Самострел"
 	},
 	["Metadata/Items/Gems/SkillGemToxicGrowth"]={
 		gemType="Атака",
 		name="Ядовитое цветение",
-		tagString="Область, Снаряд, Хаос, Повторяемое, Растение",
+		tagString="Снаряд, Область, Хаос, Повторяемое, Растение",
 		weaponRequirements="Лук"
 	},
 	["Metadata/Items/Gems/SkillGemTrailOfCaltrops"]={
 		gemType="Атака",
 		name="Тропа из кальтропов",
-		tagString="Полож. эффект, Постоянное, Область, Снаряд, Активатор, Физический, Длится, Помеха"
+		tagString="Полож. эффект, Постоянное, Активатор, Снаряд, Область, Физический, Длится, Помеха"
+	},
+	["Metadata/Items/Gems/SkillGemTransience"]={
+		gemType="Полож. эффект",
+		name="Быстротечность",
+		tagString="Постоянное, Аура"
+	},
+	["Metadata/Items/Gems/SkillGemTrapConduit"]={
+		gemType="Атака",
+		name="Проводник",
+		tagString="Активатор, Область, Молния, Цепь"
 	},
 	["Metadata/Items/Gems/SkillGemTrickstersShardSupport"]={
 		gemFamily="Эхо магии",
 		gemType="Поддержка",
 		name="Осколок Плута",
-		tagString="Династический, Чары, Область, Активатор, Длится"
+		tagString="Династический, Чары, Активатор, Область, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition"]={
 		gemType="Чары",
 		name="Призрак Бездны",
 		tagString="Активатор"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal"]={
+		gemType="Чары",
+		name="Кристаллы кровавой луны",
+		tagString="Активатор, Снаряд, Область, Физический, Фрагмент"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask"]={
+		gemType="Атака",
+		name="Blood Nova",
+		tagString="Активатор, Область, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge"]={
+		gemType="Атака",
+		name="Buried Blade",
+		tagString="Активатор, Ближний бой, Непрерывное, Длится",
+		weaponRequirements="Любое боевое оружие ближнего боя"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill"]={
+		gemType="Атака",
+		name="Flesh Chunks",
+		tagString="Активатор, Снаряд, Область, Физический, Фрагмент"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun"]={
+		gemType="Атака",
+		name="Impaling Blade",
+		tagString="Активатор, Ближний бой, Область"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge"]={
+		gemType="Атака",
+		name="Moonbeams",
+		tagString="Активатор, Область, Холод"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround"]={
+		gemType="Активатор",
+		name="Лужа крови",
+		tagString="Область, Физический, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam"]={
+		gemType="Приспешник",
+		name="Skittering Stone",
+		tagString="Активатор, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison"]={
+		gemType="Атака",
+		name="Toxic Pustules",
+		tagString="Полож. эффект, Активатор, Область, Физический, Хаос, Длится, Растение"
 	},
 	["Metadata/Items/Gems/SkillGemTrinity"]={
 		gemType="Полож. эффект",
@@ -4941,7 +6376,7 @@ return {
 	["Metadata/Items/Gems/SkillGemTriskelionCascade"]={
 		gemType="Чары",
 		name="Каскад Трискелиона",
-		tagString="Полож. эффект, Длится"
+		tagString="Полож. эффект"
 	},
 	["Metadata/Items/Gems/SkillGemTulsAvalancheSupport"]={
 		gemFamily="Эхо магии, Печать",
@@ -4958,7 +6393,7 @@ return {
 	["Metadata/Items/Gems/SkillGemTwister"]={
 		gemType="Атака",
 		name="Смерч",
-		tagString="Область, Снаряд, Длится, Повторяемое, Ветер",
+		tagString="Снаряд, Область, Длится, Повторяемое, Ветер",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemUhtredAugurySupport"]={
@@ -5000,7 +6435,7 @@ return {
 	["Metadata/Items/Gems/SkillGemUnearth"]={
 		gemType="Чары",
 		name="Эксгумация",
-		tagString="Приспешник, Область, Физический, Длится, Повторяемое"
+		tagString="Приспешник, Область, Физический, Длится, Повторяемое, Нежить, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemUnerringPowerSupport"]={
 		gemFamily="Безошибочная мощь",
@@ -5016,12 +6451,22 @@ return {
 	["Metadata/Items/Gems/SkillGemUniqueBreachLightningBolt"]={
 		gemType="Чары",
 		name="Удар грома",
-		tagString="Область, Активатор, Молния, Повторяемое"
+		tagString="Активатор, Область, Молния, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemUniqueDuskVigilTriggeredBlazingCluster"]={
+		gemType="Чары",
+		name="Янтарный шквал",
+		tagString="Активатор, Снаряд, Область, Огонь, Длится, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemUniqueEarthboundTriggeredSpark"]={
+		gemType="Чары",
+		name="Искра",
+		tagString="Активатор, Снаряд, Молния, Холод, Длится, Повторяемое"
 	},
 	["Metadata/Items/Gems/SkillGemUnleash"]={
 		gemType="Чары",
 		name="Высвобождение",
-		tagString="Полож. эффект, Длится"
+		tagString="Полож. эффект"
 	},
 	["Metadata/Items/Gems/SkillGemUnleashSupport"]={
 		gemFamily="Печать",
@@ -5038,12 +6483,12 @@ return {
 	["Metadata/Items/Gems/SkillGemUpheavalSupport"]={
 		gemFamily="Расселины",
 		gemType="Поддержка",
-		name="Возмущение I"
+		name="Возмущение"
 	},
 	["Metadata/Items/Gems/SkillGemUpheavalSupportTwo"]={
 		gemFamily="Расселины",
 		gemType="Поддержка",
-		name="Возмущение II"
+		name="Сейсмическое возмущение"
 	},
 	["Metadata/Items/Gems/SkillGemUpwellingSupport"]={
 		gemFamily="Всплеск",
@@ -5090,7 +6535,13 @@ return {
 	["Metadata/Items/Gems/SkillGemValakosCharge"]={
 		gemType="Чары",
 		name="Натиск Валако",
-		tagString="Область, Активатор, Молния, Цепь"
+		tagString="Активатор, Область, Молния, Цепь"
+	},
+	["Metadata/Items/Gems/SkillGemVampirismSupport"]={
+		gemFamily="Подпитанный удар",
+		gemType="Поддержка",
+		name="Вампиризм",
+		tagString="Атака, Ближний бой, Удар"
 	},
 	["Metadata/Items/Gems/SkillGemVanguardSupport"]={
 		gemFamily="Авангард",
@@ -5111,7 +6562,7 @@ return {
 	["Metadata/Items/Gems/SkillGemVaultingImpact"]={
 		gemType="Атака",
 		name="Удар в прыжке",
-		tagString="Область, Ближний бой, Мощный удар, Физический, Длится, Смещение, Расплата",
+		tagString="Ближний бой, Мощный удар, Область, Физический, Длится, Смещение, Расплата",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemVerglasSupport"]={
@@ -5128,7 +6579,7 @@ return {
 	["Metadata/Items/Gems/SkillGemVileDisruption"]={
 		gemType="Чары",
 		name="Его жестокое вмешательство",
-		tagString="Область, Физический, Длится, Повторяемое"
+		tagString="Область, Физический, Длится, Повторяемое, Кость"
 	},
 	["Metadata/Items/Gems/SkillGemVilentasPropulsionSupport"]={
 		gemFamily="Скорость снарядов",
@@ -5139,8 +6590,26 @@ return {
 	["Metadata/Items/Gems/SkillGemVineArrow"]={
 		gemType="Атака",
 		name="Стрела лиан",
-		tagString="Область, Снаряд, Хаос, Длится, Повторяемое, Растение",
+		tagString="Снаряд, Область, Хаос, Длится, Повторяемое, Растение",
 		weaponRequirements="Лук"
+	},
+	["Metadata/Items/Gems/SkillGemViperStrike"]={
+		gemType="Атака",
+		name="Удар гадюки",
+		tagString="Активатор, Ближний бой, Удар, Область, Хаос",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemVipersBite"]={
+		gemType="Атака",
+		name="Укус гадюки",
+		tagString="Ближний бой, Удар, Область, Хаос",
+		weaponRequirements="Кинжал"
+	},
+	["Metadata/Items/Gems/SkillGemViridisLeadSupport"]={
+		gemFamily="Лидерство Вириди",
+		gemType="Поддержка",
+		name="Лидерство Вириди",
+		tagString="Династический"
 	},
 	["Metadata/Items/Gems/SkillGemVitalitySupport"]={
 		gemFamily="Живучесть",
@@ -5157,19 +6626,25 @@ return {
 	["Metadata/Items/Gems/SkillGemVividStampede"]={
 		gemType="Атака",
 		name="Буйное стадо",
-		tagString="Область, Активатор, Молния, Длится",
+		tagString="Активатор, Область, Молния, Длится",
 		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemVoidIllusion"]={
 		gemType="Атака",
 		name="Иллюзия пустоты",
-		tagString="Полож. эффект, Постоянное, Область, Активатор, Длится",
+		tagString="Полож. эффект, Постоянное, Активатор, Область, Длится",
 		weaponRequirements="Любое боевое оружие, без оружия"
 	},
 	["Metadata/Items/Gems/SkillGemVolatileDead"]={
 		gemType="Чары",
 		name="Нестабильный труп",
-		tagString="Область, Огонь, Повторяемое"
+		tagString="Область, Огонь, Длится, Повторяемое"
+	},
+	["Metadata/Items/Gems/SkillGemVolatileShadesSupport"]={
+		gemFamily="Нестабильные тени",
+		gemType="Поддержка",
+		name="Нестабильные тени",
+		tagString="Атака, Активатор, Область, Физический"
 	},
 	["Metadata/Items/Gems/SkillGemVolatilitySupport"]={
 		gemFamily="Нестабильность",
@@ -5181,18 +6656,18 @@ return {
 		gemFamily="Извержение вулкана",
 		gemType="Поддержка",
 		name="Извержение вулкана",
-		tagString="Атака, Область, Ближний бой, Удар, Снаряд, Активатор, Огонь"
+		tagString="Атака, Активатор, Ближний бой, Удар, Снаряд, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemVolcanicFissure"]={
 		gemType="Атака",
 		name="Вулканический разлом",
-		tagString="Область, Ближний бой, Мощный удар, Непрерывное, Огонь, Длится",
+		tagString="Ближний бой, Мощный удар, Область, Непрерывное, Огонь, Длится",
 		weaponRequirements="Одноручная булава, Двуручная булава"
 	},
 	["Metadata/Items/Gems/SkillGemVolcano"]={
 		gemType="Чары",
 		name="Вулкан",
-		tagString="Область, Снаряд, Непрерывное, Огонь, Длится, Поддерживаемое"
+		tagString="Снаряд, Область, Непрерывное, Огонь, Длится, Поддерживаемое"
 	},
 	["Metadata/Items/Gems/SkillGemVoltSupport"]={
 		gemFamily="Разряд",
@@ -5203,7 +6678,7 @@ return {
 	["Metadata/Items/Gems/SkillGemVoltaicBarrier"]={
 		gemType="Атака",
 		name="Электрический барьер",
-		tagString="Область, Активатор, Молния, Цепь",
+		tagString="Активатор, Область, Молния, Длится, Цепь",
 		weaponRequirements="Любое боевое оружие, кроме талисманов"
 	},
 	["Metadata/Items/Gems/SkillGemVoltaicMark"]={
@@ -5237,7 +6712,7 @@ return {
 	["Metadata/Items/Gems/SkillGemWalkingCalamity"]={
 		gemType="Атака",
 		name="Ходячее бедствие",
-		tagString="Превращение, Полож. эффект, Медведь, Область, Активатор, Огонь, Длится, Условие",
+		tagString="Превращение, Полож. эффект, Медведь, Активатор, Область, Огонь, Длится, Условие",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWallFortress"]={
@@ -5258,7 +6733,7 @@ return {
 	["Metadata/Items/Gems/SkillGemWardboundMinions"]={
 		gemType="Чары",
 		name="Барьерные приспешники",
-		tagString="Приспешник, Длится, Повторяемое"
+		tagString="Приспешник, Холод, Длится"
 	},
 	["Metadata/Items/Gems/SkillGemWarmBloodedSupport"]={
 		gemFamily="Теплокровность",
@@ -5266,29 +6741,82 @@ return {
 		name="Теплокровность",
 		tagString="Полож. эффект, Постоянное"
 	},
+	["Metadata/Items/Gems/SkillGemWarmth"]={
+		gemType="Полож. эффект",
+		name="Теплота",
+		tagString="Постоянное, Аура"
+	},
+	["Metadata/Items/Gems/SkillGemWastingHexSupport"]={
+		gemFamily="Разлагающая порча",
+		gemType="Поддержка",
+		name="Изнуряющая порча",
+		tagString="Чары, Активатор, Хаос, Длится, Проклятие"
+	},
 	["Metadata/Items/Gems/SkillGemWaveOfFrost"]={
 		gemType="Атака",
 		name="Волна мороза",
-		tagString="Область, Ближний бой, Холод",
+		tagString="Ближний бой, Область, Холод",
 		weaponRequirements="Боевой посох"
+	},
+	["Metadata/Items/Gems/SkillGemWeaponmasterBloodLossReservation"]={
+		gemType="Полож. эффект",
+		name="Кровь арены",
+		tagString="Постоянное, Физический"
+	},
+	["Metadata/Items/Gems/SkillGemWeaponmasterEncrust"]={
+		gemType="Атака",
+		name="Песок дюн",
+		tagString="Активатор, Область, Непрерывное, Длится"
+	},
+	["Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar"]={
+		gemType="Атака",
+		name="Клинки Чёрной стражи",
+		tagString="Активатор, Ближний бой, Непрерывное, Длится",
+		weaponRequirements="Любое боевое оружие, без оружия"
+	},
+	["Metadata/Items/Gems/SkillGemWeaverTrap"]={
+		gemType="Атака",
+		name="Паутинная ловушка",
+		tagString="Ловушка, Помеха, Мета-камень"
+	},
+	["Metadata/Items/Gems/SkillGemWerewolfPack"]={
+		gemType="Приспешник",
+		name="Стая волколаков",
+		tagString="Компаньон, Постоянное, Физический, Стая"
 	},
 	["Metadata/Items/Gems/SkillGemWhirlingAssault"]={
 		gemType="Атака",
 		name="Вихревой налёт",
-		tagString="Область, Ближний бой, Удар",
+		tagString="Ближний бой, Удар, Область",
 		weaponRequirements="Боевой посох"
+	},
+	["Metadata/Items/Gems/SkillGemWhirlingBlades"]={
+		gemType="Атака",
+		name="Шквал клинков",
+		tagString="Снаряд, Физический",
+		weaponRequirements="Кинжал"
 	},
 	["Metadata/Items/Gems/SkillGemWhirlingSlash"]={
 		gemType="Атака",
 		name="Вихревой удар",
-		tagString="Область, Ближний бой, Удар, Стадии, Ветер",
+		tagString="Ближний бой, Удар, Область, Стадии, Ветер",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemWhirlwindLance"]={
 		gemType="Атака",
 		name="Вихревое копьё",
-		tagString="Область, Снаряд, Длится, Повторяемое, Ветер",
+		tagString="Снаряд, Область, Длится, Повторяемое, Ветер",
 		weaponRequirements="Копьё"
+	},
+	["Metadata/Items/Gems/SkillGemWhispersOfTheDamned"]={
+		gemType="Боевой клич",
+		name="Шёпот проклятых",
+		tagString="Область, Хаос, Длится, Кольцо"
+	},
+	["Metadata/Items/Gems/SkillGemWideStanceSupport"]={
+		gemFamily="Рассекающая стойка",
+		gemType="Поддержка",
+		name="Рассекающая стойка"
 	},
 	["Metadata/Items/Gems/SkillGemWildProtector"]={
 		gemType="Приспешник",
@@ -5319,22 +6847,28 @@ return {
 		name="Шальные осколки II",
 		tagString="Чары, Снаряд"
 	},
+	["Metadata/Items/Gems/SkillGemWindBladesSupport"]={
+		gemFamily="Клинки ветра",
+		gemType="Поддержка",
+		name="Клинки ветра",
+		tagString="Атака, Ближний бой, Физический"
+	},
 	["Metadata/Items/Gems/SkillGemWindBlast"]={
 		gemType="Атака",
 		name="Порыв ветра",
-		tagString="Область, Ближний бой, Ветер",
+		tagString="Ближний бой, Область, Ветер",
 		weaponRequirements="Боевой посох"
 	},
 	["Metadata/Items/Gems/SkillGemWindDancer"]={
 		gemType="Полож. эффект",
 		name="Танцующий с ветром",
-		tagString="Атака, Постоянное, Область, Ближний бой, Активатор, Стадии",
+		tagString="Атака, Постоянное, Активатор, Область, Стадии",
 		weaponRequirements="Любое боевое оружие"
 	},
 	["Metadata/Items/Gems/SkillGemWindSerpentsFury"]={
 		gemType="Атака",
 		name="Ярость воздушного змея",
-		tagString="Область, Ближний бой, Непрерывное, Условие, Ветер",
+		tagString="Ближний бой, Область, Непрерывное, Условие, Ветер",
 		weaponRequirements="Копьё"
 	},
 	["Metadata/Items/Gems/SkillGemWindowOfOpportunitySupport"]={
@@ -5352,7 +6886,7 @@ return {
 	["Metadata/Items/Gems/SkillGemWingBlast"]={
 		gemType="Атака",
 		name="Взмах крыльев",
-		tagString="Превращение, Виверна, Область, Ближний бой, Ветер",
+		tagString="Превращение, Виверна, Ближний бой, Область, Ветер",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWither"]={
@@ -5380,36 +6914,42 @@ return {
 	["Metadata/Items/Gems/SkillGemWolfCrossSlash"]={
 		gemType="Атака",
 		name="Крестовой удар",
-		tagString="Превращение, Волколак, Область, Ближний бой",
+		tagString="Превращение, Волколак, Ближний бой, Область",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWolfLunarBlessing"]={
 		gemType="Боевой клич",
 		name="Лунное благословение",
-		tagString="Атака, Превращение, Полож. эффект, Волколак, Область, Активатор, Холод, Длится",
+		tagString="Атака, Превращение, Полож. эффект, Волколак, Активатор, Область, Холод, Длится",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWolfPack"]={
 		gemType="Приспешник",
 		name="Волчья стая",
-		tagString="Компаньон, Постоянное, Физический"
+		tagString="Компаньон, Постоянное, Физический, Стая"
 	},
 	["Metadata/Items/Gems/SkillGemWolfPounce"]={
 		gemType="Атака",
 		name="Бросок",
-		tagString="Приспешник, Превращение, Волколак, Область, Ближний бой, Мощный удар, Активатор, Метка, Длится, Смещение, Мета-камень",
+		tagString="Приспешник, Превращение, Волколак, Активатор, Ближний бой, Мощный удар, Область, Метка, Длится, Смещение, Мета-камень",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWolfShred"]={
 		gemType="Атака",
 		name="Раздирание",
-		tagString="Превращение, Волколак, Область, Ближний бой, Удар, Снаряд, Активатор, Холод, Расплата",
+		tagString="Превращение, Волколак, Активатор, Ближний бой, Удар, Снаряд, Область, Холод, Расплата, Фрагмент",
 		weaponRequirements="Талисман"
+	},
+	["Metadata/Items/Gems/SkillGemWorldcutter"]={
+		gemType="Атака",
+		name="Разрубатель миров",
+		tagString="Меч, Ближний бой, Удар, Область, Длится, Поддерживаемое, Стадии",
+		weaponRequirements="Двуручный меч"
 	},
 	["Metadata/Items/Gems/SkillGemWyvernDevour"]={
 		gemType="Атака",
 		name="Пожирание",
-		tagString="Превращение, Виверна, Область, Ближний бой, Мощный удар",
+		tagString="Превращение, Виверна, Ближний бой, Мощный удар, Область",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemWyvernFlameBreath"]={
@@ -5421,14 +6961,14 @@ return {
 	["Metadata/Items/Gems/SkillGemWyvernRend"]={
 		gemType="Атака",
 		name="Рваная рана",
-		tagString="Превращение, Виверна, Область, Ближний бой, Удар, Длится",
+		tagString="Превращение, Виверна, Ближний бой, Удар, Область, Длится",
 		weaponRequirements="Талисман"
 	},
 	["Metadata/Items/Gems/SkillGemXibaquasRendingSupport"]={
 		gemFamily="Разрывание Шибаквы",
 		gemType="Поддержка",
 		name="Разрывание Шибаквы",
-		tagString="Династический, Область, Активатор, Огонь"
+		tagString="Династический, Активатор, Область, Огонь"
 	},
 	["Metadata/Items/Gems/SkillGemXophsPyreSupport"]={
 		gemFamily="Повелитель Разлома",

@@ -42,6 +42,10 @@ return {
 		inflection="NS",
 		name="Одеяние приверженца"
 	},
+	["Adorned Coat"]={
+		inflection="FS",
+		name="Украшенная куртка"
+	},
 	["Adorned Gloves"]={
 		inflection="FP",
 		name="Украшенные перчатки"
@@ -57,6 +61,10 @@ return {
 	["Aegis Quarterstaff"]={
 		inflection="MS",
 		name="Боевой посох эгиды"
+	},
+	["Aeonic Quarterstaff"]={
+		inflection="MS",
+		name="Извечный боевой посох"
 	},
 	["Aged Cuffs"]={
 		inflection="FP",
@@ -98,6 +106,10 @@ return {
 		inflection="NS",
 		name="Кольцо с аметистом"
 	},
+	["Amphora Trap"]={
+		inflection="FS",
+		name="Ловушка в амфоре"
+	},
 	["Ancestor Tower Shield"]={
 		inflection="MS",
 		name="Ростовой щит предков"
@@ -105,6 +117,10 @@ return {
 	["Ancestral Mail"]={
 		inflection="MS",
 		name="Фамильный доспех"
+	},
+	["Ancestral Sword"]={
+		inflection="MS",
+		name="Меч предков"
 	},
 	["Ancestral Tiara"]={
 		inflection="FS",
@@ -126,10 +142,6 @@ return {
 		inflection="FP",
 		name="Древние перчатки"
 	},
-	["Ancient Greatblade"]={
-		inflection="MS",
-		name="Древний тяжёлый меч"
-	},
 	["Ancient Leggings"]={
 		inflection="MP",
 		name="Древние сапоги"
@@ -145,6 +157,10 @@ return {
 	["Ancient Visor"]={
 		inflection="MS",
 		name="Древний забранный шлем"
+	},
+	["Anemic Flask"]={
+		inflection="MS",
+		name="Бледный флакон"
 	},
 	["Anima Quarterstaff"]={
 		inflection="MS",
@@ -166,21 +182,17 @@ return {
 		inflection="MP",
 		name="Сапоги поборника"
 	},
-	["Arcane Dirk"]={
-		inflection="MS",
-		name="Колдовской кортик"
-	},
 	["Arcane Raiment"]={
 		inflection="FP",
 		name="Колдовские одежды"
 	},
+	["Arced Blade"]={
+		inflection="MS",
+		name="Изогнутый клинок"
+	},
 	["Arced Claw"]={
 		inflection="MS",
 		name="Гнутый кастет"
-	},
-	["Arced Longsword"]={
-		inflection="MS",
-		name="Изогнутый длинный меч"
 	},
 	["Arched Greataxe"]={
 		inflection="MS",
@@ -194,17 +206,13 @@ return {
 		inflection="MS",
 		name="Дуговой боевой посох"
 	},
-	["Armoured Cap"]={
+	["Arming Longsword"]={
 		inflection="MS",
-		name="Защитный капюшон"
+		name="Эспадон"
 	},
 	["Armoured Claw"]={
 		inflection="MS",
 		name="Доспешный коготь"
-	},
-	["Armoured Vest"]={
-		inflection="FS",
-		name="Бригантный доспех"
 	},
 	["Aromatic Sceptre"]={
 		inflection="MS",
@@ -218,13 +226,17 @@ return {
 		inflection="MS",
 		name="Узорный фокус"
 	},
+	["Arsonist's Trap"]={
+		inflection="FS",
+		name="Ловушка поджигателя"
+	},
 	["Artillery Bow"]={
 		inflection="MS",
 		name="Артиллерийский лук"
 	},
 	["Ascetic Garb"]={
-		inflection="NS",
-		name="Одеяние аскета"
+		inflection="MS",
+		name="Наряд аскета"
 	},
 	["Ashbark Talisman"]={
 		inflection="MS",
@@ -273,6 +285,10 @@ return {
 	["Azure Amulet"]={
 		inflection="MS",
 		name="Лазурный амулет"
+	},
+	["Balanced Longsword"]={
+		inflection="MS",
+		name="Сбалансированный длинный меч"
 	},
 	["Bandage Wraps"]={
 		inflection="FP",
@@ -326,6 +342,14 @@ return {
 		inflection="MS",
 		name="Барьерный боевой посох"
 	},
+	["Basket Trap"]={
+		inflection="FS",
+		name="Ловушка в корзине"
+	},
+	["Bastard Sword"]={
+		inflection="MS",
+		name="Меч-бастард"
+	},
 	["Bastion Sabatons"]={
 		inflection="MP",
 		name="Сабатоны бастиона"
@@ -349,6 +373,10 @@ return {
 	["Bearskin Mantle"]={
 		inflection="MS",
 		name="Покров из медвежьих шкур"
+	},
+	["Belted Coat"]={
+		inflection="FS",
+		name="Куртка с ремнями"
 	},
 	["Biostatic Ring"]={
 		inflection="NS",
@@ -386,6 +414,10 @@ return {
 		inflection="MP",
 		name="Клинковые ботинки"
 	},
+	["Bladed Spear"]={
+		inflection="NS",
+		name="Копьё-меч"
+	},
 	["Bladed Trap"]={
 		inflection="FS",
 		name="Ловушка с лезвиями"
@@ -401,10 +433,6 @@ return {
 	["Bleak Crossbow"]={
 		inflection="MS",
 		name="Мрачный самострел"
-	},
-	["Blessed Claymore"]={
-		inflection="MS",
-		name="Освящённый клеймор"
 	},
 	["Bloodletting Dagger"]={
 		inflection="MS",
@@ -482,6 +510,10 @@ return {
 		inflection="NS",
 		name="Разветвлённое копьё"
 	},
+	["Brazier Trap"]={
+		inflection="FS",
+		name="Ловушка-жаровня"
+	},
 	["Breach Ring"]={
 		inflection="NS",
 		name="Кольцо Разлома"
@@ -497,10 +529,6 @@ return {
 	["Brimmed Helm"]={
 		inflection="MS",
 		name="Шлем с полями"
-	},
-	["Broad Greatsword"]={
-		inflection="MS",
-		name="Широкий большой меч"
 	},
 	["Broad Spear"]={
 		inflection="NS",
@@ -622,6 +650,10 @@ return {
 		inflection="MS",
 		name="Талисман-перевёртыш"
 	},
+	["Charged Dirk"]={
+		inflection="MS",
+		name="Заряженный кортик"
+	},
 	["Charmed Shoes"]={
 		inflection="MP",
 		name="Зачарованные ботинки"
@@ -630,9 +662,17 @@ return {
 		inflection="MS",
 		name="Обугленный короткий меч"
 	},
+	["Chieftain Bow"]={
+		inflection="MS",
+		name="Лук вождя"
+	},
 	["Chieftain Cuirass"]={
 		inflection="MS",
 		name="Доспех вождя"
+	},
+	["Chieftain Sword"]={
+		inflection="MS",
+		name="Меч вождя"
 	},
 	["Chiming Staff"]={
 		inflection="MS",
@@ -641,6 +681,10 @@ return {
 	["Chiseled Targe"]={
 		inflection="MS",
 		name="Рельефный тарджет"
+	},
+	["Chronal Sceptre"]={
+		inflection="MS",
+		name="Скипетр времени"
 	},
 	["Cinched Boots"]={
 		inflection="MP",
@@ -656,7 +700,7 @@ return {
 	},
 	["Clamping Trap"]={
 		inflection="FS",
-		name="Ловушка-капкан"
+		name="Ловушка со шрапнелью"
 	},
 	["Clandestine Jacket"]={
 		inflection="MS",
@@ -670,6 +714,10 @@ return {
 		inflection="FS",
 		name="Глиняная ловушка"
 	},
+	Claymore={
+		inflection="MS",
+		name="Клеймор"
+	},
 	["Cleansing Charm"]={
 		inflection="MS",
 		name="Очищающий оберег"
@@ -682,6 +730,10 @@ return {
 		inflection="MS",
 		name="Доспех с кольцами"
 	},
+	["Clockwork Trap"]={
+		inflection="FS",
+		name="Заводная ловушка"
+	},
 	["Closed Helm"]={
 		inflection="MS",
 		name="Закрытый шлем"
@@ -689,10 +741,6 @@ return {
 	["Coiled Buckler"]={
 		inflection="MS",
 		name="Кручёный баклер"
-	},
-	["Coiled Trap"]={
-		inflection="FS",
-		name="Ловушка с катушкой"
 	},
 	["Colossal Life Flask"]={
 		inflection="MS",
@@ -734,6 +782,10 @@ return {
 		inflection="MS",
 		name="Талисман осуждённого"
 	},
+	["Conduit Trap"]={
+		inflection="FS",
+		name="Проводящая ловушка"
+	},
 	["Conjurer Mantle"]={
 		inflection="MS",
 		name="Наряд призывателя"
@@ -741,6 +793,9 @@ return {
 	["Conqueror Plate"]={
 		inflection="MS",
 		name="Доспех завоевателя"
+	},
+	["Conscripted Instrument"]={
+		name="Conscripted Instrument"
 	},
 	["Construct Crossbow"]={
 		inflection="MS",
@@ -790,6 +845,10 @@ return {
 		inflection="MS",
 		name="Капюшон агента"
 	},
+	["Covetous Blade"]={
+		inflection="MS",
+		name="Алчный клинок"
+	},
 	["Cowled Helm"]={
 		inflection="MS",
 		name="Шлем с капюшоном"
@@ -801,6 +860,10 @@ return {
 	["Crescent Axe"]={
 		inflection="MS",
 		name="Топор-полумесяц"
+	},
+	["Crescent Dagger"]={
+		inflection="MS",
+		name="Серповидный кинжал"
 	},
 	["Crescent Quarterstaff"]={
 		inflection="MS",
@@ -894,6 +957,10 @@ return {
 		inflection="MS",
 		name="Тяжёлый самострел"
 	},
+	["Cursed Blade"]={
+		inflection="MS",
+		name="Проклятый клинок"
+	},
 	["Cursespeaker's Robe"]={
 		inflection="NS",
 		name="Облачение злословия"
@@ -913,10 +980,6 @@ return {
 	["Dark Staff"]={
 		inflection="MS",
 		name="Тёмный посох"
-	},
-	["Dart Trap"]={
-		inflection="FS",
-		name="Ловушка с дротиками"
 	},
 	["Dastard Armour"]={
 		inflection="MS",
@@ -986,6 +1049,10 @@ return {
 		inflection="MS",
 		name="Самострел опустошения"
 	},
+	["Destroyer Mitts"]={
+		inflection="FP",
+		name="Рукавицы разрушителя"
+	},
 	["Detailed Mitts"]={
 		inflection="FP",
 		name="Украшенные рукавицы"
@@ -997,10 +1064,6 @@ return {
 	["Devouring Sceptre"]={
 		inflection="MS",
 		name="Поглощающий скипетр"
-	},
-	["Devout Garb"]={
-		inflection="NS",
-		name="Одеяние праведника"
 	},
 	Diamond={
 		inflection="MS",
@@ -1050,6 +1113,10 @@ return {
 		inflection="MS",
 		name="Ужасный топор"
 	},
+	["Dread Longsword"]={
+		inflection="MS",
+		name="Жуткий длинный меч"
+	},
 	["Dreaming Quarterstaff"]={
 		inflection="MS",
 		name="Боевой посох спящего"
@@ -1065,6 +1132,10 @@ return {
 	["Druidic Focus"]={
 		inflection="MS",
 		name="Друидский фокус"
+	},
+	["Druidic Staff"]={
+		inflection="MS",
+		name="Посох друида"
 	},
 	["Dualstring Bow"]={
 		inflection="MS",
@@ -1113,10 +1184,6 @@ return {
 	["Elegant Crossbow"]={
 		inflection="MS",
 		name="Изящный самострел"
-	},
-	["Elegant Focus"]={
-		inflection="MS",
-		name="Изящный фокус"
 	},
 	["Elegant Glaive"]={
 		inflection="FS",
@@ -1262,6 +1329,10 @@ return {
 		inflection="MS",
 		name="Удлинённый тесак"
 	},
+	["Extravagant Crossbow"]={
+		inflection="MS",
+		name="Экстравагантный самострел"
+	},
 	["Face Mask"]={
 		inflection="FS",
 		name="Лицевая маска"
@@ -1322,6 +1393,10 @@ return {
 		inflection="FS",
 		name="Тиара с перьями"
 	},
+	["Featherweight Boots"]={
+		inflection="MP",
+		name="Окрылённые сапоги"
+	},
 	["Felled Greatclub"]={
 		inflection="FS",
 		name="Дубина из пня"
@@ -1358,9 +1433,9 @@ return {
 		inflection="MP",
 		name="Каменные кулаки"
 	},
-	["Flanged Greatblade"]={
+	Flamberge={
 		inflection="MS",
-		name="Тяжёлый меч с навершием"
+		name="Фламберг"
 	},
 	["Flanged Mace"]={
 		inflection="MS",
@@ -1385,6 +1460,10 @@ return {
 	["Flexile Sabatons"]={
 		inflection="MP",
 		name="Гибкие сабатоны"
+	},
+	["Flourished Longsword"]={
+		inflection="MS",
+		name="Расцвеченный длинный меч"
 	},
 	["Flowing Raiment"]={
 		inflection="NS",
@@ -1586,6 +1665,10 @@ return {
 		inflection="MS",
 		name="Золотой клинок"
 	},
+	["Golden Bracers"]={
+		inflection="FP",
+		name="Золотые перчатки"
+	},
 	["Golden Caligae"]={
 		inflection="MP",
 		name="Золотые калиги"
@@ -1597,6 +1680,10 @@ return {
 	["Golden Flame"]={
 		inflection="NS",
 		name="Золотое пламя"
+	},
+	["Golden Greaves"]={
+		inflection="MP",
+		name="Золотые поножи"
 	},
 	["Golden Hoop"]={
 		inflection="MS",
@@ -1613,6 +1700,14 @@ return {
 	["Golden Obi"]={
 		inflection="MS",
 		name="Шитый золотом пояс"
+	},
+	["Golden Plate"]={
+		inflection="MS",
+		name="Золотой доспех"
+	},
+	["Golden Shield"]={
+		inflection="MS",
+		name="Золотой щит"
 	},
 	["Golden Targe"]={
 		inflection="MS",
@@ -1642,6 +1737,10 @@ return {
 		inflection="MS",
 		name="Готический боевой посох"
 	},
+	["Gothic Sword"]={
+		inflection="MS",
+		name="Готический меч"
+	},
 	["Graceful Quarterstaff"]={
 		inflection="MS",
 		name="Изящный боевой посох"
@@ -1665,10 +1764,6 @@ return {
 	["Grand Manchettes"]={
 		inflection="MP",
 		name="Великолепные манжеты"
-	},
-	["Grand Mitts"]={
-		inflection="FP",
-		name="Величественные рукавицы"
 	},
 	["Grand Regalia"]={
 		inflection="NS",
@@ -1713,6 +1808,10 @@ return {
 	Greatmace={
 		inflection="FS",
 		name="Большая булава"
+	},
+	Greatsword={
+		inflection="MS",
+		name="Большой меч"
 	},
 	["Grim Gloves"]={
 		inflection="FP",
@@ -1826,6 +1925,10 @@ return {
 		inflection="FP",
 		name="Тяжёлые латы"
 	},
+	["Heavy Trap"]={
+		inflection="FS",
+		name="Тяжёлая ловушка"
+	},
 	["Hefty Quarterstaff"]={
 		inflection="MS",
 		name="Массивный боевой посох"
@@ -1854,6 +1957,10 @@ return {
 		inflection="FS",
 		name="Обтёсанная маска"
 	},
+	["Hexed Blade"]={
+		inflection="MS",
+		name="Заговорённый клинок"
+	},
 	["Hexer's Robe"]={
 		inflection="NS",
 		name="Ведьмино облачение"
@@ -1862,9 +1969,17 @@ return {
 		inflection="NS",
 		name="Священное молотило"
 	},
+	["Holy Longsword"]={
+		inflection="MS",
+		name="Святой длинный меч"
+	},
 	["Homeguard Greathelm"]={
 		inflection="MS",
 		name="Большой шлем пустынного стража"
+	},
+	["Honed Dagger"]={
+		inflection="MS",
+		name="Заточенный кинжал"
 	},
 	["Hooded Mask"]={
 		inflection="FS",
@@ -1873,6 +1988,10 @@ return {
 	["Hook Axe"]={
 		inflection="MS",
 		name="Секач"
+	},
+	["Hook Trap"]={
+		inflection="FS",
+		name="Ловушка с крючьями"
 	},
 	["Hooked Claw"]={
 		inflection="MS",
@@ -1885,6 +2004,10 @@ return {
 	["Howling Talisman"]={
 		inflection="MS",
 		name="Воющий талисман"
+	},
+	["Hungering Longsword"]={
+		inflection="MS",
+		name="Алчущий длинный меч"
 	},
 	["Hunter Hood"]={
 		inflection="MS",
@@ -1922,9 +2045,13 @@ return {
 		inflection="NS",
 		name="Имперское одеяние"
 	},
-	["Incense Trap"]={
-		inflection="FS",
-		name="Ловушка в курительнице"
+	["Imperial Sword"]={
+		inflection="MS",
+		name="Имперский меч"
+	},
+	["Infernal Crossbow"]={
+		inflection="MS",
+		name="Адский самострел"
 	},
 	["Inquisitor Crown"]={
 		inflection="FS",
@@ -1934,13 +2061,13 @@ return {
 		inflection="MS",
 		name="Затейливый гербовый щит"
 	},
+	["Intricate Crossbow"]={
+		inflection="MS",
+		name="Замысловатый самострел"
+	},
 	["Intricate Gloves"]={
 		inflection="FP",
 		name="Затейливые перчатки"
-	},
-	["Intricate Trap"]={
-		inflection="FS",
-		name="Затейливая ловушка"
 	},
 	["Invoking Belt"]={
 		inflection="MS",
@@ -1961,10 +2088,6 @@ return {
 	["Iron Flail"]={
 		inflection="MS",
 		name="Железный кистень"
-	},
-	["Iron Greatsword"]={
-		inflection="MS",
-		name="Железный большой меч"
 	},
 	["Iron Greaves"]={
 		inflection="MP",
@@ -2026,6 +2149,10 @@ return {
 		inflection="NS",
 		name="Копьё с зубцами"
 	},
+	["Jaw Trap"]={
+		inflection="FS",
+		name="Ловушка-капкан"
+	},
 	["Jewelled Gloves"]={
 		inflection="FP",
 		name="Инкрустированные перчатки"
@@ -2058,13 +2185,13 @@ return {
 		inflection="MS",
 		name="Калгууранский кузнечный молот"
 	},
+	["Kalguuran Shortsword"]={
+		inflection="MS",
+		name="Калгууранский короткий меч"
+	},
 	["Kamasan Tiara"]={
 		inflection="FS",
 		name="Тиара Камасы"
-	},
-	["Keen Greatsword"]={
-		inflection="MS",
-		name="Эспадон"
 	},
 	["Keth Raiment"]={
 		inflection="NS",
@@ -2073,6 +2200,10 @@ return {
 	Keyblade={
 		inflection="MS",
 		name="Клинок из ключей"
+	},
+	Khanda={
+		inflection="FS",
+		name="Кханда"
 	},
 	["Kinetic Ring"]={
 		inflection="NS",
@@ -2086,9 +2217,9 @@ return {
 		inflection="FP",
 		name="Рыцарские рукавицы"
 	},
-	["Kris Knife"]={
+	Kopis={
 		inflection="MS",
-		name="Нож крис"
+		name="Копис"
 	},
 	["Lace Hood"]={
 		inflection="MS",
@@ -2170,6 +2301,10 @@ return {
 		inflection="MS",
 		name="Малый флакон маны"
 	},
+	["Lethal Trap"]={
+		inflection="FS",
+		name="Смертельная ловушка"
+	},
 	["Leyline Focus"]={
 		inflection="MS",
 		name="Фокус лучей"
@@ -2190,6 +2325,10 @@ return {
 		inflection="MP",
 		name="Поножи львиного сердца"
 	},
+	["Lithe Blade"]={
+		inflection="MS",
+		name="Гибкий клинок"
+	},
 	["Lizardscale Boots"]={
 		inflection="MP",
 		name="Сапоги из кожи ящера"
@@ -2197,6 +2336,10 @@ return {
 	["Lizardscale Coat"]={
 		inflection="MS",
 		name="Доспех из чешуи ящера"
+	},
+	["Loaded Belt"]={
+		inflection="MS",
+		name="Разгрузочный ремень"
 	},
 	["Long Belt"]={
 		inflection="MS",
@@ -2234,9 +2377,9 @@ return {
 		inflection="FP",
 		name="Богатые тапочки"
 	},
-	["Magus Focus"]={
-		inflection="MS",
-		name="Фокус волшебника"
+	Machete={
+		inflection="NS",
+		name="Мачете"
 	},
 	["Magus Tiara"]={
 		inflection="FS",
@@ -2250,10 +2393,6 @@ return {
 		inflection="MS",
 		name="Пробиватель доспеха"
 	},
-	["Mail Coat"]={
-		inflection="FS",
-		name="Кольчужная куртка"
-	},
 	["Mail Sabatons"]={
 		inflection="MP",
 		name="Кольчужные сабатоны"
@@ -2265,6 +2404,10 @@ return {
 	["Mailed Crown"]={
 		inflection="FS",
 		name="Корона с бармицей"
+	},
+	["Maji Platemail"]={
+		inflection="MS",
+		name="Латный доспех Маджи"
 	},
 	["Maji Talisman"]={
 		inflection="MS",
@@ -2318,6 +2461,14 @@ return {
 		inflection="NS",
 		name="Массивное копьё"
 	},
+	["Masterwork Trap"]={
+		inflection="FS",
+		name="Мастерская ловушка"
+	},
+	["Mechanised Trap"]={
+		inflection="FS",
+		name="Механизированная ловушка"
+	},
 	["Medallion Trap"]={
 		inflection="FS",
 		name="Розеточная ловушка"
@@ -2346,6 +2497,10 @@ return {
 		inflection="MS",
 		name="Обитый металлом ростовой щит"
 	},
+	["Midnight Dirk"]={
+		inflection="MS",
+		name="Полуночный кортик"
+	},
 	["Militant Bow"]={
 		inflection="MS",
 		name="Лук ревнителя"
@@ -2358,9 +2513,17 @@ return {
 		inflection="MS",
 		name="Плавильный молоток"
 	},
+	["Molten Shortsword"]={
+		inflection="MS",
+		name="Оплавленный короткий меч"
+	},
 	["Monastic Garb"]={
 		inflection="NS",
 		name="Монастырское одеяние"
+	},
+	Montante={
+		inflection="MS",
+		name="Монтанте"
 	},
 	["Monument Greataxe"]={
 		inflection="FS",
@@ -2377,6 +2540,10 @@ return {
 	["Morning Star"]={
 		inflection="MS",
 		name="Моргенштерн"
+	},
+	["Mortuary Sword"]={
+		inflection="MS",
+		name="Погребальный меч"
 	},
 	["Mosaic Targe"]={
 		inflection="MS",
@@ -2434,10 +2601,6 @@ return {
 		inflection="MS",
 		name="Обсидиановый кинжал"
 	},
-	["Obsidian Greatsword"]={
-		inflection="MS",
-		name="Большой меч из обсидиана"
-	},
 	["Occultist Mantle"]={
 		inflection="MS",
 		name="Наряд оккультиста"
@@ -2474,6 +2637,10 @@ return {
 		inflection="FP",
 		name="Богатые перчатки"
 	},
+	["Oracular Focus"]={
+		inflection="MS",
+		name="Фокус оракула"
+	},
 	["Orichalcum Spear"]={
 		inflection="NS",
 		name="Копьё из орихалка"
@@ -2498,6 +2665,14 @@ return {
 		inflection="MP",
 		name="Украшенные поножи"
 	},
+	["Ornate Knife"]={
+		inflection="MS",
+		name="Украшенный нож"
+	},
+	["Ornate Longsword"]={
+		inflection="MS",
+		name="Украшенный длинный меч"
+	},
 	["Ornate Mitts"]={
 		inflection="FP",
 		name="Фактурные рукавицы"
@@ -2509,6 +2684,10 @@ return {
 	["Ornate Ringmail"]={
 		inflection="MS",
 		name="Парадный кольчатый доспех"
+	},
+	["Overclad Armour"]={
+		inflection="MS",
+		name="Доспех рубаки"
 	},
 	["Padded Leggings"]={
 		inflection="MP",
@@ -2606,6 +2785,10 @@ return {
 		inflection="MS",
 		name="Ростовой щит фаланги"
 	},
+	["Phantom Kris"]={
+		inflection="MS",
+		name="Фантомный крис"
+	},
 	["Pict Claw"]={
 		inflection="MS",
 		name="Пиктский коготь"
@@ -2626,9 +2809,9 @@ return {
 		inflection="MP",
 		name="Сапоги праведника"
 	},
-	["Pious Sceptre"]={
+	["Pious Quarterstaff"]={
 		inflection="MS",
-		name="Скипетр благочестия"
+		name="Боевой посох праведника"
 	},
 	["Plate Belt"]={
 		inflection="MS",
@@ -2637,6 +2820,10 @@ return {
 	["Plate Gauntlets"]={
 		inflection="FP",
 		name="Латные перчатки"
+	},
+	["Plate Piercer"]={
+		inflection="MS",
+		name="Пронзатель доспеха"
 	},
 	["Plated Buckler"]={
 		inflection="MS",
@@ -2658,13 +2845,13 @@ return {
 		inflection="FP",
 		name="Пластинчатые рукавицы"
 	},
-	["Plated Raiment"]={
-		inflection="NS",
-		name="Окованное одеяние"
-	},
 	["Plated Vestments"]={
 		inflection="NS",
 		name="Пластинчатое облачение"
+	},
+	["Plumed Cap"]={
+		inflection="MS",
+		name="Павлиний капюшон"
 	},
 	["Plumed Focus"]={
 		inflection="MS",
@@ -2701,6 +2888,10 @@ return {
 	["Primed Quiver"]={
 		inflection="MS",
 		name="Колчан боевых стрел"
+	},
+	["Primordial Blade"]={
+		inflection="MS",
+		name="Первобытный клинок"
 	},
 	["Primordial Wand"]={
 		inflection="MS",
@@ -2741,6 +2932,10 @@ return {
 	["Rabid Talisman"]={
 		inflection="MS",
 		name="Бешеный талисман"
+	},
+	["Radiant Focus"]={
+		inflection="MS",
+		name="Сияющий фокус"
 	},
 	["Raider Plate"]={
 		inflection="MS",
@@ -2790,6 +2985,10 @@ return {
 		inflection="MS",
 		name="Разбойничий бердыш"
 	},
+	["Reckoner Jacket"]={
+		inflection="MS",
+		name="Плащ сводящего счёты"
+	},
 	["Recurve Bow"]={
 		inflection="MS",
 		name="Загнутый лук"
@@ -2816,7 +3015,7 @@ return {
 	},
 	["Regalia Longsword"]={
 		inflection="MS",
-		name="Царский длинный меч"
+		name="Богатый длинный меч"
 	},
 	["Rending Halberd"]={
 		inflection="FS",
@@ -2874,9 +3073,17 @@ return {
 		inflection="FP",
 		name="Кольчужные перчатки"
 	},
-	["Rippled Greatsword"]={
+	["Rippled Longsword"]={
 		inflection="MS",
-		name="Фламберг"
+		name="Волнообразный длинный меч"
+	},
+	["Ritual Dagger"]={
+		inflection="MS",
+		name="Ритуальный кинжал"
+	},
+	["Ritual Sword"]={
+		inflection="MS",
+		name="Ритуальный меч"
 	},
 	["River Raiment"]={
 		inflection="NS",
@@ -2909,6 +3116,10 @@ return {
 	["Rotted Hood"]={
 		inflection="MS",
 		name="Истлевший капюшон"
+	},
+	["Rotwood Oar"]={
+		inflection="NS",
+		name="Весло из трухлявого дерева"
 	},
 	["Rough Greaves"]={
 		inflection="MP",
@@ -2957,6 +3168,10 @@ return {
 	["Runeforged Adherent's Raiment"]={
 		inflection="NS",
 		name="Руннокованое одеяние приверженца"
+	},
+	["Runeforged Adorned Coat"]={
+		inflection="FS",
+		name="Руннокованая украшенная куртка"
 	},
 	["Runeforged Adorned Gloves"]={
 		inflection="FP",
@@ -3018,17 +3233,13 @@ return {
 		inflection="FP",
 		name="Руннокованые колдовские одежды"
 	},
+	["Runeforged Arced Blade"]={
+		inflection="MS",
+		name="Руннокованый изогнутый клинок"
+	},
 	["Runeforged Archon Crown"]={
 		inflection="FS",
 		name="Руннокованая корона архонта"
-	},
-	["Runeforged Armoured Cap"]={
-		inflection="MS",
-		name="Руннокованый защитный капюшон"
-	},
-	["Runeforged Armoured Vest"]={
-		inflection="FS",
-		name="Руннокованый бригантный доспех"
 	},
 	["Runeforged Array Buckler"]={
 		inflection="MS",
@@ -3086,6 +3297,10 @@ return {
 		inflection="MS",
 		name="Руннокованый баррикадный ростовой щит"
 	},
+	["Runeforged Bastard Sword"]={
+		inflection="MS",
+		name="Руннокованый меч-бастард"
+	},
 	["Runeforged Bastion Sabatons"]={
 		inflection="MP",
 		name="Руннокованые сабатоны бастиона"
@@ -3093,6 +3308,10 @@ return {
 	["Runeforged Beaded Circlet"]={
 		inflection="MS",
 		name="Руннокованый обруч с чётками"
+	},
+	["Runeforged Belted Coat"]={
+		inflection="FS",
+		name="Руннокованая куртка с ремнями"
 	},
 	["Runeforged Blacksteel Crest Shield"]={
 		inflection="MS",
@@ -3310,6 +3529,10 @@ return {
 		inflection="MS",
 		name="Руннокованый шлем с капюшоном"
 	},
+	["Runeforged Crescent Quarterstaff"]={
+		inflection="MS",
+		name="Руннокованый боевой посох с полумесяцем"
+	},
 	["Runeforged Crescent Targe"]={
 		inflection="MS",
 		name="Руннокованый тарджет с полумесяцем"
@@ -3406,13 +3629,13 @@ return {
 		inflection="MS",
 		name="Руннокованый капюшон пустынника"
 	},
+	["Runeforged Destroyer Mitts"]={
+		inflection="FP",
+		name="Руннокованые рукавицы разрушителя"
+	},
 	["Runeforged Detailed Mitts"]={
 		inflection="FP",
 		name="Руннокованые украшенные рукавицы"
-	},
-	["Runeforged Devout Garb"]={
-		inflection="NS",
-		name="Руннокованое одеяние праведника"
 	},
 	["Runeforged Divine Crown"]={
 		inflection="FS",
@@ -3722,6 +3945,10 @@ return {
 		inflection="MS",
 		name="Руннокованый большой шлем голиафа"
 	},
+	["Runeforged Gothic Quarterstaff"]={
+		inflection="MS",
+		name="Руннокованый готический боевой посох"
+	},
 	["Runeforged Grand Bracers"]={
 		inflection="MP",
 		name="Руннокованые великолепные наручи"
@@ -3733,10 +3960,6 @@ return {
 	["Runeforged Grand Manchettes"]={
 		inflection="FP",
 		name="Руннокованые великолепные манжеты"
-	},
-	["Runeforged Grand Mitts"]={
-		inflection="FP",
-		name="Руннокованые величественные рукавицы"
 	},
 	["Runeforged Grand Regalia"]={
 		inflection="NS",
@@ -4026,6 +4249,10 @@ return {
 		inflection="MS",
 		name="Руннокованый доспех из чешуи ящера"
 	},
+	["Runeforged Long Quarterstaff"]={
+		inflection="MS",
+		name="Руннокованый длинный боевой посох"
+	},
 	["Runeforged Luxurious Slippers"]={
 		inflection="FP",
 		name="Руннокованые богатые тапочки"
@@ -4037,10 +4264,6 @@ return {
 	["Runeforged Magus Tiara"]={
 		inflection="FS",
 		name="Руннокованая тиара волшебника"
-	},
-	["Runeforged Mail Coat"]={
-		inflection="FS",
-		name="Руннокованая кольчужная куртка"
 	},
 	["Runeforged Mail Sabatons"]={
 		inflection="MP",
@@ -4170,6 +4393,10 @@ return {
 		inflection="MS",
 		name="Руннокованый украшенный доспех"
 	},
+	["Runeforged Overclad Armour"]={
+		inflection="MS",
+		name="Руннокованый доспех рубаки"
+	},
 	["Runeforged Padded Leggings"]={
 		inflection="MP",
 		name="Руннокованые ватные сапоги"
@@ -4230,13 +4457,13 @@ return {
 		inflection="MS",
 		name="Руннокованый облицованный баклер"
 	},
-	["Runeforged Plated Raiment"]={
-		inflection="NS",
-		name="Руннокованое окованное одеяние"
-	},
 	["Runeforged Plated Vestments"]={
 		inflection="NS",
 		name="Руннокованое пластинчатое облачение"
+	},
+	["Runeforged Plumed Cap"]={
+		inflection="MS",
+		name="Руннокованый павлиний капюшон"
 	},
 	["Runeforged Plumed Focus"]={
 		inflection="MS",
@@ -4285,6 +4512,10 @@ return {
 	["Runeforged Rawhide Boots"]={
 		inflection="MP",
 		name="Руннокованые сыромятные сапоги"
+	},
+	["Runeforged Reckoner Jacket"]={
+		inflection="MS",
+		name="Руннокованый плащ мучителя"
 	},
 	["Runeforged Recurve Bow"]={
 		inflection="MS",
@@ -4398,6 +4629,10 @@ return {
 		inflection="FS",
 		name="Руннокованая накидка спекулянта"
 	},
+	["Runeforged Scholar's Raiment"]={
+		inflection="NS",
+		name="Руннокованое одеяние учёного"
+	},
 	["Runeforged Scoundrel Jacket"]={
 		inflection="MS",
 		name="Руннокованый плащ пройдохи"
@@ -4506,10 +4741,6 @@ return {
 		inflection="FS",
 		name="Руннокованая тиара небес"
 	},
-	["Runeforged Slayer Armour"]={
-		inflection="MS",
-		name="Руннокованый доспех рубаки"
-	},
 	["Runeforged Sleek Jacket"]={
 		inflection="MS",
 		name="Руннокованый дублёный плащ"
@@ -4606,13 +4837,13 @@ return {
 		inflection="FP",
 		name="Руннокованые стальные кольчужные перчатки"
 	},
+	["Runeforged Steelpoint Quarterstaff"]={
+		inflection="MS",
+		name="Руннокованый боевой посох со стальным наконечником"
+	},
 	["Runeforged Steelpoint Shoes"]={
 		inflection="MP",
 		name="Руннокованые ботинки со стальным носком"
-	},
-	["Runeforged Steeltoe Boots"]={
-		inflection="MP",
-		name="Руннокованые сапоги со стальным носком"
 	},
 	["Runeforged Stitched Gloves"]={
 		inflection="FP",
@@ -4738,10 +4969,6 @@ return {
 		inflection="MS",
 		name="Руннокованый мелодичный фокус"
 	},
-	["Runeforged Torment Jacket"]={
-		inflection="MS",
-		name="Руннокованый плащ мучителя"
-	},
 	["Runeforged Torn Gloves"]={
 		inflection="FP",
 		name="Руннокованые рваные перчатки"
@@ -4785,6 +5012,10 @@ return {
 	["Runeforged Twilight Tiara"]={
 		inflection="FS",
 		name="Руннокованая сумеречная тиара"
+	},
+	["Runeforged Umbral Garb"]={
+		inflection="NS",
+		name="Руннокованое одеяние праведника"
 	},
 	["Runeforged Utility Wraps"]={
 		inflection="FP",
@@ -4970,6 +5201,10 @@ return {
 		inflection="MS",
 		name="Руннокованый обмотанный большой шлем"
 	},
+	["Runeforged Wrapped Quarterstaff"]={
+		inflection="MS",
+		name="Руннокованый обмотанный боевой посох"
+	},
 	["Runeforged Wrapped Sandals"]={
 		inflection="FP",
 		name="Руннокованые плетёные сандалии"
@@ -4993,6 +5228,10 @@ return {
 	["Runemastered Aberrant Sledge"]={
 		inflection="MS",
 		name="Рунномастерский искажённый молот"
+	},
+	["Runemastered Adorned Coat"]={
+		inflection="FS",
+		name="Рунномастерская украшенная куртка"
 	},
 	["Runemastered Aged Cuffs"]={
 		inflection="FP",
@@ -5026,13 +5265,9 @@ return {
 		inflection="MS",
 		name="Рунномастерский фокус из рогов"
 	},
-	["Runemastered Armoured Cap"]={
-		inflection="MS",
-		name="Рунномастерский защитный капюшон"
-	},
-	["Runemastered Armoured Vest"]={
-		inflection="FS",
-		name="Рунномастерский бригантный доспех"
+	["Runemastered Arcane Raiment"]={
+		inflection="FP",
+		name="Рунномастерские колдовские одежды"
 	},
 	["Runemastered Array Buckler"]={
 		inflection="MS",
@@ -5081,6 +5316,10 @@ return {
 	["Runemastered Bronze Greaves"]={
 		inflection="MP",
 		name="Рунномастерские бронзовые поножи"
+	},
+	["Runemastered Buckled Wraps"]={
+		inflection="FP",
+		name="Рунномастерские обмотки с пряжками"
 	},
 	["Runemastered Burnished Gauntlets"]={
 		inflection="FP",
@@ -5186,10 +5425,6 @@ return {
 		inflection="MS",
 		name="Рунномастерский резной фокус"
 	},
-	["Runemastered Enlightened Robe"]={
-		inflection="MS",
-		name="Рунномастерский наряд просвещённого"
-	},
 	["Runemastered Explorer Armour"]={
 		inflection="FS",
 		name="Рунномастерская броня исследователя"
@@ -5269,6 +5504,10 @@ return {
 	["Runemastered Goldcast Cuffs"]={
 		inflection="FP",
 		name="Рунномастерские золотые манжеты"
+	},
+	["Runemastered Gothic Quarterstaff"]={
+		inflection="MS",
+		name="Рунномастерский готический боевой посох"
 	},
 	["Runemastered Grand Cuisses"]={
 		inflection="MP",
@@ -5398,6 +5637,10 @@ return {
 		inflection="MS",
 		name="Рунномастерский рыцарский доспех"
 	},
+	["Runemastered Lace Hood"]={
+		inflection="MS",
+		name="Рунномастерский вышитый капюшон"
+	},
 	["Runemastered Laced Boots"]={
 		inflection="MP",
 		name="Рунномастерские сапоги с тесьмой"
@@ -5429,6 +5672,10 @@ return {
 	["Runemastered Lizardscale Boots"]={
 		inflection="MP",
 		name="Рунномастерские сапоги из кожи ящера"
+	},
+	["Runemastered Long Quarterstaff"]={
+		inflection="MS",
+		name="Рунномастерский длинный боевой посох"
 	},
 	["Runemastered Magus Tiara"]={
 		inflection="FS",
@@ -5502,9 +5749,9 @@ return {
 		inflection="MS",
 		name="Рунномастерский облицованный баклер"
 	},
-	["Runemastered Plated Raiment"]={
-		inflection="NS",
-		name="Рунномастерское окованное одеяние"
+	["Runemastered Plumed Cap"]={
+		inflection="MS",
+		name="Рунномастерский павлиний капюшон"
 	},
 	["Runemastered Plumed Focus"]={
 		inflection="MS",
@@ -5585,6 +5832,10 @@ return {
 	["Runemastered Scalper's Jacket"]={
 		inflection="FS",
 		name="Рунномастерская накидка спекулянта"
+	},
+	["Runemastered Scholar's Raiment"]={
+		inflection="NS",
+		name="Рунномастерское одеяние учёного"
 	},
 	["Runemastered Scout's Vest"]={
 		inflection="FS",
@@ -5678,10 +5929,6 @@ return {
 		inflection="MS",
 		name="Рунномастерский стальной доспех"
 	},
-	["Runemastered Steeltoe Boots"]={
-		inflection="MP",
-		name="Рунномастерские сапоги со стальным носком"
-	},
 	["Runemastered Stitched Gloves"]={
 		inflection="FP",
 		name="Рунномастерские сшитые перчатки"
@@ -5701,6 +5948,10 @@ return {
 	["Runemastered Strider Vest"]={
 		inflection="MS",
 		name="Рунномастерский жилет наездника"
+	},
+	["Runemastered Studded Boots"]={
+		inflection="MP",
+		name="Рунномастерские клёпаные сапоги"
 	},
 	["Runemastered Studded Greatclub"]={
 		inflection="FS",
@@ -5750,6 +6001,10 @@ return {
 		inflection="FS",
 		name="Рунномастерская булава мучений"
 	},
+	["Runemastered Torment Jacket"]={
+		inflection="MS",
+		name="Рунномастерский плащ мучителя"
+	},
 	["Runemastered Torn Gloves"]={
 		inflection="FP",
 		name="Рунномастерские рваные перчатки"
@@ -5789,6 +6044,10 @@ return {
 	["Runemastered Vagabond Armour"]={
 		inflection="MS",
 		name="Рунномастерский доспех бродяги"
+	},
+	["Runemastered Vampiric Longsword"]={
+		inflection="MS",
+		name="Рунномастерский длинный меч-кровопийца"
 	},
 	["Runemastered Veiled Mask"]={
 		inflection="FS",
@@ -5894,6 +6153,10 @@ return {
 		inflection="MS",
 		name="Ржавый большой шлем"
 	},
+	Sabre={
+		inflection="FS",
+		name="Сабля"
+	},
 	["Sacral Quiver"]={
 		inflection="MS",
 		name="Колчан освящённых стрел"
@@ -5930,6 +6193,10 @@ return {
 		inflection="MS",
 		name="Освящённый посох"
 	},
+	["Sanctuary Sword"]={
+		inflection="MS",
+		name="Алтарный меч"
+	},
 	["Sandsworn Cuirass"]={
 		inflection="FS",
 		name="Кираса хранителя песков"
@@ -5958,6 +6225,10 @@ return {
 		inflection="MS",
 		name="Большой топор дикаря"
 	},
+	["Saw Blade"]={
+		inflection="MS",
+		name="Зазубренный клинок"
+	},
 	["Scale Mail"]={
 		inflection="MS",
 		name="Чешуйчатый доспех"
@@ -5965,6 +6236,14 @@ return {
 	["Scalper's Jacket"]={
 		inflection="FS",
 		name="Накидка спекулянта"
+	},
+	["Scarlet Pendant"]={
+		inflection="MS",
+		name="Алый кулон"
+	},
+	["Scholar's Raiment"]={
+		inflection="NS",
+		name="Одеяние учёного"
 	},
 	Scimitar={
 		inflection="MS",
@@ -5985,6 +6264,10 @@ return {
 	["Seaglass Spear"]={
 		inflection="NS",
 		name="Копьё из морского стекла"
+	},
+	["Searing Wand"]={
+		inflection="MS",
+		name="Обжигающий жезл"
 	},
 	["Seastorm Mantle"]={
 		inflection="FS",
@@ -6066,10 +6349,6 @@ return {
 		inflection="MS",
 		name="Короткий меч"
 	},
-	["Shrapnel Trap"]={
-		inflection="FS",
-		name="Ловушка со шрапнелью"
-	},
 	["Shrine Sceptre"]={
 		inflection="MS",
 		name="Храмовый скипетр"
@@ -6150,9 +6429,9 @@ return {
 		inflection="FS",
 		name="Тиара небес"
 	},
-	["Slayer Armour"]={
+	["Slaughter Blade"]={
 		inflection="MS",
-		name="Доспех рубаки"
+		name="Клинок бойни"
 	},
 	["Sleek Boots"]={
 		inflection="MP",
@@ -6197,6 +6476,10 @@ return {
 	["Snakewood Shortbow"]={
 		inflection="MS",
 		name="Короткий лук из змеиного дерева"
+	},
+	["Snare Trap"]={
+		inflection="FS",
+		name="Ловушка-силок"
 	},
 	["Soaring Mask"]={
 		inflection="FS",
@@ -6246,9 +6529,13 @@ return {
 		inflection="FS",
 		name="Чародейская тиара"
 	},
+	["Spectral Kris"]={
+		inflection="MS",
+		name="Призрачный крис"
+	},
 	["Spike Trap"]={
 		inflection="FS",
-		name="Ловушка с клиньями"
+		name="Ловушка с шипами"
 	},
 	["Spiked Bracers"]={
 		inflection="MP",
@@ -6302,10 +6589,6 @@ return {
 		inflection="MS",
 		name="Большой топор лесоруба"
 	},
-	["Spriggan Staff"]={
-		inflection="MS",
-		name="Посох сприггана"
-	},
 	["Sprinters Leg"]={
 		inflection="FS",
 		name="Спринтерская нога"
@@ -6354,10 +6637,6 @@ return {
 		inflection="MP",
 		name="Ботинки со стальным носком"
 	},
-	["Steeltoe Boots"]={
-		inflection="MP",
-		name="Сапоги со стальным носком"
-	},
 	["Stellar Amulet"]={
 		inflection="MS",
 		name="Звёздный амулет"
@@ -6390,10 +6669,6 @@ return {
 		inflection="MS",
 		name="Кистень из камня"
 	},
-	["Stone Greatsword"]={
-		inflection="MS",
-		name="Каменный большой меч"
-	},
 	["Stone Greaves"]={
 		inflection="MP",
 		name="Каменные поножи"
@@ -6405,6 +6680,10 @@ return {
 	["Stone Tower Shield"]={
 		inflection="MS",
 		name="Каменный ростовой щит"
+	},
+	["Storm Dagger"]={
+		inflection="MS",
+		name="Кинжал бури"
 	},
 	["Stout Crossbow"]={
 		inflection="MS",
@@ -6490,10 +6769,6 @@ return {
 		inflection="FS",
 		name="Куртка ловчего"
 	},
-	["Sword Spear"]={
-		inflection="NS",
-		name="Копьё-меч"
-	},
 	["Talon Claw"]={
 		inflection="MS",
 		name="Коготь хищника"
@@ -6537,6 +6812,14 @@ return {
 	["Temple Maul"]={
 		inflection="FS",
 		name="Храмовая дубина"
+	},
+	["Temple Spear"]={
+		inflection="NS",
+		name="Храмовое копьё"
+	},
+	["Temporal Blade"]={
+		inflection="MS",
+		name="Временной клинок"
 	},
 	["Tenebrous Amulet"]={
 		inflection="MS",
@@ -6618,10 +6901,6 @@ return {
 		inflection="FS",
 		name="Булава мучений"
 	},
-	["Torment Jacket"]={
-		inflection="MS",
-		name="Плащ мучителя"
-	},
 	["Torn Gloves"]={
 		inflection="FP",
 		name="Рваные перчатки"
@@ -6694,6 +6973,10 @@ return {
 		inflection="MS",
 		name="Фокус из веток"
 	},
+	["Twilight Longsword"]={
+		inflection="MS",
+		name="Сумеречный длинный меч"
+	},
 	["Twilight Tiara"]={
 		inflection="FS",
 		name="Сумеречная тиара"
@@ -6726,6 +7009,10 @@ return {
 		inflection="NS",
 		name="Кольцо с двумя камнями"
 	},
+	["Tyrant Blade"]={
+		inflection="MS",
+		name="Клинок тирана"
+	},
 	["Ultimate Life Flask"]={
 		inflection="MS",
 		name="Совершенный флакон жизни"
@@ -6734,9 +7021,9 @@ return {
 		inflection="MS",
 		name="Совершенный флакон маны"
 	},
-	["Ultra Greatsword"]={
-		inflection="MS",
-		name="Сверхтяжёлый меч"
+	["Umbral Garb"]={
+		inflection="NS",
+		name="Облачение теней"
 	},
 	["Unset Ring"]={
 		inflection="NS",
@@ -6790,9 +7077,13 @@ return {
 		inflection="MS",
 		name="Доспех бродяги"
 	},
-	["Vampiric Blade"]={
+	["Vampiric Longsword"]={
 		inflection="MS",
-		name="Клинок-кровопийца"
+		name="Длинный меч-кровопийца"
+	},
+	["Vampiric Sword"]={
+		inflection="MS",
+		name="Меч-кровопийца"
 	},
 	["Varnished Crossbow"]={
 		inflection="MS",
@@ -6870,6 +7161,10 @@ return {
 		inflection="MS",
 		name="Гальванический посох"
 	},
+	["Voltaic Trap"]={
+		inflection="FS",
+		name="Электрическая ловушка"
+	},
 	["Voltfang Talisman"]={
 		inflection="MS",
 		name="Талисман грозового когтя"
@@ -6897,6 +7192,10 @@ return {
 	["War Wraps"]={
 		inflection="FP",
 		name="Военные обмотки"
+	},
+	Warbow={
+		inflection="MS",
+		name="Военный лук"
 	},
 	["Warded Helm"]={
 		inflection="MS",
@@ -6978,6 +7277,10 @@ return {
 		inflection="MS",
 		name="Крылатый талисман"
 	},
+	["Winged Dagger"]={
+		inflection="MS",
+		name="Крылатый кинжал"
+	},
 	["Winged Spear"]={
 		inflection="NS",
 		name="Крылатое копьё"
@@ -7037,10 +7340,6 @@ return {
 	["Wreath Focus"]={
 		inflection="MS",
 		name="Вязаный фокус"
-	},
-	["Wyrm Quarterstaff"]={
-		inflection="MS",
-		name="Боевой посох змия"
 	},
 	["Wyrmscale Coat"]={
 		inflection="MS",

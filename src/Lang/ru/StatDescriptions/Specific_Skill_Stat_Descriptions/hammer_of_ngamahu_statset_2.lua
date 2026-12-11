@@ -124,5 +124,38 @@ return {
 		stats={
 			[1]="skill_effect_duration"
 		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Длительность Молотопада равна {0} секунде"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность Молотопада равна {0} секундам"
+			}
+		},
+		stats={
+			[1]="skill_unscalable_fall_time_ms"
+		}
 	}
 }

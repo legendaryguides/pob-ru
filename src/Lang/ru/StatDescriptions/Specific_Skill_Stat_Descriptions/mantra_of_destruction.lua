@@ -56,6 +56,20 @@ return {
 					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
 				},
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность фиолетовых огней Чаюлы - +{0} секунд(-ы)"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
 				limit={
 					[1]={
 						[1]=1000,
@@ -64,7 +78,7 @@ return {
 				},
 				text="Длительность фиолетовых огней Чаюлы - {0} секунда"
 			},
-			[2]={
+			[3]={
 				[1]={
 					k="milliseconds_to_seconds_2dp_if_required",
 					v=1

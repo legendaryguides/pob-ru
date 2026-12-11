@@ -50,53 +50,6 @@ return {
 	[3]={
 		[1]={
 			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0:+d} к дополнительной длительности отрицательного эффекта Парирован"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Длительность отрицательного эффекта Парирован - {0} секунда"
-			},
-			[3]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Длительность отрицательного эффекта Парирован - {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="base_parry_duration_ms"
-		}
-	},
-	[4]={
-		[1]={
-			[1]={
 				limit={
 					[1]={
 						[1]=1,
@@ -110,7 +63,7 @@ return {
 			[1]="global_always_hit"
 		}
 	},
-	[5]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -131,21 +84,21 @@ return {
 			[2]="off_hand_maximum_added_physical_damage_per_5_shield_armour"
 		}
 	},
-	[6]={
+	[5]={
 		[1]={
 		},
 		stats={
 			[1]="parry_buff_attack_damage_taken_+%_final_magnitude_to_apply"
 		}
 	},
-	[7]={
+	[6]={
 		[1]={
 		},
 		stats={
 			[1]="parry_buff_spell_damage_taken_+%_final_magnitude_to_apply"
 		}
 	},
-	[8]={
+	[7]={
 		[1]={
 		},
 		stats={

@@ -150,6 +150,60 @@ return {
 			[1]={
 				limit={
 					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Колокола уничтожаются после {0} удара"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]=1
+					}
+				},
+				text="Колокола уничтожаются после {0} ударов"
+			}
+		},
+		stats={
+			[1]="bell_hit_limit"
+		}
+	},
+	[8]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Ударная волна может срабатывать один раз в секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ударная волна может срабатывать один раз каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="bell_shockwave_cooldown_ms"
+		}
+	},
+	[9]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
 						[1]="#",
 						[2]="#"
 					}
@@ -161,14 +215,14 @@ return {
 			[1]="cooldown_recovery_modifiers_also_apply_to_repeat_interval"
 		}
 	},
-	[8]={
+	[10]={
 		[1]={
 		},
 		stats={
 			[1]="secondary_skill_effect_duration"
 		}
 	},
-	[9]={
+	[11]={
 		[1]={
 			[1]={
 				limit={
@@ -193,14 +247,14 @@ return {
 			[1]="spectral_bells_maximum_active_bells"
 		}
 	},
-	[10]={
+	[12]={
 		[1]={
 		},
 		stats={
 			[1]="virtual_cooldown_modifiable_repeat_interval_ms"
 		}
 	},
-	[11]={
+	[13]={
 		[1]={
 		},
 		stats={

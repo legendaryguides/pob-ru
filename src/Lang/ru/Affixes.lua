@@ -31,6 +31,60 @@ return {
 		NS="Усиленное Уламаном"
 	},
 	AbyssMod1HMaceUlamanSuffixTotemPlacementSpeed="Уламана",
+	AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance="Аманаму",
+	AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect="Аманаму",
+	AbyssMod1HSwordKurgalPrefixChannelingSkillDamage={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssMod1HSwordKurgalSuffixBuriedBladeLimit="Каргала",
+	AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency="Каргала",
+	AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration="Уламана",
+	AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction="Уламана",
 	AbyssMod2HMaceAmanamuPrefixDamageAgainstFullyArmourBrokenEnemies={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
@@ -60,6 +114,60 @@ return {
 		NS="Усиленное Уламаном"
 	},
 	AbyssMod2HMaceUlamanSuffixTotemPlacementSpeed="Уламана",
+	AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance="Аманаму",
+	AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect="Аманаму",
+	AbyssMod2HSwordKurgalPrefixChannelingSkillDamage={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssMod2HSwordKurgalSuffixBuriedBladeLimit="Каргала",
+	AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency="Каргала",
+	AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration="Уламана",
+	AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction="Уламана",
 	AbyssModAllMacesKurgalPrefixIncreasedPhysicalDamageReducedAttackSpeed={
 		FP="Усиленные Каргалом",
 		FS="Усиленная Каргалом",
@@ -324,7 +432,69 @@ return {
 	},
 	AbyssModCrossbowUlamanSuffixAttacksChainAdditionalTime="Уламана",
 	AbyssModCrossbowUlamanSuffixProjectileCriticalHitDamageCloseRange="Уламана",
+	AbyssModDaggerAmanamuPrefixImpaleEffect={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssModDaggerAmanamuPrefixRemnantEffect={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssModDaggerAmanamuSuffixAdditionalRemnantChance="Аманаму",
+	AbyssModDaggerAmanamuSuffixMaximumImpales="Аманаму",
+	AbyssModDaggerKurgalPrefixDamageWithShades={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssModDaggerKurgalPrefixShadeLife={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssModDaggerKurgalSuffixShadeDuration="Каргала",
+	AbyssModDaggerKurgalSuffixShadeLimit="Каргала",
+	AbyssModDaggerUlamanPrefixAmbushingSkillDamage={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange="Уламана",
+	AbyssModDaggerUlamanSuffixMaximumDarkness="Уламана",
 	AbyssModFocusAmanamuPrefixCurseMagnitude={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssModFocusAmanamuPrefixGlobalMinionSkillLevels={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
 		MP="Усиленные Аманаму",
@@ -342,6 +512,7 @@ return {
 	},
 	AbyssModFocusAmanamuSuffixFasterCurseActivation="Аманаму",
 	AbyssModFocusAmanamuSuffixGlobalMinionSkillLevels="Аманаму",
+	AbyssModFocusKurgalPrefixInvocationMoreSpellDamage="Kurgal's",
 	AbyssModFocusKurgalPrefixInvocationSpellDamage={
 		FP="Усиленные Каргалом",
 		FS="Усиленная Каргалом",
@@ -367,6 +538,7 @@ return {
 		NP="Усиленные Уламаном",
 		NS="Усиленное Уламаном"
 	},
+	AbyssModFocusUlamanPrefixMoreSpellDamageWhileWieldingMeleeWeapon="Ulaman's",
 	AbyssModFocusUlamanPrefixSpellDamageWhileWieldingMeleeWeapon={
 		FP="Усиленные Уламаном",
 		FS="Усиленная Уламаном",
@@ -734,14 +906,7 @@ return {
 	},
 	AbyssModQuiverUlamanSuffixAttackCostConvertedToLifeCost="Уламана",
 	AbyssModQuiverUlamanSuffixChanceForExtraProjectilesWhileMoving="Уламана",
-	AbyssModRadiusJewelPrefixCharmChargesPerSecond={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
+	AbyssModRadiusJewelPrefixCharmChargesPerSecond="Бессветных",
 	AbyssModRadiusJewelPrefixDamageTakenFromManaBeforeLife={
 		FP="Бессветные",
 		FS="Бессветная",
@@ -774,30 +939,9 @@ return {
 		NP="Бессветные",
 		NS="Бессветное"
 	},
-	AbyssModRadiusJewelPrefixLifeFlaskChargesPerSecond={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
-	AbyssModRadiusJewelPrefixManaCostEfficiency={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
-	AbyssModRadiusJewelPrefixManaFlaskChargesPerSecond={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
+	AbyssModRadiusJewelPrefixLifeFlaskChargesPerSecond="Бессветных",
+	AbyssModRadiusJewelPrefixManaCostEfficiency="Бессветных",
+	AbyssModRadiusJewelPrefixManaFlaskChargesPerSecond="Бессветных",
 	AbyssModRadiusJewelPrefixPercentMaximumLife={
 		FP="Бессветные",
 		FS="Бессветная",
@@ -814,22 +958,8 @@ return {
 		NP="Бессветные",
 		NS="Бессветное"
 	},
-	AbyssModRadiusJewelPrefixReducedCriticalHitChanceAgainstYou={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
-	AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond={
-		FP="Бессветные",
-		FS="Бессветная",
-		MP="Бессветные",
-		MS="Бессветный",
-		NP="Бессветные",
-		NS="Бессветное"
-	},
+	AbyssModRadiusJewelPrefixReducedCriticalHitChanceAgainstYou="Бессветных",
+	AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond="Бессветных",
 	AbyssModRingAmanamuPrefixIgniteMagnitudeIfConsumedEnduranceCharge={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
@@ -928,6 +1058,7 @@ return {
 		NP="Усиленные Аманаму",
 		NS="Усиленное Аманаму"
 	},
+	AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife="Amanamu's",
 	AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
@@ -994,6 +1125,61 @@ return {
 	},
 	AbyssModTalismanKurgalSuffixCriticalHitChanceAgainstMarkedTargets="Каргала",
 	AbyssModTalismanUlamanSuffixGainXRageOnMeleeHit="Уламана",
+	AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssModTrapAmanamuPrefixImpaleEffect={
+		FP="Усиленные Аманаму",
+		FS="Усиленная Аманаму",
+		MP="Усиленные Аманаму",
+		MS="Усиленный Аманаму",
+		NP="Усиленные Аманаму",
+		NS="Усиленное Аманаму"
+	},
+	AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup="Аманаму",
+	AbyssModTrapAmanamuSuffixMaximumImpales="Аманаму",
+	AbyssModTrapKurgalPrefixAdditionalTrapCooldown={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssModTrapKurgalPrefixHazardAreaOfEffect={
+		FP="Усиленные Каргалом",
+		FS="Усиленная Каргалом",
+		MP="Усиленные Каргалом",
+		MS="Усиленный Каргалом",
+		NP="Усиленные Каргалом",
+		NS="Усиленное Каргалом"
+	},
+	AbyssModTrapKurgalSuffixHazardImmobilisationBuildup="Каргала",
+	AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate="Каргала",
+	AbyssModTrapUlamanPrefixDamagingAilmentMagnitude={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssModTrapUlamanPrefixTrapSurpassingRearmChance={
+		FP="Усиленные Уламаном",
+		FS="Усиленная Уламаном",
+		MP="Усиленные Уламаном",
+		MS="Усиленный Уламаном",
+		NP="Усиленные Уламаном",
+		NS="Усиленное Уламаном"
+	},
+	AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance="Уламана",
+	AbyssModTrapUlamanSuffixTrapLimit="Уламана",
+	AbyssModWandAmanamuPrefixHybridMoreSpellAndIncreasedMinionDamage="Amanamu's",
 	AbyssModWandAmanamuPrefixHybridSpellAndMinionDamage={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
@@ -1010,6 +1196,7 @@ return {
 		NP="Усиленные Аманаму",
 		NS="Усиленное Аманаму"
 	},
+	AbyssModWandAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife="Amanamu's",
 	AbyssModWandAmanamuPrefixSpellDamageWithSpellsThatCostLife={
 		FP="Усиленные Аманаму",
 		FS="Усиленная Аманаму",
@@ -1021,6 +1208,7 @@ return {
 	AbyssModWandAmanamuSuffixHinderedEnemiesTakeIncreasedElemental="Аманаму",
 	AbyssModWandAmanamuSuffixSpellAreaOfEffect="Аманаму",
 	AbyssModWandAmanamuSuffixSpellManaCostConvertedToLifeSkillEfficiency="Аманаму",
+	AbyssModWandKurgalPrefixInvocatedMoreSpellDamage="Kurgal's",
 	AbyssModWandKurgalPrefixInvocatedSpellDamage={
 		FP="Усиленные Каргалом",
 		FS="Усиленная Каргалом",
@@ -1368,6 +1556,7 @@ return {
 	AdditionalArrowChanceQuiver2="расщепления",
 	AdditionalCharm1="символизма",
 	AdditionalCharm2="начертания",
+	AdditionalFissure1="содрогания",
 	AdditionalPhysicalDamageReduction1="дозорного",
 	AdditionalPhysicalDamageReduction2="опекуна",
 	AdditionalPhysicalDamageReduction3="часового",
@@ -1398,6 +1587,8 @@ return {
 	AfflictionUniqueSplitIsolation="Отчуждение",
 	AfflictionUniqueSplitParanoia="Паранойя",
 	AfflictionUniqueSplitSuffering="Страдание",
+	AftershockChance1="грохота",
+	AftershockChance2="землетрясения",
 	["AlchemistsGeniusOnFlaskEssence1_"]="сущности",
 	AllAttributes1="облаков",
 	AllAttributes2="неба",
@@ -1425,6 +1616,14 @@ return {
 	AllResistances6="переливов",
 	AllResistancesJewel="сопротивления",
 	AlloyAccuracyAttackSpeedHybrid1={
+		FP="Веризиевые",
+		FS="Веризиевая",
+		MP="Веризиевые",
+		MS="Веризиевый",
+		NP="Веризиевые",
+		NS="Веризиевое"
+	},
+	AlloyAccuracyCritChanceHybrid1={
 		FP="Веризиевые",
 		FS="Веризиевая",
 		MP="Веризиевые",
@@ -1621,6 +1820,8 @@ return {
 	ArmourAppliesToElementalDamage4="подбивки",
 	ArmourAppliesToElementalDamage5="обшивания",
 	ArmourAppliesToElementalDamage6="терморегуляции",
+	ArmourBreak1="крошения",
+	ArmourBreak2="разбивания",
 	ArmourEnergyShieldJewel={
 		FP="Воинственные",
 		FS="Воинственная",
@@ -1642,6 +1843,217 @@ return {
 	ArrowPierceChance3="шершня",
 	ArrowPierceChance4="овода",
 	ArrowPierceChance5="скорпиона",
+	AssassinAdaptiveCapability1="- Adaptive Capability",
+	AssassinAdvancedThaumaturgy1="- Advanced Thaumaturgy",
+	AssassinBolsteringImplants1="- Bolstering Implants",
+	AssassinCoinASolidPlan1="- A Solid Plan",
+	AssassinCoinAlteredFleshColdToFire1="- Изменённая плоть",
+	AssassinCoinAlteredFleshLightningToFire1="- Изменённая плоть",
+	AssassinCoinAlteredFleshPhysToFire1="- Изменённая плоть",
+	AssassinCoinAncestralEmpowerment1="- Ancestral Empowerment",
+	AssassinCoinAnsweredCall1="- Answered Call",
+	AssassinCoinAnvilsWeight1="- Anvil's Weight",
+	AssassinCoinApexoftheMoment1="- Наивысшая точка",
+	AssassinCoinAvatarofEvolution1="- Воплощение эволюции",
+	AssassinCoinAvidiy1="- Энтузиазм",
+	AssassinCoinAzmeriBrew1="- Azmeri Brew",
+	AssassinCoinAzmeriBrew2="- Azmeri Brew",
+	AssassinCoinBackStabs1="- Удар в спину",
+	AssassinCoinBaryaofKelari1="- Бария Келари",
+	AssassinCoinBaryaofNavira1="- Бария Навиры",
+	AssassinCoinBaryaofRhuzan1="- Бария Ружана",
+	AssassinCoinBeidatsGaze1="- Взор Беидата",
+	AssassinCoinBeidatsHand1="- Длань Беидата",
+	AssassinCoinBeidatsWill1="- Воля Беидата",
+	AssassinCoinBlackenedHeart1="- Очерневшее сердце",
+	AssassinCoinBrewConcoction1="- Варка смеси",
+	AssassinCoinBullseye1="- Орлиный взор",
+	AssassinCoinCalledShots1="- Точные попадания",
+	AssassinCoinCathasBalance1="- The Catha's Balance",
+	AssassinCoinChayulasGift1="- Chayulas Gift",
+	AssassinCoinChayulasGift2="- Chayulas Gift",
+	AssassinCoinCoalStoker1="- Coal Stoker",
+	AssassinCoinColossalCapacity1="- Colossal Capacity",
+	AssassinCoinCrimsonPower1="- Багровое могущество",
+	AssassinCoinCrushingImpacts1="- Crushing Impacts",
+	AssassinCoinCrystallinePhylactory1="- Кристальный филактерий",
+	AssassinCoinDefensiveStyles1="- Defensive Styles",
+	AssassinCoinDreamersPath1="- Dreamer's Path",
+	AssassinCoinDruidicChampion1="- Друидский защитник",
+	AssassinCoinEarthbreaker1="- Earthbreaker",
+	AssassinCoinElementalExpression1="- Elemental Expression",
+	AssassinCoinElementalExpression2="- Elemental Expression",
+	AssassinCoinElementalExpression3="- Elemental Expression",
+	AssassinCoinElementalExpression4="- Elemental Expression",
+	AssassinCoinEndlessMunitions1="- Нескончаемые боеприпасы",
+	AssassinCoinEnduringElixers1="- Укрепляющие эликсиры",
+	AssassinCoinEnterTheDark1="- Enter the Dark",
+	AssassinCoinEternalLife1="- Вечная жизнь",
+	AssassinCoinFarShot1="- Дальний выстрел",
+	AssassinCoinFireSpellOnHit1="- Fire Spell On Hit",
+	AssassinCoinForcedOutcome1="- Насильственный результат",
+	AssassinCoinForceofWill1="- Сила воли",
+	AssassinCoinForgedInFlame1="- Forged in Flame",
+	AssassinCoinFromtheAshes1="- From the Ashes",
+	AssassinCoinFuriousWellspring1="- Яростный источник",
+	AssassinCoinGatheringWinds1="- Порывы ветра",
+	AssassinCoinGraspOfTheVoid1="- Grasp of the Void",
+	AssassinCoinGraspOfTheVoid2="- Grasp of the Void",
+	AssassinCoinGraspingWounds1="- Цепкие раны",
+	AssassinCoinHarmonyWithin1="- Внутренняя гармония",
+	AssassinCoinHeavySnows1="- Сильные снега",
+	AssassinCoinHeraldOfTheDreamer1="- Herald of the Dreamer",
+	AssassinCoinHollowFocus1="- Hollow Focus",
+	AssassinCoinHollowForm1="- Hollow Form",
+	AssassinCoinHollowForm2="- Hollow Form",
+	AssassinCoinHollowResonance1="- Hollow Resonance",
+	AssassinCoinHulkingForm1="- Hulking Form",
+	AssassinCoinIAmTheBlizzard1="- I am the Blizzard",
+	AssassinCoinIAmTheBlizzard2="- I am the Blizzard",
+	AssassinCoinIAmTheThunder1="- I am the Thunder",
+	AssassinCoinIAmTheThunder2="- I am the Thunder",
+	AssassinCoinIdolatry1="- Idolatry",
+	AssassinCoinIdolatry2="- Idolatry",
+	AssassinCoinImpodingImpacts1="- Imploding Impacts",
+	AssassinCoinIncessantCacophony1="- Несмолкающая какофония",
+	AssassinCoinIntoTheBreach1="- Into The Breach",
+	AssassinCoinIntricateSigils1="- Intricate Sigils",
+	AssassinCoinJadeHeritage1="- Jade Heritage",
+	AssassinCoinKeeperOfTheFlame1="- Keeper of the Flame",
+	AssassinCoinKelarisJudgement1="- Суд Келари",
+	AssassinCoinKelarisMalediction1="- Злословие Келари",
+	AssassinCoinLeadMeThroughGrace1="- Lead me through Grace",
+	AssassinCoinLeadTheCrusade1="- Lead the Crusade",
+	AssassinCoinLucidDreaming1="- Lucid Dreaming",
+	AssassinCoinLurkInTheShadows1="- Хождение в тенях",
+	AssassinCoinManifestWeapon1="- Manifest Weapon",
+	AssassinCoinMartialAdept1="- Martial Addept",
+	AssassinCoinMartialMaster1="- Martial Master",
+	AssassinCoinMartialMaster2="- Martial Master",
+	AssassinCoinMeditate1="- Meditate",
+	AssassinCoinMountainsplitter1="- Mountainsplitter",
+	AssassinCoinMuliplyingSquallsColdLimit1="- Множащиеся шквалы",
+	AssassinCoinMuliplyingSquallsFireLimit1="- Множащиеся шквалы",
+	AssassinCoinMuliplyingSquallsLightningLimit1="- Множащиеся шквалы",
+	AssassinCoinMysteriousLineage1="- Mysterious Lineage",
+	AssassinCoinMysticAttunement1="- Mystic Attunement",
+	AssassinCoinNavirasFracturing1="- Раскол Навиры",
+	AssassinCoinNavirasOasis1="- Оазис Навиры",
+	AssassinCoinNavirasWell1="- Колодец Навиры",
+	AssassinCoinNecromanticConduit1="- Проводник некромантии",
+	AssassinCoinNoMercy1="- No Mercy",
+	AssassinCoinNowandAgainEcho1="- Вновь и вновь",
+	AssassinCoinNowandAgainRepeat1="- Вновь и вновь",
+	AssassinCoinOnewithWinter1="- One with Winter",
+	AssassinCoinOverwhelmingToxicity1="- Чрезвычайная токсичность",
+	AssassinCoinPenetrate1="- Пронзание",
+	AssassinCoinPointBlank1="- Стрельба в упор",
+	AssassinCoinPriceofPower1="- Цена могущества",
+	AssassinCoinProtectMeFromHarm1="- Protect me from Harm",
+	AssassinCoinPyromanticPact1="- Пиромантический пакт",
+	AssassinCoinQuicksandHourglass1="- Зыбучие песочные часы",
+	AssassinCoinReactiveGrowth1="- Реактивный рост",
+	AssassinCoinReaper1="- Жнец",
+	AssassinCoinRefractedInfusion1="- Отражённое насыщение",
+	AssassinCoinRelentlessPursuit1="- Неустанная охота",
+	AssassinCoinRenlysTraining1="- Renly's Training",
+	AssassinCoinRhuzansReckoning1="- Расплата Ружана",
+	AssassinCoinRhuzansTrap1="- Гамбит Ружана",
+	AssassinCoinRighteousBastion1="- Righteous Bastion",
+	AssassinCoinRunicMeridians1="- Runic Meridians",
+	AssassinCoinRunningAssault1="- Нападение на бегу",
+	AssassinCoinRupturetheSoul1="- Разрыв души",
+	AssassinCoinSacredFlow1="- Священный поток",
+	AssassinCoinSacredRituals1="- Священные ритуалы",
+	AssassinCoinSanguimancy1="- Кровомантия",
+	AssassinCoinSanguineTides1="- Алые волны",
+	AssassinCoinSapOfNightmares1="- Sap of Nightmares",
+	AssassinCoinSapOfNightmares2="- Sap of Nightmares",
+	AssassinCoinSapOfNightmares3="- Sap of Nightmares",
+	AssassinCoinShademaster1="- Повелитель теней",
+	AssassinCoinShaperofStorms1="- Несущая бурю",
+	AssassinCoinShaperofWinter1="- Несущая зиму",
+	AssassinCoinSlinkAway1="- Ускользание",
+	AssassinCoinSmithsMasterwork1="- Smith's Masterwork",
+	AssassinCoinSmithsMasterwork2="- Smith's Masterwork",
+	AssassinCoinSmithsMasterwork3="- Smith's Masterwork",
+	AssassinCoinSoullessFormDamageBypassEnergyShield1="- Бездушная форма",
+	AssassinCoinSoullessFormManaRecoveryBasedOnLife1="- Бездушная форма",
+	AssassinCoinStoneSkin1="- Stone Skin",
+	AssassinCoinStormsRecollectionRemnantEffect1="- Память о буре",
+	AssassinCoinStormsRecollectionRemnantReach1="- Память о буре",
+	AssassinCoinStrikeTrue1="- Strike True",
+	AssassinCoinStrikeTwice1="- Бьёт дважды",
+	AssassinCoinSunderMyEnemies1="- Sunder my Enemies",
+	AssassinCoinSundertheFlesh1="- Раскол плоти",
+	AssassinCoinSustainablePractices1="- Рачительные практики",
+	AssassinCoinTemperWeapon1="- Temper Weapon",
+	AssassinCoinTheFourthTeachingBaseRechargeTime1="- Четвёртое учение",
+	AssassinCoinTheFourthTeachingRechargeRate1="- Четвёртое учение",
+	AssassinCoinTheLesserHarmCritical1="- Меньшее зло",
+	AssassinCoinTheLesserHarmDamage1="- Меньшее зло",
+	AssassinCoinTheSoulSpringsEternal1="- The Soul Springs Eternal",
+	AssassinCoinTheSoulSpringsEternal2="- The Soul Springs Eternal",
+	AssassinCoinTheStormLord1="- The Storm Lord",
+	AssassinCoinThreadsOfChaos1="- Threads of Chaos",
+	AssassinCoinThrillingChase1="- Азарт погони",
+	AssassinCoinTravellersWisdomCostEfficiency1="- Мудрость странника",
+	AssassinCoinTravellersWisdomDamage1="- Мудрость странника",
+	AssassinCoinTravellersWisdomDefence1="- Мудрость странника",
+	AssassinCoinTurningoftheSeasonsDamageAsRandomElement1="- Круговорот сезонов",
+	AssassinCoinTurningoftheSeasonsExposure1="- Круговорот сезонов",
+	AssassinCoinTurtleCharm1="- Turtle Charm",
+	AssassinCoinUnboundAvatar1="- Unbound Avatar",
+	AssassinCoinUnboundAvatar2="- Unbound Avatar",
+	AssassinCoinUnnammedHeartwoodCombined1="- Unnamed Heartwood",
+	AssassinCoinUnnammedHeartwoodMaximumTotem1="- Безымянная сердцевина",
+	AssassinCoinUnnammedHeartwoodTotemCostEfficiency1="- Безымянная сердцевина",
+	AssassinCoinVarashtasIntuition1="- Интуиция Варашты",
+	AssassinCoinVitalitySiphon1="- Вытягивание жизни",
+	AssassinCoinWarcallersBellow1="- Warcaller's Bellow",
+	AssassinCoinWatchHowIDoIt1="- Watch How I Do It",
+	AssassinCoinWayOfTheMountain1="- Way of the Mountain",
+	AssassinCoinWayOfTheStonefist1="- Way of the Stonefist",
+	AssassinCoinWeaponMasteryBombardment1="- Weapon Mastery: Bombardment",
+	AssassinCoinWeaponMasteryBombardment2="- Weapon Mastery: Bombardment",
+	AssassinCoinWeaponMasteryConsideration1="- Weapon Mastery: Consideration",
+	AssassinCoinWeaponMasteryConsideration2="- Weapon Mastery: Consideration",
+	AssassinCoinWeaponMasteryConsideration3="- Weapon Mastery: Consideration",
+	AssassinCoinWeaponMasteryConviction1="- Weapon Mastery: Conviction",
+	AssassinCoinWeaponMasteryConviction2="- Weapon Mastery: Conviction",
+	AssassinCoinWeaponMasteryConviction3="- Weapon Mastery: Conviction",
+	AssassinCoinWeaponMasteryDetermination1="- Weapon Mastery: Determination",
+	AssassinCoinWeaponMasteryDetermination2="- Weapon Mastery: Determination",
+	AssassinCoinWeaponMasteryDetermination3="- Weapon Mastery: Determination",
+	AssassinCoinWeaponMasteryMalice1="- Weapon Mastery: Malice",
+	AssassinCoinWeaponMasteryMalice2="- Weapon Mastery: Malice",
+	AssassinCoinWeaponMasteryPinpoint1="- Weapon Mastery: Pinpoint",
+	AssassinCoinWeaponMasteryPinpoint2="- Weapon Mastery: Pinpoint",
+	AssassinCoinWeaponMasteryRuin1="- Weapon Mastery: Ruin",
+	AssassinCoinWeaponMasteryRuin2="- Weapon Mastery: Ruin",
+	AssassinCoinWeaponMasteryRuin3="- Weapon Mastery: Ruin",
+	AssassinCoinWhispersoftheFlesh1="- Шёпот плоти",
+	AssassinCoinWildwoodPersistence1="- Wildwood Persistence",
+	AssassinCoinWildwoodPersistence2="- Wildwood Persistence",
+	AssassinCoinWoodenWall1="- Wooden Wall",
+	AssassinEssenceOfVirtue1="- Essence of Virtue",
+	AssassinIntegratedEfficiency1="- Integrated Efficiency",
+	AssassinIntegratedEfficiency2="- Integrated Efficiency",
+	AssassinIntegratedEfficiency3="- Integrated Efficiency",
+	AssassinJudgeJuryExecutioner1="- Judge, Jury and Executioner",
+	AssassinMotoricImplants1="- Motoric Implants",
+	AssassinNeurologicalImplants1="- Neurological Implants",
+	AssassinPitilessKiller1="- Pitiless Killer",
+	AssassinPolishThatGear1="- Polish That Gear",
+	AssassinPolishThatGear2="- Polish That Gear",
+	AssassinRightWhereWeWantThem1="- Right Where We Want Them",
+	AssassinRightWhereWeWantThem2="- Right Where We Want Them",
+	AssassinStayLightUseCover1="- Stay Light, Use Cover",
+	AssassinSuppressingFire1="- Suppressing Fire",
+	AssassinThaumaturgicalInfusion1="- Thaumaturgical Infusion",
+	AssassinThaumaturgicalInfusion2="- Thaumaturgical Infusion",
+	AssassinThaumaturgicalInfusion3="- Thaumaturgical Infusion",
+	AssassinWhoeverPaysBest1="- Whoever Pays Best",
 	AttackAndCastSpeed1="усердия",
 	AttackAndCastSpeed2="пыла",
 	AttackAndCastSpeed3="рвения",
@@ -1800,6 +2212,46 @@ return {
 		MS="Коварный",
 		NP="Коварные",
 		NS="Коварное"
+	},
+	BeltFlaskChargeGeneration1={
+		FP="Пышные",
+		FS="Пышная",
+		MP="Пышные",
+		MS="Пышный",
+		NP="Пышные",
+		NS="Пышное"
+	},
+	BeltFlaskChargeGeneration2={
+		FP="Цветущие",
+		FS="Цветущая",
+		MP="Цветущие",
+		MS="Цветущий",
+		NP="Цветущие",
+		NS="Цветущее"
+	},
+	BeltFlaskChargeGeneration3={
+		FP="Плодородные",
+		FS="Плодородная",
+		MP="Плодородные",
+		MS="Плодородный",
+		NP="Плодородные",
+		NS="Плодородное"
+	},
+	BeltFlaskChargeGeneration4={
+		FP="Зелёные",
+		FS="Зелёная",
+		MP="Зелёные",
+		MS="Зелёный",
+		NP="Зелёные",
+		NS="Зелёное"
+	},
+	BeltFlaskChargeGeneration5={
+		FP="Дубравные",
+		FS="Дубравная",
+		MP="Дубравные",
+		MS="Дубравный",
+		NP="Дубравные",
+		NS="Дубравное"
 	},
 	BeltFlaskLifeRecoveryRate1={
 		FP="Восполняющие",
@@ -2271,6 +2723,9 @@ return {
 	CastSpeedJewellery4="таланта",
 	CastSpeedJewellery5="боевого мага",
 	CastSpeedJewellery6="боевого архимага",
+	ChanceForAdditionalEndurance1="выносливости",
+	ChanceForAdditionalFrenzy1="ярости",
+	ChanceForAdditionalPower1="энергии",
 	ChanceToAvoidElementalStatusAilments1="решимости",
 	ChanceToAvoidElementalStatusAilments2="непоколебимости",
 	["ChanceToAvoidElementalStatusAilments3__"]="стойкости",
@@ -2852,7 +3307,39 @@ return {
 		NP="Пугающие",
 		NS="Пугающее"
 	},
+	ChestSummonMagics2={
+		FP="Пугающие",
+		FS="Пугающая",
+		MP="Пугающие",
+		MS="Пугающий",
+		NP="Пугающие",
+		NS="Пугающее"
+	},
+	ChestSummonMagics3={
+		FP="Пугающие",
+		FS="Пугающая",
+		MP="Пугающие",
+		MS="Пугающий",
+		NP="Пугающие",
+		NS="Пугающее"
+	},
 	ChestSummonNormals={
+		FP="Переполненные",
+		FS="Переполненная",
+		MP="Переполненные",
+		MS="Переполненный",
+		NP="Переполненные",
+		NS="Переполненное"
+	},
+	ChestSummonNormals2={
+		FP="Переполненные",
+		FS="Переполненная",
+		MP="Переполненные",
+		MS="Переполненный",
+		NP="Переполненные",
+		NS="Переполненное"
+	},
+	ChestSummonNormals3={
 		FP="Переполненные",
 		FS="Переполненная",
 		MP="Переполненные",
@@ -2911,12 +3398,12 @@ return {
 		NS="Леденящее"
 	},
 	ColdCritMultiplier={
-		FP="Холодные",
-		FS="Холодная",
-		MP="Холодные",
-		MS="Холодный",
-		NP="Холодные",
-		NS="Холодное"
+		FP="Арктические",
+		FS="Арктическая",
+		MP="Арктические",
+		MS="Арктический",
+		NP="Арктические",
+		NS="Арктическое"
 	},
 	ColdDamageJewel={
 		FP="Застывающие",
@@ -3225,6 +3712,92 @@ return {
 		MS="Мошеннический",
 		NP="Мошеннические",
 		NS="Мошенническое"
+	},
+	ConquerorsAmuletBlindOnWarcry1="of Blood",
+	ConquerorsAmuletBloodGroundBoost1="of Blood",
+	ConquerorsAmuletGainDarknessChaosSkills1="of Blood",
+	ConquerorsAmuletImpurty1="of Blood",
+	ConquerorsAmuletNewDazeOnBlind1="of Blood",
+	ConquerorsAmuletOpeningStrikeLeech1="of Blood",
+	ConquerorsAmuletSigilOfPower1="of Blood",
+	ConquerorsAmuletSpellslinger1="of Blood",
+	ConquerorsAmuletUnleash1="of Blood",
+	ConquerorsAmuletWarcrySkillLevels1="of Blood",
+	ConquerorsBeltAdditionalCharmSlot1="of Blood",
+	ConquerorsBeltGrantsTriggerBloodNovaOnUsingLifeFlask1="of Blood",
+	ConquerorsBeltLeftRingEffect1="of Blood",
+	ConquerorsBeltMagebloodLegacy1="of Blood",
+	ConquerorsBeltPurityOfFire1="of Blood",
+	ConquerorsBeltPurityOfIce1="of Blood",
+	ConquerorsBeltPurityOfLightning1="of Blood",
+	ConquerorsBeltRightRingEffect1="of Blood",
+	ConquerorsBodyArmourAvoidArmourBreak1="of Blood",
+	ConquerorsBodyArmourDexAppliesToEle1="of Blood",
+	ConquerorsBodyArmourGainLifeAsEnergyShield1="of Blood",
+	ConquerorsBodyArmourHeartOfIce1="of Blood",
+	ConquerorsBodyArmourImmuneToCorruptedBlood1="of Blood",
+	ConquerorsBodyArmourManaRecoupFromEle1="of Blood",
+	ConquerorsBodyArmourWitheringPresence1="of Blood",
+	ConquerorsBootsDecompose1="of Blood",
+	ConquerorsBootsImmuneToChill1="of Blood",
+	ConquerorsBootsImmuneToFreeze1="of Blood",
+	ConquerorsBowAttacksRepeat1="of Blood",
+	ConquerorsBowNaturesArchonOnOvergrow1="of Blood",
+	ConquerorsBowPoisonOnHit1="крови",
+	ConquerorsCasterPhysicalSpellsInflictBleed1="крови",
+	ConquerorsCrossbowLastBoltBleeds1="крови",
+	ConquerorsCrossbowMergingProjectiles1="of Blood",
+	ConquerorsDaggerAmbushingCorruptedBlood1="крови",
+	ConquerorsDaggerEngulfInDarknessChaosSkills1="крови",
+	ConquerorsElite1={
+		FP="Элитные",
+		FS="Элитная",
+		MP="Элитные",
+		MS="Элитный",
+		NP="Элитные",
+		NS="Элитное"
+	},
+	ConquerorsGlovesApplyHauntedOnBlind1="of Blood",
+	ConquerorsGlovesBlindEffect1="of Blood",
+	ConquerorsGlovesCriticalCullingStrike1="of Blood",
+	ConquerorsGlovesPinConsumption1="of Blood",
+	ConquerorsGrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding1="крови",
+	ConquerorsGrantsSpendFrenzyChargeToTriggerBuriedBladeOnHit1="крови",
+	ConquerorsGrantsSpendPowerChargeToTriggerMoonbeamOnHit1="крови",
+	ConquerorsGrantsTriggerAcceleratedGrowthOnDrench1="крови",
+	ConquerorsGrantsTriggerBoneShrapnelOnPin1="крови",
+	ConquerorsGrantsTriggerElementalDischargeOnConsumeIgnite1="крови",
+	ConquerorsGrantsTriggerFleshChunksOnKill1="крови",
+	ConquerorsGrantsTriggerIceFragmentsOnHitVsFrozenEnemy1="крови",
+	ConquerorsGrantsTriggerImpalingBladeOnHeavyStun1="крови",
+	ConquerorsGrantsTriggerSkitteringStoneOnSlam1="крови",
+	ConquerorsGrantsTriggerToxicPustuleOnPoison1="крови",
+	ConquerorsHelmetGainGloryOnWarcry1="of Blood",
+	ConquerorsHelmetReducedCurseDuration1="of Blood",
+	ConquerorsHelmetVampireShrines1="of Blood",
+	ConquerorsMaceSlamsInflictImpales1="крови",
+	ConquerorsMarakethRingBreakArmourOnStun1="of Blood",
+	ConquerorsMarakethRingEnemyStormElementalResistance1="пустыни",
+	ConquerorsMarakethRingReservationEfficiency1="of Blood",
+	ConquerorsMarakethRingSkillSpeedInStorm1="пустыни",
+	ConquerorsMarakethRingWindSkillLevel1="пустыни",
+	ConquerorsMeleeStrikesSplash1="of Blood",
+	ConquerorsQuarterstaffDazeOnHitChance1="of Blood",
+	ConquerorsQuarterstaffFreezeConsumption1="of Blood",
+	ConquerorsSceptreAlliesGainRage1="of Blood",
+	ConquerorsSceptrePuppetMasterEffect1="of Blood",
+	ConquerorsSpearCorruptedBlood1="крови",
+	ConquerorsSwordVampiricSandDisks1="крови",
+	ConquerorsTalismanAllFormsLunarBlessing1="крови",
+	ConquerorsTalismanAllFormsWalkingCalamity1="крови",
+	ConquerorsTrapExtractAdditionalImpale1="of Blood",
+	ConquerorsVeteran1={
+		FP="Бывалые",
+		FS="Бывалая",
+		MP="Бывалые",
+		MS="Бывалый",
+		NP="Бывалые",
+		NS="Бывалое"
 	},
 	ConvertedAbyssChaosPenetration={
 		FP="Глубинные",
@@ -3763,12 +4336,12 @@ return {
 		NS="Карающее"
 	},
 	CorruptedSideAreaPhysicalResistance={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	CorruptedSideAreaPoisoning="отравы",
 	CorruptedSideAreaPowerCharges="энергии",
@@ -3780,6 +4353,40 @@ return {
 		MS="Церемониальный",
 		NP="Церемониальные",
 		NS="Церемониальное"
+	},
+	CraftedJewelAdditionalPrefixAllowed="Делириума",
+	CraftedJewelAdditionalSuffixAllowed={
+		FP="Бредовые",
+		FS="Бредовая",
+		MP="Бредовые",
+		MS="Бредовый",
+		NP="Бредовые",
+		NS="Бредовое"
+	},
+	CraftedJewelBlindOnHitWhileRubySapphireSocketed="Делириума",
+	CraftedJewelDebilitateOnHitWhileEmeraldSapphireSocketed="Делириума",
+	CraftedJewelExposureOnHitWhileRubyEmeraldSocketed="Делириума",
+	CraftedJewelMaximumChaosResistance="Делириума",
+	CraftedJewelPrefixEffect="Делириума",
+	CraftedJewelRadiusChaosResistance="Делириума",
+	CraftedJewelRadiusColdResistance="Делириума",
+	CraftedJewelRadiusExtraLargeSize={
+		FP="Бредовые",
+		FS="Бредовая",
+		MP="Бредовые",
+		MS="Бредовый",
+		NP="Бредовые",
+		NS="Бредовое"
+	},
+	CraftedJewelRadiusFireResistance="Делириума",
+	CraftedJewelRadiusLightningResistance="Делириума",
+	CraftedJewelSuffixEffect={
+		FP="Бредовые",
+		FS="Бредовая",
+		MP="Бредовые",
+		MS="Бредовый",
+		NP="Бредовые",
+		NS="Бредовое"
 	},
 	CraftedTravelSkillsCannotBeExerted="контроля",
 	CritChanceWithAxeJewel="NAME",
@@ -3847,6 +4454,8 @@ return {
 		NP="Обрекающие",
 		NS="Обрекающее"
 	},
+	CurseMagnitude1="of Affliction",
+	CurseMagnitude2="of Torment",
 	CurseRadiusJewel="name",
 	DaggerAttackSpeedJewel={
 		FP="Разрезающие",
@@ -3956,6 +4565,10 @@ return {
 		NP="Пригвождающие",
 		NS="Пригвождающее"
 	},
+	DamagingAilmentMagnitude1="медленной кончины",
+	DamagingAilmentMagnitude2="распада",
+	DecayGain1="of Rot",
+	DecayGain2="of Putrefaction",
 	DecayInfluenceAilmentDuration1="тлена",
 	DecayInfluenceAilmentDuration2="тлена",
 	DecayInfluenceAilmentMagnitude1={
@@ -4098,6 +4711,8 @@ return {
 	DexterityIntelligenceJewel="хитрости",
 	DexterityJewel="ловкости",
 	DisabledMod="DNT-UNUSED Disabled",
+	DruidShapeshiftEffect1="шкуры",
+	DruidShapeshiftEffect2="Эзомира",
 	DualWieldingAttackSpeedJewel={
 		FP="Гармоничные",
 		FS="Гармоничная",
@@ -4158,130 +4773,130 @@ return {
 	ElementalCritMultiplier="стихий",
 	ElementalDamageTakenWhileStationaryEssence1="сущности",
 	ElementalPenetrationDuringFlaskEffectEssence1="сущности",
-	EndgamePlayerHideoutAbyss4AdditionalChance="Abyss",
-	EndgamePlayerHideoutAbyssAdditionalChance="Abyss",
-	EndgamePlayerHideoutAbyssDepthsChance="Abyss",
-	EndgamePlayerHideoutAbyssEffectivenessPerChasm="Abyss",
-	EndgamePlayerHideoutAbyssExtraModifiers="Abyss",
-	EndgamePlayerHideoutAbyssExtraTickets="Abyss",
-	EndgamePlayerHideoutAbyssIncreasedRewards="Abyss",
-	EndgamePlayerHideoutAbyssMonsterIncrease="Abyss",
-	EndgamePlayerHideoutAbyssRareMonsterIncrease="Abyss",
-	EndgamePlayerHideoutAzmeriWispAdditionalSpirit="Azmeri Wisp",
-	EndgamePlayerHideoutAzmeriWispAdditionalSpirit2="Azmeri Wisp",
-	EndgamePlayerHideoutAzmeriWispMaximumPower="Azmeri Wisp",
-	EndgamePlayerHideoutAzmeriWispMigrateChance="Azmeri Wisp",
-	EndgamePlayerHideoutAzmeriWispReleaseChance="Azmeri Wisp",
-	EndgamePlayerHideoutAzmeriWispXSacredWisps="Azmeri Wisp",
-	EndgamePlayerHideoutBreachAdditionalRares="Breach",
-	EndgamePlayerHideoutBreachBossChance="Breach",
-	EndgamePlayerHideoutBreachHivebloodQuantity="Breach",
-	EndgamePlayerHideoutBreachMonsterQuantity="Breach",
-	EndgamePlayerHideoutBreachRareMonsterPotency="Breach",
-	EndgamePlayerHideoutBreachWombgiftLevelChance="Breach",
-	EndgamePlayerHideoutBreachWombgiftQuantity="Breach",
-	EndgamePlayerHideoutDeliriumAdditionalShardsChance="Delirium",
-	EndgamePlayerHideoutDeliriumBossChance="Delirium",
-	EndgamePlayerHideoutDeliriumDifficultyIncrease="Delirium",
-	EndgamePlayerHideoutDeliriumDoodadsIncrease="Delirium",
-	EndgamePlayerHideoutDeliriumFogDissipationDelayNew="Delirium",
-	EndgamePlayerHideoutDeliriumFogPersistence="Delirium",
-	EndgamePlayerHideoutDeliriumMonsterSplinterIncrease="Delirium",
-	EndgamePlayerHideoutDeliriumPackSizeIncrease="Delirium",
-	EndgamePlayerHideoutDeliriumRareMonsterPause="Delirium",
-	EndgamePlayerHideoutEssenceContainsAdditionalEssence="Essence",
-	EndgamePlayerHideoutEssenceContainsAdditionalEssence2="Essence",
-	EndgamePlayerHideoutEssenceContainsExileChance="Essence",
-	EndgamePlayerHideoutEssenceDoubleCorruptedChance="Essence",
-	EndgamePlayerHideoutEssenceGreaterEssenceChance="Essence",
-	EndgamePlayerHideoutEssenceMinionsDropRandomGreaterEssenceChance="Essence",
-	EndgamePlayerHideoutEssenceMonsterEmpowerChance="Essence",
-	EndgamePlayerHideoutEssenceRareMonsterModChance="Essence",
-	EndgamePlayerHideoutExpedition2RunicModPassoverChance="Expedition",
-	EndgamePlayerHideoutExpeditionAdditionalSentinels="Expedition",
-	EndgamePlayerHideoutExpeditionBuriedStrongboxes="Expedition",
-	EndgamePlayerHideoutExpeditionChanceForTwinnedElites="Expedition",
-	EndgamePlayerHideoutExpeditionChanceForVerisiumRemnant="Expedition",
-	EndgamePlayerHideoutExpeditionExplosionRadius="Expedition",
-	EndgamePlayerHideoutExpeditionFrozenBosses="Expedition",
-	EndgamePlayerHideoutExpeditionIncreasedMonsterRarity="Expedition",
-	EndgamePlayerHideoutExpeditionIncreasedVerisium="Expedition",
-	EndgamePlayerHideoutExpeditionLogbookIncrease="Expedition",
-	EndgamePlayerHideoutExpeditionRunicMonsters="Expedition",
-	EndgamePlayerHideoutExpeditionUnearthedRares="Expedition",
-	EndgamePlayerHideoutExpeditionVaalRemnants="Expedition",
-	EndgamePlayerHideoutGenericAdditionalAzmeriWisp1="Generic",
-	EndgamePlayerHideoutGenericAdditionalEssence1="Generic",
-	EndgamePlayerHideoutGenericAdditionalExile1="Generic",
-	EndgamePlayerHideoutGenericAdditionalShrine1="Generic",
-	EndgamePlayerHideoutGenericAdditionalStoneCircle="Generic",
-	EndgamePlayerHideoutGenericAdditionalStrongbox1="Generic",
-	EndgamePlayerHideoutGenericDroppedGoldIncrease1="Generic",
-	EndgamePlayerHideoutGenericDroppedItemRarityIncrease1="Generic",
-	EndgamePlayerHideoutGenericExperienceGainIncrease1="Generic",
-	EndgamePlayerHideoutGenericMagicPackIncrease1="Generic",
-	EndgamePlayerHideoutGenericMapAdditionalModifier="Generic",
-	EndgamePlayerHideoutGenericMapAdditionalModifier2="Generic",
-	EndgamePlayerHideoutGenericMapAdditionalUniqueMonsterModifier="Generic",
-	EndgamePlayerHideoutGenericMonsterEffectiveness1="Generic",
-	EndgamePlayerHideoutGenericMonsterRarityIncrease1="Generic",
-	EndgamePlayerHideoutGenericPackSizeIncrease1="Generic",
-	EndgamePlayerHideoutGenericRareChestCount1="Generic",
-	EndgamePlayerHideoutGenericRarePackIncrease1="Generic",
-	EndgamePlayerHideoutIncursionBossChance="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionExtraPacks="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionExtraPacksChance="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionPackSize="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionRareChestChance="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionSecondaryEncounters="Fate of the Vaal",
-	EndgamePlayerHideoutIncursionTokenChance="Fate of the Vaal",
-	EndgamePlayerHideoutMapBossAdditionalEssence="Powerful Boss",
-	EndgamePlayerHideoutMapBossAdditionalShrine="Powerful Boss",
-	EndgamePlayerHideoutMapBossAdditionalSpirit="Powerful Boss",
-	EndgamePlayerHideoutMapBossAdditionalStrongbox="Powerful Boss",
-	EndgamePlayerHideoutMapBossExperience="Powerful Boss",
-	EndgamePlayerHideoutMapBossQuantity="Powerful Boss",
-	EndgamePlayerHideoutMapBossRarity="Powerful Boss",
-	EndgamePlayerHideoutMapBossWaystoneChance="Powerful Boss",
-	EndgamePlayerHideoutRitualAdditionalReroll="Ritual",
-	EndgamePlayerHideoutRitualChanceForNoCost="Ritual",
-	EndgamePlayerHideoutRitualDeferCostIncrease="Ritual",
-	EndgamePlayerHideoutRitualDeferSpeed="Ritual",
-	EndgamePlayerHideoutRitualMagicMonsters="Ritual",
-	EndgamePlayerHideoutRitualOmenChance="Ritual",
-	EndgamePlayerHideoutRitualRareMonsters="Ritual",
-	EndgamePlayerHideoutRitualRerollCostIncrease="Ritual",
-	EndgamePlayerHideoutRitualTributeIncrease="Ritual",
-	EndgamePlayerHideoutRogueExileAdditionalExiles="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileAdditionalExiles2="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileDoubledExilesChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileExceptionalItemChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileFleeToAdjacentMapChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileItemRarityPerMapMod="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileUniqueArmourChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileUniqueChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileUniqueJewelleryChance="Rogue Exiles",
-	EndgamePlayerHideoutRogueExileUniqueWeaponChance="Rogue Exiles",
-	EndgamePlayerHideoutShrineAdditionalPacks="Shrine",
-	EndgamePlayerHideoutShrineAdditionalShrines="Shrine",
-	EndgamePlayerHideoutShrineAdditionalShrines2="Shrine",
-	EndgamePlayerHideoutShrineBuffDuration="Shrine",
-	EndgamePlayerHideoutShrineBuffEffect="Shrine",
-	EndgamePlayerHideoutShrineEnlighteningShrineChanceAndEffect="Shrine",
-	EndgamePlayerHideoutShrineMonsterAdditionalRarity="Shrine",
-	EndgamePlayerHideoutShrinePacksAreMagicChance="Shrine",
-	EndgamePlayerHideoutStoneCircleAdditionalStoneCircles="Stone Circle",
-	EndgamePlayerHideoutStoneCircleAzmeriWispReleaseChance="Stone Circle",
-	EndgamePlayerHideoutStoneCircleBossAdditionalModChance="Stone Circle",
-	EndgamePlayerHideoutStoneCircleCorruptedCircleChance="Stone Circle",
-	EndgamePlayerHideoutStoneCircleEssenceEncrustedChance="Stone Circle",
-	EndgamePlayerHideoutStoneCircleSummonedBossIsPowerful="Stone Circle",
-	EndgamePlayerHideoutStrongboxAdditionalStrongbox="Strongbox",
-	EndgamePlayerHideoutStrongboxAdditionalStrongbox2="Strongbox",
-	EndgamePlayerHideoutStrongboxCorruptedRareMaxMods="Strongbox",
-	EndgamePlayerHideoutStrongboxMonsterMagicChance="Strongbox",
-	EndgamePlayerHideoutStrongboxRareChance="Strongbox",
-	EndgamePlayerHideoutStrongboxReCloseChance="Strongbox",
+	EndgamePlayerHideoutAbyss4AdditionalChance="Бездна",
+	EndgamePlayerHideoutAbyssAdditionalChance="Бездна",
+	EndgamePlayerHideoutAbyssDepthsChance="Бездна",
+	EndgamePlayerHideoutAbyssEffectivenessPerChasm="Бездна",
+	EndgamePlayerHideoutAbyssExtraModifiers="Бездна",
+	EndgamePlayerHideoutAbyssExtraTickets="Бездна",
+	EndgamePlayerHideoutAbyssIncreasedRewards="Бездна",
+	EndgamePlayerHideoutAbyssMonsterIncrease="Бездна",
+	EndgamePlayerHideoutAbyssRareMonsterIncrease="Бездна",
+	EndgamePlayerHideoutAzmeriWispAdditionalSpirit="Огонёк азмири",
+	EndgamePlayerHideoutAzmeriWispAdditionalSpirit2="Огонёк азмири",
+	EndgamePlayerHideoutAzmeriWispMaximumPower="Огонёк азмири",
+	EndgamePlayerHideoutAzmeriWispMigrateChance="Огонёк азмири",
+	EndgamePlayerHideoutAzmeriWispReleaseChance="Огонёк азмири",
+	EndgamePlayerHideoutAzmeriWispXSacredWisps="Огонёк азмири",
+	EndgamePlayerHideoutBreachAdditionalRares="Разлом",
+	EndgamePlayerHideoutBreachBossChance="Разлом",
+	EndgamePlayerHideoutBreachHivebloodQuantity="Разлом",
+	EndgamePlayerHideoutBreachMonsterQuantity="Разлом",
+	EndgamePlayerHideoutBreachRareMonsterPotency="Разлом",
+	EndgamePlayerHideoutBreachWombgiftLevelChance="Разлом",
+	EndgamePlayerHideoutBreachWombgiftQuantity="Разлом",
+	EndgamePlayerHideoutDeliriumAdditionalShardsChance="Делириум",
+	EndgamePlayerHideoutDeliriumBossChance="Делириум",
+	EndgamePlayerHideoutDeliriumDifficultyIncrease="Делириум",
+	EndgamePlayerHideoutDeliriumDoodadsIncrease="Делириум",
+	EndgamePlayerHideoutDeliriumFogDissipationDelayNew="Делириум",
+	EndgamePlayerHideoutDeliriumFogPersistence="Делириум",
+	EndgamePlayerHideoutDeliriumMonsterSplinterIncrease="Делириум",
+	EndgamePlayerHideoutDeliriumPackSizeIncrease="Делириум",
+	EndgamePlayerHideoutDeliriumRareMonsterPause="Делириум",
+	EndgamePlayerHideoutEssenceContainsAdditionalEssence="Сущность",
+	EndgamePlayerHideoutEssenceContainsAdditionalEssence2="Сущность",
+	EndgamePlayerHideoutEssenceContainsExileChance="Сущность",
+	EndgamePlayerHideoutEssenceDoubleCorruptedChance="Сущность",
+	EndgamePlayerHideoutEssenceGreaterEssenceChance="Сущность",
+	EndgamePlayerHideoutEssenceMinionsDropRandomGreaterEssenceChance="Сущность",
+	EndgamePlayerHideoutEssenceMonsterEmpowerChance="Сущность",
+	EndgamePlayerHideoutEssenceRareMonsterModChance="Сущность",
+	EndgamePlayerHideoutExpedition2RunicModPassoverChance="Экспедиция",
+	EndgamePlayerHideoutExpeditionAdditionalSentinels="Экспедиция",
+	EndgamePlayerHideoutExpeditionBuriedStrongboxes="Экспедиция",
+	EndgamePlayerHideoutExpeditionChanceForTwinnedElites="Экспедиция",
+	EndgamePlayerHideoutExpeditionChanceForVerisiumRemnant="Экспедиция",
+	EndgamePlayerHideoutExpeditionExplosionRadius="Экспедиция",
+	EndgamePlayerHideoutExpeditionFrozenBosses="Экспедиция",
+	EndgamePlayerHideoutExpeditionIncreasedMonsterRarity="Экспедиция",
+	EndgamePlayerHideoutExpeditionIncreasedVerisium="Экспедиция",
+	EndgamePlayerHideoutExpeditionLogbookIncrease="Экспедиция",
+	EndgamePlayerHideoutExpeditionRunicMonsters="Экспедиция",
+	EndgamePlayerHideoutExpeditionUnearthedRares="Экспедиция",
+	EndgamePlayerHideoutExpeditionVaalRemnants="Экспедиция",
+	EndgamePlayerHideoutGenericAdditionalAzmeriWisp1="Общее",
+	EndgamePlayerHideoutGenericAdditionalEssence1="Общее",
+	EndgamePlayerHideoutGenericAdditionalExile1="Общее",
+	EndgamePlayerHideoutGenericAdditionalShrine1="Общее",
+	EndgamePlayerHideoutGenericAdditionalStoneCircle="Общее",
+	EndgamePlayerHideoutGenericAdditionalStrongbox1="Общее",
+	EndgamePlayerHideoutGenericDroppedGoldIncrease1="Общее",
+	EndgamePlayerHideoutGenericDroppedItemRarityIncrease1="Общее",
+	EndgamePlayerHideoutGenericExperienceGainIncrease1="Общее",
+	EndgamePlayerHideoutGenericMagicPackIncrease1="Общее",
+	EndgamePlayerHideoutGenericMapAdditionalModifier="Общее",
+	EndgamePlayerHideoutGenericMapAdditionalModifier2="Общее",
+	EndgamePlayerHideoutGenericMapAdditionalUniqueMonsterModifier="Общее",
+	EndgamePlayerHideoutGenericMonsterEffectiveness1="Общее",
+	EndgamePlayerHideoutGenericMonsterRarityIncrease1="Общее",
+	EndgamePlayerHideoutGenericPackSizeIncrease1="Общее",
+	EndgamePlayerHideoutGenericRareChestCount1="Общее",
+	EndgamePlayerHideoutGenericRarePackIncrease1="Общее",
+	EndgamePlayerHideoutIncursionBossChance="Фатум ваал",
+	EndgamePlayerHideoutIncursionExtraPacks="Фатум ваал",
+	EndgamePlayerHideoutIncursionExtraPacksChance="Фатум ваал",
+	EndgamePlayerHideoutIncursionPackSize="Фатум ваал",
+	EndgamePlayerHideoutIncursionRareChestChance="Фатум ваал",
+	EndgamePlayerHideoutIncursionSecondaryEncounters="Фатум ваал",
+	EndgamePlayerHideoutIncursionTokenChance="Фатум ваал",
+	EndgamePlayerHideoutMapBossAdditionalEssence="Могучий босс",
+	EndgamePlayerHideoutMapBossAdditionalShrine="Могучий босс",
+	EndgamePlayerHideoutMapBossAdditionalSpirit="Могучий босс",
+	EndgamePlayerHideoutMapBossAdditionalStrongbox="Могучий босс",
+	EndgamePlayerHideoutMapBossExperience="Могучий босс",
+	EndgamePlayerHideoutMapBossQuantity="Могучий босс",
+	EndgamePlayerHideoutMapBossRarity="Могучий босс",
+	EndgamePlayerHideoutMapBossWaystoneChance="Могучий босс",
+	EndgamePlayerHideoutRitualAdditionalReroll="Ритуал",
+	EndgamePlayerHideoutRitualChanceForNoCost="Ритуал",
+	EndgamePlayerHideoutRitualDeferCostIncrease="Ритуал",
+	EndgamePlayerHideoutRitualDeferSpeed="Ритуал",
+	EndgamePlayerHideoutRitualMagicMonsters="Ритуал",
+	EndgamePlayerHideoutRitualOmenChance="Ритуал",
+	EndgamePlayerHideoutRitualRareMonsters="Ритуал",
+	EndgamePlayerHideoutRitualRerollCostIncrease="Ритуал",
+	EndgamePlayerHideoutRitualTributeIncrease="Ритуал",
+	EndgamePlayerHideoutRogueExileAdditionalExiles="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileAdditionalExiles2="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileDoubledExilesChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileExceptionalItemChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileFleeToAdjacentMapChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileItemRarityPerMapMod="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileUniqueArmourChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileUniqueChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileUniqueJewelleryChance="Бродячие изгнанники",
+	EndgamePlayerHideoutRogueExileUniqueWeaponChance="Бродячие изгнанники",
+	EndgamePlayerHideoutShrineAdditionalPacks="Алтарь",
+	EndgamePlayerHideoutShrineAdditionalShrines="Алтарь",
+	EndgamePlayerHideoutShrineAdditionalShrines2="Алтарь",
+	EndgamePlayerHideoutShrineBuffDuration="Алтарь",
+	EndgamePlayerHideoutShrineBuffEffect="Алтарь",
+	EndgamePlayerHideoutShrineEnlighteningShrineChanceAndEffect="Алтарь",
+	EndgamePlayerHideoutShrineMonsterAdditionalRarity="Алтарь",
+	EndgamePlayerHideoutShrinePacksAreMagicChance="Алтарь",
+	EndgamePlayerHideoutStoneCircleAdditionalStoneCircles="Каменный круг",
+	EndgamePlayerHideoutStoneCircleAzmeriWispReleaseChance="Каменный круг",
+	EndgamePlayerHideoutStoneCircleBossAdditionalModChance="Каменный круг",
+	EndgamePlayerHideoutStoneCircleCorruptedCircleChance="Каменный круг",
+	EndgamePlayerHideoutStoneCircleEssenceEncrustedChance="Каменный круг",
+	EndgamePlayerHideoutStoneCircleSummonedBossIsPowerful="Каменный круг",
+	EndgamePlayerHideoutStrongboxAdditionalStrongbox="Ларец",
+	EndgamePlayerHideoutStrongboxAdditionalStrongbox2="Ларец",
+	EndgamePlayerHideoutStrongboxCorruptedRareMaxMods="Ларец",
+	EndgamePlayerHideoutStrongboxMonsterMagicChance="Ларец",
+	EndgamePlayerHideoutStrongboxRareChance="Ларец",
+	EndgamePlayerHideoutStrongboxReCloseChance="Ларец",
 	EnduranceChargeDurationJewel="выносливости",
 	EnergyShieldAndManaJewel={
 		FP="Мудрые",
@@ -4463,7 +5078,23 @@ return {
 	},
 	EssenceReducedCriticalDamageAgainstYou1="сущности",
 	EssenceSpellSkillLevel1H1="сущности",
+	EssenceSpellSkillLevel1HPrefix1={
+		FP="Сущностные",
+		FS="Сущностная",
+		MP="Сущностные",
+		MS="Сущностный",
+		NP="Сущностные",
+		NS="Сущностное"
+	},
 	EssenceSpellSkillLevel2H1="сущности",
+	EssenceSpellSkillLevel2HPrefix1={
+		FP="Сущностные",
+		FS="Сущностная",
+		MP="Сущностные",
+		MS="Сущностный",
+		NP="Сущностные",
+		NS="Сущностное"
+	},
 	EvasionEnergyShieldJewel={
 		FP="Норовистые",
 		FS="Норовистая",
@@ -4510,13 +5141,13 @@ return {
 	ExpeditionMonsterModRuneMomentumPower="Руна импульса\n{{Монстры получают:}}\nПовышение скорости передвижения\nСкорость передвижения не может быть ниже базовой",
 	ExpeditionMonsterModRuneMoon="Руна луны\n{{Реликт получает:}}\nСотворяет лунные лучи",
 	ExpeditionMonsterModRuneMoonPower="Руна луны\n{{Реликт получает:}}\nСотворяет лунные лучи",
-	ExpeditionMonsterModRuneOath="Руна клятвы\n{{Монстры получают:}}\nМонстр призывает союзников",
+	ExpeditionMonsterModRuneOath="Руна клятвы\n{{Монстры получают:}}\nМожет породить монстра, призывающего союзников",
 	ExpeditionMonsterModRuneOathPower="Руна клятвы\n{{Монстры получают:}}\nМожет породить монстра, призывающего союзников",
 	ExpeditionMonsterModRuneOpulent="Руна богатства\n{{Монстры получают:}}\nПовышенная редкость монстров",
 	ExpeditionMonsterModRuneOpulentPower="Руна богатства\n{{Монстры получают:}}\nПовышенная редкость монстров",
 	ExpeditionMonsterModRunePower="Руна силы\n{{Руны получают:}}\nУсиление",
-	ExpeditionMonsterModRunePrismatic="Руна радуги\n{{Монстры получают:}}\nВесь урон может наложить шок\nВесь урон может охладить\nВесь урон может поджечь\nСопротивление всем стихиям",
-	ExpeditionMonsterModRunePrismaticPower="Руна радуги\nВесь урон может наложить шок\nВесь урон может охладить\nВесь урон может поджечь\nСопротивление всем стихиям\nДополнительный урон от случайной стихии",
+	ExpeditionMonsterModRunePrismatic="Руна радуги\n{{Монстры получают:}}\nВесь урон может наложить шок\nВесь урон может охладить\nВесь урон может поджечь\nПовышенное сопротивление стихиям",
+	ExpeditionMonsterModRunePrismaticPower="Руна радуги\n{{Монстры получают:}}\nВесь урон может наложить шок\nВесь урон может охладить\nВесь урон может поджечь\nПовышенное сопротивление стихиям",
 	ExpeditionMonsterModRuneProtective="Руна защиты\n{{Монстры получают:}}\nПериодически получает веризиевый защитный купол",
 	ExpeditionMonsterModRuneProtectivePower="Руна защиты\n{{Монстры получают:}}\nПериодически получает веризиевый защитный купол",
 	ExpeditionMonsterModRuneRage="Руна ярости\n{{Монстры получают:}}\nПериодически впадает в ярость",
@@ -4543,6 +5174,8 @@ return {
 	ExpeditionMonsterModRuneWardPower="Руна барьера\n{{Монстры получают:}}\nЗащищён руническим барьером",
 	ExpeditionMonsterModRuneWisdom="Руна мудрости\n{{Монстры получают:}}\nУвеличение опыта",
 	ExpeditionMonsterModRuneWisdomPower="Руна мудрости\n{{Монстры получают:}}\nУвеличение опыта",
+	ExposureEffect1="of Decline",
+	ExposureEffect2="of the Storms",
 	EzomyteStrongboxHurricaneProjectile="DNT Rusted",
 	EzomyteStrongboxIceSpikes={
 		FP="Морозные",
@@ -4689,12 +5322,12 @@ return {
 		NS="Прижигающее"
 	},
 	FireDamagePrefixOnTwoHandWeapon5={
-		FP="Раскалённые",
-		FS="Раскалённая",
-		MP="Раскалённые",
-		MS="Раскалённый",
-		NP="Раскалённые",
-		NS="Раскалённое"
+		FP="Тлеющие",
+		FS="Тлеющая",
+		MP="Тлеющие",
+		MS="Тлеющий",
+		NP="Тлеющие",
+		NS="Тлеющее"
 	},
 	FireDamagePrefixOnTwoHandWeapon6={
 		FP="Магматические",
@@ -4753,12 +5386,12 @@ return {
 		NS="Прижигающее"
 	},
 	["FireDamagePrefixOnWeapon5_"]={
-		FP="Раскалённые",
-		FS="Раскалённая",
-		MP="Раскалённые",
-		MS="Раскалённый",
-		NP="Раскалённые",
-		NS="Раскалённое"
+		FP="Тлеющие",
+		FS="Тлеющая",
+		MP="Тлеющие",
+		MS="Тлеющий",
+		NP="Тлеющие",
+		NS="Тлеющее"
 	},
 	FireDamagePrefixOnWeapon6={
 		FP="Магматические",
@@ -5643,11 +6276,83 @@ return {
 	GlobalChaosSpellGemsLevelTwoHandWeapon3="катастрофы",
 	GlobalChaosSpellGemsLevelTwoHandWeapon4="погрома",
 	GlobalChaosSpellGemsLevelTwoHandWeapon5="Армагеддона",
+	GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Хаотические",
+		FS="Хаотическая",
+		MP="Хаотические",
+		MS="Хаотический",
+		NP="Хаотические",
+		NS="Хаотическое"
+	},
+	GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Разрушительные",
+		FS="Разрушительная",
+		MP="Разрушительные",
+		MS="Разрушительный",
+		NP="Разрушительные",
+		NS="Разрушительное"
+	},
+	GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Катаклизменные",
+		FS="Катаклизменная",
+		MP="Катаклизменные",
+		MS="Катаклизменный",
+		NP="Катаклизменные",
+		NS="Катаклизменное"
+	},
+	GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4={
+		FP="Уничтожающие",
+		FS="Уничтожающая",
+		MP="Уничтожающие",
+		MS="Уничтожающий",
+		NP="Уничтожающие",
+		NS="Уничтожающее"
+	},
+	GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5={
+		FP="Апокалиптические",
+		FS="Апокалиптическая",
+		MP="Апокалиптические",
+		MS="Апокалиптический",
+		NP="Апокалиптические",
+		NS="Апокалиптическое"
+	},
 	GlobalChaosSpellGemsLevelWeapon1="анархии",
 	GlobalChaosSpellGemsLevelWeapon2="потрясений",
 	GlobalChaosSpellGemsLevelWeapon3="катастрофы",
 	GlobalChaosSpellGemsLevelWeapon4="погрома",
 	GlobalChaosSpellGemsLevelWeapon5="Армагеддона",
+	GlobalChaosSpellGemsLevelWeaponPrefix1={
+		FP="Хаотические",
+		FS="Хаотическая",
+		MP="Хаотические",
+		MS="Хаотический",
+		NP="Хаотические",
+		NS="Хаотическое"
+	},
+	GlobalChaosSpellGemsLevelWeaponPrefix2={
+		FP="Разрушительные",
+		FS="Разрушительная",
+		MP="Разрушительные",
+		MS="Разрушительный",
+		NP="Разрушительные",
+		NS="Разрушительное"
+	},
+	GlobalChaosSpellGemsLevelWeaponPrefix3={
+		FP="Катаклизменные",
+		FS="Катаклизменная",
+		MP="Катаклизменные",
+		MS="Катаклизменный",
+		NP="Катаклизменные",
+		NS="Катаклизменное"
+	},
+	GlobalChaosSpellGemsLevelWeaponPrefix4={
+		FP="Уничтожающие",
+		FS="Уничтожающая",
+		MP="Уничтожающие",
+		MS="Уничтожающий",
+		NP="Уничтожающие",
+		NS="Уничтожающее"
+	},
 	["GlobalColdSpellGemsLevel1_"]="снега",
 	GlobalColdSpellGemsLevel2="наледи",
 	GlobalColdSpellGemsLevel3="льда",
@@ -5656,11 +6361,83 @@ return {
 	GlobalColdSpellGemsLevelTwoHandWeapon3="льда",
 	GlobalColdSpellGemsLevelTwoHandWeapon4="инея",
 	GlobalColdSpellGemsLevelTwoHandWeapon5="обморожения",
+	GlobalColdSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Остужающие",
+		FS="Остужающая",
+		MP="Остужающие",
+		MS="Остужающий",
+		NP="Остужающие",
+		NS="Остужающее"
+	},
+	GlobalColdSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Снежистые",
+		FS="Снежистая",
+		MP="Снежистые",
+		MS="Снежистый",
+		NP="Снежистые",
+		NS="Снежистое"
+	},
+	GlobalColdSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Перемёрзлые",
+		FS="Перемёрзлая",
+		MP="Перемёрзлые",
+		MS="Перемёрзлый",
+		NP="Перемёрзлые",
+		NS="Перемёрзлое"
+	},
+	GlobalColdSpellGemsLevelTwoHandWeaponPrefix4={
+		FP="Ледяные",
+		FS="Ледяная",
+		MP="Ледяные",
+		MS="Ледяной",
+		NP="Ледяные",
+		NS="Ледяное"
+	},
+	GlobalColdSpellGemsLevelTwoHandWeaponPrefix5={
+		FP="Зимние",
+		FS="Зимняя",
+		MP="Зимние",
+		MS="Зимний",
+		NP="Зимние",
+		NS="Зимнее"
+	},
 	GlobalColdSpellGemsLevelWeapon1="снега",
 	GlobalColdSpellGemsLevelWeapon2="наледи",
 	GlobalColdSpellGemsLevelWeapon3="льда",
 	GlobalColdSpellGemsLevelWeapon4="инея",
 	GlobalColdSpellGemsLevelWeapon5="обморожения",
+	GlobalColdSpellGemsLevelWeaponPrefix1={
+		FP="Остужающие",
+		FS="Остужающая",
+		MP="Остужающие",
+		MS="Остужающий",
+		NP="Остужающие",
+		NS="Остужающее"
+	},
+	GlobalColdSpellGemsLevelWeaponPrefix2={
+		FP="Снежистые",
+		FS="Снежистая",
+		MP="Снежистые",
+		MS="Снежистый",
+		NP="Снежистые",
+		NS="Снежистое"
+	},
+	GlobalColdSpellGemsLevelWeaponPrefix3={
+		FP="Перемёрзлые",
+		FS="Перемёрзлая",
+		MP="Перемёрзлые",
+		MS="Перемёрзлый",
+		NP="Перемёрзлые",
+		NS="Перемёрзлое"
+	},
+	GlobalColdSpellGemsLevelWeaponPrefix4={
+		FP="Ледяные",
+		FS="Ледяная",
+		MP="Ледяные",
+		MS="Ледяной",
+		NP="Ледяные",
+		NS="Ледяное"
+	},
 	["GlobalFireSpellGemsLevel1_"]="углей",
 	GlobalFireSpellGemsLevel2="гари",
 	GlobalFireSpellGemsLevel3="огня",
@@ -5669,11 +6446,69 @@ return {
 	GlobalFireSpellGemsLevelTwoHandWeapon3="огня",
 	GlobalFireSpellGemsLevelTwoHandWeapon4="пламени",
 	GlobalFireSpellGemsLevelTwoHandWeapon5="пожарища",
+	GlobalFireSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Опаляющие",
+		FS="Опаляющая",
+		MP="Опаляющие",
+		MS="Опаляющий",
+		NP="Опаляющие",
+		NS="Опаляющее"
+	},
+	GlobalFireSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Обжигающие",
+		FS="Обжигающая",
+		MP="Обжигающие",
+		MS="Обжигающий",
+		NP="Обжигающие",
+		NS="Обжигающее"
+	},
+	GlobalFireSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Полыхающие",
+		FS="Полыхающая",
+		MP="Полыхающие",
+		MS="Полыхающий",
+		NP="Полыхающие",
+		NS="Полыхающее"
+	},
+	GlobalFireSpellGemsLevelTwoHandWeaponPrefix4="Immolating",
+	GlobalFireSpellGemsLevelTwoHandWeaponPrefix5={
+		FP="Адские",
+		FS="Адская",
+		MP="Адские",
+		MS="Адский",
+		NP="Адские",
+		NS="Адское"
+	},
 	GlobalFireSpellGemsLevelWeapon1="углей",
 	GlobalFireSpellGemsLevelWeapon2="гари",
 	GlobalFireSpellGemsLevelWeapon3="огня",
 	GlobalFireSpellGemsLevelWeapon4="пламени",
 	GlobalFireSpellGemsLevelWeapon5="пожарища",
+	GlobalFireSpellGemsLevelWeaponPrefix1={
+		FP="Опаляющие",
+		FS="Опаляющая",
+		MP="Опаляющие",
+		MS="Опаляющий",
+		NP="Опаляющие",
+		NS="Опаляющее"
+	},
+	GlobalFireSpellGemsLevelWeaponPrefix2={
+		FP="Обжигающие",
+		FS="Обжигающая",
+		MP="Обжигающие",
+		MS="Обжигающий",
+		NP="Обжигающие",
+		NS="Обжигающее"
+	},
+	GlobalFireSpellGemsLevelWeaponPrefix3={
+		FP="Полыхающие",
+		FS="Полыхающая",
+		MP="Полыхающие",
+		MS="Полыхающий",
+		NP="Полыхающие",
+		NS="Полыхающее"
+	},
+	GlobalFireSpellGemsLevelWeaponPrefix4="Immolating",
 	GlobalIncreaseSpellSkillGemLevel1="Иордана",
 	GlobalLightningSpellGemsLevel1="искр",
 	GlobalLightningSpellGemsLevel2="статики",
@@ -5683,11 +6518,83 @@ return {
 	GlobalLightningSpellGemsLevelTwoHandWeapon3="электричества",
 	GlobalLightningSpellGemsLevelTwoHandWeapon4="напряжения",
 	GlobalLightningSpellGemsLevelTwoHandWeapon5="грома",
+	GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Искрящиеся",
+		FS="Искрящаяся",
+		MP="Искрящиеся",
+		MS="Искрящийся",
+		NP="Искрящиеся",
+		NS="Искрящееся"
+	},
+	GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Статические",
+		FS="Статическая",
+		MP="Статические",
+		MS="Статический",
+		NP="Статические",
+		NS="Статическое"
+	},
+	GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Электрические",
+		FS="Электрическая",
+		MP="Электрические",
+		MS="Электрический",
+		NP="Электрические",
+		NS="Электрическое"
+	},
+	GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4={
+		FP="Штормовые",
+		FS="Штормовая",
+		MP="Штормовые",
+		MS="Штормовой",
+		NP="Штормовые",
+		NS="Штормовое"
+	},
+	GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5={
+		FP="Громовые",
+		FS="Громовая",
+		MP="Громовые",
+		MS="Громовой",
+		NP="Громовые",
+		NS="Громовое"
+	},
 	GlobalLightningSpellGemsLevelWeapon1="искр",
 	GlobalLightningSpellGemsLevelWeapon2="статики",
 	GlobalLightningSpellGemsLevelWeapon3="электричества",
 	GlobalLightningSpellGemsLevelWeapon4="напряжения",
 	GlobalLightningSpellGemsLevelWeapon5="грома",
+	GlobalLightningSpellGemsLevelWeaponPrefix1={
+		FP="Искрящиеся",
+		FS="Искрящаяся",
+		MP="Искрящиеся",
+		MS="Искрящийся",
+		NP="Искрящиеся",
+		NS="Искрящееся"
+	},
+	GlobalLightningSpellGemsLevelWeaponPrefix2={
+		FP="Статические",
+		FS="Статическая",
+		MP="Статические",
+		MS="Статический",
+		NP="Статические",
+		NS="Статическое"
+	},
+	GlobalLightningSpellGemsLevelWeaponPrefix3={
+		FP="Электрические",
+		FS="Электрическая",
+		MP="Электрические",
+		MS="Электрический",
+		NP="Электрические",
+		NS="Электрическое"
+	},
+	GlobalLightningSpellGemsLevelWeaponPrefix4={
+		FP="Штормовые",
+		FS="Штормовая",
+		MP="Штормовые",
+		MS="Штормовой",
+		NP="Штормовые",
+		NS="Штормовое"
+	},
 	GlobalMeleeSkillGemLevel1="сражения",
 	GlobalMeleeSkillGemLevel2="поединка",
 	GlobalMeleeSkillGemLevel3="битвы",
@@ -5709,6 +6616,38 @@ return {
 	GlobalMinionSpellSkillGemLevelWeapon3="смотрителя",
 	GlobalMinionSpellSkillGemLevelWeapon4="эксплуататора",
 	GlobalMinionSpellSkillGemLevelWeapon5="тирана",
+	GlobalMinionSpellSkillGemLevelWeaponPrefix1={
+		FP="Бригадирные",
+		FS="Бригадирная",
+		MP="Бригадирные",
+		MS="Бригадирный",
+		NP="Бригадирные",
+		NS="Бригадирное"
+	},
+	GlobalMinionSpellSkillGemLevelWeaponPrefix2={
+		FP="Деспотические",
+		FS="Деспотическая",
+		MP="Деспотические",
+		MS="Деспотический",
+		NP="Деспотические",
+		NS="Деспотическое"
+	},
+	GlobalMinionSpellSkillGemLevelWeaponPrefix3={
+		FP="Надзирательские",
+		FS="Надзирательская",
+		MP="Надзирательские",
+		MS="Надзирательский",
+		NP="Надзирательские",
+		NS="Надзирательское"
+	},
+	GlobalMinionSpellSkillGemLevelWeaponPrefix4={
+		FP="Рабовладельческие",
+		FS="Рабовладельческая",
+		MP="Рабовладельческие",
+		MS="Рабовладельческий",
+		NP="Рабовладельческие",
+		NS="Рабовладельческое"
+	},
 	GlobalPhysicalSpellGemsLevel1="агонии",
 	GlobalPhysicalSpellGemsLevel2="страдания",
 	GlobalPhysicalSpellGemsLevel3="мучения",
@@ -5717,11 +6656,83 @@ return {
 	GlobalPhysicalSpellGemsLevelTwoHandWeapon3="мучения",
 	GlobalPhysicalSpellGemsLevelTwoHandWeapon4="опустошения",
 	GlobalPhysicalSpellGemsLevelTwoHandWeapon5="горя",
+	GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Агонизирующие",
+		FS="Агонизирующая",
+		MP="Агонизирующие",
+		MS="Агонизирующий",
+		NP="Агонизирующие",
+		NS="Агонизирующее"
+	},
+	GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Измучивающие",
+		FS="Измучивающая",
+		MP="Измучивающие",
+		MS="Измучивающий",
+		NP="Измучивающие",
+		NS="Измучивающее"
+	},
+	GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Истязающие",
+		FS="Истязающая",
+		MP="Истязающие",
+		MS="Истязающий",
+		NP="Истязающие",
+		NS="Истязающее"
+	},
+	GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4={
+		FP="Опустошающие",
+		FS="Опустошающая",
+		MP="Опустошающие",
+		MS="Опустошающий",
+		NP="Опустошающие",
+		NS="Опустошающее"
+	},
+	GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5={
+		FP="Разоряющие",
+		FS="Разоряющая",
+		MP="Разоряющие",
+		MS="Разоряющий",
+		NP="Разоряющие",
+		NS="Разоряющее"
+	},
 	GlobalPhysicalSpellGemsLevelWeapon1="агонии",
 	GlobalPhysicalSpellGemsLevelWeapon2="страдания",
 	GlobalPhysicalSpellGemsLevelWeapon3="мучения",
 	GlobalPhysicalSpellGemsLevelWeapon4="опустошения",
 	GlobalPhysicalSpellGemsLevelWeapon5="горя",
+	GlobalPhysicalSpellGemsLevelWeaponPrefix1={
+		FP="Агонизирующие",
+		FS="Агонизирующая",
+		MP="Агонизирующие",
+		MS="Агонизирующий",
+		NP="Агонизирующие",
+		NS="Агонизирующее"
+	},
+	GlobalPhysicalSpellGemsLevelWeaponPrefix2={
+		FP="Измучивающие",
+		FS="Измучивающая",
+		MP="Измучивающие",
+		MS="Измучивающий",
+		NP="Измучивающие",
+		NS="Измучивающее"
+	},
+	GlobalPhysicalSpellGemsLevelWeaponPrefix3={
+		FP="Истязающие",
+		FS="Истязающая",
+		MP="Истязающие",
+		MS="Истязающий",
+		NP="Истязающие",
+		NS="Истязающее"
+	},
+	GlobalPhysicalSpellGemsLevelWeaponPrefix4={
+		FP="Опустошающие",
+		FS="Опустошающая",
+		MP="Опустошающие",
+		MS="Опустошающий",
+		NP="Опустошающие",
+		NS="Опустошающее"
+	},
 	GlobalProjectileSkillGemLevel1="лучника",
 	GlobalProjectileSkillGemLevel2="стрелка",
 	GlobalProjectileSkillGemLevel3="охотника",
@@ -5738,14 +6749,64 @@ return {
 	GlobalSpellGemsLevel1="волшебника",
 	GlobalSpellGemsLevel2="заклинателя",
 	GlobalSpellGemsLevel3="чародея",
+	GlobalSpellGemsLevelFociPrefix1={
+		FP="Магические",
+		FS="Магическая",
+		MP="Магические",
+		MS="Магический",
+		NP="Магические",
+		NS="Магическое"
+	},
 	GlobalSpellGemsLevelTwoHandWeapon1="волшебника",
 	GlobalSpellGemsLevelTwoHandWeapon2="заклинателя",
 	GlobalSpellGemsLevelTwoHandWeapon3="призывателя",
 	GlobalSpellGemsLevelTwoHandWeapon4="чародея",
+	GlobalSpellGemsLevelTwoHandWeaponPrefix1={
+		FP="Магические",
+		FS="Магическая",
+		MP="Магические",
+		MS="Магический",
+		NP="Магические",
+		NS="Магическое"
+	},
+	GlobalSpellGemsLevelTwoHandWeaponPrefix2={
+		FP="Заклинательские",
+		FS="Заклинательская",
+		MP="Заклинательские",
+		MS="Заклинательский",
+		NP="Заклинательские",
+		NS="Заклинательское"
+	},
+	GlobalSpellGemsLevelTwoHandWeaponPrefix3={
+		FP="Ведовские",
+		FS="Ведовская",
+		MP="Ведовские",
+		MS="Ведовской",
+		NP="Ведовские",
+		NS="Ведовское"
+	},
+	GlobalSpellGemsLevelTwoHandWeaponPrefix4="Sorceror's",
 	GlobalSpellGemsLevelWeapon1="волшебника",
 	GlobalSpellGemsLevelWeapon2="заклинателя",
 	GlobalSpellGemsLevelWeapon3="чародея",
 	GlobalSpellGemsLevelWeapon4="колдуна",
+	GlobalSpellGemsLevelWeaponPrefix1={
+		FP="Магические",
+		FS="Магическая",
+		MP="Магические",
+		MS="Магический",
+		NP="Магические",
+		NS="Магическое"
+	},
+	GlobalSpellGemsLevelWeaponPrefix2={
+		FP="Заклинательские",
+		FS="Заклинательская",
+		MP="Заклинательские",
+		MS="Заклинательский",
+		NP="Заклинательские",
+		NS="Заклинательское"
+	},
+	GlobalSpellGemsLevelWeaponPrefix3="Sorceror's",
 	GlobalTrapSkillGemLevel1="взрывчатки",
 	GlobalTrapSkillGemLevel2="шрапнели",
 	GlobalTrapSkillGemLevel3="диверсии",
@@ -5754,12 +6815,15 @@ return {
 	GlobalTrapSkillGemLevelWeapon3="диверсии",
 	GlobalTrapSkillGemLevelWeapon4="подрыва",
 	GlobalTrapSkillGemLevelWeapon5="пиротехники",
+	GloryOnKill1="арены",
+	GloryOnKill2="чемпиона",
 	GrantsBirdAspectCrafted="Сакаваля",
 	GrantsCatAspectCrafted="Фаррул",
 	GrantsCrabAspectCrafted="Краценна",
 	GrantsSpiderAspectCrafted="Фенумы",
 	GrenadeSkillAdditionalCooldownUse1="заготовления",
 	GrenadeSkillAdditionalCooldownUse2="боезапаса",
+	GrenadeSkillAdditionalCooldownUse3="сбора",
 	GrenadeSkillAdditionalProjectile1="разгрома",
 	GrenadeSkillAdditionalProjectile2="бомбардировки",
 	GrenadeSkillCooldownRecovery1="скорости",
@@ -6304,7 +7368,7 @@ return {
 	HandWrapsIncreasedAttackSpeed1="навыка",
 	HandWrapsIncreasedAttackSpeed2="подготовки",
 	HandWrapsIncreasedAttackSpeed3="мастерства",
-	HandWrapsIncreasedAttackSpeed4="совершенства",
+	HandWrapsIncreasedAttackSpeed4="знаменитости",
 	HandWrapsIncreasedLife1={
 		FP="Крепкие",
 		FS="Крепкая",
@@ -6782,12 +7846,12 @@ return {
 		NS="Дымчатое"
 	},
 	HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield2={
-		FP="Туманные",
-		FS="Туманная",
-		MP="Туманные",
-		MS="Туманный",
-		NP="Туманные",
-		NS="Туманное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield3={
 		FP="Неземные",
@@ -6798,20 +7862,20 @@ return {
 		NS="Неземное"
 	},
 	HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield4={
-		FP="Призрачные",
-		FS="Призрачная",
-		MP="Призрачные",
-		MS="Призрачный",
-		NP="Призрачные",
-		NS="Призрачное"
+		FP="Эфемерные",
+		FS="Эфемерная",
+		MP="Эфемерные",
+		MS="Эфемерный",
+		NP="Эфемерные",
+		NS="Эфемерное"
 	},
 	HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield5={
-		FP="Иллюзорные",
-		FS="Иллюзорная",
-		MP="Иллюзорные",
-		MS="Иллюзорный",
-		NP="Иллюзорные",
-		NS="Иллюзорное"
+		FP="Исчезающие",
+		FS="Исчезающая",
+		MP="Исчезающие",
+		MS="Исчезающий",
+		NP="Исчезающие",
+		NS="Исчезающее"
 	},
 	HandWrapsLocalIncreasedArmourAndEvasionAndEnergyShield6={
 		FP="Нереальные",
@@ -7102,12 +8166,12 @@ return {
 		NS="Дымчатое"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield2={
-		FP="Туманные",
-		FS="Туманная",
-		MP="Туманные",
-		MS="Туманный",
-		NP="Туманные",
-		NS="Туманное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield3={
 		FP="Неземные",
@@ -7118,20 +8182,20 @@ return {
 		NS="Неземное"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield4={
-		FP="Призрачные",
-		FS="Призрачная",
-		MP="Призрачные",
-		MS="Призрачный",
-		NP="Призрачные",
-		NS="Призрачное"
+		FP="Эфемерные",
+		FS="Эфемерная",
+		MP="Эфемерные",
+		MS="Эфемерный",
+		NP="Эфемерные",
+		NS="Эфемерное"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield5={
-		FP="Иллюзорные",
-		FS="Иллюзорная",
-		MP="Иллюзорные",
-		MS="Иллюзорный",
-		NP="Иллюзорные",
-		NS="Иллюзорное"
+		FP="Исчезающие",
+		FS="Исчезающая",
+		MP="Исчезающие",
+		MS="Исчезающий",
+		NP="Исчезающие",
+		NS="Исчезающее"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield6={
 		FP="Нереальные",
@@ -7142,12 +8206,12 @@ return {
 		NS="Нереальное"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShield7={
-		FP="Фантомные",
-		FS="Фантомная",
-		MP="Фантомные",
-		MS="Фантомный",
-		NP="Фантомные",
-		NS="Фантомное"
+		FP="Иллюзорные",
+		FS="Иллюзорная",
+		MP="Иллюзорные",
+		MS="Иллюзорный",
+		NP="Иллюзорные",
+		NS="Иллюзорное"
 	},
 	HandWrapsLocalIncreasedEvasionAndEnergyShieldAndLife1={
 		FP="Поэтические",
@@ -7318,28 +8382,28 @@ return {
 		NS="Призрачное"
 	},
 	HandWrapsLocalIncreasedEvasionRatingPercent3={
-		FP="Фантомные",
-		FS="Фантомная",
-		MP="Фантомные",
-		MS="Фантомный",
-		NP="Фантомные",
-		NS="Фантомное"
+		FP="Спектральные",
+		FS="Спектральная",
+		MP="Спектральные",
+		MS="Спектральный",
+		NP="Спектральные",
+		NS="Спектральное"
 	},
 	HandWrapsLocalIncreasedEvasionRatingPercent4={
-		FP="Эфемерные",
-		FS="Эфемерная",
-		MP="Эфемерные",
-		MS="Эфемерный",
-		NP="Эфемерные",
-		NS="Эфемерное"
-	},
-	HandWrapsLocalIncreasedEvasionRatingPercent5={
 		FP="Маревые",
 		FS="Маревая",
 		MP="Маревые",
 		MS="Маревый",
 		NP="Маревые",
 		NS="Маревое"
+	},
+	HandWrapsLocalIncreasedEvasionRatingPercent5={
+		FP="Фантомные",
+		FS="Фантомная",
+		MP="Фантомные",
+		MS="Фантомный",
+		NP="Фантомные",
+		NS="Фантомное"
 	},
 	HandWrapsLocalIncreasedEvasionRatingPercent6={
 		FP="Кошмарные",
@@ -8665,38 +9729,6 @@ return {
 	HeistContractMonstersFrenzyChargeOnHit1="бешенства",
 	["HeistContractMonstersFrenzyChargeOnHit2_"]="бешенства",
 	["HeistContractMonstersHinderOnHit_"]="импеданса",
-	HeistContractMonstersImpaleOnHit1={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	HeistContractMonstersImpaleOnHit2={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	HeistContractMonstersImpaleOnHit3={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	HeistContractMonstersImpaleOnHit4={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
 	HeistContractMonstersMaimOnHit="резни",
 	["HeistContractMonstersMaximumLifeAddedEnergyShield1____"]={
 		FP="Барьерные",
@@ -11093,7 +12125,6 @@ return {
 	IgniteChanceIncrease5="воспламенения",
 	IgniteDurationJewel="пламени",
 	IgniteDurationOnYouJewel="повелителя пламени",
-	["ImpaleChanceForJewel_"]="прокола",
 	IncreasedAccuracy1={
 		FP="Точные",
 		FS="Точная",
@@ -11168,17 +12199,17 @@ return {
 	},
 	IncreasedAccuracyJewel="меткости",
 	IncreasedArmourJewel={
-		FP="Прочные",
-		FS="Прочная",
-		MP="Прочные",
-		MS="Прочный",
-		NP="Прочные",
-		NS="Прочное"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	IncreasedAttackSpeed1="навыка",
 	IncreasedAttackSpeed2="подготовки",
 	IncreasedAttackSpeed3="мастерства",
-	IncreasedAttackSpeed4="совершенства",
+	IncreasedAttackSpeed4="знаменитости",
 	IncreasedCastSpeed1="моторики",
 	IncreasedCastSpeed2="сноровки",
 	IncreasedCastSpeed3="умения",
@@ -11445,28 +12476,28 @@ return {
 		NS="Призрачное"
 	},
 	IncreasedEvasionRatingPercent3={
-		FP="Фантомные",
-		FS="Фантомная",
-		MP="Фантомные",
-		MS="Фантомный",
-		NP="Фантомные",
-		NS="Фантомное"
+		FP="Спектральные",
+		FS="Спектральная",
+		MP="Спектральные",
+		MS="Спектральный",
+		NP="Спектральные",
+		NS="Спектральное"
 	},
 	IncreasedEvasionRatingPercent4={
-		FP="Эфемерные",
-		FS="Эфемерная",
-		MP="Эфемерные",
-		MS="Эфемерный",
-		NP="Эфемерные",
-		NS="Эфемерное"
-	},
-	IncreasedEvasionRatingPercent5={
 		FP="Маревые",
 		FS="Маревая",
 		MP="Маревые",
 		MS="Маревый",
 		NP="Маревые",
 		NS="Маревое"
+	},
+	IncreasedEvasionRatingPercent5={
+		FP="Фантомные",
+		FS="Фантомная",
+		MP="Фантомные",
+		MS="Фантомный",
+		NP="Фантомные",
+		NS="Фантомное"
 	},
 	IncreasedEvasionRatingPercent6={
 		FP="Кошмарные",
@@ -12049,12 +13080,12 @@ return {
 		NS="Ценное"
 	},
 	ItemFoundRarityIncreasePrefix2={
-		FP="Редкие",
-		FS="Редкая",
-		MP="Редкие",
-		MS="Редкий",
-		NP="Редкие",
-		NS="Редкое"
+		FP="Коллекционные",
+		FS="Коллекционная",
+		MP="Коллекционные",
+		MS="Коллекционный",
+		NP="Коллекционные",
+		NS="Коллекционное"
 	},
 	ItemFoundRarityIncreasePrefix3={
 		FP="Диковинные",
@@ -12089,6 +13120,7 @@ return {
 		NP="Меткие",
 		NS="Меткое"
 	},
+	JewelAdditionalMaximumImpale="страдания",
 	JewelAilmentChance="недуга",
 	JewelAilmentEffect={
 		FP="Злокозненные",
@@ -12100,6 +13132,14 @@ return {
 	},
 	JewelAilmentThreshold="выносливости",
 	JewelAilmentThresholdfromEnergyShield="закалки",
+	JewelAmbushDamage={
+		FP="Внезапные",
+		FS="Внезапная",
+		MP="Внезапные",
+		MS="Внезапный",
+		NP="Внезапные",
+		NS="Внезапное"
+	},
 	JewelAreaofEffect={
 		FP="Взрывные",
 		FS="Взрывная",
@@ -12124,14 +13164,7 @@ return {
 		NP="Разбивающие",
 		NS="Разбивающее"
 	},
-	JewelArmourBreakDuration={
-		FP="Резонирующие",
-		FS="Резонирующая",
-		MP="Резонирующие",
-		MS="Резонирующий",
-		NP="Резонирующие",
-		NS="Резонирующее"
-	},
+	JewelArmourBreakDuration="резонирования",
 	JewelAttackCriticalChance="смертоносности",
 	JewelAttackCriticalDamage="разрушения",
 	JewelAttackDamage={
@@ -12438,6 +13471,14 @@ return {
 		NS="Фокусирующее"
 	},
 	JewelForkingProjectiles="разветвления",
+	JewelFragmentDamage={
+		FP="Скученные",
+		FS="Скученная",
+		MP="Скученные",
+		MS="Скученный",
+		NP="Скученные",
+		NS="Скученное"
+	},
 	JewelFreezeAmount="заморозки",
 	JewelFreezeThreshold="морозного дыхания",
 	JewelHazardDamage={
@@ -12448,6 +13489,7 @@ return {
 		NP="Препятствующие",
 		NS="Препятствующее"
 	},
+	JewelHazardRearmChance="повторного взведения",
 	JewelHeraldDamage={
 		FP="Возвещающие",
 		FS="Возвещающая",
@@ -12464,6 +13506,22 @@ return {
 		MS="Горящий",
 		NP="Горящие",
 		NS="Горящее"
+	},
+	JewelImpaleMagnitude={
+		FP="Колющие",
+		FS="Колющая",
+		MP="Колющие",
+		MS="Колющий",
+		NP="Колющие",
+		NS="Колющее"
+	},
+	JewelImpaleSurpassingExtract={
+		FP="Садистские",
+		FS="Садистская",
+		MP="Садистские",
+		MS="Садистский",
+		NP="Садистские",
+		NS="Садистское"
 	},
 	JewelIncisionChance={
 		FP="Режущие",
@@ -12711,6 +13769,14 @@ return {
 	},
 	JewelRadiusAilmentThreshold="выносливости",
 	JewelRadiusAilmentThresholdfromEnergyShield="закалки",
+	JewelRadiusAmbushDamage={
+		FP="Внезапные",
+		FS="Внезапная",
+		MP="Внезапные",
+		MS="Внезапный",
+		NP="Внезапные",
+		NS="Внезапное"
+	},
 	JewelRadiusAreaofEffect={
 		FP="Взрывные",
 		FS="Взрывная",
@@ -12735,14 +13801,7 @@ return {
 		NP="Разбивающие",
 		NS="Разбивающее"
 	},
-	JewelRadiusArmourBreakDuration={
-		FP="Резонирующие",
-		FS="Резонирующая",
-		MP="Резонирующие",
-		MS="Резонирующий",
-		NP="Резонирующие",
-		NS="Резонирующее"
-	},
+	JewelRadiusArmourBreakDuration="резонирования",
 	JewelRadiusAttackCriticalChance="смертоносности",
 	JewelRadiusAttackCriticalDamage="разрушения",
 	JewelRadiusAttackDamage={
@@ -13048,6 +14107,14 @@ return {
 		NS="Фокусирующее"
 	},
 	JewelRadiusForkingProjectiles="разветвления",
+	JewelRadiusFragmentDamage={
+		FP="Скученные",
+		FS="Скученная",
+		MP="Скученные",
+		MS="Скученный",
+		NP="Скученные",
+		NS="Скученное"
+	},
 	JewelRadiusFreezeAmount="заморозки",
 	JewelRadiusFreezeThreshold="морозного дыхания",
 	JewelRadiusHazardDamage={
@@ -13058,6 +14125,7 @@ return {
 		NP="Препятствующие",
 		NS="Препятствующее"
 	},
+	JewelRadiusHazardRearmChance="повторного взведения",
 	JewelRadiusHeraldDamage={
 		FP="Возвещающие",
 		FS="Возвещающая",
@@ -13074,6 +14142,22 @@ return {
 		MS="Горящий",
 		NP="Горящие",
 		NS="Горящее"
+	},
+	JewelRadiusImpaleMagnitude={
+		FP="Колющие",
+		FS="Колющая",
+		MP="Колющие",
+		MS="Колющий",
+		NP="Колющие",
+		NS="Колющее"
+	},
+	JewelRadiusImpaleSurpassingExtract={
+		FP="Садистские",
+		FS="Садистская",
+		MP="Садистские",
+		MS="Садистский",
+		NP="Садистские",
+		NS="Садистское"
 	},
 	JewelRadiusIncColdFreToLightning={
 		FP="Гневные",
@@ -13343,6 +14427,17 @@ return {
 	},
 	JewelRadiusRageonHit="свирепствования",
 	JewelRadiusRagewhenHit="возмездия",
+	JewelRadiusSanddiskArea="кинетики",
+	JewelRadiusSanddiskTravelDistance="метания",
+	JewelRadiusShadeDuration="ночи",
+	JewelRadiusShadeLife={
+		FP="Углубляющие",
+		FS="Углубляющая",
+		MP="Углубляющие",
+		MS="Углубляющий",
+		NP="Углубляющие",
+		NS="Углубляющее"
+	},
 	JewelRadiusShapeshiftDamage={
 		FP="Звериные",
 		FS="Звериная",
@@ -13390,6 +14485,7 @@ return {
 	JewelRadiusStunThresholdDuringParry="промедления",
 	JewelRadiusStunThresholdIfNotStunnedRecently="стойкости",
 	JewelRadiusStunThresholdfromEnergyShield="барьеров",
+	JewelRadiusSurpassingFissure="Апокалипсиса",
 	JewelRadiusSwordDamage={
 		FP="Яростные",
 		FS="Яростная",
@@ -13424,6 +14520,7 @@ return {
 		NS="Резное"
 	},
 	JewelRadiusTotemPlacementSpeed="предков",
+	JewelRadiusTrapCooldownRecovery="утиля",
 	JewelRadiusTrapDamage={
 		FP="Ловчие",
 		FS="Ловчая",
@@ -13473,6 +14570,17 @@ return {
 	},
 	JewelRageonHit="свирепствования",
 	JewelRagewhenHit="возмездия",
+	JewelSanddiskArea="кинетики",
+	JewelSanddiskTravelDistance="метания",
+	JewelShadeDuration="ночи",
+	JewelShadeLife={
+		FP="Углубляющие",
+		FS="Углубляющая",
+		MP="Углубляющие",
+		MS="Углубляющий",
+		NP="Углубляющие",
+		NS="Углубляющее"
+	},
 	JewelShapeshiftDamage={
 		FP="Звериные",
 		FS="Звериная",
@@ -13519,6 +14627,7 @@ return {
 	JewelStunThresholdDuringParry="промедления",
 	JewelStunThresholdIfNotStunnedRecently="стойкости",
 	JewelStunThresholdfromEnergyShield="барьеров",
+	JewelSurpassingFissure="Апокалипсиса",
 	JewelSwordDamage={
 		FP="Яростные",
 		FS="Яростная",
@@ -13553,6 +14662,7 @@ return {
 		NS="Резное"
 	},
 	JewelTotemPlacementSpeed="предков",
+	JewelTrapCooldownRecovery="утиля",
 	JewelTrapDamage={
 		FP="Ловчие",
 		FS="Ловчая",
@@ -15174,12 +16284,12 @@ return {
 		NS="Телепатическое"
 	},
 	LocalEvasionAndEnergyShieldAndStunThreshold4={
-		FP="Иллюзионные",
-		FS="Иллюзионная",
-		MP="Иллюзионные",
-		MS="Иллюзионный",
-		NP="Иллюзионные",
-		NS="Иллюзионное"
+		FP="Иллюзионистские",
+		FS="Иллюзионистская",
+		MP="Иллюзионистские",
+		MS="Иллюзионистский",
+		NP="Иллюзионистские",
+		NS="Иллюзионистское"
 	},
 	LocalEvasionAndEnergyShieldAndStunThreshold5={
 		FP="Ментальные",
@@ -15214,12 +16324,12 @@ return {
 		NS="Воздушное"
 	},
 	LocalEvasionAndStunThreshold3={
-		FP="Эфирные",
-		FS="Эфирная",
-		MP="Эфирные",
-		MS="Эфирный",
-		NP="Эфирные",
-		NS="Эфирное"
+		FP="Порхающие",
+		FS="Порхающая",
+		MP="Порхающие",
+		MS="Порхающий",
+		NP="Порхающие",
+		NS="Порхающее"
 	},
 	LocalEvasionAndStunThreshold4={
 		FP="Невесомые",
@@ -15710,12 +16820,12 @@ return {
 		NS="Дымчатое"
 	},
 	LocalIncreasedArmourAndEvasionAndEnergyShield2={
-		FP="Туманные",
-		FS="Туманная",
-		MP="Туманные",
-		MS="Туманный",
-		NP="Туманные",
-		NS="Туманное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	LocalIncreasedArmourAndEvasionAndEnergyShield3={
 		FP="Неземные",
@@ -15726,20 +16836,20 @@ return {
 		NS="Неземное"
 	},
 	LocalIncreasedArmourAndEvasionAndEnergyShield4={
-		FP="Призрачные",
-		FS="Призрачная",
-		MP="Призрачные",
-		MS="Призрачный",
-		NP="Призрачные",
-		NS="Призрачное"
+		FP="Эфемерные",
+		FS="Эфемерная",
+		MP="Эфемерные",
+		MS="Эфемерный",
+		NP="Эфемерные",
+		NS="Эфемерное"
 	},
 	LocalIncreasedArmourAndEvasionAndEnergyShield5={
-		FP="Иллюзорные",
-		FS="Иллюзорная",
-		MP="Иллюзорные",
-		MS="Иллюзорный",
-		NP="Иллюзорные",
-		NS="Иллюзорное"
+		FP="Исчезающие",
+		FS="Исчезающая",
+		MP="Исчезающие",
+		MS="Исчезающий",
+		NP="Исчезающие",
+		NS="Исчезающее"
 	},
 	LocalIncreasedArmourAndEvasionAndEnergyShield6={
 		FP="Нереальные",
@@ -15960,11 +17070,17 @@ return {
 	LocalIncreasedAttackSpeed1="навыка",
 	LocalIncreasedAttackSpeed2="подготовки",
 	LocalIncreasedAttackSpeed3="мастерства",
-	LocalIncreasedAttackSpeed4="узнавания",
-	LocalIncreasedAttackSpeed5="известности",
+	LocalIncreasedAttackSpeed4="знаменитости",
+	LocalIncreasedAttackSpeed5="признания",
 	LocalIncreasedAttackSpeed6="славы",
-	LocalIncreasedAttackSpeed7="рока",
+	LocalIncreasedAttackSpeed7="бесчестия",
 	LocalIncreasedAttackSpeed8="торжества",
+	LocalIncreasedCriticalStrikeChance1="угрозы",
+	LocalIncreasedCriticalStrikeChance2="погрома",
+	LocalIncreasedCriticalStrikeChance3="разрухи",
+	LocalIncreasedCriticalStrikeChance4="бедствия",
+	LocalIncreasedCriticalStrikeChance5="катастрофы",
+	LocalIncreasedCriticalStrikeChance6="небытия",
 	LocalIncreasedEnergyShield1={
 		FP="Сияющие",
 		FS="Сияющая",
@@ -16318,12 +17434,12 @@ return {
 		NS="Дымчатое"
 	},
 	LocalIncreasedEvasionAndEnergyShield2={
-		FP="Туманные",
-		FS="Туманная",
-		MP="Туманные",
-		MS="Туманный",
-		NP="Туманные",
-		NS="Туманное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	LocalIncreasedEvasionAndEnergyShield3={
 		FP="Неземные",
@@ -16334,20 +17450,20 @@ return {
 		NS="Неземное"
 	},
 	LocalIncreasedEvasionAndEnergyShield4={
-		FP="Призрачные",
-		FS="Призрачная",
-		MP="Призрачные",
-		MS="Призрачный",
-		NP="Призрачные",
-		NS="Призрачное"
+		FP="Эфемерные",
+		FS="Эфемерная",
+		MP="Эфемерные",
+		MS="Эфемерный",
+		NP="Эфемерные",
+		NS="Эфемерное"
 	},
 	["LocalIncreasedEvasionAndEnergyShield5_"]={
-		FP="Иллюзорные",
-		FS="Иллюзорная",
-		MP="Иллюзорные",
-		MS="Иллюзорный",
-		NP="Иллюзорные",
-		NS="Иллюзорное"
+		FP="Исчезающие",
+		FS="Исчезающая",
+		MP="Исчезающие",
+		MS="Исчезающий",
+		NP="Исчезающие",
+		NS="Исчезающее"
 	},
 	LocalIncreasedEvasionAndEnergyShield6={
 		FP="Нереальные",
@@ -16358,12 +17474,12 @@ return {
 		NS="Нереальное"
 	},
 	LocalIncreasedEvasionAndEnergyShield7={
-		FP="Фантомные",
-		FS="Фантомная",
-		MP="Фантомные",
-		MS="Фантомный",
-		NP="Фантомные",
-		NS="Фантомное"
+		FP="Иллюзорные",
+		FS="Иллюзорная",
+		MP="Иллюзорные",
+		MS="Иллюзорный",
+		NP="Иллюзорные",
+		NS="Иллюзорное"
 	},
 	LocalIncreasedEvasionAndEnergyShield8={
 		FP="Бестелесные",
@@ -16718,28 +17834,28 @@ return {
 		NS="Призрачное"
 	},
 	LocalIncreasedEvasionRatingPercent3={
-		FP="Фантомные",
-		FS="Фантомная",
-		MP="Фантомные",
-		MS="Фантомный",
-		NP="Фантомные",
-		NS="Фантомное"
+		FP="Спектральные",
+		FS="Спектральная",
+		MP="Спектральные",
+		MS="Спектральный",
+		NP="Спектральные",
+		NS="Спектральное"
 	},
 	LocalIncreasedEvasionRatingPercent4={
-		FP="Эфемерные",
-		FS="Эфемерная",
-		MP="Эфемерные",
-		MS="Эфемерный",
-		NP="Эфемерные",
-		NS="Эфемерное"
-	},
-	LocalIncreasedEvasionRatingPercent5={
 		FP="Маревые",
 		FS="Маревая",
 		MP="Маревые",
 		MS="Маревый",
 		NP="Маревые",
 		NS="Маревое"
+	},
+	LocalIncreasedEvasionRatingPercent5={
+		FP="Фантомные",
+		FS="Фантомная",
+		MP="Фантомные",
+		MS="Фантомный",
+		NP="Фантомные",
+		NS="Фантомное"
 	},
 	LocalIncreasedEvasionRatingPercent6={
 		FP="Кошмарные",
@@ -16758,12 +17874,12 @@ return {
 		NS="Миражное"
 	},
 	LocalIncreasedEvasionRatingPercent8={
-		FP="Иллюзорные",
-		FS="Иллюзорная",
-		MP="Иллюзорные",
-		MS="Иллюзорный",
-		NP="Иллюзорные",
-		NS="Иллюзорное"
+		FP="Иллюзионные",
+		FS="Иллюзионная",
+		MP="Иллюзионные",
+		MS="Иллюзионный",
+		NP="Иллюзионные",
+		NS="Иллюзионное"
 	},
 	LocalIncreasedMeleeWeaponRangeEssence5="сущности",
 	LocalIncreasedMeleeWeaponRangeEssence6="сущности",
@@ -17171,13 +18287,6 @@ return {
 	LocalLightRadiusAndAccuracy1="рассвета",
 	LocalLightRadiusAndAccuracy2="утра",
 	LocalLightRadiusAndAccuracy3="полудня",
-	LocalTrapThrowSpeed1="TBD",
-	LocalTrapThrowSpeed2="TBD",
-	LocalTrapThrowSpeed3="TBD",
-	LocalTrapThrowSpeed4="TBD",
-	LocalTrapThrowSpeed5="TBD",
-	LocalTrapThrowSpeed6="TBD",
-	LocalTrapThrowSpeed7="TBD",
 	MaceAttackSpeedJewel={
 		FP="Калечащие",
 		FS="Калечащая",
@@ -17585,12 +18694,12 @@ return {
 		NS="Антагонистическое"
 	},
 	["MapCorruptedSideAreaPhysicalResistance_"]={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	["MapCorruptedSideAreaPoisoning_"]="отравы",
 	["MapCorruptedSideAreaReducedRegen_"]="удушения",
@@ -18691,7 +19800,14 @@ return {
 		NP="Закалённые",
 		NS="Закалённое"
 	},
-	MapMonsterColdResistanceStrDexIntMission="Закалённых",
+	MapMonsterColdResistanceStrDexIntMission={
+		FP="Закалённые",
+		FS="Закалённая",
+		MP="Закалённые",
+		MS="Закалённый",
+		NP="Закалённые",
+		NS="Закалённое"
+	},
 	MapMonsterCritIncrease1={
 		FP="Разрушительные",
 		FS="Разрушительная",
@@ -18905,35 +20021,35 @@ return {
 	},
 	MapMonsterDamageAsLightning1={
 		FP="Громовые",
-		FS="Громовое",
+		FS="Громовая",
 		MP="Громовые",
-		MS="Громовая",
+		MS="Громовой",
 		NP="Громовые",
-		NS="Громовые"
+		NS="Громовое"
 	},
 	MapMonsterDamageAsLightning2={
 		FP="Громовые",
-		FS="Громовое",
+		FS="Громовая",
 		MP="Громовые",
-		MS="Громовая",
+		MS="Громовой",
 		NP="Громовые",
-		NS="Громовые"
+		NS="Громовое"
 	},
 	MapMonsterDamageAsLightning3={
 		FP="Громовые",
-		FS="Громовое",
+		FS="Громовая",
 		MP="Громовые",
-		MS="Громовая",
+		MS="Громовой",
 		NP="Громовые",
-		NS="Громовые"
+		NS="Громовое"
 	},
 	MapMonsterDamageAsLightning4={
 		FP="Громовые",
-		FS="Громовое",
+		FS="Громовая",
 		MP="Громовые",
-		MS="Громовая",
+		MS="Громовой",
 		NP="Громовые",
-		NS="Громовые"
+		NS="Громовое"
 	},
 	MapMonsterDamageIncrease1={
 		FP="Болезненные",
@@ -19317,7 +20433,14 @@ return {
 		NP="Огнестойкие",
 		NS="Огнестойкое"
 	},
-	["MapMonsterFireResistanceStrDexIntMission_"]="Огнестойких",
+	["MapMonsterFireResistanceStrDexIntMission_"]={
+		FP="Огнестойкие",
+		FS="Огнестойкая",
+		MP="Огнестойкие",
+		MS="Огнестойкий",
+		NP="Огнестойкие",
+		NS="Огнестойкое"
+	},
 	MapMonsterFracturing="разлома",
 	MapMonsterFracturing2Map2Tier="разлома",
 	MapMonsterFracturingMap2Tier="разлома",
@@ -19585,7 +20708,14 @@ return {
 		NP="Заземлённые",
 		NS="Заземлённое"
 	},
-	MapMonsterLightningResistanceStrDexIntMission="Заземленных",
+	MapMonsterLightningResistanceStrDexIntMission={
+		FP="Заземлённые",
+		FS="Заземлённая",
+		MP="Заземлённые",
+		MS="Заземлённый",
+		NP="Заземлённые",
+		NS="Заземлённое"
+	},
 	MapMonsterMultipleProjectiles={
 		FP="Расщеплённые",
 		FS="Расщеплённая",
@@ -19691,7 +20821,14 @@ return {
 		NP="Звериные",
 		NS="Звериное"
 	},
-	MapMonsterPacksBandits="Разбойников",
+	MapMonsterPacksBandits={
+		FP="Злодейские",
+		FS="Злодейская",
+		MP="Злодейские",
+		MS="Злодейский",
+		NP="Злодейские",
+		NS="Злодейское"
+	},
 	MapMonsterPacksDemons={
 		FP="Демонические",
 		FS="Демоническая",
@@ -20013,100 +21150,100 @@ return {
 		NS="Карающее"
 	},
 	MapMonsterPhysicalResistance={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistance1MapWorldsExpedition={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	["MapMonsterPhysicalResistance2Map2Tier_"]={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistance2MapWorlds={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	["MapMonsterPhysicalResistance2MapWorldsExpedition_"]={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistance3Map2Tier={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistance3MapWorldsExpedition={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistance3MapWorldsMaven={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	["MapMonsterPhysicalResistance3MapWorlds_"]={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistanceMap2Tier={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistanceMapWorlds={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPhysicalResistanceMapWorldsExpedition={
-		FP="Непробиваемые",
-		FS="Непробиваемая",
-		MP="Непробиваемые",
-		MS="Непробиваемый",
-		NP="Непробиваемые",
-		NS="Непробиваемое"
+		FP="Бронированные",
+		FS="Бронированная",
+		MP="Бронированные",
+		MS="Бронированный",
+		NP="Бронированные",
+		NS="Бронированное"
 	},
 	MapMonsterPoisoning1={
 		FP="Отравленные",
@@ -20730,70 +21867,6 @@ return {
 	MapMonstersHinderOnHitMapWorlds="импеданса",
 	MapMonstersHinderOnHitMapWorldsExpedition="импеданса",
 	MapMonstersHinderOnHitMapWorldsMaven="импеданса",
-	["MapMonstersImpaleOnHit1MapWorldsExpedition__"]={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	MapMonstersImpaleOnHit2MapWorlds={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	["MapMonstersImpaleOnHit2MapWorldsExpedition_"]={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	MapMonstersImpaleOnHit3MapWorldsExpedition={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	MapMonstersImpaleOnHit3MapWorldsMaven={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	["MapMonstersImpaleOnHit3MapWorlds_"]={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	MapMonstersImpaleOnHitMapWorlds={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
-	["MapMonstersImpaleOnHitMapWorldsExpedition_"]={
-		FP="Прокалывающие",
-		FS="Прокалывающая",
-		MP="Прокалывающие",
-		MS="Прокалывающий",
-		NP="Прокалывающие",
-		NS="Прокалывающее"
-	},
 	MapMonstersMaimOnHitMapWorlds="резни",
 	["MapMonstersMaimOnHitMapWorldsExpedition_"]="резни",
 	["MapMonstersMaimOnHitMapWorldsMaven__"]="резни",
@@ -20997,7 +22070,7 @@ return {
 	},
 	MapPlayerBloodMagic="гемомантии",
 	MapPlayerBloodMagicMap2Tier="гемомантии",
-	MapPlayerContinuousDamage="Страдания",
+	MapPlayerContinuousDamage="страдания",
 	MapPlayerCooldownRecovery1="утомления",
 	MapPlayerCooldownRecovery2="утомления",
 	MapPlayerCooldownRecovery3="утомления",
@@ -21267,80 +22340,17 @@ return {
 	MapShockedGround3MapWorldsMaven="молний",
 	MapShockedGroundMapWorldsExpedition="молний",
 	MapSpreadBurningGround1="огня",
-	MapSpreadBurningGround2={
-		FP="Пылающие",
-		FS="Пылающая",
-		MP="Пылающие",
-		MS="Пылающий",
-		NP="Пылающие",
-		NS="Пылающее"
-	},
-	MapSpreadBurningGround3={
-		FP="Пылающие",
-		FS="Пылающая",
-		MP="Пылающие",
-		MS="Пылающий",
-		NP="Пылающие",
-		NS="Пылающее"
-	},
-	MapSpreadBurningGround4={
-		FP="Пылающие",
-		FS="Пылающая",
-		MP="Пылающие",
-		MS="Пылающий",
-		NP="Пылающие",
-		NS="Пылающее"
-	},
+	MapSpreadBurningGround2="огня",
+	MapSpreadBurningGround3="огня",
+	MapSpreadBurningGround4="огня",
 	MapSpreadChilledGround1="наледи",
-	MapSpreadChilledGround2={
-		FP="Льдистые",
-		FS="Льдистая",
-		MP="Льдистые",
-		MS="Льдистый",
-		NP="Льдистые",
-		NS="Льдистое"
-	},
-	MapSpreadChilledGround3={
-		FP="Льдистые",
-		FS="Льдистая",
-		MP="Льдистые",
-		MS="Льдистый",
-		NP="Льдистые",
-		NS="Льдистое"
-	},
-	MapSpreadChilledGround4={
-		FP="Льдистые",
-		FS="Льдистая",
-		MP="Льдистые",
-		MS="Льдистый",
-		NP="Льдистые",
-		NS="Льдистое"
-	},
+	MapSpreadChilledGround2="наледи",
+	MapSpreadChilledGround3="наледи",
+	MapSpreadChilledGround4="наледи",
 	MapSpreadShockedGround1="шока",
-	MapSpreadShockedGround2={
-		FP="Шоковые",
-		FS="Шоковая",
-		MP="Шоковые",
-		MS="Шоковый",
-		NP="Шоковые",
-		NS="Шоковое"
-	},
-	MapSpreadShockedGround3={
-		FP="Шоковые",
-		FS="Шоковая",
-		MP="Шоковые",
-		MS="Шоковый",
-		NP="Шоковые",
-		NS="Шоковое"
-	},
-	MapSpreadShockedGround4={
-		FP="Шоковые",
-		FS="Шоковая",
-		MP="Шоковые",
-		MS="Шоковый",
-		NP="Шоковые",
-		NS="Шоковое"
-	},
+	MapSpreadShockedGround2="шока",
+	MapSpreadShockedGround3="шока",
+	MapSpreadShockedGround4="шока",
 	MapTempestAdditionalExperience="вдохновения",
 	MapTempestCold="льда",
 	MapTempestColdDamage="Буря дрожи",
@@ -21590,6 +22600,8 @@ return {
 	MaximumColdResist1="мехов",
 	MaximumColdResist2="тундры",
 	MaximumColdResist3="мамонта",
+	MaximumDarkness1="заката",
+	MaximumDarkness2="затмения",
 	MaximumDoomAmuletEssence1="сущности",
 	["MaximumDoomEssence1__"]="сущности",
 	MaximumElementalResistance1="бессмертных",
@@ -21597,6 +22609,8 @@ return {
 	MaximumFireResist1="лесного пожара",
 	["MaximumFireResist2_"]="расплавленного ядра",
 	MaximumFireResist3="солнечной бури",
+	MaximumInfusions1="of Collection",
+	MaximumInfusions2="of Hording",
 	MaximumLifeIncrease1={
 		FP="Многообещающие",
 		FS="Многообещающая",
@@ -21648,6 +22662,11 @@ return {
 		NP="Мнемонические",
 		NS="Мнемоническое"
 	},
+	MaximumRage1="свирепствования",
+	MaximumRage2="неистовства",
+	MaximumRageTwoHand1="свирепствования",
+	MaximumRageTwoHand2="неистовства",
+	MaximumShades1="сумерек",
 	MeleeCritChanceJewel="веса",
 	MeleeCritMultiplier="уничтожения",
 	["MeleeDamageJewel_"]="битвы",
@@ -21670,38 +22689,6 @@ return {
 	MemoryLineHarvest1="о Священной роще",
 	MemoryLineTorment1="о самоистязании",
 	MemoryLineTorment2="о страдающих душах",
-	MineCritChanceJewel={
-		FP="Увечащие",
-		FS="Увечащая",
-		MP="Увечащие",
-		MS="Увечащий",
-		NP="Увечащие",
-		NS="Увечащее"
-	},
-	MineCritMultiplier={
-		FP="Уродующие",
-		FS="Уродующая",
-		MP="Уродующие",
-		MS="Уродующий",
-		NP="Уродующие",
-		NS="Уродующее"
-	},
-	MineDamageJewel={
-		FP="Взрывные",
-		FS="Взрывная",
-		MP="Взрывные",
-		MS="Взрывной",
-		NP="Взрывные",
-		NS="Взрывное"
-	},
-	MineLaySpeedJewel={
-		FP="Вооружённые",
-		FS="Вооружённая",
-		MP="Вооружённые",
-		MS="Вооружённый",
-		NP="Вооружённые",
-		NS="Вооружённое"
-	},
 	MinionAccuracyRatingJewel="тренировки",
 	MinionAreaOfEffect1="суеты",
 	MinionAreaOfEffect2="суматохи",
@@ -22212,6 +23199,8 @@ return {
 		NP="Ускоряющие",
 		NS="Ускоряющее"
 	},
+	MonsterAvariceGrasp1="TBD",
+	MonsterBlindingAura1="TBD",
 	MonsterBloodlinesBeaconOnDeathCold="Приносящие стужу",
 	MonsterBloodlinesBeaconOnDeathFire="Приносящие пламя",
 	MonsterBloodlinesBeaconOnDeathLightning="Приносящие бурю",
@@ -22259,13 +23248,15 @@ return {
 	MonsterBloodlinesUnholyMight="Потусторонний",
 	MonsterBloodlinesVoidspawn="Исчадия пустоты Абаксота",
 	MonsterBombardier1={
-		FP="Бесплотные",
-		FS="Бесплотная",
-		MP="Бесплотные",
-		MS="Бесплотный",
-		NP="Бесплотные",
-		NS="Бесплотное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
+	MonsterBoneArmour1="TBD",
+	MonsterBrambleVolatiles1="TBD",
 	MonsterBreachLightningSoulEater="Пожиратель душ",
 	MonsterBurningGroundOnDeath1={
 		FP="Дымящиеся",
@@ -22332,7 +23323,9 @@ return {
 		NP="Брониированные",
 		NS="Бронированное"
 	},
+	MonsterDarkWings1="TBD",
 	MonsterDesecrateBossFairgraves="Осквернитель",
+	MonsterDivineRelic1="TBD",
 	MonsterElementalThorns="Аура отражения урона от стихии",
 	MonsterElementalWaller1="TBD",
 	MonsterEnergyShield1={
@@ -22406,6 +23399,7 @@ return {
 	MonsterGainsFrenzyChargeAsKilled1="злобы",
 	MonsterGainsFrenzyChargeOnHit1="бешенства",
 	MonsterGainsPowerChargeOnHit1="энергии",
+	MonsterGhostCannon1="TBD",
 	MonsterGlacialCascadeMapBoss="Лютый Мороз",
 	MonsterGlacialPrison1="TBD",
 	MonsterGrantsFrenzyChargesToAlliesOnDeath1={
@@ -22452,6 +23446,7 @@ return {
 	MonsterImmuneAuraMinion2="TBD",
 	MonsterImmuneToSlow1="свободы",
 	MonsterImmuneToStun1="каменной кожи",
+	MonsterImpaleChance1="прокола",
 	MonsterImplicitAuraAccuracyAndCrits="Аура меткости и критического удара",
 	MonsterImplicitAuraAccuracyAndCritsSextant="Аура меткости и критического удара",
 	["MonsterImplicitBeastInvasionProximityShield_"]="Защитный купол",
@@ -22473,8 +23468,11 @@ return {
 	},
 	MonsterIncreasedSpeed1="быстроты",
 	MonsterIncreasedSpeedAura1="TBD",
+	MonsterInfestation1="TBD",
 	MonsterIsHexproof1="заговорённости",
 	MonsterItems1="богатства",
+	MonsterIvoryLegionImmunityAura1="TBD",
+	MonsterJadeShards1="TBD",
 	MonsterLastGasp1="TBD",
 	MonsterLesserEssenceCritical1="Сущность искания",
 	MonsterLesserEssenceModAlly1="Сущность повеления",
@@ -22612,22 +23610,23 @@ return {
 	MonsterPhysicalDamageAura1="TBD",
 	MonsterPhysicalThorns="Аура отражения физического урона",
 	MonsterPreventRecoveryAura1="TBD",
+	MonsterPrismaticBeacons1="TBD",
 	MonsterProjectilesGainDamage1="дальнего выстрела",
 	MonsterProximalTangibility1={
-		FP="Бесплотные",
-		FS="Бесплотная",
-		MP="Бесплотные",
-		MS="Бесплотный",
-		NP="Бесплотные",
-		NS="Бесплотное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	MonsterProximalTangibilityHidden1={
-		FP="Бесплотные",
-		FS="Бесплотная",
-		MP="Бесплотные",
-		MS="Бесплотный",
-		NP="Бесплотные",
-		NS="Бесплотное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	MonsterResistanceAura1="TBD",
 	MonsterResists1="с защитой от стихий",
@@ -22662,7 +23661,18 @@ return {
 		NS="Теневое"
 	},
 	MonsterSirusInfluenced="Во власти Сируса",
+	MonsterSmokeClone1="TBD",
+	MonsterSmokeSplit1="TBD",
 	MonsterSoulEater1="Голодающий",
+	MonsterSpawningWatchers1="TBD",
+	MonsterSpecialBloodbound={
+		FP="Клятвокровные",
+		FS="Клятвокровная",
+		MP="Клятвокровные",
+		MS="Клятвокровный",
+		NP="Клятвокровные",
+		NS="Клятвокровное"
+	},
 	["MonsterSpellDamage1_"]={
 		FP="Заколдованные",
 		FS="Заколдованная",
@@ -22684,10 +23694,291 @@ return {
 	MonsterThornsElemental1Large="Стихийные шипы",
 	MonsterThornsPhysical1="Физические шипы",
 	MonsterThornsPhysical1Large="Физические шипы",
+	MonsterTwilightOrderChains1="TBD",
 	MonsterVolatilePlants1="TBD",
 	MonsterVolatilePlants2="TBD",
 	MonsterVolatileRocks1="TBD",
 	MonsterVolatileRocks2="TBD",
+	MoreSpellDamageAndManaOnTwoHandWeapon1={
+		FP="Чародейские",
+		FS="Чародейская",
+		MP="Чародейские",
+		MS="Чародейский",
+		NP="Чародейские",
+		NS="Чародейское"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon2={
+		FP="Колдовские",
+		FS="Колдовская",
+		MP="Колдовские",
+		MS="Колдовской",
+		NP="Колдовские",
+		NS="Колдовское"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon3={
+		FP="Волшебные",
+		FS="Волшебная",
+		MP="Волшебные",
+		MS="Волшебный",
+		NP="Волшебные",
+		NS="Волшебное"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon4={
+		FP="Чернокнижные",
+		FS="Чернокнижная",
+		MP="Чернокнижные",
+		MS="Чернокнижный",
+		NP="Чернокнижные",
+		NS="Чернокнижное"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon5={
+		FP="Магические",
+		FS="Магическая",
+		MP="Магические",
+		MS="Магический",
+		NP="Магические",
+		NS="Магическое"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon6={
+		FP="Архимагические",
+		FS="Архимагическая",
+		MP="Архимагические",
+		MS="Архимагический",
+		NP="Архимагические",
+		NS="Архимагическое"
+	},
+	MoreSpellDamageAndManaOnTwoHandWeapon7={
+		FP="Магистерские",
+		FS="Магистерская",
+		MP="Магистерские",
+		MS="Магистерский",
+		NP="Магистерские",
+		NS="Магистерское"
+	},
+	MoreSpellDamageAndManaOnWeapon1={
+		FP="Чародейские",
+		FS="Чародейская",
+		MP="Чародейские",
+		MS="Чародейский",
+		NP="Чародейские",
+		NS="Чародейское"
+	},
+	MoreSpellDamageAndManaOnWeapon2={
+		FP="Колдовские",
+		FS="Колдовская",
+		MP="Колдовские",
+		MS="Колдовской",
+		NP="Колдовские",
+		NS="Колдовское"
+	},
+	MoreSpellDamageAndManaOnWeapon3={
+		FP="Волшебные",
+		FS="Волшебная",
+		MP="Волшебные",
+		MS="Волшебный",
+		NP="Волшебные",
+		NS="Волшебное"
+	},
+	MoreSpellDamageAndManaOnWeapon4={
+		FP="Чернокнижные",
+		FS="Чернокнижная",
+		MP="Чернокнижные",
+		MS="Чернокнижный",
+		NP="Чернокнижные",
+		NS="Чернокнижное"
+	},
+	MoreSpellDamageAndManaOnWeapon5={
+		FP="Магические",
+		FS="Магическая",
+		MP="Магические",
+		MS="Магический",
+		NP="Магические",
+		NS="Магическое"
+	},
+	MoreSpellDamageAndManaOnWeapon6={
+		FP="Архимагические",
+		FS="Архимагическая",
+		MP="Архимагические",
+		MS="Архимагический",
+		NP="Архимагические",
+		NS="Архимагическое"
+	},
+	MoreSpellDamageAndManaOnWeapon7={
+		FP="Магистерские",
+		FS="Магистерская",
+		MP="Магистерские",
+		MS="Магистерский",
+		NP="Магистерские",
+		NS="Магистерское"
+	},
+	MoreSpellDamageOnFocus1={
+		FP="Послушнические",
+		FS="Послушническая",
+		MP="Послушнические",
+		MS="Послушнический",
+		NP="Послушнические",
+		NS="Послушническое"
+	},
+	MoreSpellDamageOnFocus2={
+		FP="Заколдованные",
+		FS="Заколдованная",
+		MP="Заколдованные",
+		MS="Заколдованный",
+		NP="Заколдованные",
+		NS="Заколдованное"
+	},
+	MoreSpellDamageOnFocus3={
+		FP="Зачарованные",
+		FS="Зачарованная",
+		MP="Зачарованные",
+		MS="Зачарованный",
+		NP="Зачарованные",
+		NS="Зачарованное"
+	},
+	MoreSpellDamageOnFocus4={
+		FP="Профессорские",
+		FS="Профессорская",
+		MP="Профессорские",
+		MS="Профессорский",
+		NP="Профессорские",
+		NS="Профессорское"
+	},
+	MoreSpellDamageOnFocus5={
+		FP="Оккультные",
+		FS="Оккультная",
+		MP="Оккультные",
+		MS="Оккультный",
+		NP="Оккультные",
+		NS="Оккультное"
+	},
+	MoreSpellDamageOnTwoHandWeapon1={
+		FP="Послушнические",
+		FS="Послушническая",
+		MP="Послушнические",
+		MS="Послушнический",
+		NP="Послушнические",
+		NS="Послушническое"
+	},
+	MoreSpellDamageOnTwoHandWeapon2={
+		FP="Заколдованные",
+		FS="Заколдованная",
+		MP="Заколдованные",
+		MS="Заколдованный",
+		NP="Заколдованные",
+		NS="Заколдованное"
+	},
+	MoreSpellDamageOnTwoHandWeapon3={
+		FP="Зачарованные",
+		FS="Зачарованная",
+		MP="Зачарованные",
+		MS="Зачарованный",
+		NP="Зачарованные",
+		NS="Зачарованное"
+	},
+	MoreSpellDamageOnTwoHandWeapon4={
+		FP="Профессорские",
+		FS="Профессорская",
+		MP="Профессорские",
+		MS="Профессорский",
+		NP="Профессорские",
+		NS="Профессорское"
+	},
+	MoreSpellDamageOnTwoHandWeapon5={
+		FP="Оккультные",
+		FS="Оккультная",
+		MP="Оккультные",
+		MS="Оккультный",
+		NP="Оккультные",
+		NS="Оккультное"
+	},
+	MoreSpellDamageOnTwoHandWeapon6={
+		FP="Чернокнижные",
+		FS="Чернокнижная",
+		MP="Чернокнижные",
+		MS="Чернокнижный",
+		NP="Чернокнижные",
+		NS="Чернокнижное"
+	},
+	MoreSpellDamageOnTwoHandWeapon7={
+		FP="Глифические",
+		FS="Глифическая",
+		MP="Глифические",
+		MS="Глифический",
+		NP="Глифические",
+		NS="Глифическое"
+	},
+	MoreSpellDamageOnTwoHandWeapon8={
+		FP="Рунические",
+		FS="Руническая",
+		MP="Рунические",
+		MS="Рунический",
+		NP="Рунические",
+		NS="Руническое"
+	},
+	MoreSpellDamageOnWeapon1={
+		FP="Послушнические",
+		FS="Послушническая",
+		MP="Послушнические",
+		MS="Послушнический",
+		NP="Послушнические",
+		NS="Послушническое"
+	},
+	MoreSpellDamageOnWeapon2={
+		FP="Заколдованные",
+		FS="Заколдованная",
+		MP="Заколдованные",
+		MS="Заколдованный",
+		NP="Заколдованные",
+		NS="Заколдованное"
+	},
+	MoreSpellDamageOnWeapon3={
+		FP="Зачарованные",
+		FS="Зачарованная",
+		MP="Зачарованные",
+		MS="Зачарованный",
+		NP="Зачарованные",
+		NS="Зачарованное"
+	},
+	MoreSpellDamageOnWeapon4={
+		FP="Профессорские",
+		FS="Профессорская",
+		MP="Профессорские",
+		MS="Профессорский",
+		NP="Профессорские",
+		NS="Профессорское"
+	},
+	MoreSpellDamageOnWeapon5={
+		FP="Оккультные",
+		FS="Оккультная",
+		MP="Оккультные",
+		MS="Оккультный",
+		NP="Оккультные",
+		NS="Оккультное"
+	},
+	MoreSpellDamageOnWeapon6={
+		FP="Чернокнижные",
+		FS="Чернокнижная",
+		MP="Чернокнижные",
+		MS="Чернокнижный",
+		NP="Чернокнижные",
+		NS="Чернокнижное"
+	},
+	MoreSpellDamageOnWeapon7={
+		FP="Глифические",
+		FS="Глифическая",
+		MP="Глифические",
+		MS="Глифический",
+		NP="Глифические",
+		NS="Глифическое"
+	},
+	MoreSpellDamageOnWeapon8={
+		FP="Рунические",
+		FS="Руническая",
+		MP="Рунические",
+		MS="Рунический",
+		NP="Рунические",
+		NS="Руническое"
+	},
 	MovementSpeedOnBurningChilledShockedGroundEssence1="сущности",
 	MovementVelocity1={
 		FP="Быстрые",
@@ -23175,7 +24466,7 @@ return {
 	NearbyAlliesIncreasedAttackSpeed1="навыка",
 	NearbyAlliesIncreasedAttackSpeed2="подготовки",
 	NearbyAlliesIncreasedAttackSpeed3="мастерства",
-	NearbyAlliesIncreasedAttackSpeed4="совершенства",
+	NearbyAlliesIncreasedAttackSpeed4="знаменитости",
 	NearbyAlliesIncreasedCastSpeed1="моторики",
 	NearbyAlliesIncreasedCastSpeed2="сноровки",
 	NearbyAlliesIncreasedCastSpeed3="умения",
@@ -23418,6 +24709,31 @@ return {
 		NP="Оборонительные",
 		NS="Оборонительное"
 	},
+	PlayerExpeditionModRuneDeath="Death Rune\nBecome Death",
+	PlayerExpeditionModRunePower="Power Rune\nEmpowered",
+	PlayerExpeditionModRuneProtective="Protective Rune\nGreatly increased Ward Regeneration",
+	PlayerExpeditionModRuneSoul="Soul Rune\nIncreased Mana\nMana protects Life\nDamage on full Mana",
+	PlayerExpeditionMonsterModRuneAdaptive="Руна адаптации\nАдаптация",
+	PlayerExpeditionMonsterModRuneArcane="Руна колдовства\nДополнительный энергетический щит\nВызывает срабатывание оглушающего кольца при истощении энергетического щита",
+	PlayerExpeditionMonsterModRuneBloodletting="Руна кровопускания\nПохищение здоровья\nУ вас нельзя похищать здоровье\nНакладывает Осквернённую кровь на ближайших врагов",
+	PlayerExpeditionMonsterModRuneBond="Руна крови\ngain_1_rare_monster_mods_on_kill_for_20_seconds_%",
+	PlayerExpeditionMonsterModRuneCold="Руна холода\nДополнительный урон от холода",
+	PlayerExpeditionMonsterModRuneCyclonic="Руна вихря\nШанс наложить восприимчивость при нанесении удара\nРазрушение брони при нанесении удара\nШанс Истощить при нанесении удара",
+	PlayerExpeditionMonsterModRuneElectrocuting="Руна электризации\nДополнительный урон от молнии\nУрон от молнии электризует",
+	PlayerExpeditionMonsterModRuneFire="Руна огня\nДополнительный урон от огня",
+	PlayerExpeditionMonsterModRuneGasp="Руна вулкана\nДополнительный урон от огня\nВесь урон может поджечь",
+	PlayerExpeditionMonsterModRuneLife="Руна жизни\nУвеличенное здоровье \nРегенерация здоровья",
+	PlayerExpeditionMonsterModRuneLightning="Руна молнии\nДополнительный урон от молнии",
+	PlayerExpeditionMonsterModRuneMomentum="Руна импульса\nПовышение скорости передвижения\nОслабление замедлений на вас",
+	PlayerExpeditionMonsterModRuneOpulent="Руна богатства\nПовышенная редкость",
+	PlayerExpeditionMonsterModRunePrismatic="Руна радуги\nВесь урон может наложить шок\nВесь урон может охладить\nВесь урон может поджечь\nПовышенное сопротивление стихиям",
+	PlayerExpeditionMonsterModRuneStone="Руна камня\nПовышенная защита\nНе может получить лёгкое оглушение\nЗемляная тюрьма",
+	PlayerExpeditionMonsterModRuneTempest="Руна бури\nНе может быть охлаждён или получить шок\nВесь урон влияет на шанс шока и величину охлаждения",
+	PlayerExpeditionMonsterModRuneTime="Руна времени\nПовышение скорости перезарядки",
+	PlayerExpeditionMonsterModRuneToxic="Руна токсинов\nШанс отравить при нанесении удара\nШанс создать токсичные нестабильности при смерти\nВесь урон от ударов влияет на величину отравления",
+	PlayerExpeditionMonsterModRuneVision="Руна видения\nОтражение проклятий\nШанс отразить шок\nШанс отразить охлаждение",
+	PlayerExpeditionMonsterModRuneWard="Руна барьера\nЗащищён руническим барьером",
+	PlayerExpeditionMonsterModRuneWisdom="Руна мудрости\nУвеличение опыта",
 	PlayerMonsterAbyssApparitionBeamcaster={
 		FP="Глубинные",
 		FS="Глубинная",
@@ -23529,14 +24845,18 @@ return {
 	PlayerMonsterAlwaysPoison1="отравы",
 	PlayerMonsterAreaOfEffect1="гигантов",
 	PlayerMonsterArmourPenetration1="разбивания",
+	PlayerMonsterAvariceGrasp1="TBD",
+	PlayerMonsterBlindingAura1="TBD",
 	PlayerMonsterBombardier1={
-		FP="Бесплотные",
-		FS="Бесплотная",
-		MP="Бесплотные",
-		MS="Бесплотный",
-		NP="Бесплотные",
-		NS="Бесплотное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
+	PlayerMonsterBoneArmour1="TBD",
+	PlayerMonsterBrambleVolatiles1="TBD",
 	PlayerMonsterBurningGroundOnDeath1={
 		FP="Дымящиеся",
 		FS="Дымящаяся",
@@ -23564,6 +24884,8 @@ return {
 	PlayerMonsterDamageGainedAsCold1="обморожения",
 	PlayerMonsterDamageGainedAsFire1="преисподней",
 	PlayerMonsterDamageGainedAsLightning1="грома",
+	PlayerMonsterDarkWings1="TBD",
+	PlayerMonsterDivineRelic1="TBD",
 	PlayerMonsterElementalWaller1="TBD",
 	PlayerMonsterEnergyShieldAura1="TBD",
 	PlayerMonsterEnergyShieldAuraMinion1="TBD",
@@ -23576,6 +24898,7 @@ return {
 	PlayerMonsterFlaskRemovalAura1="TBD",
 	PlayerMonsterFreezeDamageIncrease1="заморозки",
 	PlayerMonsterFrostBeacons1="TBD",
+	PlayerMonsterGhostCannon1="TBD",
 	PlayerMonsterGlacialPrison1="TBD",
 	PlayerMonsterHealingNova1="TBD",
 	PlayerMonsterHinderAura1="TBD",
@@ -23584,11 +24907,15 @@ return {
 	PlayerMonsterImmuneAura2="TBD",
 	PlayerMonsterImmuneToSlow1="свободы",
 	PlayerMonsterImmuneToStun1="каменной кожи",
+	PlayerMonsterImpaleChance1="прокола",
 	PlayerMonsterIncreasedAccuracy1="точности",
 	PlayerMonsterIncreasedSpeed1="быстроты",
 	PlayerMonsterIncreasedSpeedAura1="TBD",
 	PlayerMonsterIncreasedSpeedAuraMinion1="TBD",
+	PlayerMonsterInfestation1="TBD",
 	PlayerMonsterIsHexproof1="заговорённости",
+	PlayerMonsterIvoryLegionImmunityAura1="TBD",
+	PlayerMonsterJadeShards1="TBD",
 	PlayerMonsterLastGasp1="TBD",
 	PlayerMonsterLifeRegenerationRatePercentage1="гидры",
 	PlayerMonsterLightningBeacons1="TBD",
@@ -23628,14 +24955,15 @@ return {
 	},
 	PlayerMonsterPhysicalDamageAura1="TBD",
 	PlayerMonsterPreventRecoveryAura1="TBD",
+	PlayerMonsterPrismaticBeacons1="TBD",
 	PlayerMonsterProjectilesGainDamage1="дальнего выстрела",
 	PlayerMonsterProximalTangibility1={
-		FP="Бесплотные",
-		FS="Бесплотная",
-		MP="Бесплотные",
-		MS="Бесплотный",
-		NP="Бесплотные",
-		NS="Бесплотное"
+		FP="Эфирные",
+		FS="Эфирная",
+		MP="Эфирные",
+		MS="Эфирный",
+		NP="Эфирные",
+		NS="Эфирное"
 	},
 	PlayerMonsterResistanceAura1="TBD",
 	PlayerMonsterRevivesMinions1="TBD",
@@ -23666,12 +24994,16 @@ return {
 		NP="Теневые",
 		NS="Теневое"
 	},
+	PlayerMonsterSmokeClone1="TBD",
+	PlayerMonsterSmokeSplit1="TBD",
 	PlayerMonsterSoulEater1="Голодающий",
+	PlayerMonsterSpawningWatchers1="TBD",
 	PlayerMonsterStrongerMinions1="TBD",
 	PlayerMonsterStunDamageIncrease1="буяна",
 	PlayerMonsterStunResilience1="каменной кожи",
 	PlayerMonsterTemporalAura1="TBD",
 	PlayerMonsterTemporalAuraMinion1="TBD",
+	PlayerMonsterTwilightOrderChains1="TBD",
 	PlayerMonsterVolatilePlants1="TBD",
 	PlayerMonsterVolatilePlants2="TBD",
 	PlayerMonsterVolatileRocks1="TBD",
@@ -23753,6 +25085,8 @@ return {
 		NS="Сноровистое"
 	},
 	ProjectileSpeedJewel="полёта",
+	PuppetMasterChance1="of Manipulation",
+	PuppetMasterChance2="of the Master",
 	["QuiverAddedChaosEssence1_"]={
 		FP="Сущностные",
 		FS="Сущностная",
@@ -23823,6 +25157,7 @@ return {
 	ReducedManaReservationCostEssence5="сущности",
 	ReducedManaReservationCostEssence6="сущности",
 	ReducedManaReservationCostEssence7="сущности",
+	ReducedMovementSpeedPenalty1="разгруженности",
 	ReducedPoisonDuration1="сыворотки",
 	ReducedPoisonDuration2="лекарства",
 	ReducedPoisonDuration3="излечения",
@@ -24277,12 +25612,12 @@ return {
 		NS="Укреплённое"
 	},
 	SanctumMonstersReducedDamage3={
-		FP="Непроницаемые",
-		FS="Непроницаемая",
-		MP="Непроницаемые",
-		MS="Непроницаемый",
-		NP="Непроницаемые",
-		NS="Непроницаемое"
+		FP="Неуязвимые",
+		FS="Неуязвимая",
+		MP="Неуязвимые",
+		MS="Неуязвимый",
+		NP="Неуязвимые",
+		NS="Неуязвимое"
 	},
 	SanctumMovementSpeed1={
 		FP="Проворные",
@@ -25152,6 +26487,8 @@ return {
 	SpellAreaOfEffectPercent3="понимания",
 	SpellBlockAmuletEssence1="сущности",
 	SpellBlockOnLowLifeEssence1="сущности",
+	SpellChanceForTwoAdditionalProjectiles1="of Splintering",
+	SpellChanceForTwoAdditionalProjectiles2="of Abundance",
 	SpellCooldownRecovery1={
 		FP="Замысловатые",
 		FS="Замысловатая",
@@ -25241,7 +26578,7 @@ return {
 		NS="Расчётливое"
 	},
 	SpellCritChanceJewel="истребления",
-	SpellCritMultiplier="краха",
+	SpellCritMultiplier="небытия",
 	SpellCriticalStrikeChance1="угрозы",
 	SpellCriticalStrikeChance2="погрома",
 	SpellCriticalStrikeChance3="разрухи",
@@ -26029,6 +27366,8 @@ return {
 	SpiritOfTheStagPossessedPlayer="Дух оленя",
 	SpiritOfTheStagPossessedViper="Преследуем Сказочным оленем",
 	SpiritOfTheStagTouched="Касание оленя",
+	SpiritOfTheVampirePosessed="Сангуарская метка",
+	SpiritOfTheVampireTouched="Сангуарская метка",
 	SpiritOfTheWolfPossessed="Преследуем Благородным волком",
 	SpiritOfTheWolfPossessedPlayer="Дух волка",
 	SpiritOfTheWolfPossessedViper="Преследуем Благородным волком",
@@ -26829,20 +28168,20 @@ return {
 	TowerAdditionalShrineChance="алтарей",
 	TowerAdditionalSpiritChance="духов",
 	TowerAdditionalStoneCircle={
-		FP="Призывательские",
-		FS="Призывательская",
-		MP="Призывательские",
-		MS="Призывательский",
-		NP="Призывательские",
-		NS="Призывательское"
+		FP="Призывающие",
+		FS="Призывающая",
+		MP="Призывающие",
+		MS="Призывающий",
+		NP="Призывающие",
+		NS="Призывающее"
 	},
 	TowerAdditionalStrongbox1="антиквара",
 	TowerAdditionalStrongboxChance="ларцов",
 	TowerBreach3AdditionalChance="разрывов",
 	TowerBreachAdditionalChance="разломов",
 	TowerBreachAdditionalRares="вторжения",
-	TowerBreachBossChance="командира",
-	TowerBreachChestAdditional="длани",
+	TowerBreachBossChance="повелителя",
+	TowerBreachChestAdditional="руки",
 	TowerBreachDensityIncrease="вторжения",
 	TowerBreachHivebloodQuantity="потока",
 	TowerBreachMagicMonsterIncrease="орды",
@@ -26931,7 +28270,7 @@ return {
 	TowerMapBossAdditionalStrongbox="отсеков",
 	TowerMapBossExperience="завоевания",
 	TowerMapBossQuantity="кладов",
-	TowerMapBossRarity="сокровища",
+	TowerMapBossRarity="сокровищ",
 	TowerMapBossWaystoneChance="дорог",
 	TowerMapDroppedMapsIncrease="картографа",
 	TowerMonsterEffectiveness1={
@@ -26983,8 +28322,11 @@ return {
 	TowerRitualOmenChance="предзнаменований",
 	TowerRitualRareMonsters="найдёныша",
 	TowerRitualRerollCostIncrease="догмата",
-	TowerRitualTributeIncrease="жертвы",
+	TowerRitualTributeIncrease="жертвоприношения",
 	TowerStoneCircleChance="призыва",
+	TrapCooldownRecoveryWeapon1="починки",
+	TrapCooldownRecoveryWeapon2="переработки",
+	TrapCooldownRecoveryWeapon3="импровизации",
 	["TrapCritChanceJewel_"]={
 		FP="Неотвратимые",
 		FS="Неотвратимая",
@@ -27001,74 +28343,6 @@ return {
 		NP="Ослабляющие",
 		NS="Ослабляющее"
 	},
-	TrapCriticalStrikeChance1="угрозы",
-	TrapCriticalStrikeChance2="погрома",
-	TrapCriticalStrikeChance3="разрухи",
-	TrapCriticalStrikeChance4="бедствия",
-	TrapCriticalStrikeChance5="катастрофы",
-	TrapCriticalStrikeChance6="небытия",
-	TrapCriticalStrikeMultiplier1="вспыльчивости",
-	TrapCriticalStrikeMultiplier2="злости",
-	TrapCriticalStrikeMultiplier3="гнева",
-	TrapCriticalStrikeMultiplier4="ярости",
-	TrapCriticalStrikeMultiplier5="свирепости",
-	TrapCriticalStrikeMultiplier6="разрушения",
-	TrapDamageAndManaOnWeapon1={
-		FP="Сапёрные",
-		FS="Сапёрная",
-		MP="Сапёрные",
-		MS="Сапёрный",
-		NP="Сапёрные",
-		NS="Сапёрное"
-	},
-	TrapDamageAndManaOnWeapon2={
-		FP="Диверсионные",
-		FS="Диверсионная",
-		MP="Диверсионные",
-		MS="Диверсионный",
-		NP="Диверсионные",
-		NS="Диверсионное"
-	},
-	TrapDamageAndManaOnWeapon3={
-		FP="Кустарные",
-		FS="Кустарная",
-		MP="Кустарные",
-		MS="Кустарный",
-		NP="Кустарные",
-		NS="Кустарное"
-	},
-	TrapDamageAndManaOnWeapon4={
-		FP="Механические",
-		FS="Механическая",
-		MP="Механические",
-		MS="Механический",
-		NP="Механические",
-		NS="Механическое"
-	},
-	TrapDamageAndManaOnWeapon5={
-		FP="Инженерные",
-		FS="Инженерная",
-		MP="Инженерные",
-		MS="Инженерный",
-		NP="Инженерные",
-		NS="Инженерное"
-	},
-	TrapDamageAndManaOnWeapon6={
-		FP="Изобретательские",
-		FS="Изобретательская",
-		MP="Изобретательские",
-		MS="Изобретательский",
-		NP="Изобретательские",
-		NS="Изобретательское"
-	},
-	TrapDamageAndManaOnWeapon7={
-		FP="Астромантские",
-		FS="Астромантская",
-		MP="Астромантские",
-		MS="Астромантский",
-		NP="Астромантские",
-		NS="Астромантское"
-	},
 	TrapDamageJewel={
 		FP="Захватывающие",
 		FS="Захватывающая",
@@ -27077,70 +28351,8 @@ return {
 		NP="Захватывающие",
 		NS="Захватывающее"
 	},
-	TrapDamageOnWeapon1={
-		FP="Взрывчатые",
-		FS="Взрывчатая",
-		MP="Взрывчатые",
-		MS="Взрывчатый",
-		NP="Взрывчатые",
-		NS="Взрывчатое"
-	},
-	TrapDamageOnWeapon2={
-		FP="Потрошащие",
-		FS="Потрошащая",
-		MP="Потрошащие",
-		MS="Потрошащий",
-		NP="Потрошащие",
-		NS="Потрошащее"
-	},
-	TrapDamageOnWeapon3={
-		FP="Увечащие",
-		FS="Увечащая",
-		MP="Увечащие",
-		MS="Увечащий",
-		NP="Увечащие",
-		NS="Увечащее"
-	},
-	TrapDamageOnWeapon4={
-		FP="Калечащие",
-		FS="Калечащая",
-		MP="Калечащие",
-		MS="Калечащий",
-		NP="Калечащие",
-		NS="Калечащее"
-	},
-	TrapDamageOnWeapon5={
-		FP="Истребляющие",
-		FS="Истребляющая",
-		MP="Истребляющие",
-		MS="Истребляющий",
-		NP="Истребляющие",
-		NS="Истребляющее"
-	},
-	TrapDamageOnWeapon6={
-		FP="Разрушающие",
-		FS="Разрушающая",
-		MP="Разрушающие",
-		MS="Разрушающий",
-		NP="Разрушающие",
-		NS="Разрушающее"
-	},
-	TrapDamageOnWeapon7={
-		FP="Уничтожающие",
-		FS="Уничтожающая",
-		MP="Уничтожающие",
-		MS="Уничтожающий",
-		NP="Уничтожающие",
-		NS="Уничтожающее"
-	},
-	TrapDamageOnWeapon8={
-		FP="Разбивающие",
-		FS="Разбивающая",
-		MP="Разбивающие",
-		MS="Разбивающий",
-		NP="Разбивающие",
-		NS="Разбивающее"
-	},
+	TrapGlobalLimit1="подготовки",
+	TrapGlobalLimit2="планирования",
 	TrapThrowSpeedJewel={
 		FP="Кровопролитные",
 		FS="Кровопролитная",
@@ -27393,6 +28605,7 @@ return {
 		NP="Безжалостные",
 		NS="Безжалостное"
 	},
+	WarcryEmpowerments1="рёва",
 	WeaponElementalDamage1={
 		FP="Стихийные",
 		FS="Стихийная",
@@ -27434,12 +28647,12 @@ return {
 		NS="Неистовствующее"
 	},
 	["WeaponElementalDamage6_"]={
-		FP="Опустошающие",
-		FS="Опустошающая",
-		MP="Опустошающие",
-		MS="Опустошающий",
-		NP="Опустошающие",
-		NS="Опустошающее"
+		FP="Опустошительные",
+		FS="Опустошительная",
+		MP="Опустошительные",
+		MS="Опустошительный",
+		NP="Опустошительные",
+		NS="Опустошительное"
 	},
 	WeaponElementalDamageOnTwohandWeapon1={
 		FP="Стихийные",
@@ -27482,13 +28695,15 @@ return {
 		NS="Неистовствующее"
 	},
 	WeaponElementalDamageOnTwohandWeapon6={
-		FP="Опустошающие",
-		FS="Опустошающая",
-		MP="Опустошающие",
-		MS="Опустошающий",
-		NP="Опустошающие",
-		NS="Опустошающее"
+		FP="Опустошительные",
+		FS="Опустошительная",
+		MP="Опустошительные",
+		MS="Опустошительный",
+		NP="Опустошительные",
+		NS="Опустошительное"
 	},
+	WitherEffect1="of Turmoil",
+	WitherEffect2="of Entropy",
 	qweMapModsForPOE2StartHere="Do Not Use",
 	["qweTabletMods_StartHere"]="Do Not Use"
 }

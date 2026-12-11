@@ -78,5 +78,21 @@ return {
 		stats={
 			[1]="mantra_of_illusions_bonus_illusions_when_consuming_power_charge"
 		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Вы не можете получать заряды энергии при использовании этого уменеия"
+			}
+		},
+		stats={
+			[1]="cannot_gain_power_charges_during_skill"
+		}
 	}
 }

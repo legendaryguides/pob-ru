@@ -7,54 +7,6 @@ return {
 			[1]={
 				limit={
 					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения могут иметь только один активный тотем"
-			}
-		},
-		stats={
-			[1]="number_of_totems_allowed_is_1"
-		}
-	},
-	[2]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения требуют {0} Славы для использования"
-			}
-		},
-		stats={
-			[1]="active_skill_requires_X_glory"
-		}
-	},
-	[3]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="+{0} к лимиту усиленных умений бури"
-			}
-		},
-		stats={
-			[1]="support_storm_skill_limit_+"
-		}
-	},
-	[4]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
 						[1]=1,
 						[2]="#"
 					}
@@ -66,7 +18,7 @@ return {
 			[1]="supported_active_skill_gem_level_+_if_one_other_support"
 		}
 	},
-	[5]={
+	[2]={
 		[1]={
 			[1]={
 				limit={
@@ -82,7 +34,7 @@ return {
 			[1]="supported_active_skill_gem_level_+_if_two_other_supports"
 		}
 	},
-	[6]={
+	[3]={
 		[1]={
 			[1]={
 				limit={
@@ -98,7 +50,7 @@ return {
 			[1]="supported_active_skill_gem_level_+"
 		}
 	},
-	[7]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -114,7 +66,7 @@ return {
 			[1]="supported_active_skill_gem_level_+_if_no_other_supports"
 		}
 	},
-	[8]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -130,7 +82,7 @@ return {
 			[1]="supported_aura_skill_gem_level_+"
 		}
 	},
-	[9]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -146,7 +98,7 @@ return {
 			[1]="supported_chaos_skill_gem_level_+"
 		}
 	},
-	[10]={
+	[7]={
 		[1]={
 			[1]={
 				limit={
@@ -162,7 +114,7 @@ return {
 			[1]="supported_cold_skill_gem_level_+"
 		}
 	},
-	[11]={
+	[8]={
 		[1]={
 			[1]={
 				limit={
@@ -178,7 +130,7 @@ return {
 			[1]="supported_curse_skill_gem_level_+"
 		}
 	},
-	[12]={
+	[9]={
 		[1]={
 			[1]={
 				limit={
@@ -194,7 +146,7 @@ return {
 			[1]="supported_elemental_skill_gem_level_+"
 		}
 	},
-	[13]={
+	[10]={
 		[1]={
 			[1]={
 				limit={
@@ -210,7 +162,7 @@ return {
 			[1]="supported_fire_skill_gem_level_+"
 		}
 	},
-	[14]={
+	[11]={
 		[1]={
 			[1]={
 				limit={
@@ -226,7 +178,7 @@ return {
 			[1]="supported_lightning_skill_gem_level_+"
 		}
 	},
-	[15]={
+	[12]={
 		[1]={
 			[1]={
 				limit={
@@ -242,7 +194,7 @@ return {
 			[1]="supported_minion_skill_gem_level_+"
 		}
 	},
-	[16]={
+	[13]={
 		[1]={
 			[1]={
 				limit={
@@ -258,7 +210,7 @@ return {
 			[1]="supported_physical_skill_gem_level_+"
 		}
 	},
-	[17]={
+	[14]={
 		[1]={
 			[1]={
 				limit={
@@ -272,6 +224,54 @@ return {
 		},
 		stats={
 			[1]="supported_strike_skill_gem_level_+"
+		}
+	},
+	[15]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения требуют {0} славы для использования"
+			}
+		},
+		stats={
+			[1]="active_skill_requires_X_glory"
+		}
+	},
+	[16]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения генерируют {0}% уровня угрозы монстров в виде славы, когда вы наносите удар атакой"
+			}
+		},
+		stats={
+			[1]="active_skill_generates_mp_%_glory_per_attack_hit"
+		}
+	},
+	[17]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения могут иметь только один активный тотем"
+			}
+		},
+		stats={
+			[1]="number_of_totems_allowed_is_1"
 		}
 	},
 	[18]={
@@ -310,21 +310,239 @@ return {
 					[1]={
 						[1]="#",
 						[2]="#"
-					},
-					[2]={
-						[1]=0,
-						[2]=0
 					}
 				},
-				text="Размещенные умения проклятий применяются в виде ауры вокруг вас"
+				text="+{0} к лимиту усиленных умений бури"
 			}
 		},
 		stats={
-			[1]="curse_apply_as_aura",
-			[2]="curse_supported_by_blasphemy"
+			[1]="support_storm_skill_limit_+"
 		}
 	},
 	[20]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения получают печать каждую {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения получают печать каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="base_skill_seal_gain_interval_ms"
+		}
+	},
+	[21]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения получают печать каждый раз, когда вы блокируете удар"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения получают печать каждые {0} ваших блокирования ударов"
+			}
+		},
+		stats={
+			[1]="skill_gain_seal_every_x_hits_blocked"
+		}
+	},
+	[22]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные чары получают печать каждые {0}% от времени сотворения"
+			}
+		},
+		stats={
+			[1]="support_%_of_total_cast_time_as_base_skill_seal_gain_interval"
+		}
+	},
+	[23]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют {0}% повышение частоты накопления печатей"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения имеют {0}% снижение частоты накопления печатей"
+			}
+		},
+		stats={
+			[1]="seal_gain_frequency_+%"
+		}
+	},
+	[24]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Максимум печатей для усиленных умений: {0}"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Максимум печатей для усиленных умений: {0}"
+			}
+		},
+		stats={
+			[1]="base_maximum_seals_for_skill"
+		}
+	},
+	[25]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения выпускают дополнительны снарядов за каждую сломанную печать: {0}"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения выпускают дополнительны снарядов за каждую сломанную печать: {0}"
+			}
+		},
+		stats={
+			[1]="skill_additional_projectiles_per_seal_broken"
+		}
+	},
+	[26]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения получают {0}% увеличение области действия за каждую сломанную печать"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения получают {0}% уменьшение области действия за каждую сломанную печать"
+			}
+		},
+		stats={
+			[1]="skill_area_of_effect_+%_per_broken_seal"
+		}
+	},
+	[27]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения отражаются эхом {0} раз за каждую сломанную печать"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения отражаются эхом {0} раза за каждую сломанную печать"
+			}
+		},
+		stats={
+			[1]="skill_echoes_per_seal_broken"
+		}
+	},
+	[28]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения повторяются {0} раз(-а) за каждую сломанную печать"
+			}
+		},
+		stats={
+			[1]="skill_rapid_fire_repeats_per_broken_seal"
+		}
+	},
+	[29]={
 		[1]={
 			[1]={
 				limit={
@@ -353,7 +571,7 @@ return {
 			[1]="support_ancestor_slam_totem_damage_+%_final"
 		}
 	},
-	[21]={
+	[30]={
 		[1]={
 			[1]={
 				limit={
@@ -382,7 +600,7 @@ return {
 			[1]="support_echo_damage_+%_final"
 		}
 	},
-	[22]={
+	[31]={
 		[1]={
 			[1]={
 				limit={
@@ -411,7 +629,7 @@ return {
 			[1]="support_elemental_proliferation_damage_+%_final"
 		}
 	},
-	[23]={
+	[32]={
 		[1]={
 			[1]={
 				limit={
@@ -440,7 +658,7 @@ return {
 			[1]="support_damage_while_on_full_life_+%_final"
 		}
 	},
-	[24]={
+	[33]={
 		[1]={
 			[1]={
 				limit={
@@ -469,7 +687,7 @@ return {
 			[1]="support_attack_skills_elemental_damage_+%_final"
 		}
 	},
-	[25]={
+	[34]={
 		[1]={
 			[1]={
 				limit={
@@ -498,7 +716,7 @@ return {
 			[1]="support_weapon_elemental_damage_+%_final"
 		}
 	},
-	[26]={
+	[35]={
 		[1]={
 			[1]={
 				limit={
@@ -527,7 +745,7 @@ return {
 			[1]="support_area_concentrate_area_damage_+%_final"
 		}
 	},
-	[27]={
+	[36]={
 		[1]={
 			[1]={
 				limit={
@@ -556,7 +774,7 @@ return {
 			[1]="support_barrage_damage_+%_final"
 		}
 	},
-	[28]={
+	[37]={
 		[1]={
 			[1]={
 				limit={
@@ -585,7 +803,7 @@ return {
 			[1]="support_multiple_damage_+%_final"
 		}
 	},
-	[29]={
+	[38]={
 		[1]={
 			[1]={
 				limit={
@@ -614,7 +832,7 @@ return {
 			[1]="support_rain_projectile_damage_+%_final"
 		}
 	},
-	[30]={
+	[39]={
 		[1]={
 			[1]={
 				limit={
@@ -643,36 +861,48 @@ return {
 			[1]="support_lesser_multiple_projectile_damage_+%_final"
 		}
 	},
-	[31]={
+	[40]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения вызывают срабатывание гемокристаллов, когда они наносят удар по истекающей кровью цели"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят на {0}% больше урона"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона"
+				text="Усиленные умения вызывают срабатывание гемокристаллов, когда они наносят удар по истекающей кровью цели"
 			}
 		},
 		stats={
-			[1]="support_gem_mine_damage_+%_final"
+			[1]="trigger_haemocrystals_on_hit_vs_bleeding_enemy"
 		}
 	},
-	[32]={
+	[41]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0:+d} к количеству выпускаемых гемокристаллами снарядов, если кровотечение на цели было усугублено"
+			}
+		},
+		stats={
+			[1]="haemocrystals_X_additional_crystals_on_consuming_aggravated_bleed"
+		}
+	},
+	[42]={
 		[1]={
 			[1]={
 				limit={
@@ -688,7 +918,7 @@ return {
 			[1]="support_static_charge_charge_gain_per_metre"
 		}
 	},
-	[33]={
+	[43]={
 		[1]={
 			[1]={
 				limit={
@@ -717,7 +947,7 @@ return {
 			[1]="support_totem_damage_+%_final"
 		}
 	},
-	[34]={
+	[44]={
 		[1]={
 			[1]={
 				limit={
@@ -746,7 +976,7 @@ return {
 			[1]="triggered_spell_spell_damage_+%"
 		}
 	},
-	[35]={
+	[45]={
 		[1]={
 			[1]={
 				limit={
@@ -775,7 +1005,7 @@ return {
 			[1]="support_cast_on_crit_spell_damage_+%_final"
 		}
 	},
-	[36]={
+	[46]={
 		[1]={
 			[1]={
 				limit={
@@ -804,7 +1034,7 @@ return {
 			[1]="support_cast_on_melee_kill_spell_damage_+%_final"
 		}
 	},
-	[37]={
+	[47]={
 		[1]={
 			[1]={
 				limit={
@@ -833,7 +1063,7 @@ return {
 			[1]="support_cast_while_channelling_triggered_skill_damage_+%_final"
 		}
 	},
-	[38]={
+	[48]={
 		[1]={
 			[1]={
 				limit={
@@ -862,7 +1092,7 @@ return {
 			[1]="support_trigger_link_damage_+%_final"
 		}
 	},
-	[39]={
+	[49]={
 		[1]={
 			[1]={
 				limit={
@@ -891,7 +1121,7 @@ return {
 			[1]="base_cost_+%"
 		}
 	},
-	[40]={
+	[50]={
 		[1]={
 			[1]={
 				limit={
@@ -920,7 +1150,7 @@ return {
 			[1]="base_life_cost_+%"
 		}
 	},
-	[41]={
+	[51]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -963,7 +1193,7 @@ return {
 			[1]="base_mana_cost_-%"
 		}
 	},
-	[42]={
+	[52]={
 		[1]={
 			[1]={
 				limit={
@@ -988,7 +1218,7 @@ return {
 			[1]="melee_attack_number_of_spirit_strikes"
 		}
 	},
-	[43]={
+	[53]={
 		[1]={
 			[1]={
 				limit={
@@ -1004,7 +1234,7 @@ return {
 			[1]="no_spirit_strikes"
 		}
 	},
-	[44]={
+	[54]={
 		[1]={
 			[1]={
 				limit={
@@ -1020,7 +1250,7 @@ return {
 			[1]="extra_target_targeting_distance_+%"
 		}
 	},
-	[45]={
+	[55]={
 		[1]={
 			[1]={
 				limit={
@@ -1049,7 +1279,7 @@ return {
 			[1]="base_skill_area_of_effect_+%"
 		}
 	},
-	[46]={
+	[56]={
 		[1]={
 			[1]={
 				limit={
@@ -1078,7 +1308,7 @@ return {
 			[1]="support_concentrated_effect_skill_area_of_effect_+%_final"
 		}
 	},
-	[47]={
+	[57]={
 		[1]={
 			[1]={
 				limit={
@@ -1107,7 +1337,7 @@ return {
 			[1]="area_of_effect_+%_while_dead"
 		}
 	},
-	[48]={
+	[58]={
 		[1]={
 			[1]={
 				limit={
@@ -1136,7 +1366,7 @@ return {
 			[1]="base_aura_area_of_effect_+%"
 		}
 	},
-	[49]={
+	[59]={
 		[1]={
 			[1]={
 				limit={
@@ -1165,7 +1395,7 @@ return {
 			[1]="aura_effect_+%"
 		}
 	},
-	[50]={
+	[60]={
 		[1]={
 			[1]={
 				limit={
@@ -1194,7 +1424,7 @@ return {
 			[1]="support_multiple_projectiles_critical_strike_chance_+%_final"
 		}
 	},
-	[51]={
+	[61]={
 		[1]={
 			[1]={
 				limit={
@@ -1210,7 +1440,7 @@ return {
 			[1]="base_skill_cost_life_instead_of_mana"
 		}
 	},
-	[52]={
+	[62]={
 		[1]={
 			[1]={
 				limit={
@@ -1226,7 +1456,7 @@ return {
 			[1]="base_skill_reserve_life_instead_of_mana"
 		}
 	},
-	[53]={
+	[63]={
 		[1]={
 			[1]={
 				limit={
@@ -1242,7 +1472,7 @@ return {
 			[1]="base_use_life_in_place_of_mana"
 		}
 	},
-	[54]={
+	[64]={
 		[1]={
 			[1]={
 				limit={
@@ -1258,7 +1488,23 @@ return {
 			[1]="projectiles_rain"
 		}
 	},
-	[55]={
+	[65]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует зарядов флакона здоровья, флакона маны и оберегов когда вы убиваете врага усиленными умениями: {0}"
+			}
+		},
+		stats={
+			[1]="gain_X_flask_and_charm_charges_on_kill"
+		}
+	},
+	[66]={
 		[1]={
 			[1]={
 				[1]={
@@ -1271,7 +1517,7 @@ return {
 						[2]=10
 					}
 				},
-				text="Накладываемые усиленными умениями поджоги распространяются на других врагов, находящихся в радиусе {0} м в течение 1 секунды"
+				text="Накладываемые усиленными умениями поджоги распространяются\nна других врагов, находящихся в радиусе {0} м в течение 0.5 секунды"
 			},
 			[2]={
 				[1]={
@@ -1284,14 +1530,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Накладываемые усиленными умениями поджоги распространяются на других врагов, находящихся в радиусе {0} м в течение 1 секунды"
+				text="Накладываемые усиленными умениями поджоги распространяются\nна других врагов, находящихся в радиусе {0} м в течение 0.5 секунды"
 			}
 		},
 		stats={
 			[1]="support_ignite_proliferation_radius"
 		}
 	},
-	[56]={
+	[67]={
 		[1]={
 			[1]={
 				limit={
@@ -1307,7 +1553,7 @@ return {
 			[1]="support_static_charge_maximum_charge"
 		}
 	},
-	[57]={
+	[68]={
 		[1]={
 			[1]={
 				limit={
@@ -1323,7 +1569,7 @@ return {
 			[1]="kill_enemy_on_hit_if_under_10%_life"
 		}
 	},
-	[58]={
+	[69]={
 		[1]={
 			[1]={
 				limit={
@@ -1339,114 +1585,7 @@ return {
 			[1]="keystone_point_blank"
 		}
 	},
-	[59]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					},
-					[2]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Бросает мину, которая использует усиленное умение при взрыве"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					},
-					[2]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Бросает мин, которые используют усиленное умение при взрыве: {1}"
-			}
-		},
-		stats={
-			[1]="is_remote_mine",
-			[2]="number_of_mines_to_place"
-		}
-	},
-	[60]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения бросают 1 дополнительную ловушку"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения бросают дополнительных ловушек: {0}"
-			}
-		},
-		stats={
-			[1]="number_of_additional_traps_to_throw"
-		}
-	},
-	[61]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс бросить до 1 дополнительной ловушки или мины"
-			}
-		},
-		stats={
-			[1]="support_additional_trap_mine_%_chance_for_1_additional_trap_mine"
-		}
-	},
-	[62]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс бросить до 2 дополнительных ловушек или мин"
-			}
-		},
-		stats={
-			[1]="support_additional_trap_mine_%_chance_for_2_additional_trap_mine"
-		}
-	},
-	[63]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс бросить до 3 дополнительных ловушек или мин"
-			}
-		},
-		stats={
-			[1]="support_additional_trap_mine_%_chance_for_3_additional_trap_mine"
-		}
-	},
-	[64]={
+	[70]={
 		[1]={
 			[1]={
 				limit={
@@ -1462,21 +1601,18 @@ return {
 			[1]="throw_traps_in_circle_radius"
 		}
 	},
-	[65]={
+	[71]={
 		[1]={
 			[1]={
 				[1]={
 					k="milliseconds_to_seconds",
 					v=1
 				},
+				["gem_quality"]=true,
 				limit={
 					[1]={
 						[1]=1000,
 						[2]=1000
-					},
-					[2]={
-						[1]=0,
-						[2]=0
 					}
 				},
 				text="{0:+d} секунда к длительности тотема"
@@ -1486,17 +1622,14 @@ return {
 					k="milliseconds_to_seconds",
 					v=1
 				},
+				["gem_quality"]=true,
 				limit={
 					[1]={
 						[1]="#",
 						[2]="#"
-					},
-					[2]={
-						[1]=0,
-						[2]=0
 					}
 				},
-				text="{0:+d} секунд,(-ы) к длительности тотема"
+				text="{0:+d} секунд(-ы) к длительности тотема"
 			},
 			[3]={
 				[1]={
@@ -1507,13 +1640,9 @@ return {
 					[1]={
 						[1]=1000,
 						[2]=1000
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
 					}
 				},
-				text="Время существования тотема {0} секунда"
+				text="Длительность тотема - {0} секунда"
 			},
 			[4]={
 				[1]={
@@ -1524,21 +1653,16 @@ return {
 					[1]={
 						[1]="#",
 						[2]="#"
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
 					}
 				},
-				text="Время существования тотема {0} секунд(-ы)"
+				text="Длительность тотема - {0} секунд(-ы)"
 			}
 		},
 		stats={
-			[1]="base_totem_duration",
-			[2]="quality_display_base_totem_duration_is_gem"
+			[1]="base_totem_duration"
 		}
 	},
-	[66]={
+	[72]={
 		[1]={
 			[1]={
 				limit={
@@ -1563,7 +1687,7 @@ return {
 			[1]="projectile_base_number_of_targets_to_pierce"
 		}
 	},
-	[67]={
+	[73]={
 		[1]={
 			[1]={
 				[1]={
@@ -1580,10 +1704,26 @@ return {
 			}
 		},
 		stats={
-			[1]="base_trap_duration"
+			[1]="base_trap_duration_override"
 		}
 	},
-	[68]={
+	[74]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует зарядов флакона здоровья, флакона маны и оберегов через 4 секунды после убийства вами врага усиленными умениями: {0}"
+			}
+		},
+		stats={
+			[1]="gain_X_flask_and_charm_charges_after_4_seconds_after_on_kill"
+		}
+	},
+	[75]={
 		[1]={
 			[1]={
 				[1]={
@@ -1596,34 +1736,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Время существования мины {0} секунд(-ы)"
+				text="{0:+d} секунд(-ы) к длительности ловушки"
 			}
 		},
 		stats={
-			[1]="base_mine_duration"
+			[1]="base_trap_duration_+"
 		}
 	},
-	[69]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Время существования мины {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_2_base_mine_duration"
-		}
-	},
-	[70]={
+	[76]={
 		[1]={
 			[1]={
 				limit={
@@ -1632,14 +1752,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения имеют {0:+d} к максимальному количеству установленных тотемов-баллист"
+				text="Усиленные умения имеют {0:+d} к лимиту тотемов-баллист"
 			}
 		},
 		stats={
-			[1]="attack_skills_additional_ballista_totems_allowed"
+			[1]="additional_ballista_totems_allowed"
 		}
 	},
-	[71]={
+	[77]={
 		[1]={
 			[1]={
 				limit={
@@ -1655,7 +1775,7 @@ return {
 			[1]="base_number_of_totems_allowed"
 		}
 	},
-	[72]={
+	[78]={
 		[1]={
 			[1]={
 				limit={
@@ -1671,57 +1791,7 @@ return {
 			[1]="summon_2_totems"
 		}
 	},
-	[73]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Можно установить ловушек: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Можно установить ловушек: {0}"
-			}
-		},
-		stats={
-			[1]="base_number_of_traps_allowed"
-		}
-	},
-	[74]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Можно установить мин: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Можно установить мин: {0}"
-			}
-		},
-		stats={
-			[1]="base_number_of_remote_mines_allowed"
-		}
-	},
-	[75]={
+	[79]={
 		[1]={
 			[1]={
 				limit={
@@ -1750,36 +1820,7 @@ return {
 			[1]="trap_duration_+%"
 		}
 	},
-	[76]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% увеличение длительности"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% уменьшение длительности"
-			}
-		},
-		stats={
-			[1]="mine_duration_+%"
-		}
-	},
-	[77]={
+	[80]={
 		[1]={
 			[1]={
 				limit={
@@ -1804,7 +1845,7 @@ return {
 			[1]="global_chance_to_blind_on_hit_%"
 		}
 	},
-	[78]={
+	[81]={
 		[1]={
 			[1]={
 				limit={
@@ -1833,7 +1874,7 @@ return {
 			[1]="blind_duration_+%"
 		}
 	},
-	[79]={
+	[82]={
 		[1]={
 			[1]={
 				limit={
@@ -1862,7 +1903,7 @@ return {
 			[1]="critical_strike_chance_+%"
 		}
 	},
-	[80]={
+	[83]={
 		[1]={
 			[1]={
 				limit={
@@ -1891,7 +1932,7 @@ return {
 			[1]="support_controlled_destruction_critical_strike_chance_+%_final"
 		}
 	},
-	[81]={
+	[84]={
 		[1]={
 			[1]={
 				limit={
@@ -1920,7 +1961,7 @@ return {
 			[1]="base_critical_strike_multiplier_+"
 		}
 	},
-	[82]={
+	[85]={
 		[1]={
 			[1]={
 				limit={
@@ -1936,7 +1977,7 @@ return {
 			[1]="base_reduce_enemy_fire_resistance_%"
 		}
 	},
-	[83]={
+	[86]={
 		[1]={
 			[1]={
 				limit={
@@ -1952,7 +1993,7 @@ return {
 			[1]="base_reduce_enemy_cold_resistance_%"
 		}
 	},
-	[84]={
+	[87]={
 		[1]={
 			[1]={
 				limit={
@@ -1968,7 +2009,23 @@ return {
 			[1]="reduce_enemy_elemental_resistance_%"
 		}
 	},
-	[85]={
+	[88]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения пробивают {0}% сопротивления стихиям врага"
+			}
+		},
+		stats={
+			[1]="base_penetrate_elemental_resistances_%"
+		}
+	},
+	[89]={
 		[1]={
 			[1]={
 				limit={
@@ -1984,7 +2041,7 @@ return {
 			[1]="base_reduce_enemy_lightning_resistance_%"
 		}
 	},
-	[86]={
+	[90]={
 		[1]={
 			[1]={
 				limit={
@@ -2000,7 +2057,7 @@ return {
 			[1]="number_of_chains"
 		}
 	},
-	[87]={
+	[91]={
 		[1]={
 			[1]={
 				limit={
@@ -2016,7 +2073,7 @@ return {
 			[1]="support_dominus_grasp_chain_count_+%_final"
 		}
 	},
-	[88]={
+	[92]={
 		[1]={
 			[1]={
 				limit={
@@ -2032,7 +2089,7 @@ return {
 			[1]="projectile_number_to_split"
 		}
 	},
-	[89]={
+	[93]={
 		[1]={
 			[1]={
 				limit={
@@ -2048,7 +2105,7 @@ return {
 			[1]="projectiles_fork"
 		}
 	},
-	[90]={
+	[94]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -2093,7 +2150,7 @@ return {
 			[1]="number_of_additional_forks_base"
 		}
 	},
-	[91]={
+	[95]={
 		[1]={
 			[1]={
 				limit={
@@ -2140,7 +2197,36 @@ return {
 			[2]="projectile_return_%_chance"
 		}
 	},
-	[92]={
+	[96]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона от ударов после нанесения удара по цепи"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона от ударов после нанесения удара по цепи"
+			}
+		},
+		stats={
+			[1]="support_chain_hit_damage_+%_final_after_chaining"
+		}
+	},
+	[97]={
 		[1]={
 			[1]={
 				limit={
@@ -2169,7 +2255,7 @@ return {
 			[1]="support_chain_hit_damage_+%_final"
 		}
 	},
-	[93]={
+	[98]={
 		[1]={
 			[1]={
 				limit={
@@ -2198,7 +2284,7 @@ return {
 			[1]="support_spirit_strike_damage_+%_final"
 		}
 	},
-	[94]={
+	[99]={
 		[1]={
 			[1]={
 				limit={
@@ -2227,7 +2313,7 @@ return {
 			[1]="support_split_projectile_damage_+%_final"
 		}
 	},
-	[95]={
+	[100]={
 		[1]={
 			[1]={
 				limit={
@@ -2256,7 +2342,7 @@ return {
 			[1]="support_fork_projectile_damage_+%_final"
 		}
 	},
-	[96]={
+	[101]={
 		[1]={
 			[1]={
 				limit={
@@ -2291,10 +2377,10 @@ return {
 		},
 		stats={
 			[1]="support_debilitate_hit_damage_+%_final_per_poison_stack",
-			[2]="support_debilitate_hit_damage_max_poison_stacks"
+			[2]="support_debilitate_hit_damage_+%_final_max"
 		}
 	},
-	[97]={
+	[102]={
 		[1]={
 			[1]={
 				limit={
@@ -2323,7 +2409,7 @@ return {
 			[1]="support_debilitate_poison_effect_+%_final"
 		}
 	},
-	[98]={
+	[103]={
 		[1]={
 			[1]={
 				limit={
@@ -2352,7 +2438,7 @@ return {
 			[1]="support_fork_forked_projectile_damage_+%_final"
 		}
 	},
-	[99]={
+	[104]={
 		[1]={
 			[1]={
 				limit={
@@ -2381,7 +2467,7 @@ return {
 			[1]="support_poison_poison_effect_+%_final"
 		}
 	},
-	[100]={
+	[105]={
 		[1]={
 			[1]={
 				limit={
@@ -2410,7 +2496,7 @@ return {
 			[1]="support_return_projectile_damage_+%_final"
 		}
 	},
-	[101]={
+	[106]={
 		[1]={
 			[1]={
 				limit={
@@ -2439,7 +2525,7 @@ return {
 			[1]="support_void_manipulation_chaos_damage_+%_final"
 		}
 	},
-	[102]={
+	[107]={
 		[1]={
 			[1]={
 				limit={
@@ -2468,7 +2554,7 @@ return {
 			[1]="support_controlled_destruction_spell_damage_+%_final"
 		}
 	},
-	[103]={
+	[108]={
 		[1]={
 			[1]={
 				limit={
@@ -2497,7 +2583,7 @@ return {
 			[1]="support_efficacy_spell_damage_+%_final"
 		}
 	},
-	[104]={
+	[109]={
 		[1]={
 			[1]={
 				limit={
@@ -2526,7 +2612,36 @@ return {
 			[1]="support_rapid_decay_damage_over_time_+%_final"
 		}
 	},
-	[105]={
+	[110]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше силы наносящих урон состояний, накладываемых усиленными умениями"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="На {0}% меньше силы наносящих урон состояний, накладываемых усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_swift_affliction_damaging_ailment_effect_+%_final"
+		}
+	},
+	[111]={
 		[1]={
 			[1]={
 				limit={
@@ -2555,7 +2670,7 @@ return {
 			[1]="support_efficacy_damage_over_time_+%_final"
 		}
 	},
-	[106]={
+	[112]={
 		[1]={
 			[1]={
 				limit={
@@ -2584,7 +2699,7 @@ return {
 			[1]="support_additional_totem_damage_+%_final"
 		}
 	},
-	[107]={
+	[113]={
 		[1]={
 			[1]={
 				limit={
@@ -2613,7 +2728,7 @@ return {
 			[1]="support_better_ailments_damaging_ailment_effect_+%_final"
 		}
 	},
-	[108]={
+	[114]={
 		[1]={
 			[1]={
 				limit={
@@ -2642,7 +2757,7 @@ return {
 			[1]="support_better_ailments_hit_damage_+%_final"
 		}
 	},
-	[109]={
+	[115]={
 		[1]={
 			[1]={
 				limit={
@@ -2671,7 +2786,7 @@ return {
 			[1]="support_brutality_physical_damage_+%_final"
 		}
 	},
-	[110]={
+	[116]={
 		[1]={
 			[1]={
 				limit={
@@ -2700,7 +2815,7 @@ return {
 			[1]="support_chance_to_ignite_fire_damage_+%_final"
 		}
 	},
-	[111]={
+	[117]={
 		[1]={
 			[1]={
 				limit={
@@ -2729,7 +2844,7 @@ return {
 			[1]="support_cruelty_hit_damage_+%_final"
 		}
 	},
-	[112]={
+	[118]={
 		[1]={
 			[1]={
 				limit={
@@ -2758,7 +2873,7 @@ return {
 			[1]="support_gem_elemental_damage_+%_final"
 		}
 	},
-	[113]={
+	[119]={
 		[1]={
 			[1]={
 				limit={
@@ -2787,7 +2902,7 @@ return {
 			[1]="support_ignite_prolif_ignite_effect_+%_final"
 		}
 	},
-	[114]={
+	[120]={
 		[1]={
 			[1]={
 				limit={
@@ -2816,7 +2931,36 @@ return {
 			[1]="support_maim_chance_physical_damage_+%_final"
 		}
 	},
-	[115]={
+	[121]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона"
+			}
+		},
+		stats={
+			[1]="support_meginord_damage_+%_final"
+		}
+	},
+	[122]={
 		[1]={
 			[1]={
 				limit={
@@ -2832,36 +2976,7 @@ return {
 			[1]="support_slashing_damage_+%_final_from_distance"
 		}
 	},
-	[116]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения наносят на {0}% больше урона от ловушек и мин"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона от ловушек и мин"
-			}
-		},
-		stats={
-			[1]="support_trap_and_mine_damage_+%_final"
-		}
-	},
-	[117]={
+	[123]={
 		[1]={
 			[1]={
 				limit={
@@ -2890,7 +3005,7 @@ return {
 			[1]="base_life_gain_per_target"
 		}
 	},
-	[118]={
+	[124]={
 		[1]={
 			[1]={
 				limit={
@@ -2919,7 +3034,7 @@ return {
 			[1]="mana_gain_per_target"
 		}
 	},
-	[119]={
+	[125]={
 		[1]={
 			[1]={
 				limit={
@@ -2948,7 +3063,7 @@ return {
 			[1]="support_melee_splash_damage_+%_final"
 		}
 	},
-	[120]={
+	[126]={
 		[1]={
 			[1]={
 				limit={
@@ -2964,7 +3079,7 @@ return {
 			[1]="melee_splash"
 		}
 	},
-	[121]={
+	[127]={
 		[1]={
 			[1]={
 				limit={
@@ -3019,7 +3134,7 @@ return {
 			[2]="quality_display_melee_splash_is_gem"
 		}
 	},
-	[122]={
+	[128]={
 		[1]={
 			[1]={
 				limit={
@@ -3044,7 +3159,7 @@ return {
 			[1]="support_spell_echo_number_of_echo_cascades"
 		}
 	},
-	[123]={
+	[129]={
 		[1]={
 			[1]={
 				limit={
@@ -3073,7 +3188,7 @@ return {
 			[1]="support_multicast_cast_speed_+%_final"
 		}
 	},
-	[124]={
+	[130]={
 		[1]={
 			[1]={
 				limit={
@@ -3102,7 +3217,7 @@ return {
 			[1]="support_multiple_attacks_melee_attack_speed_+%_final"
 		}
 	},
-	[125]={
+	[131]={
 		[1]={
 			[1]={
 				limit={
@@ -3131,7 +3246,7 @@ return {
 			[1]="support_multiple_attack_damage_+%_final"
 		}
 	},
-	[126]={
+	[132]={
 		[1]={
 			[1]={
 				limit={
@@ -3160,7 +3275,7 @@ return {
 			[1]="support_trap_damage_+%_final"
 		}
 	},
-	[127]={
+	[133]={
 		[1]={
 			[1]={
 				limit={
@@ -3189,7 +3304,7 @@ return {
 			[1]="support_multithrow_damage_+%_final"
 		}
 	},
-	[128]={
+	[134]={
 		[1]={
 			[1]={
 				limit={
@@ -3218,7 +3333,7 @@ return {
 			[1]="cast_on_death_damage_+%_final_while_dead"
 		}
 	},
-	[129]={
+	[135]={
 		[1]={
 			[1]={
 				limit={
@@ -3247,7 +3362,7 @@ return {
 			[1]="cast_on_damage_taken_damage_+%_final"
 		}
 	},
-	[130]={
+	[136]={
 		[1]={
 			[1]={
 				limit={
@@ -3263,7 +3378,7 @@ return {
 			[1]="summon_fire_resistance_+"
 		}
 	},
-	[131]={
+	[137]={
 		[1]={
 			[1]={
 				limit={
@@ -3279,7 +3394,7 @@ return {
 			[1]="summon_cold_resistance_+"
 		}
 	},
-	[132]={
+	[138]={
 		[1]={
 			[1]={
 				limit={
@@ -3295,7 +3410,7 @@ return {
 			[1]="summon_lightning_resistance_+"
 		}
 	},
-	[133]={
+	[139]={
 		[1]={
 			[1]={
 				limit={
@@ -3320,7 +3435,7 @@ return {
 			[1]="apply_linked_curses_on_hit_%"
 		}
 	},
-	[134]={
+	[140]={
 		[1]={
 			[1]={
 				limit={
@@ -3336,7 +3451,7 @@ return {
 			[1]="cannot_cast_curses"
 		}
 	},
-	[135]={
+	[141]={
 		[1]={
 			[1]={
 				limit={
@@ -3361,7 +3476,7 @@ return {
 			[1]="cast_linked_spells_on_attack_crit_%"
 		}
 	},
-	[136]={
+	[142]={
 		[1]={
 			[1]={
 				limit={
@@ -3386,7 +3501,7 @@ return {
 			[1]="cast_linked_spells_on_melee_kill_%"
 		}
 	},
-	[137]={
+	[143]={
 		[1]={
 			[1]={
 				limit={
@@ -3395,14 +3510,63 @@ return {
 						[2]=99
 					}
 				},
-				text="Вызывает срабатывание Рокового взрыва при истечении проклятия от усиленных умений"
+				text="Вызывает срабатывание Рокового взрыва при удалении проклятий от усиленных умений"
 			}
 		},
 		stats={
-			[1]="trigger_vicious_hex_explosion_when_curse_ends"
+			[1]="trigger_doom_blast_when_curse_is_removed"
 		}
 	},
-	[138]={
+	[144]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Вызывает срабатывание Рокового взрыва при убийстве противников, проклятых усиленными умениями"
+			}
+		},
+		stats={
+			[1]="trigger_doom_blast_when_target_is_killed"
+		}
+	},
+	[145]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Активация Рокового взрыва имеет максимум 1 секунду задержки"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Активация Рокового взрыва имеет максимум {0} секунд(-ы) задержки"
+			}
+		},
+		stats={
+			[1]="vicious_hex_explosion_delay_ms_maximum"
+		}
+	},
+	[146]={
 		[1]={
 			[1]={
 				limit={
@@ -3418,7 +3582,7 @@ return {
 			[1]="support_tricksters_shard_trigger_fractured_self_on_cast"
 		}
 	},
-	[139]={
+	[147]={
 		[1]={
 			[1]={
 				limit={
@@ -3439,7 +3603,7 @@ return {
 			[2]="spell_only_castable_on_death"
 		}
 	},
-	[140]={
+	[148]={
 		[1]={
 			[1]={
 				limit={
@@ -3455,7 +3619,7 @@ return {
 			[1]="cast_on_death_%"
 		}
 	},
-	[141]={
+	[149]={
 		[1]={
 			[1]={
 				limit={
@@ -3471,7 +3635,7 @@ return {
 			[1]="cast_on_stunned_%"
 		}
 	},
-	[142]={
+	[150]={
 		[1]={
 			[1]={
 				limit={
@@ -3496,7 +3660,7 @@ return {
 			[1]="spellslinger_trigger_on_wand_attack_%"
 		}
 	},
-	[143]={
+	[151]={
 		[1]={
 			[1]={
 				limit={
@@ -3539,7 +3703,7 @@ return {
 			[3]="cast_on_damage_taken_threshold"
 		}
 	},
-	[144]={
+	[152]={
 		[1]={
 			[1]={
 				[1]={
@@ -3559,107 +3723,7 @@ return {
 			[1]="cast_while_channelling_time_ms"
 		}
 	},
-	[145]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наносит {0} урона хаосом в секунду"
-			}
-		},
-		stats={
-			[1]="base_chaos_damage_to_deal_per_minute"
-		}
-	},
-	[146]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наносит {0} урона от огня в секунду"
-			}
-		},
-		stats={
-			[1]="base_fire_damage_to_deal_per_minute"
-		}
-	},
-	[147]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наносит {0} физического урона в секунду"
-			}
-		},
-		stats={
-			[1]="base_physical_damage_to_deal_per_minute"
-		}
-	},
-	[148]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Вторичный отрицательный эффект наносит {0} базового урона от огня в секунду"
-			}
-		},
-		stats={
-			[1]="secondary_base_fire_damage_to_deal_per_minute"
-		}
-	},
-	[149]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наносит {0} урона от холода в секунду"
-			}
-		},
-		stats={
-			[1]="base_cold_damage_to_deal_per_minute"
-		}
-	},
-	[150]={
+	[153]={
 		[1]={
 			[1]={
 				limit={
@@ -3688,7 +3752,7 @@ return {
 			[1]="curse_effect_+%"
 		}
 	},
-	[151]={
+	[154]={
 		[1]={
 			[1]={
 				limit={
@@ -3717,7 +3781,7 @@ return {
 			[1]="support_bane_curse_effect_+%_final"
 		}
 	},
-	[152]={
+	[155]={
 		[1]={
 			[1]={
 				limit={
@@ -3746,7 +3810,7 @@ return {
 			[1]="support_blasphemy_curse_effect_+%_final"
 		}
 	},
-	[153]={
+	[156]={
 		[1]={
 			[1]={
 				limit={
@@ -3775,7 +3839,7 @@ return {
 			[1]="support_hextouch_curse_effect_+%_final"
 		}
 	},
-	[154]={
+	[157]={
 		[1]={
 			[1]={
 				limit={
@@ -3804,7 +3868,7 @@ return {
 			[1]="support_spell_totem_cast_speed_+%_final"
 		}
 	},
-	[155]={
+	[158]={
 		[1]={
 			[1]={
 				limit={
@@ -3833,7 +3897,7 @@ return {
 			[1]="support_attack_totem_attack_speed_+%_final"
 		}
 	},
-	[156]={
+	[159]={
 		[1]={
 			[1]={
 				[1]={
@@ -3853,7 +3917,7 @@ return {
 			[1]="bleed_on_hit_base_duration"
 		}
 	},
-	[157]={
+	[160]={
 		[1]={
 			[1]={
 				limit={
@@ -3869,7 +3933,7 @@ return {
 			[1]="aura_can_affect_self"
 		}
 	},
-	[158]={
+	[161]={
 		[1]={
 			[1]={
 				limit={
@@ -3898,7 +3962,7 @@ return {
 			[1]="support_bloodlust_melee_physical_damage_+%_final_vs_bleeding_enemies"
 		}
 	},
-	[159]={
+	[162]={
 		[1]={
 			[1]={
 				limit={
@@ -3927,7 +3991,7 @@ return {
 			[1]="support_slower_projectiles_projectile_speed_+%_final"
 		}
 	},
-	[160]={
+	[163]={
 		[1]={
 			[1]={
 				limit={
@@ -3956,7 +4020,7 @@ return {
 			[1]="support_reduced_duration_damage_+%_final"
 		}
 	},
-	[161]={
+	[164]={
 		[1]={
 			[1]={
 				limit={
@@ -3985,7 +4049,7 @@ return {
 			[1]="support_reduced_duration_skill_effect_duration_+%_final"
 		}
 	},
-	[162]={
+	[165]={
 		[1]={
 			[1]={
 				limit={
@@ -4040,7 +4104,7 @@ return {
 			[2]="quality_display_swiftbrand_is_gem"
 		}
 	},
-	[163]={
+	[166]={
 		[1]={
 			[1]={
 				limit={
@@ -4069,7 +4133,7 @@ return {
 			[1]="support_rapid_activation_brand_skill_only_secondary_duration_+%_final"
 		}
 	},
-	[164]={
+	[167]={
 		[1]={
 			[1]={
 				limit={
@@ -4094,7 +4158,7 @@ return {
 			[1]="gain_elusive_on_crit_%_chance"
 		}
 	},
-	[165]={
+	[168]={
 		[1]={
 			[1]={
 				limit={
@@ -4110,32 +4174,23 @@ return {
 			[1]="global_poison_on_hit"
 		}
 	},
-	[166]={
+	[169]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
-						[2]=99
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс отравить при нанесении удара"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
 						[2]="#"
 					}
 				},
-				text="Усиленные умения всегда отравляют при нанесении удара"
+				text="Усиленные умения имеют {0}% шанс отравить при нанесении удара"
 			}
 		},
 		stats={
 			[1]="base_chance_to_poison_on_hit_%"
 		}
 	},
-	[167]={
+	[170]={
 		[1]={
 			[1]={
 				limit={
@@ -4160,7 +4215,7 @@ return {
 			[1]="withered_on_hit_chance_%"
 		}
 	},
-	[168]={
+	[171]={
 		[1]={
 			[1]={
 				limit={
@@ -4176,27 +4231,7 @@ return {
 			[1]="cannot_inflict_elemental_ailments"
 		}
 	},
-	[169]={
-		[1]={
-			[1]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Враги теряют {0}% сопротивления холоду при заморозке"
-			}
-		},
-		stats={
-			[1]="freeze_mine_cold_resistance_+_while_frozen"
-		}
-	},
-	[170]={
+	[172]={
 		[1]={
 			[1]={
 				limit={
@@ -4212,7 +4247,7 @@ return {
 			[1]="critical_strike_multiplier_+_while_affected_by_elusive"
 		}
 	},
-	[171]={
+	[173]={
 		[1]={
 			[1]={
 				[1]={
@@ -4242,6 +4277,23 @@ return {
 						[2]="#"
 					},
 					[2]={
+						[1]=8000,
+						[2]=8000
+					}
+				},
+				text="Дарует колдовской выброс после расхода суммарного расхода {0}% вашего максимума маны усиленными умениями"
+			},
+			[3]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
 						[1]="#",
 						[2]="#"
 					}
@@ -4254,7 +4306,7 @@ return {
 			[2]="support_arcane_surge_base_duration_ms"
 		}
 	},
-	[172]={
+	[174]={
 		[1]={
 			[1]={
 				limit={
@@ -4283,7 +4335,7 @@ return {
 			[1]="cruelty_duration_+%"
 		}
 	},
-	[173]={
+	[175]={
 		[1]={
 			[1]={
 				[1]={
@@ -4316,73 +4368,73 @@ return {
 			[1]="support_base_cruelty_duration_ms"
 		}
 	},
-	[174]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Истощение длится {0} секунду"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Истощение длится {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_withered_base_duration_ms"
-		}
-	},
-	[175]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Истощение длится {0} секунду"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Истощение длится {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_withered_base_duration_ms"
-		}
-	},
 	[176]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Истощение длится {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Истощение длится {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_withered_base_duration_ms"
+		}
+	},
+	[177]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Истощение длится {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Истощение длится {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_withered_base_duration_ms"
+		}
+	},
+	[178]={
 		[1]={
 			[1]={
 				limit={
@@ -4468,7 +4520,7 @@ return {
 			[2]="support_ruthless_big_hit_stun_damage_+%_final"
 		}
 	},
-	[177]={
+	[179]={
 		[1]={
 			[1]={
 				limit={
@@ -4484,7 +4536,7 @@ return {
 			[1]="curse_pacify_for_final_%_of_duration"
 		}
 	},
-	[178]={
+	[180]={
 		[1]={
 			[1]={
 				limit={
@@ -4509,7 +4561,7 @@ return {
 			[1]="pillar_of_flame_consume_ignite_to_create_X_pillars"
 		}
 	},
-	[179]={
+	[181]={
 		[1]={
 			[1]={
 				limit={
@@ -4538,7 +4590,7 @@ return {
 			[1]="support_totem_life_+%_final"
 		}
 	},
-	[180]={
+	[182]={
 		[1]={
 			[1]={
 				limit={
@@ -4563,7 +4615,7 @@ return {
 			[1]="chance_to_summon_support_ghost_on_killing_blow_%"
 		}
 	},
-	[181]={
+	[183]={
 		[1]={
 			[1]={
 				limit={
@@ -4592,7 +4644,7 @@ return {
 			[1]="chill_effect_+%"
 		}
 	},
-	[182]={
+	[184]={
 		[1]={
 			[1]={
 				limit={
@@ -4619,64 +4671,6 @@ return {
 		},
 		stats={
 			[1]="chill_duration_+%"
-		}
-	},
-	[183]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение скорости броска мины за заряд ярости"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение скорости броска мины за заряд ярости"
-			}
-		},
-		stats={
-			[1]="mine_throwing_speed_+%_per_frenzy_charge"
-		}
-	},
-	[184]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение шанса критического удара за\nзаряд энергии, если используются минами"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение шанса критического удара за\nзаряд энергии, если используются минами"
-			}
-		},
-		stats={
-			[1]="mine_critical_strike_chance_+%_per_power_charge"
 		}
 	},
 	[185]={
@@ -4937,44 +4931,48 @@ return {
 				},
 				limit={
 					[1]={
-						[1]="#",
-						[2]="#"
+						[1]=1000,
+						[2]=1000
 					}
 				},
-				text="Атаки усиленными умениями усиливаются предками, но не чаще одного раза каждые {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="ancestral_slam_interval_duration"
-		}
-	},
-	[197]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наделённые Могуществом предков мощные удары наносят на {0}% больше урона от ударов"
+				text="Усиленные умения подпитываются предками\nкаждые {0} секунд(-ы)"
 			},
 			[2]={
 				[1]={
-					k="negate",
+					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
 				},
 				limit={
 					[1]={
 						[1]="#",
-						[2]=-1
+						[2]="#"
 					}
 				},
-				text="Наделённые Могуществом предков мощные удары наносят на {0}% меньше урона от ударов"
+				text="Усиленные умения подпитываются предками\nкаждые {0} секунд(-ы)"
 			}
 		},
 		stats={
-			[1]="support_ancestral_slam_big_hit_hit_damage_+%_final"
+			[1]="ancestral_call_spirit_strike_interval_ms"
+		}
+	},
+	[197]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Атаки усиленными умениями подпитываются предками, но не чаще одного раза каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="ancestral_slam_interval_duration"
 		}
 	},
 	[198]={
@@ -4986,7 +4984,174 @@ return {
 						[2]="#"
 					}
 				},
-				text="Наделённые Могуществом предков мощные удары имеют {0}% увеличение области действия"
+				text="Завершающий удар усиленного умения подпитывается предками"
+			}
+		},
+		stats={
+			[1]="final_strike_is_ancestrally_boosted"
+		}
+	},
+	[199]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=1
+					}
+				},
+				text="Усиленные чары огня поглощают заряд выносливости и подпитываются предками"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные чары огня поглощают {0} заряда выносливости и подпитываются предками"
+			}
+		},
+		stats={
+			[1]="spells_consume_x_endurance_charges_to_become_ancestrally_boosted"
+		}
+	},
+	[200]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные удары подпитываются предками"
+			}
+		},
+		stats={
+			[1]="strikes_are_ancestrally_boosted"
+		}
+	},
+	[201]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные чары огня подпитываются предками, но не чаще одного раза каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_infernal_ancestors_spells_have_ancestral_boost_when_cast_interval_ms"
+		}
+	},
+	[202]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения подпитываются Лунарис\nкаждую {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения подпитываются Лунарис\nкаждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_lunaris_boost_skill_lunaris_boosted_once_every_x_ms"
+		}
+	},
+	[203]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения получают\nвампирскую подпитку каждую {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения получают\nвампирскую подпитку каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_vampiric_strikes_empower_after_x_ms"
+		}
+	},
+	[204]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения подпитаны вампирами"
+			}
+		},
+		stats={
+			[1]="your_strikes_are_vampirically_boosted"
+		}
+	},
+	[205]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Подпитанные предками мощные удары наносят на {0}% больше урона от ударов"
 			},
 			[2]={
 				[1]={
@@ -4999,14 +5164,43 @@ return {
 						[2]=-1
 					}
 				},
-				text="Наделённые Могуществом предков мощные удары имеют {0}% уменьшение области действия"
+				text="Подпитанные предками мощные удары наносят на {0}% меньше урона от ударов"
+			}
+		},
+		stats={
+			[1]="support_ancestral_slam_big_hit_hit_damage_+%_final"
+		}
+	},
+	[206]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Подпитанные предками мощные удары имеют {0}% увеличение области действия"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Подпитанные предками мощные удары имеют {0}% уменьшение области действия"
 			}
 		},
 		stats={
 			[1]="support_ancestral_slam_big_hit_area_+%"
 		}
 	},
-	[199]={
+	[207]={
 		[1]={
 			[1]={
 				limit={
@@ -5022,7 +5216,7 @@ return {
 			[1]="gain_resonance_of_majority_damage_on_hit_for_2_seconds"
 		}
 	},
-	[200]={
+	[208]={
 		[1]={
 			[1]={
 				limit={
@@ -5051,7 +5245,7 @@ return {
 			[1]="elemental_damage_+%_final_per_5_lowest_resonance"
 		}
 	},
-	[201]={
+	[209]={
 		[1]={
 			[1]={
 				limit={
@@ -5067,7 +5261,7 @@ return {
 			[1]="damage_penetrates_%_elemental_resistances_while_all_resonance_is_25"
 		}
 	},
-	[202]={
+	[210]={
 		[1]={
 			[1]={
 				limit={
@@ -5096,7 +5290,7 @@ return {
 			[1]="attack_and_cast_speed_+%_while_all_resonance_is_at_least_25"
 		}
 	},
-	[203]={
+	[211]={
 		[1]={
 			[1]={
 				limit={
@@ -5112,7 +5306,7 @@ return {
 			[1]="hits_grant_cruelty"
 		}
 	},
-	[204]={
+	[212]={
 		[1]={
 			[1]={
 				limit={
@@ -5137,7 +5331,7 @@ return {
 			[1]="number_of_branching_fissures"
 		}
 	},
-	[205]={
+	[213]={
 		[1]={
 			[1]={
 				limit={
@@ -5166,7 +5360,7 @@ return {
 			[1]="branching_fissure_damage_+%_final"
 		}
 	},
-	[206]={
+	[214]={
 		[1]={
 			[1]={
 				limit={
@@ -5195,7 +5389,7 @@ return {
 			[1]="branching_fissure_area_of_effect_+%_final"
 		}
 	},
-	[207]={
+	[215]={
 		[1]={
 			[1]={
 				limit={
@@ -5211,7 +5405,7 @@ return {
 			[1]="base_mana_cost_+"
 		}
 	},
-	[208]={
+	[216]={
 		[1]={
 			[1]={
 				limit={
@@ -5227,7 +5421,7 @@ return {
 			[1]="base_ward_cost_+_%_of_maximum_ward"
 		}
 	},
-	[209]={
+	[217]={
 		[1]={
 			[1]={
 				limit={
@@ -5243,7 +5437,7 @@ return {
 			[1]="global_cannot_crit"
 		}
 	},
-	[210]={
+	[218]={
 		[1]={
 			[1]={
 				limit={
@@ -5259,7 +5453,7 @@ return {
 			[1]="always_pierce"
 		}
 	},
-	[211]={
+	[219]={
 		[1]={
 			[1]={
 				limit={
@@ -5275,7 +5469,7 @@ return {
 			[1]="skill_maximum_number_of_combo_stacks"
 		}
 	},
-	[212]={
+	[220]={
 		[1]={
 			[1]={
 				limit={
@@ -5291,7 +5485,7 @@ return {
 			[1]="skill_uncapped_combo_counter"
 		}
 	},
-	[213]={
+	[221]={
 		[1]={
 			[1]={
 				limit={
@@ -5307,7 +5501,7 @@ return {
 			[1]="support_called_shots_enable_directional_buff"
 		}
 	},
-	[214]={
+	[222]={
 		[1]={
 			[1]={
 				limit={
@@ -5323,7 +5517,7 @@ return {
 			[1]="never_ignite"
 		}
 	},
-	[215]={
+	[223]={
 		[1]={
 			[1]={
 				limit={
@@ -5339,7 +5533,23 @@ return {
 			[1]="never_shock"
 		}
 	},
-	[216]={
+	[224]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения не могут участвовать в накоплении шкалы электризации"
+			}
+		},
+		stats={
+			[1]="cannot_electrocute"
+		}
+	},
+	[225]={
 		[1]={
 			[1]={
 				limit={
@@ -5355,7 +5565,7 @@ return {
 			[1]="totem_skill_cast_speed_+%"
 		}
 	},
-	[217]={
+	[226]={
 		[1]={
 			[1]={
 				limit={
@@ -5371,7 +5581,7 @@ return {
 			[1]="totem_skill_attack_speed_+%"
 		}
 	},
-	[218]={
+	[227]={
 		[1]={
 			[1]={
 				limit={
@@ -5400,7 +5610,7 @@ return {
 			[1]="mark_effect_+%"
 		}
 	},
-	[219]={
+	[228]={
 		[1]={
 			[1]={
 				limit={
@@ -5416,7 +5626,7 @@ return {
 			[1]="chaos_damage_can_shock"
 		}
 	},
-	[220]={
+	[229]={
 		[1]={
 			[1]={
 				[1]={
@@ -5429,7 +5639,7 @@ return {
 						[2]=1000
 					}
 				},
-				text="Усиленные умения даруют эффект Переполненной чаши при использовании на {0} секунду за каждую секунду их времени перезарядки"
+				text="Усиленные умения даруют эффект Переполненной чаши на {0} секунду за каждую секунду их времени перезарядки"
 			},
 			[2]={
 				[1]={
@@ -5442,30 +5652,43 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения даруют эффект Переполненной чаши при использовании на {0} секунд(-ы) за каждую секунду их времени перезарядки"
+				text="Усиленные умения даруют эффект Переполненной чаши на {0} секунд(-ы) за каждую секунду их времени перезарядки"
 			}
 		},
 		stats={
 			[1]="support_uhtreds_chalice_buff_on_skill_use_duration_ms_per_1000_ms_cooldown"
 		}
 	},
-	[221]={
+	[230]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
-						[1]="#",
+						[1]=1,
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят на {0}% больше урона во время\nэффекта любого флакона здоровья"
+				text="Усиленные умения наносят на {0}% больше урона, если вы\nиспользовали флакон здоровья за последние 8 секунд"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона, если вы\nиспользовали флакон здоровья за последние 8 секунд"
 			}
 		},
 		stats={
-			[1]="support_uhtreds_chalice_damage_+%_final_during_life_flask"
+			[1]="support_uhtreds_chalice_damage_+%_final_if_used_life_flask_in_past_8_seconds"
 		}
 	},
-	[222]={
+	[231]={
 		[1]={
 			[1]={
 				limit={
@@ -5481,7 +5704,7 @@ return {
 			[1]="base_mana_cost_efficiency_+%_during_mana_flask"
 		}
 	},
-	[223]={
+	[232]={
 		[1]={
 			[1]={
 				limit={
@@ -5490,14 +5713,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Теряет {0}% от максимума здоровья за каждые 5 свирепости, когда вы используете усиленные умения"
+				text="Усиленные умения получают Неистовство Медведя, если вы способны израсходовать {0}% от максимума здоровья за каждые 5 свирепости"
 			}
 		},
 		stats={
-			[1]="lose_x%_of_life_per_5_rage_on_supported_skill_use"
+			[1]="support_medveds_felling_lose_x%_of_life_per_5_rage_on_skill_use"
 		}
 	},
-	[224]={
+	[233]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -5532,7 +5755,45 @@ return {
 			[1]="chance_to_crush_on_hit_%"
 		}
 	},
-	[225]={
+	[234]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Дарует {0} обороны при использовании усиленного умения, но не чаще одного раза в секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует {0} обороны при использовании усиленного умения, но не чаще одного раза каждые {1} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_gain_X_guard_on_skill_use",
+			[2]="support_guard_on_skill_use_cooldown_ms"
+		}
+	},
+	[235]={
 		[1]={
 			[1]={
 				[1]={
@@ -5552,7 +5813,40 @@ return {
 			[1]="support_knights_ferocity_crush_on_hit_ms"
 		}
 	},
-	[226]={
+	[236]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Длительность обороны - {1} секунда"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность обороны - {1} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_guard_on_skill_use_duration_ms"
+		}
+	},
+	[237]={
 		[1]={
 			[1]={
 				limit={
@@ -5568,7 +5862,191 @@ return {
 			[1]="crushed_target_%_physical_damage_taken_as_armour_break"
 		}
 	},
-	[227]={
+	[238]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Атаки усиленными умениями создают призрачный снаряд"
+			}
+		},
+		stats={
+			[1]="skill_has_spectral_arrows"
+		}
+	},
+	[239]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Призрачные снаряды выпускаются, если за последнюю {0} секунду не создавались призрачные снаряды"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Призрачные снаряды выпускаются, если за последнюю {0} секунд(-ы) не создавались призрачные снаряды"
+			}
+		},
+		stats={
+			[1]="support_spectral_arrows_base_duration_ms"
+		}
+	},
+	[240]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Выпускает один призрачные снаряд каждую секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=400,
+						[2]="#"
+					}
+				},
+				text="Выпускает один призрачные снаряд каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_spectral_arrows_delay_between_projectiles_ms"
+		}
+	},
+	[241]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Дарует Острую кромку на {0} секунду, когда усиленное умение расчленяет цель"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует Острую кромку на {0} секунд(-ы), когда усиленное умение расчленяет цель"
+			}
+		},
+		stats={
+			[1]="sharpened_blades_duration_ms"
+		}
+	},
+	[242]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Острая кромка дарует нанесение {0}% урона в виде физического урана"
+			}
+		},
+		stats={
+			[1]="sharpened_blades_gain_%_of_damage_as_physical_on_slicing"
+		}
+	},
+	[243]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Максимум Острых кромок: {0}"
+			}
+		},
+		stats={
+			[1]="sharpened_blades_max_stacks"
+		}
+	},
+	[244]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Бросаемые усиленными умениями ловушки приземляются перед вами и бегут к врагам, срабатывая при приближении к ним"
+			}
+		},
+		stats={
+			[1]="traps_have_legs"
+		}
+	},
+	[246]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Удары усиленными умениями накладывают Клинков ветра: {0}"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Удары усиленными умениями накладывают Клинков ветра: {0}"
+			}
+		},
+		stats={
+			[1]="apply_x_wind_blade_stacks_on_hit"
+		}
+	},
+	[247]={
 		[1]={
 			[1]={
 				limit={
@@ -5584,7 +6062,7 @@ return {
 			[1]="accuracy_rating"
 		}
 	},
-	[228]={
+	[248]={
 		[1]={
 			[1]={
 				limit={
@@ -5613,7 +6091,7 @@ return {
 			[1]="accuracy_rating_+%"
 		}
 	},
-	[229]={
+	[249]={
 		[1]={
 			[1]={
 				limit={
@@ -5638,47 +6116,7 @@ return {
 			[1]="active_skill_additive_spell_damage_modifiers_apply_to_attack_damage_at_%_value"
 		}
 	},
-	[230]={
-		[1]={
-			[1]={
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% физического урона становится уроном от молнии"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]="#",
-						[2]=1
-					}
-				},
-				text="-{0}% физического урона становится уроном от молнии"
-			},
-			[3]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% физического урона становится уроном от молнии"
-			}
-		},
-		stats={
-			[1]="active_skill_base_physical_damage_%_to_convert_to_lightning"
-		}
-	},
-	[231]={
+	[250]={
 		[1]={
 			[1]={
 				limit={
@@ -5694,7 +6132,7 @@ return {
 			[1]="active_skill_base_physical_damage_%_to_gain_as_fire"
 		}
 	},
-	[232]={
+	[251]={
 		[1]={
 			[1]={
 				limit={
@@ -5710,7 +6148,7 @@ return {
 			[1]="active_skill_can_overload"
 		}
 	},
-	[233]={
+	[252]={
 		[1]={
 			[1]={
 				limit={
@@ -5726,28 +6164,18 @@ return {
 			[1]="active_skill_cannot_manually_reload"
 		}
 	},
-	[234]={
+	[253]={
 		[1]={
 			[1]={
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Наносит на {0}% больше урона от огня"
-			},
-			[2]={
 				limit={
 					[1]={
 						[1]=1,
 						[2]="#"
 					}
 				},
-				text="Наносит на {0}% больше урона от огня"
+				text="Усиленные умения имеют на {0}% больше длительности элекризации"
 			},
-			[3]={
+			[2]={
 				[1]={
 					k="negate",
 					v=1
@@ -5758,14 +6186,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Наносит на {0}% меньше урона от огня"
+				text="Усиленные умения имеют на {0}% меньше длительности элекризации"
 			}
 		},
 		stats={
-			[1]="active_skill_fire_damage_+%_final"
+			[1]="active_skill_electrocute_duration_+%_final"
 		}
 	},
-	[235]={
+	[254]={
 		[1]={
 			[1]={
 				limit={
@@ -5781,7 +6209,7 @@ return {
 			[1]="active_skill_generates_%_of_life_spent_as_glory"
 		}
 	},
-	[236]={
+	[255]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -5798,7 +6226,7 @@ return {
 			[1]="active_skill_minion_attack_speed_+%_final"
 		}
 	},
-	[237]={
+	[256]={
 		[1]={
 			[1]={
 				limit={
@@ -5814,46 +6242,7 @@ return {
 			[1]="active_skill_never_freeze_shock_ignite"
 		}
 	},
-	[238]={
-		[1]={
-			[1]={
-				["gem_quality"]=true,
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="На {0}% больше скорости снаряда"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="На {0}% больше скорости снаряда"
-			},
-			[3]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="На {0}% меньше скорости снаряда"
-			}
-		},
-		stats={
-			[1]="active_skill_projectile_speed_+%_final"
-		}
-	},
-	[239]={
+	[257]={
 		[1]={
 			[1]={
 				limit={
@@ -5878,7 +6267,7 @@ return {
 			[1]="add_power_charge_on_critical_strike_%"
 		}
 	},
-	[240]={
+	[258]={
 		[1]={
 			[1]={
 				limit={
@@ -5894,7 +6283,7 @@ return {
 			[1]="add_power_charge_on_kill_%_chance"
 		}
 	},
-	[241]={
+	[259]={
 		[1]={
 			[1]={
 				limit={
@@ -5910,7 +6299,32 @@ return {
 			[1]="added_cold_damage_%_ward_cost"
 		}
 	},
-	[242]={
+	[260]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="{0:+d} заряд восстановления усиленных не мгновенных умений"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="{0:+d} заряда восстановления усиленных не мгновенных умений"
+			}
+		},
+		stats={
+			[1]="added_cooldown_count_if_not_instant"
+		}
+	},
+	[261]={
 		[1]={
 			[1]={
 				limit={
@@ -5939,7 +6353,7 @@ return {
 			[1]="added_damage_+%_final"
 		}
 	},
-	[243]={
+	[262]={
 		[1]={
 			[1]={
 				limit={
@@ -5955,7 +6369,53 @@ return {
 			[1]="added_physical_damage_%_ward_cost"
 		}
 	},
-	[244]={
+	[263]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="{0:+d} секунда к базовому таймеру потери комбо усиленными умениями"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=-1000,
+						[2]=-1000
+					}
+				},
+				text="{0:+d} секунда к базовому таймеру потери комбо усиленными умениями"
+			},
+			[3]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0:+d} секунд(-ы) к базовому таймеру потери комбо усиленными умениями"
+			}
+		},
+		stats={
+			[1]="additional_base_combo_stacks_decay_delay_ms"
+		}
+	},
+	[264]={
 		[1]={
 			[1]={
 				[1]={
@@ -5975,7 +6435,7 @@ return {
 			[1]="additional_base_critical_strike_chance"
 		}
 	},
-	[245]={
+	[265]={
 		[1]={
 			[1]={
 				limit={
@@ -5991,7 +6451,7 @@ return {
 			[1]="additional_chance_to_freeze_chilled_enemies_%"
 		}
 	},
-	[246]={
+	[266]={
 		[1]={
 			[1]={
 				limit={
@@ -6016,7 +6476,7 @@ return {
 			[1]="additional_combo_gain_chance_%"
 		}
 	},
-	[247]={
+	[267]={
 		[1]={
 			[1]={
 				[1]={
@@ -6036,7 +6496,7 @@ return {
 			[1]="additional_critical_strike_chance_permyriad_while_dead"
 		}
 	},
-	[248]={
+	[268]={
 		[1]={
 			[1]={
 				[1]={
@@ -6056,7 +6516,7 @@ return {
 			[1]="additional_critical_strike_chance_permyriad_while_affected_by_elusive"
 		}
 	},
-	[249]={
+	[269]={
 		[1]={
 			[1]={
 				limit={
@@ -6103,7 +6563,7 @@ return {
 			[1]="additional_projectiles_per_intensity"
 		}
 	},
-	[250]={
+	[270]={
 		[1]={
 			[1]={
 				limit={
@@ -6132,7 +6592,7 @@ return {
 			[1]="aftershock_area_of_effect_+%_final_from_support_dual_cascade_aftershocks"
 		}
 	},
-	[251]={
+	[271]={
 		[1]={
 			[1]={
 				limit={
@@ -6161,7 +6621,7 @@ return {
 			[1]="aftershock_area_of_effect_+%_final"
 		}
 	},
-	[252]={
+	[272]={
 		[1]={
 			[1]={
 				limit={
@@ -6190,7 +6650,7 @@ return {
 			[1]="aftershock_damage_+%_final_from_support_dual_cascade_aftershocks"
 		}
 	},
-	[253]={
+	[273]={
 		[1]={
 			[1]={
 				limit={
@@ -6206,7 +6666,7 @@ return {
 			[1]="aftershocks_create_jagged_ground"
 		}
 	},
-	[254]={
+	[274]={
 		[1]={
 			[1]={
 				limit={
@@ -6231,7 +6691,7 @@ return {
 			[1]="aggravate_bleeding_on_pin_chance_%"
 		}
 	},
-	[255]={
+	[275]={
 		[1]={
 			[1]={
 				limit={
@@ -6260,7 +6720,7 @@ return {
 			[1]="support_ailment_effect_+%_final_while_afflicted_by_relevant_ailment"
 		}
 	},
-	[256]={
+	[276]={
 		[1]={
 			[1]={
 				limit={
@@ -6289,7 +6749,7 @@ return {
 			[1]="ailment_effect_+%_while_afflicted_by_relevant_ailment"
 		}
 	},
-	[257]={
+	[277]={
 		[1]={
 			[1]={
 				limit={
@@ -6318,7 +6778,7 @@ return {
 			[1]="ailment_threshold_+%_while_channelling"
 		}
 	},
-	[258]={
+	[278]={
 		[1]={
 			[1]={
 				limit={
@@ -6334,7 +6794,7 @@ return {
 			[1]="all_damage_gained_as_cold_instead"
 		}
 	},
-	[259]={
+	[279]={
 		[1]={
 			[1]={
 				[1]={
@@ -6367,7 +6827,32 @@ return {
 			[1]="all_exposure_on_hit_for_duration_ms"
 		}
 	},
-	[260]={
+	[280]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями тотемы создают Купель злобы в радиусе {1} м\nСоюзники внутри Купелей злобы наносят атаками {0}% от урона в виде дополнительного урона от огня"
+			}
+		},
+		stats={
+			[1]="allies_in_font_of_anger_radius_non_skill_base_all_damage_%_to_gain_as_fire_with_attacks",
+			[2]="font_of_anger_radius"
+		}
+	},
+	[281]={
 		[1]={
 			[1]={
 				[1]={
@@ -6392,7 +6877,7 @@ return {
 			[2]="font_of_blood_radius"
 		}
 	},
-	[261]={
+	[282]={
 		[1]={
 			[1]={
 				[1]={
@@ -6417,7 +6902,7 @@ return {
 			[2]="font_of_mana_radius"
 		}
 	},
-	[262]={
+	[283]={
 		[1]={
 			[1]={
 				limit={
@@ -6433,7 +6918,7 @@ return {
 			[1]="always_shock_wet_enemies"
 		}
 	},
-	[263]={
+	[284]={
 		[1]={
 			[1]={
 				limit={
@@ -6462,7 +6947,7 @@ return {
 			[1]="ancestor_totem_buff_effect_+%"
 		}
 	},
-	[264]={
+	[285]={
 		[1]={
 			[1]={
 				limit={
@@ -6491,7 +6976,75 @@ return {
 			[1]="ancestor_totem_grants_owner_area_of_effect_+%_with_melee_skills"
 		}
 	},
-	[265]={
+	[286]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					},
+					[2]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Поглощение эффекта парирования усиленным умением подпитывает предками ваше следующее умение ударов или мощных ударов, но не чаще одного раза в секунду"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					},
+					[2]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Поглощение эффекта парирования усиленным умением подпитывает предками ваши следующие {0} умения ударов или мощных ударов, но не чаще одного раза в секунду"
+			},
+			[3]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглощение эффекта парирования усиленным умением подпитывает предками ваше следующее умение ударов или мощных ударов, но не чаще одного раза каждые {1} секунд(-ы)"
+			},
+			[4]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглощение эффекта парирования усиленным умением подпитывает предками ваши следующие {0} умения ударов или мощных ударов, но не чаще одного раза каждые {1} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="ancestral_advantage_ancestrally_boost_next_X_attacks_on_consuming_parried",
+			[2]="ancestral_advantage_cooldown_ms"
+		}
+	},
+	[287]={
 		[1]={
 			[1]={
 				limit={
@@ -6507,40 +7060,7 @@ return {
 			[1]="ancestral_aid_required_count_of_recent_blocks"
 		}
 	},
-	[266]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Усиленные умения усиливаются предками\nкаждые {0} секунд(-ы)"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения усиливаются предками\nкаждые {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="ancestral_call_spirit_strike_interval_ms"
-		}
-	},
-	[267]={
+	[288]={
 		[1]={
 			[1]={
 				limit={
@@ -6549,7 +7069,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Улучшенные предками мощные удары имеют {}% снижение порога оглушения врагов"
+				text="Подпитанные предками мощные удары имеют {}% снижение порога оглушения врагов"
 			},
 			[2]={
 				[1]={
@@ -6562,14 +7082,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Улучшенные предками мощные удары имеют {}% повышение порога оглушения врагов"
+				text="Подпитанные предками мощные удары имеют {}% повышение порога оглушения врагов"
 			}
 		},
 		stats={
 			[1]="ancestral_slam_stun_threshold_reduction_+%"
 		}
 	},
-	[268]={
+	[289]={
 		[1]={
 			[1]={
 				limit={
@@ -6585,7 +7105,7 @@ return {
 			[1]="apply_%_cold_exposure_for_4_seconds_on_chill"
 		}
 	},
-	[269]={
+	[290]={
 		[1]={
 			[1]={
 				limit={
@@ -6601,7 +7121,7 @@ return {
 			[1]="apply_%_cold_exposure_for_4_seconds_on_freeze"
 		}
 	},
-	[270]={
+	[291]={
 		[1]={
 			[1]={
 				limit={
@@ -6626,7 +7146,48 @@ return {
 			[1]="apply_X_incision_on_hit"
 		}
 	},
-	[271]={
+	[292]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения накладывают заряд критической уязвимости при нанесении удара по врагам с полным здоровьем"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают {0} заряда критической уязвимости при нанесении удара по врагам с полным здоровьем"
+			}
+		},
+		stats={
+			[1]="apply_X_stacks_of_critical_weakness_on_hit_vs_enemies_on_full_life"
+		}
+	},
+	[293]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают лёгкую мишень при отбрасывании\nСила накладываемой таким обралом лёгкой мишени равна {0}%"
+			}
+		},
+		stats={
+			[1]="apply_attack_projectile_weakness_%_on_knockback"
+		}
+	},
+	[294]={
 		[1]={
 			[1]={
 				limit={
@@ -6642,7 +7203,39 @@ return {
 			[1]="apply_attack_projectile_weakness_%_per_1m_knockback"
 		}
 	},
-	[272]={
+	[295]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует Обагренность кровью при убийстве истекающего кровью врага ударами усиленных умений"
+			}
+		},
+		stats={
+			[1]="apply_coated_in_blood_on_killing_a_bleeding_enemy"
+		}
+	},
+	[296]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения даруют испещренность песком, когда их удары убивают ослепленные цели"
+			}
+		},
+		stats={
+			[1]="apply_coated_in_sand_on_killing_a_blinded_enemy"
+		}
+	},
+	[297]={
 		[1]={
 			[1]={
 				[1]={
@@ -6675,7 +7268,7 @@ return {
 			[1]="apply_unaffected_by_pacifying_curses_for_x_ms_on_curse_expiry"
 		}
 	},
-	[273]={
+	[298]={
 		[1]={
 			[1]={
 				limit={
@@ -6704,7 +7297,7 @@ return {
 			[1]="area_damage_+%"
 		}
 	},
-	[274]={
+	[299]={
 		[1]={
 			[1]={
 				limit={
@@ -6713,7 +7306,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="{0}% увеличение области действия\nусиленных умений за каждое комбо"
+				text="{0}% увеличение области действия\nусиленных умений за каждое потраченное комбо"
 			},
 			[2]={
 				[1]={
@@ -6726,14 +7319,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="{0}% уменьшение области действия усиленных умений за каждое комбо"
+				text="{0}% уменьшение области действия усиленных умений за каждое потраченное комбо"
 			}
 		},
 		stats={
 			[1]="area_of_effect_+%_per_combo_stack"
 		}
 	},
-	[275]={
+	[300]={
 		[1]={
 			[1]={
 				limit={
@@ -6762,7 +7355,7 @@ return {
 			[1]="area_of_effect_+%_per_totem_in_radius_from_support_greatwood"
 		}
 	},
-	[276]={
+	[301]={
 		[1]={
 			[1]={
 				limit={
@@ -6778,7 +7371,7 @@ return {
 			[1]="armour_break_for_%_of_poison_damage_over_poison_duration"
 		}
 	},
-	[277]={
+	[302]={
 		[1]={
 			[1]={
 				limit={
@@ -6794,7 +7387,7 @@ return {
 			[1]="armour_break_physical_damage_%_dealt_as_armour_break"
 		}
 	},
-	[278]={
+	[303]={
 		[1]={
 			[1]={
 				limit={
@@ -6810,7 +7403,7 @@ return {
 			[1]="armour_break_physical_damage_%_dealt_as_armour_break_vs_parried_enemies"
 		}
 	},
-	[279]={
+	[304]={
 		[1]={
 			[1]={
 				limit={
@@ -6826,7 +7419,7 @@ return {
 			[1]="armour_+%_while_performing_action_per_250_ms_attack_time"
 		}
 	},
-	[280]={
+	[305]={
 		[1]={
 			[1]={
 				limit={
@@ -6847,7 +7440,7 @@ return {
 			[2]="attack_maximum_added_physical_damage_as_%_of_strength"
 		}
 	},
-	[281]={
+	[306]={
 		[1]={
 			[1]={
 				limit={
@@ -6876,7 +7469,7 @@ return {
 			[1]="attack_and_cast_speed_+%"
 		}
 	},
-	[282]={
+	[307]={
 		[1]={
 			[1]={
 				limit={
@@ -6905,7 +7498,7 @@ return {
 			[1]="attack_and_cast_speed_+%_during_onslaught"
 		}
 	},
-	[283]={
+	[308]={
 		[1]={
 			[1]={
 				limit={
@@ -6934,7 +7527,7 @@ return {
 			[1]="attack_critical_strike_chance_+%"
 		}
 	},
-	[284]={
+	[309]={
 		[1]={
 			[1]={
 				limit={
@@ -6950,7 +7543,7 @@ return {
 			[1]="attack_damage_+1%_per_X_armour"
 		}
 	},
-	[285]={
+	[310]={
 		[1]={
 			[1]={
 				limit={
@@ -6966,7 +7559,7 @@ return {
 			[1]="attack_damage_is_lucky_if_surrounded"
 		}
 	},
-	[286]={
+	[311]={
 		[1]={
 			[1]={
 				limit={
@@ -6995,7 +7588,7 @@ return {
 			[1]="attack_damage_+%"
 		}
 	},
-	[287]={
+	[312]={
 		[1]={
 			[1]={
 				limit={
@@ -7024,7 +7617,7 @@ return {
 			[1]="attack_damage_+%_per_1000_accuracy_rating"
 		}
 	},
-	[288]={
+	[313]={
 		[1]={
 			[1]={
 				limit={
@@ -7045,7 +7638,7 @@ return {
 			[2]="attack_maximum_added_physical_damage_per_10_rage"
 		}
 	},
-	[289]={
+	[314]={
 		[1]={
 			[1]={
 				limit={
@@ -7066,7 +7659,7 @@ return {
 			[2]="attack_maximum_added_physical_damage_with_at_least_10_rage"
 		}
 	},
-	[290]={
+	[315]={
 		[1]={
 			[1]={
 				limit={
@@ -7087,7 +7680,7 @@ return {
 			[2]="attack_maximum_added_physical_damage_with_weapons"
 		}
 	},
-	[291]={
+	[316]={
 		[1]={
 			[1]={
 				limit={
@@ -7116,7 +7709,7 @@ return {
 			[1]="attack_speed_+%"
 		}
 	},
-	[292]={
+	[317]={
 		[1]={
 			[1]={
 				limit={
@@ -7145,7 +7738,7 @@ return {
 			[1]="attack_speed_+%_when_on_low_life"
 		}
 	},
-	[293]={
+	[318]={
 		[1]={
 			[1]={
 				limit={
@@ -7174,32 +7767,7 @@ return {
 			[1]="attack_speed_+%_with_atleast_20_rage"
 		}
 	},
-	[294]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=99
-					}
-				},
-				text="Усиленные умения с {0}% шансом могут наложить Прокол на врагов при нанесении удара"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения всегда накладывают Прокол при нанесении удара по врагу"
-			}
-		},
-		stats={
-			[1]="attacks_impale_on_hit_%_chance"
-		}
-	},
-	[295]={
+	[319]={
 		[1]={
 			[1]={
 				limit={
@@ -7215,7 +7783,7 @@ return {
 			[1]="attacks_roll_crits_twice"
 		}
 	},
-	[296]={
+	[320]={
 		[1]={
 			[1]={
 				limit={
@@ -7240,7 +7808,7 @@ return {
 			[1]="avoid_interruption_while_using_this_skill_%"
 		}
 	},
-	[297]={
+	[321]={
 		[1]={
 			[1]={
 				limit={
@@ -7269,7 +7837,7 @@ return {
 			[1]="barrage_support_projectile_spread_+%"
 		}
 	},
-	[298]={
+	[322]={
 		[1]={
 			[1]={
 				limit={
@@ -7298,7 +7866,7 @@ return {
 			[1]="base_all_ailment_duration_+%"
 		}
 	},
-	[299]={
+	[323]={
 		[1]={
 			[1]={
 				limit={
@@ -7314,7 +7882,7 @@ return {
 			[1]="base_bleed_chance_is_poison_chance_instead"
 		}
 	},
-	[300]={
+	[324]={
 		[1]={
 			[1]={
 				limit={
@@ -7343,7 +7911,23 @@ return {
 			[1]="base_bleed_duration_+%"
 		}
 	},
-	[301]={
+	[325]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения не могут накладывать эффект парирован"
+			}
+		},
+		stats={
+			[1]="base_cannot_apply_parried"
+		}
+	},
+	[326]={
 		[1]={
 			[1]={
 				limit={
@@ -7372,7 +7956,7 @@ return {
 			[1]="base_cast_speed_+%"
 		}
 	},
-	[302]={
+	[327]={
 		[1]={
 			[1]={
 				limit={
@@ -7388,7 +7972,7 @@ return {
 			[1]="base_chance_to_destroy_corpse_on_kill_%_vs_ignited"
 		}
 	},
-	[303]={
+	[328]={
 		[1]={
 			[1]={
 				limit={
@@ -7435,7 +8019,7 @@ return {
 			[2]="always_freeze"
 		}
 	},
-	[304]={
+	[329]={
 		[1]={
 			[1]={
 				limit={
@@ -7451,32 +8035,7 @@ return {
 			[1]="base_chance_to_inflict_bleeding_%"
 		}
 	},
-	[305]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=99
-					}
-				},
-				text="Снаряды от усиленных умений с {0}% шансом могут пронзить врага"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]="#"
-					}
-				},
-				text="Снаряды от усиленных умений пронзают врага"
-			}
-		},
-		stats={
-			[1]="base_chance_to_pierce_%"
-		}
-	},
-	[306]={
+	[331]={
 		[1]={
 			[1]={
 				limit={
@@ -7501,7 +8060,7 @@ return {
 			[1]="base_chance_to_shock_%"
 		}
 	},
-	[307]={
+	[332]={
 		[1]={
 			[1]={
 				limit={
@@ -7517,40 +8076,7 @@ return {
 			[1]="base_chaos_damage_can_ignite"
 		}
 	},
-	[308]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Усиленные умения теряют комбо если они\nне генерируют комбо в течение {0} секунды"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения теряют комбо если они\nне генерируют комбо в течение {0} секунд"
-			}
-		},
-		stats={
-			[1]="base_combo_stacks_decay_delay_ms"
-		}
-	},
-	[309]={
+	[333]={
 		[1]={
 			[1]={
 				limit={
@@ -7566,7 +8092,7 @@ return {
 			[1]="base_consume_enemy_freeze_on_hit"
 		}
 	},
-	[310]={
+	[334]={
 		[1]={
 			[1]={
 				limit={
@@ -7582,7 +8108,7 @@ return {
 			[1]="base_consume_enemy_shock_on_hit"
 		}
 	},
-	[311]={
+	[335]={
 		[1]={
 			[1]={
 				[1]={
@@ -7602,7 +8128,7 @@ return {
 			[1]="base_cooldown_modifier_ms"
 		}
 	},
-	[312]={
+	[336]={
 		[1]={
 			[1]={
 				limit={
@@ -7631,7 +8157,7 @@ return {
 			[1]="base_cooldown_speed_+%"
 		}
 	},
-	[313]={
+	[337]={
 		[1]={
 			[1]={
 				limit={
@@ -7660,7 +8186,7 @@ return {
 			[1]="base_cooldown_speed_+%_final"
 		}
 	},
-	[314]={
+	[338]={
 		[1]={
 			[1]={
 				limit={
@@ -7689,7 +8215,7 @@ return {
 			[1]="base_curse_delay_+%"
 		}
 	},
-	[315]={
+	[339]={
 		[1]={
 			[1]={
 				limit={
@@ -7718,7 +8244,7 @@ return {
 			[1]="base_curse_duration_+%"
 		}
 	},
-	[316]={
+	[340]={
 		[1]={
 			[1]={
 				limit={
@@ -7747,7 +8273,7 @@ return {
 			[1]="base_damage_+%_while_an_ailment_on_you"
 		}
 	},
-	[317]={
+	[341]={
 		[1]={
 			[1]={
 				limit={
@@ -7763,7 +8289,7 @@ return {
 			[1]="base_deal_no_chaos_damage"
 		}
 	},
-	[318]={
+	[342]={
 		[1]={
 			[1]={
 				limit={
@@ -7792,7 +8318,7 @@ return {
 			[1]="base_debuff_slow_magnitude_+%"
 		}
 	},
-	[319]={
+	[343]={
 		[1]={
 			[1]={
 				limit={
@@ -7808,7 +8334,7 @@ return {
 			[1]="base_es_cost_%"
 		}
 	},
-	[320]={
+	[344]={
 		[1]={
 			[1]={
 				limit={
@@ -7824,7 +8350,23 @@ return {
 			[1]="base_global_chance_to_knockback_%"
 		}
 	},
-	[321]={
+	[345]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения гранат имеют лимит в {0}"
+			}
+		},
+		stats={
+			[1]="base_grenade_limit"
+		}
+	},
+	[346]={
 		[1]={
 			[1]={
 				limit={
@@ -7849,7 +8391,7 @@ return {
 			[1]="base_inflict_cold_exposure_on_hit_%_chance"
 		}
 	},
-	[322]={
+	[347]={
 		[1]={
 			[1]={
 				limit={
@@ -7874,7 +8416,7 @@ return {
 			[1]="base_inflict_fire_exposure_on_hit_%_chance"
 		}
 	},
-	[323]={
+	[348]={
 		[1]={
 			[1]={
 				limit={
@@ -7899,7 +8441,7 @@ return {
 			[1]="base_inflict_lightning_exposure_on_hit_%_chance"
 		}
 	},
-	[324]={
+	[349]={
 		[1]={
 			[1]={
 				limit={
@@ -7928,7 +8470,7 @@ return {
 			[1]="base_killed_monster_dropped_item_quantity_+%"
 		}
 	},
-	[325]={
+	[350]={
 		[1]={
 			[1]={
 				limit={
@@ -7957,7 +8499,7 @@ return {
 			[1]="base_killed_monster_dropped_item_rarity_+%"
 		}
 	},
-	[326]={
+	[351]={
 		[1]={
 			[1]={
 				limit={
@@ -7973,7 +8515,7 @@ return {
 			[1]="base_life_cost_%"
 		}
 	},
-	[327]={
+	[352]={
 		[1]={
 			[1]={
 				[1]={
@@ -7993,7 +8535,7 @@ return {
 			[1]="base_life_leech_from_physical_attack_damage_permyriad"
 		}
 	},
-	[328]={
+	[353]={
 		[1]={
 			[1]={
 				limit={
@@ -8022,7 +8564,7 @@ return {
 			[1]="base_life_reservation_efficiency_+%"
 		}
 	},
-	[329]={
+	[354]={
 		[1]={
 			[1]={
 				limit={
@@ -8051,7 +8593,7 @@ return {
 			[1]="base_life_reservation_+%"
 		}
 	},
-	[330]={
+	[355]={
 		[1]={
 			[1]={
 				limit={
@@ -8067,7 +8609,7 @@ return {
 			[1]="base_lightning_damage_can_electrocute"
 		}
 	},
-	[331]={
+	[356]={
 		[1]={
 			[1]={
 				limit={
@@ -8083,7 +8625,7 @@ return {
 			[1]="base_limit_+"
 		}
 	},
-	[332]={
+	[357]={
 		[1]={
 			[1]={
 				limit={
@@ -8099,7 +8641,7 @@ return {
 			[1]="base_mana_cost_%"
 		}
 	},
-	[333]={
+	[358]={
 		[1]={
 			[1]={
 				limit={
@@ -8128,7 +8670,23 @@ return {
 			[1]="base_mana_cost_efficiency_+%"
 		}
 	},
-	[334]={
+	[359]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют {0}% увеличение эффективности расхода маны,\nесли вы использовали флакон маны за последние 8 секунд"
+			}
+		},
+		stats={
+			[1]="base_mana_cost_efficiency_+%_if_used_mana_flask_in_past_8_seconds"
+		}
+	},
+	[360]={
 		[1]={
 			[1]={
 				[1]={
@@ -8148,7 +8706,7 @@ return {
 			[1]="base_mana_leech_from_physical_attack_damage_permyriad"
 		}
 	},
-	[335]={
+	[361]={
 		[1]={
 			[1]={
 				limit={
@@ -8177,52 +8735,7 @@ return {
 			[1]="base_mana_reservation_+%"
 		}
 	},
-	[336]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Максимум печатей для усиленных умений: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Максимум печатей для усиленных умений: {0}"
-			}
-		},
-		stats={
-			[1]="base_maximum_seals_for_skill"
-		}
-	},
-	[337]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Базовое время взрыва мины усиленных умений составляет {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="base_mine_detonation_time_ms"
-		}
-	},
-	[338]={
+	[362]={
 		[1]={
 			[1]={
 				limit={
@@ -8247,7 +8760,32 @@ return {
 			[1]="base_number_of_additional_fissures"
 		}
 	},
-	[339]={
+	[363]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения бросают дополнительную ловушку"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения бросают дополнительных ловушек: {0}"
+			}
+		},
+		stats={
+			[1]="base_number_of_additional_traps_to_attempt_to_throw"
+		}
+	},
+	[364]={
 		[1]={
 			[1]={
 				limit={
@@ -8272,7 +8810,7 @@ return {
 			[1]="base_number_of_runic_aftershocks_allowed"
 		}
 	},
-	[340]={
+	[365]={
 		[1]={
 			[1]={
 				limit={
@@ -8297,7 +8835,7 @@ return {
 			[1]="base_number_of_support_ghosts_allowed"
 		}
 	},
-	[341]={
+	[366]={
 		[1]={
 			[1]={
 				[1]={
@@ -8330,7 +8868,7 @@ return {
 			[1]="base_overkill_icy_vortex_duration_ms"
 		}
 	},
-	[342]={
+	[367]={
 		[1]={
 			[1]={
 				limit={
@@ -8346,7 +8884,7 @@ return {
 			[1]="base_poison_chance_is_bleed_chance_instead"
 		}
 	},
-	[343]={
+	[368]={
 		[1]={
 			[1]={
 				limit={
@@ -8375,7 +8913,7 @@ return {
 			[1]="base_poison_duration_+%"
 		}
 	},
-	[344]={
+	[369]={
 		[1]={
 			[1]={
 				limit={
@@ -8404,7 +8942,7 @@ return {
 			[1]="base_projectile_speed_+%"
 		}
 	},
-	[345]={
+	[370]={
 		[1]={
 			[1]={
 				[1]={
@@ -8437,7 +8975,7 @@ return {
 			[1]="base_remnant_duration_ms"
 		}
 	},
-	[346]={
+	[371]={
 		[1]={
 			[1]={
 				limit={
@@ -8466,7 +9004,7 @@ return {
 			[1]="base_reservation_efficiency_+%"
 		}
 	},
-	[347]={
+	[372]={
 		[1]={
 			[1]={
 				limit={
@@ -8495,7 +9033,7 @@ return {
 			[1]="base_reservation_+%"
 		}
 	},
-	[348]={
+	[373]={
 		[1]={
 			[1]={
 				limit={
@@ -8520,7 +9058,23 @@ return {
 			[1]="base_skill_cost_life_instead_of_mana_%"
 		}
 	},
-	[349]={
+	[374]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения расходуют {0}% маны в виде дополнительного расхода энергетического щита"
+			}
+		},
+		stats={
+			[1]="base_skill_gain_es_cost_%_of_mana_cost"
+		}
+	},
+	[375]={
 		[1]={
 			[1]={
 				limit={
@@ -8536,40 +9090,7 @@ return {
 			[1]="base_skill_no_reservation"
 		}
 	},
-	[350]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Усиленные умения получают [Seal|] печать каждую {0} секунду"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения получают [Seal|] печать каждые {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="base_skill_seal_gain_interval_ms"
-		}
-	},
-	[351]={
+	[376]={
 		[1]={
 			[1]={
 				limit={
@@ -8585,7 +9106,7 @@ return {
 			[1]="base_skill_ward_cost_as_%_of_life_and_mana_cost"
 		}
 	},
-	[352]={
+	[377]={
 		[1]={
 			[1]={
 				limit={
@@ -8614,7 +9135,7 @@ return {
 			[1]="base_spell_cooldown_speed_+%"
 		}
 	},
-	[353]={
+	[378]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -8653,7 +9174,7 @@ return {
 			[1]="base_spirit_reservation_efficiency_+%"
 		}
 	},
-	[354]={
+	[379]={
 		[1]={
 			[1]={
 				limit={
@@ -8682,7 +9203,7 @@ return {
 			[1]="base_stun_duration_+%"
 		}
 	},
-	[355]={
+	[380]={
 		[1]={
 			[1]={
 				limit={
@@ -8711,7 +9232,7 @@ return {
 			[1]="base_stun_threshold_reduction_+%"
 		}
 	},
-	[356]={
+	[381]={
 		[1]={
 			[1]={
 				limit={
@@ -8727,7 +9248,7 @@ return {
 			[1]="base_ward_cost_%"
 		}
 	},
-	[357]={
+	[382]={
 		[1]={
 			[1]={
 				limit={
@@ -8743,7 +9264,7 @@ return {
 			[1]="base_ward_cost_+"
 		}
 	},
-	[358]={
+	[383]={
 		[1]={
 			[1]={
 				limit={
@@ -8759,7 +9280,7 @@ return {
 			[1]="bleed_chance_%_vs_full_life_enemy"
 		}
 	},
-	[359]={
+	[384]={
 		[1]={
 			[1]={
 				limit={
@@ -8788,7 +9309,7 @@ return {
 			[1]="bleed_chance_+%_vs_full_life_enemy"
 		}
 	},
-	[360]={
+	[385]={
 		[1]={
 			[1]={
 				limit={
@@ -8805,7 +9326,7 @@ return {
 						[2]=0
 					}
 				},
-				text="Усиленные атаки не могут накладывать кровотечение"
+				text="Усиленные умения не могут накладывать кровотечение"
 			},
 			[2]={
 				limit={
@@ -8822,7 +9343,7 @@ return {
 						[2]=0
 					}
 				},
-				text="Усиленные атаки накладывают кровотечение"
+				text="Усиленные умения накладывают кровотечение"
 			},
 			[3]={
 				limit={
@@ -8839,7 +9360,7 @@ return {
 						[2]=0
 					}
 				},
-				text="Усиленные атаки накладывают кровотечение"
+				text="Усиленные умения накладывают кровотечение"
 			},
 			[4]={
 				limit={
@@ -8856,7 +9377,7 @@ return {
 						[2]=0
 					}
 				},
-				text="Усиленные атаки имеют {0}% шанс наложить кровотечение"
+				text="Усиленные умения с {0}% шансом могут наложить кровотечение"
 			}
 		},
 		stats={
@@ -8865,7 +9386,7 @@ return {
 			[3]="cannot_cause_bleeding"
 		}
 	},
-	[361]={
+	[386]={
 		[1]={
 			[1]={
 				limit={
@@ -8894,7 +9415,7 @@ return {
 			[1]="bleeding_monsters_attack_speed_+%"
 		}
 	},
-	[362]={
+	[387]={
 		[1]={
 			[1]={
 				limit={
@@ -8923,7 +9444,7 @@ return {
 			[1]="bleeding_monsters_movement_velocity_+%"
 		}
 	},
-	[363]={
+	[388]={
 		[1]={
 			[1]={
 				limit={
@@ -8952,7 +9473,23 @@ return {
 			[1]="blind_effect_+%"
 		}
 	},
-	[364]={
+	[389]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения ослепляют врагов с полным здоровьем при нанесении по ним удара"
+			}
+		},
+		stats={
+			[1]="blind_on_hit_vs_enemies_on_full_life"
+		}
+	},
+	[390]={
 		[1]={
 			[1]={
 				limit={
@@ -8981,7 +9518,7 @@ return {
 			[1]="blood_magic_skill_life_cost_+%_final"
 		}
 	},
-	[365]={
+	[391]={
 		[1]={
 			[1]={
 				limit={
@@ -8997,7 +9534,7 @@ return {
 			[1]="blood_price_gain_%_maximum_life_as_added_physical_damage_with_weapons_while_on_low_life"
 		}
 	},
-	[366]={
+	[392]={
 		[1]={
 			[1]={
 				limit={
@@ -9022,7 +9559,7 @@ return {
 			[1]="break_armour_equal_to_%_of_dexterity_vs_parried_enemies"
 		}
 	},
-	[367]={
+	[393]={
 		[1]={
 			[1]={
 				limit={
@@ -9051,7 +9588,7 @@ return {
 			[1]="burn_damage_+%"
 		}
 	},
-	[368]={
+	[394]={
 		[1]={
 			[1]={
 				limit={
@@ -9067,7 +9604,7 @@ return {
 			[1]="can_only_damage_low_life_enemies"
 		}
 	},
-	[369]={
+	[395]={
 		[1]={
 			[1]={
 				limit={
@@ -9083,7 +9620,7 @@ return {
 			[1]="cannot_break_armour"
 		}
 	},
-	[370]={
+	[396]={
 		[1]={
 			[1]={
 				limit={
@@ -9099,23 +9636,39 @@ return {
 			[1]="cannot_cause_stun_but_allow_stun_buildup"
 		}
 	},
-	[371]={
+	[397]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
-						[1]="#",
+						[1]=1,
 						[2]="#"
 					}
 				},
-				text="Усиленные умения не могут поглощать проколы"
+				text="Усиленные умения не могут поглощать насыщения холодом"
 			}
 		},
 		stats={
-			[1]="cannot_consume_impale"
+			[1]="cannot_consume_cold_infusions"
 		}
 	},
-	[372]={
+	[398]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения не могут поглощать насыщения огнем"
+			}
+		},
+		stats={
+			[1]="cannot_consume_fire_infusions"
+		}
+	},
+	[399]={
 		[1]={
 			[1]={
 				limit={
@@ -9131,7 +9684,23 @@ return {
 			[1]="cannot_consume_infusions"
 		}
 	},
-	[373]={
+	[400]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения не могут поглощать насыщения молнии"
+			}
+		},
+		stats={
+			[1]="cannot_consume_lightning_infusions"
+		}
+	},
+	[401]={
 		[1]={
 			[1]={
 				limit={
@@ -9147,7 +9716,7 @@ return {
 			[1]="cannot_consume_power_frenzy_endurance_charges"
 		}
 	},
-	[374]={
+	[402]={
 		[1]={
 			[1]={
 				limit={
@@ -9163,7 +9732,28 @@ return {
 			[1]="cannot_daze"
 		}
 	},
-	[375]={
+	[403]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=0,
+						[2]=0
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения не могут извлекать проколы"
+			}
+		},
+		stats={
+			[1]="cannot_impale",
+			[2]="cannot_extract_impale"
+		}
+	},
+	[404]={
 		[1]={
 			[1]={
 				limit={
@@ -9179,7 +9769,7 @@ return {
 			[1]="cannot_inflict_blind"
 		}
 	},
-	[376]={
+	[405]={
 		[1]={
 			[1]={
 				limit={
@@ -9195,7 +9785,7 @@ return {
 			[1]="cannot_inflict_maim"
 		}
 	},
-	[377]={
+	[406]={
 		[1]={
 			[1]={
 				limit={
@@ -9211,7 +9801,7 @@ return {
 			[1]="cannot_kill_enemies_with_hits"
 		}
 	},
-	[378]={
+	[407]={
 		[1]={
 			[1]={
 				limit={
@@ -9227,7 +9817,7 @@ return {
 			[1]="cannot_miss_against_full_life_enemies"
 		}
 	},
-	[379]={
+	[408]={
 		[1]={
 			[1]={
 				limit={
@@ -9243,7 +9833,7 @@ return {
 			[1]="cannot_pin"
 		}
 	},
-	[380]={
+	[409]={
 		[1]={
 			[1]={
 				limit={
@@ -9281,36 +9871,7 @@ return {
 			[2]="cascadeable_offering_support_offering_casted_spell_damage_+%_final"
 		}
 	},
-	[381]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% повышение скорости сотворения чар усиленными умениями за каждые отдельные чары, которые вы сотворяли за последние 8 секунд"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% снижение скорости сотворения чар усиленными умениями за каждые отдельные чары, которые вы сотворяли за последние 8 секунд"
-			}
-		},
-		stats={
-			[1]="cast_speed_+%_per_num_unique_spells_cast_in_last_8_seconds"
-		}
-	},
-	[382]={
+	[410]={
 		[1]={
 			[1]={
 				limit={
@@ -9339,7 +9900,7 @@ return {
 			[1]="cast_speed_+%_per_num_unique_spells_cast_recently"
 		}
 	},
-	[383]={
+	[411]={
 		[1]={
 			[1]={
 				limit={
@@ -9355,7 +9916,7 @@ return {
 			[1]="cast_speed_additive_modifiers_also_apply_to_projectile_speed_at_%_value"
 		}
 	},
-	[384]={
+	[412]={
 		[1]={
 			[1]={
 				limit={
@@ -9384,7 +9945,7 @@ return {
 			[1]="cast_when_damage_taken_trigger_threshold_+%"
 		}
 	},
-	[385]={
+	[413]={
 		[1]={
 			[1]={
 				limit={
@@ -9413,23 +9974,32 @@ return {
 			[1]="chaining_range_+%"
 		}
 	},
-	[386]={
+	[414]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
+						[2]=99
+					}
+				},
+				text="{0}% шанс получить заряд энергии при трате комбо усиленными умениями за каждое продленное комбо"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=100,
 						[2]="#"
 					}
 				},
-				text="{0}% к превосходящему шансу получить заряд энергии при продлении комбо усиленными умениями за каждое продленное комбо"
+				text="Дарует заряд энергии при трате комбо\nусиленными умениями"
 			}
 		},
 		stats={
-			[1]="chance_%_to_gain_power_charges_per_combo_spent"
+			[1]="chance_%_to_gain_a_power_charge_per_combo_spent"
 		}
 	},
-	[387]={
+	[415]={
 		[1]={
 			[1]={
 				limit={
@@ -9445,7 +10015,7 @@ return {
 			[1]="chance_for_coin_shower_on_kill_%"
 		}
 	},
-	[388]={
+	[416]={
 		[1]={
 			[1]={
 				limit={
@@ -9461,7 +10031,7 @@ return {
 			[1]="chance_for_exerted_attacks_to_not_reduce_count_%"
 		}
 	},
-	[389]={
+	[417]={
 		[1]={
 			[1]={
 				limit={
@@ -9486,7 +10056,7 @@ return {
 			[1]="chance_for_extra_damage_roll_%"
 		}
 	},
-	[390]={
+	[418]={
 		[1]={
 			[1]={
 				limit={
@@ -9502,7 +10072,7 @@ return {
 			[1]="chance_%_to_create_additional_remnant"
 		}
 	},
-	[391]={
+	[419]={
 		[1]={
 			[1]={
 				limit={
@@ -9527,7 +10097,32 @@ return {
 			[1]="chance_%_to_double_effect_of_removing_charges"
 		}
 	},
-	[392]={
+	[420]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=99
+					}
+				},
+				text="{0}% шанс получить свойство монстра Бездны на 20 секунд при добивании врага усиленными умениями\nТаким образом можно получить максимум 1 свойство монстра Бездны"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=100,
+						[2]="#"
+					}
+				},
+				text="Дарует свойство монстра Бездны на 20 секунд при добивании врага усиленными умениями\nТаким образом можно получить максимум 1 свойство монстра Бездны"
+			}
+		},
+		stats={
+			[1]="chance_%_to_gain_abyssal_modifier_for_20_sec_on_cull"
+		}
+	},
+	[421]={
 		[1]={
 			[1]={
 				limit={
@@ -9552,7 +10147,7 @@ return {
 			[1]="chance_%_to_gain_abyssal_modifier_on_minion_death"
 		}
 	},
-	[393]={
+	[422]={
 		[1]={
 			[1]={
 				limit={
@@ -9577,7 +10172,7 @@ return {
 			[1]="gain_archon_fire_when_you_ignite_enemy_chance_%"
 		}
 	},
-	[394]={
+	[423]={
 		[1]={
 			[1]={
 				limit={
@@ -9606,7 +10201,23 @@ return {
 			[1]="chance_to_aftershock_+%_per_250_ms_attack_time"
 		}
 	},
-	[395]={
+	[424]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Удары усиленных умений с {0}% шансом могут наложить 1 Клинок ветра"
+			}
+		},
+		stats={
+			[1]="chance_to_apply_wind_blade_on_hit_%"
+		}
+	},
+	[425]={
 		[1]={
 			[1]={
 				limit={
@@ -9622,7 +10233,7 @@ return {
 			[1]="chance_to_bleed_on_hit_%_vs_maimed"
 		}
 	},
-	[396]={
+	[426]={
 		[1]={
 			[1]={
 				limit={
@@ -9638,7 +10249,7 @@ return {
 			[1]="chance_to_chain_from_shocked_enemy_%"
 		}
 	},
-	[397]={
+	[427]={
 		[1]={
 			[1]={
 				limit={
@@ -9654,7 +10265,7 @@ return {
 			[1]="chance_to_double_stun_duration_%"
 		}
 	},
-	[398]={
+	[428]={
 		[1]={
 			[1]={
 				limit={
@@ -9670,7 +10281,7 @@ return {
 			[1]="chance_to_fork_extra_projectile_%"
 		}
 	},
-	[399]={
+	[429]={
 		[1]={
 			[1]={
 				limit={
@@ -9695,7 +10306,7 @@ return {
 			[1]="chance_to_fork_from_frozen_enemy_%"
 		}
 	},
-	[400]={
+	[430]={
 		[1]={
 			[1]={
 				limit={
@@ -9720,7 +10331,7 @@ return {
 			[1]="chance_to_fortify_on_melee_hit_+%"
 		}
 	},
-	[401]={
+	[431]={
 		[1]={
 			[1]={
 				limit={
@@ -9745,7 +10356,7 @@ return {
 			[1]="chance_to_gain_1_more_charge_%"
 		}
 	},
-	[402]={
+	[432]={
 		[1]={
 			[1]={
 				limit={
@@ -9770,7 +10381,7 @@ return {
 			[1]="chance_to_gain_1_more_random_charge_%"
 		}
 	},
-	[403]={
+	[433]={
 		[1]={
 			[1]={
 				limit={
@@ -9795,7 +10406,7 @@ return {
 			[1]="chance_to_gain_endurance_charge_on_armour_break_%"
 		}
 	},
-	[404]={
+	[434]={
 		[1]={
 			[1]={
 				limit={
@@ -9820,7 +10431,7 @@ return {
 			[1]="chance_to_gain_endurance_charge_on_heavy_stunning_non_unique_enemy_%"
 		}
 	},
-	[405]={
+	[435]={
 		[1]={
 			[1]={
 				limit={
@@ -9845,7 +10456,7 @@ return {
 			[1]="chance_to_gain_endurance_charge_on_perfect_timing_hit_%"
 		}
 	},
-	[406]={
+	[436]={
 		[1]={
 			[1]={
 				limit={
@@ -9870,7 +10481,7 @@ return {
 			[1]="chance_to_gain_frenzy_charge_on_killing_frozen_enemy_%"
 		}
 	},
-	[407]={
+	[437]={
 		[1]={
 			[1]={
 				limit={
@@ -9886,23 +10497,7 @@ return {
 			[1]="chance_to_ignore_hexproof_%"
 		}
 	},
-	[408]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс наложить дополнительный Прокол на прокалываемых ими врагов"
-			}
-		},
-		stats={
-			[1]="chance_to_inflict_additional_impale_%"
-		}
-	},
-	[409]={
+	[438]={
 		[1]={
 			[1]={
 				limit={
@@ -9927,7 +10522,7 @@ return {
 			[1]="chance_to_intimidate_on_hit_%"
 		}
 	},
-	[410]={
+	[439]={
 		[1]={
 			[1]={
 				limit={
@@ -9952,7 +10547,7 @@ return {
 			[1]="chance_to_load_a_bolt_on_killing_an_enemy_%"
 		}
 	},
-	[411]={
+	[440]={
 		[1]={
 			[1]={
 				limit={
@@ -9977,7 +10572,7 @@ return {
 			[1]="base_chance_to_not_consume_corpse_%"
 		}
 	},
-	[412]={
+	[441]={
 		[1]={
 			[1]={
 				limit={
@@ -9993,7 +10588,7 @@ return {
 			[1]="chance_to_not_consume_glory_%"
 		}
 	},
-	[413]={
+	[442]={
 		[1]={
 			[1]={
 				limit={
@@ -10018,23 +10613,7 @@ return {
 			[1]="chance_to_pierce_ignited_enemy_%"
 		}
 	},
-	[414]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс бросить дополнительную мину"
-			}
-		},
-		stats={
-			[1]="chance_to_place_an_additional_mine_%"
-		}
-	},
-	[415]={
+	[443]={
 		[1]={
 			[1]={
 				limit={
@@ -10059,7 +10638,7 @@ return {
 			[1]="chance_to_summon_support_ghost_on_hitting_rare_or_unique_%"
 		}
 	},
-	[416]={
+	[444]={
 		[1]={
 			[1]={
 				limit={
@@ -10084,23 +10663,7 @@ return {
 			[1]="chance_to_trigger_fiery_death_on_ignited_enemy_death_%"
 		}
 	},
-	[417]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Создает живую молнию при нанесении урона от молнии усиленными умениями"
-			}
-		},
-		stats={
-			[1]="supported_skill_triggers_living_lightning_on_dealing_lightning_damage"
-		}
-	},
-	[418]={
+	[445]={
 		[1]={
 			[1]={
 				limit={
@@ -10125,7 +10688,7 @@ return {
 			[1]="chance_to_unnerve_on_hit_%"
 		}
 	},
-	[419]={
+	[446]={
 		[1]={
 			[1]={
 				limit={
@@ -10154,7 +10717,7 @@ return {
 			[1]="channelled_skill_damage_+%"
 		}
 	},
-	[420]={
+	[447]={
 		[1]={
 			[1]={
 				limit={
@@ -10170,7 +10733,7 @@ return {
 			[1]="chaos_damage_%_dealt_as_armour_break"
 		}
 	},
-	[421]={
+	[448]={
 		[1]={
 			[1]={
 				limit={
@@ -10186,7 +10749,7 @@ return {
 			[1]="chaos_damage_can_freeze"
 		}
 	},
-	[422]={
+	[449]={
 		[1]={
 			[1]={
 				limit={
@@ -10215,7 +10778,7 @@ return {
 			[1]="chaos_damage_+%"
 		}
 	},
-	[423]={
+	[450]={
 		[1]={
 			[1]={
 				limit={
@@ -10231,7 +10794,7 @@ return {
 			[1]="charge_skip_consume_chance_%"
 		}
 	},
-	[424]={
+	[451]={
 		[1]={
 			[1]={
 				limit={
@@ -10260,7 +10823,7 @@ return {
 			[1]="chilled_ground_applies_%_freeze_multiplier_taken"
 		}
 	},
-	[425]={
+	[452]={
 		[1]={
 			[1]={
 				[1]={
@@ -10280,7 +10843,7 @@ return {
 			[1]="chilling_ice_create_chilled_ground_on_freeze_base_duration_ms"
 		}
 	},
-	[426]={
+	[453]={
 		[1]={
 			[1]={
 				limit={
@@ -10309,7 +10872,7 @@ return {
 			[1]="cold_ailment_effect_+%"
 		}
 	},
-	[427]={
+	[454]={
 		[1]={
 			[1]={
 				limit={
@@ -10325,7 +10888,7 @@ return {
 			[1]="cold_damage_can_impale"
 		}
 	},
-	[428]={
+	[455]={
 		[1]={
 			[1]={
 				limit={
@@ -10354,7 +10917,7 @@ return {
 			[1]="cold_damage_+%"
 		}
 	},
-	[429]={
+	[456]={
 		[1]={
 			[1]={
 				limit={
@@ -10383,7 +10946,7 @@ return {
 			[1]="combat_rush_effect_+%"
 		}
 	},
-	[430]={
+	[457]={
 		[1]={
 			[1]={
 				limit={
@@ -10412,7 +10975,7 @@ return {
 			[1]="combo_falloff_speed_+%"
 		}
 	},
-	[431]={
+	[458]={
 		[1]={
 			[1]={
 				limit={
@@ -10428,7 +10991,7 @@ return {
 			[1]="companions_are_gigantic"
 		}
 	},
-	[432]={
+	[459]={
 		[1]={
 			[1]={
 				limit={
@@ -10444,7 +11007,7 @@ return {
 			[1]="companion_evasion_rating_+_per_10_summoner_evasion_rating"
 		}
 	},
-	[433]={
+	[460]={
 		[1]={
 			[1]={
 				limit={
@@ -10460,23 +11023,7 @@ return {
 			[1]="companion_deflection_rating_+_per_10_summoner_deflection_rating"
 		}
 	},
-	[434]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0}% получаемого урона от ударов берется из здоровья усиленного компаньона вместо вас"
-			}
-		},
-		stats={
-			[1]="companion_takes_%_damage_before_you_from_support"
-		}
-	},
-	[435]={
+	[461]={
 		[1]={
 			[1]={
 				[1]={
@@ -10552,7 +11099,23 @@ return {
 			[2]="conditional_skill_additional_usages_duration_ms"
 		}
 	},
-	[436]={
+	[462]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения поглощают все оставшиеся поглощения заморозки у врагов, которых они поджигают"
+			}
+		},
+		stats={
+			[1]="consume_all_freeze_on_ignite"
+		}
+	},
+	[463]={
 		[1]={
 			[1]={
 				limit={
@@ -10568,32 +11131,7 @@ return {
 			[1]="consume_armour_break_to_trigger_battershout_explosion"
 		}
 	},
-	[437]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения поглощают кровотечение на врагах при нанесении удара, создавая {0} гемокристалл"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения поглощают кровотечение на врагах при нанесении удара, создавая {0} гемокристалла"
-			}
-		},
-		stats={
-			[1]="consume_bleed_to_create_X_haemocrystals"
-		}
-	},
-	[438]={
+	[464]={
 		[1]={
 			[1]={
 				limit={
@@ -10609,7 +11147,7 @@ return {
 			[1]="consume_endurance_charges_on_use_to_recover_%_maximum_life_per_charge"
 		}
 	},
-	[439]={
+	[465]={
 		[1]={
 			[1]={
 				limit={
@@ -10625,7 +11163,7 @@ return {
 			[1]="consume_enemy_daze_to_always_hit"
 		}
 	},
-	[440]={
+	[466]={
 		[1]={
 			[1]={
 				limit={
@@ -10641,7 +11179,7 @@ return {
 			[1]="consume_enemy_freeze_to_guarantee_crit"
 		}
 	},
-	[441]={
+	[467]={
 		[1]={
 			[1]={
 				limit={
@@ -10657,7 +11195,23 @@ return {
 			[1]="consume_enemy_freeze_to_trigger_morrigan_ward"
 		}
 	},
-	[442]={
+	[469]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения поглощают заморозку на врагах и накладывают оскверненную кровь в размере {0}% от нанесенного урона"
+			}
+		},
+		stats={
+			[1]="consume_freeze_on_hit_to_inflict_corrupted_blood_%_damage_dealt"
+		}
+	},
+	[470]={
 		[1]={
 			[1]={
 				limit={
@@ -10673,7 +11227,7 @@ return {
 			[1]="consume_ignite_freeze_shock_on_hit_to_trigger_elemental_discharge"
 		}
 	},
-	[443]={
+	[471]={
 		[1]={
 			[1]={
 				limit={
@@ -10689,7 +11243,7 @@ return {
 			[1]="consume_ignite_on_hit"
 		}
 	},
-	[444]={
+	[472]={
 		[1]={
 			[1]={
 				limit={
@@ -10714,7 +11268,7 @@ return {
 			[1]="consume_maim_on_hit_to_break_%_armour"
 		}
 	},
-	[445]={
+	[473]={
 		[1]={
 			[1]={
 				limit={
@@ -10723,7 +11277,7 @@ return {
 						[2]=1
 					}
 				},
-				text="Усиленные умения поглощают Неустойчивость при нанесении удара для создания заряда ярости"
+				text="Усиленные умения поглощают эффект парирован при нанесении удара для создания заряда ярости"
 			},
 			[2]={
 				limit={
@@ -10732,14 +11286,90 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения поглощают Неустойчивость при нанесении удара для создания {0} зарядов ярости"
+				text="Усиленные умения поглощают эффект парирован при нанесении удара для создания {0} зарядов ярости"
 			}
 		},
 		stats={
 			[1]="consume_parry_debuff_on_hit_to_gain_X_frenzy_charges"
 		}
 	},
-	[446]={
+	[474]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					},
+					[2]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="При нанесении удара по врагу, когда в радиусе {0} м есть как минимум {1}\nне находящийся в Шоковом разрыве шокированный или наэдектризованный враг, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание подходящего умения Шокового разрыва"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					},
+					[2]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="При нанесении удара по врагу, когда в радиусе {0} м есть как минимум {1}\nне находящихся в Шоковом разрыве шокированных или наэдектризованных врага, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание подходящего умения Шокового разрыва"
+			},
+			[3]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="При нанесении удара по врагу, когда в радиусе {0} м есть как минимум {1}\nне находящийся в Шоковом разрыве шокированный или наэдектризованный враг, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание подходящего умения Шокового разрыва"
+			},
+			[4]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					},
+					[2]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="При нанесении удара по врагу, когда в радиусе {0} м есть как минимум {1}\nне находящихся в Шоковом разрыве шокированных или наэдектризованных врага, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание подходящего умения Шокового разрыва"
+			}
+		},
+		stats={
+			[1]="try_consuming_shock_or_electrocute_to_trigger_shocking_rift_in_radius_on_hit",
+			[2]="consume_shock_or_electrocute_of_X_enemies_to_trigger_shocking_rift"
+		}
+	},
+	[475]={
 		[1]={
 			[1]={
 				limit={
@@ -10748,7 +11378,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="{0}% повышение скорости перезарядки умений, если используется, пока рядом с вами находится уникальный враг"
+				text="{0}% повышение скорости перезарядки умений, если используется, пока в вашем присутствии находится уникальный враг"
 			},
 			[2]={
 				limit={
@@ -10757,14 +11387,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="{0}% снижение скорости перезарядки умений, если используется, пока рядом с вами находится уникальный враг"
+				text="{0}% снижение скорости перезарядки умений, если используется, пока в вашем присутствии находится уникальный враг"
 			}
 		},
 		stats={
 			[1]="cooldown_recovery_rate_+%_when_a_unique_enemy_in_your_presence"
 		}
 	},
-	[447]={
+	[476]={
 		[1]={
 			[1]={
 				limit={
@@ -10789,7 +11419,7 @@ return {
 			[1]="create_X_briar_thorns_on_slam"
 		}
 	},
-	[448]={
+	[477]={
 		[1]={
 			[1]={
 				[1]={
@@ -10840,7 +11470,7 @@ return {
 			[3]="rip_support_buff_base_duration"
 		}
 	},
-	[450]={
+	[479]={
 		[1]={
 			[1]={
 				limit={
@@ -10865,7 +11495,7 @@ return {
 			[1]="create_verisium_remmant_on_kill_enemy_%"
 		}
 	},
-	[451]={
+	[480]={
 		[1]={
 			[1]={
 				limit={
@@ -10894,7 +11524,7 @@ return {
 			[1]="critical_hit_damaging_ailment_effect_+%"
 		}
 	},
-	[452]={
+	[481]={
 		[1]={
 			[1]={
 				limit={
@@ -10910,7 +11540,7 @@ return {
 			[1]="critical_strike_chance_+%_per_5_rage"
 		}
 	},
-	[453]={
+	[482]={
 		[1]={
 			[1]={
 				limit={
@@ -10939,7 +11569,7 @@ return {
 			[1]="critical_strike_chance_+%_vs_blinded_enemies"
 		}
 	},
-	[454]={
+	[483]={
 		[1]={
 			[1]={
 				limit={
@@ -10968,7 +11598,7 @@ return {
 			[1]="critical_strike_chance_+%_vs_immobilised_enemies"
 		}
 	},
-	[455]={
+	[484]={
 		[1]={
 			[1]={
 				limit={
@@ -10984,7 +11614,7 @@ return {
 			[1]="crossbow_attack_%_chance_to_not_consume_ammo"
 		}
 	},
-	[456]={
+	[485]={
 		[1]={
 			[1]={
 				limit={
@@ -11009,7 +11639,7 @@ return {
 			[1]="crossbow_load_x_bolts_on_dodge"
 		}
 	},
-	[457]={
+	[486]={
 		[1]={
 			[1]={
 				limit={
@@ -11025,7 +11655,7 @@ return {
 			[1]="crossbow_reload_on_heavy_stun"
 		}
 	},
-	[458]={
+	[487]={
 		[1]={
 			[1]={
 				limit={
@@ -11054,7 +11684,7 @@ return {
 			[1]="cruelty_effect_+%"
 		}
 	},
-	[459]={
+	[488]={
 		[1]={
 			[1]={
 				limit={
@@ -11079,7 +11709,7 @@ return {
 			[1]="crush_for_2_seconds_on_hit_%_chance"
 		}
 	},
-	[460]={
+	[489]={
 		[1]={
 			[1]={
 				limit={
@@ -11095,7 +11725,7 @@ return {
 			[1]="crushing_blow_vs_ignited_and_fully_armour_broken"
 		}
 	},
-	[461]={
+	[490]={
 		[1]={
 			[1]={
 				limit={
@@ -11111,7 +11741,23 @@ return {
 			[1]="cull_frozen_enemies_on_hit"
 		}
 	},
-	[462]={
+	[491]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения добивают редких или уникальных врагов"
+			}
+		},
+		stats={
+			[1]="culling_strike_vs_rare_or_unique_enemy"
+		}
+	},
+	[492]={
 		[1]={
 			[1]={
 				limit={
@@ -11127,7 +11773,7 @@ return {
 			[1]="curse_apply_as_curse_zone"
 		}
 	},
-	[463]={
+	[493]={
 		[1]={
 			[1]={
 				limit={
@@ -11156,7 +11802,7 @@ return {
 			[1]="curse_area_of_effect_+%"
 		}
 	},
-	[464]={
+	[494]={
 		[1]={
 			[1]={
 				limit={
@@ -11172,7 +11818,7 @@ return {
 			[1]="curse_ignores_curse_limit"
 		}
 	},
-	[465]={
+	[495]={
 		[1]={
 			[1]={
 				limit={
@@ -11188,7 +11834,23 @@ return {
 			[1]="curse_triggers_decaying_hex"
 		}
 	},
-	[466]={
+	[496]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание Изнуряющих мучений на каждом проклятом враге"
+			}
+		},
+		stats={
+			[1]="curse_triggers_wasting_hex"
+		}
+	},
+	[497]={
 		[1]={
 			[1]={
 				limit={
@@ -11204,7 +11866,7 @@ return {
 			[1]="curse_zones_are_hazards"
 		}
 	},
-	[467]={
+	[498]={
 		[1]={
 			[1]={
 				limit={
@@ -11220,7 +11882,7 @@ return {
 			[1]="curses_reflected_to_self"
 		}
 	},
-	[468]={
+	[499]={
 		[1]={
 			[1]={
 				limit={
@@ -11249,7 +11911,7 @@ return {
 			[1]="damage_+%_final_per_totem_in_radius_from_support_greatwood"
 		}
 	},
-	[469]={
+	[500]={
 		[1]={
 			[1]={
 				limit={
@@ -11278,7 +11940,7 @@ return {
 			[1]="damage_over_time_+%"
 		}
 	},
-	[470]={
+	[501]={
 		[1]={
 			[1]={
 				limit={
@@ -11307,7 +11969,7 @@ return {
 			[1]="damage_+%"
 		}
 	},
-	[471]={
+	[502]={
 		[1]={
 			[1]={
 				limit={
@@ -11336,7 +11998,7 @@ return {
 			[1]="damage_+%_for_non_minions"
 		}
 	},
-	[472]={
+	[503]={
 		[1]={
 			[1]={
 				limit={
@@ -11365,7 +12027,7 @@ return {
 			[1]="damage_+%_if_lost_endurance_charge_in_past_8_seconds"
 		}
 	},
-	[473]={
+	[504]={
 		[1]={
 			[1]={
 				limit={
@@ -11394,7 +12056,7 @@ return {
 			[1]="damage_+%_per_200_mana_spent_recently"
 		}
 	},
-	[474]={
+	[505]={
 		[1]={
 			[1]={
 				limit={
@@ -11423,7 +12085,7 @@ return {
 			[1]="damage_+%_per_endurance_charge"
 		}
 	},
-	[475]={
+	[506]={
 		[1]={
 			[1]={
 				limit={
@@ -11452,7 +12114,7 @@ return {
 			[1]="damage_+%_per_frenzy_charge"
 		}
 	},
-	[476]={
+	[507]={
 		[1]={
 			[1]={
 				limit={
@@ -11481,7 +12143,7 @@ return {
 			[1]="damage_+%_per_power_charge"
 		}
 	},
-	[477]={
+	[508]={
 		[1]={
 			[1]={
 				limit={
@@ -11510,7 +12172,7 @@ return {
 			[1]="damage_+%_vs_enemies_on_full_life"
 		}
 	},
-	[478]={
+	[509]={
 		[1]={
 			[1]={
 				limit={
@@ -11539,7 +12201,7 @@ return {
 			[1]="damage_+%_vs_enemies_per_freeze_shock_ignite"
 		}
 	},
-	[479]={
+	[510]={
 		[1]={
 			[1]={
 				limit={
@@ -11568,7 +12230,7 @@ return {
 			[1]="damage_+%_vs_frozen_enemies"
 		}
 	},
-	[480]={
+	[511]={
 		[1]={
 			[1]={
 				limit={
@@ -11597,7 +12259,7 @@ return {
 			[1]="damage_+%_on_full_energy_shield"
 		}
 	},
-	[481]={
+	[512]={
 		[1]={
 			[1]={
 				limit={
@@ -11626,7 +12288,7 @@ return {
 			[1]="damage_+%_when_on_full_life"
 		}
 	},
-	[482]={
+	[513]={
 		[1]={
 			[1]={
 				limit={
@@ -11655,7 +12317,7 @@ return {
 			[1]="damage_+%_when_on_low_life"
 		}
 	},
-	[483]={
+	[514]={
 		[1]={
 			[1]={
 				limit={
@@ -11684,7 +12346,7 @@ return {
 			[1]="damage_+%_while_an_ailment_on_you"
 		}
 	},
-	[484]={
+	[515]={
 		[1]={
 			[1]={
 				limit={
@@ -11713,7 +12375,7 @@ return {
 			[1]="damage_+%_while_life_leeching"
 		}
 	},
-	[485]={
+	[516]={
 		[1]={
 			[1]={
 				limit={
@@ -11742,7 +12404,7 @@ return {
 			[1]="damage_+%_while_mana_leeching"
 		}
 	},
-	[486]={
+	[517]={
 		[1]={
 			[1]={
 				limit={
@@ -11758,7 +12420,7 @@ return {
 			[1]="damage_taken_%_recouped_as_life_while_performing_attack_per_250_ms_attack_time"
 		}
 	},
-	[487]={
+	[518]={
 		[1]={
 			[1]={
 				limit={
@@ -11774,7 +12436,7 @@ return {
 			[1]="damage_taken_%_recouped_as_mana_while_performing_spell_per_250_ms_cast_time"
 		}
 	},
-	[488]={
+	[519]={
 		[1]={
 			[1]={
 				limit={
@@ -11803,7 +12465,7 @@ return {
 			[1]="damage_vs_cursed_enemies_per_enemy_curse_+%"
 		}
 	},
-	[489]={
+	[520]={
 		[1]={
 			[1]={
 				limit={
@@ -11819,7 +12481,7 @@ return {
 			[1]="damage_vs_enemies_on_low_life_+%"
 		}
 	},
-	[490]={
+	[521]={
 		[1]={
 			[1]={
 				limit={
@@ -11835,7 +12497,7 @@ return {
 			[1]="damaging_ailments_deal_damage_+%_faster"
 		}
 	},
-	[491]={
+	[522]={
 		[1]={
 			[1]={
 				limit={
@@ -11851,7 +12513,7 @@ return {
 			[1]="dangerous_resolve_attack_damage_+1%_final_per_X_armour"
 		}
 	},
-	[492]={
+	[523]={
 		[1]={
 			[1]={
 				[1]={
@@ -11884,7 +12546,7 @@ return {
 			[1]="dangerous_resolve_explosion_cooldown_ms"
 		}
 	},
-	[493]={
+	[524]={
 		[1]={
 			[1]={
 				[1]={
@@ -11917,7 +12579,7 @@ return {
 			[1]="dangerous_resolve_stack_duration_ms"
 		}
 	},
-	[494]={
+	[525]={
 		[1]={
 			[1]={
 				limit={
@@ -11933,7 +12595,7 @@ return {
 			[1]="daze_on_hit_vs_enemies_at_full_life"
 		}
 	},
-	[495]={
+	[526]={
 		[1]={
 			[1]={
 				[1]={
@@ -11966,7 +12628,7 @@ return {
 			[1]="daze_self_on_critical_hit_for_X_ms"
 		}
 	},
-	[496]={
+	[527]={
 		[1]={
 			[1]={
 				limit={
@@ -11982,7 +12644,7 @@ return {
 			[1]="deal_chaos_damage_per_second_for_10_seconds_on_hit"
 		}
 	},
-	[497]={
+	[528]={
 		[1]={
 			[1]={
 				limit={
@@ -11998,7 +12660,7 @@ return {
 			[1]="deal_no_elemental_damage"
 		}
 	},
-	[498]={
+	[529]={
 		[1]={
 			[1]={
 				limit={
@@ -12023,7 +12685,7 @@ return {
 			[1]="deal_thorns_damage_on_hit_for_X_hits_after_thorns_trigger"
 		}
 	},
-	[499]={
+	[530]={
 		[1]={
 			[1]={
 				limit={
@@ -12048,7 +12710,7 @@ return {
 			[1]="deal_thorns_damage_twice_on_hit_for_X_hits_after_thorns_trigger"
 		}
 	},
-	[500]={
+	[531]={
 		[1]={
 			[1]={
 				limit={
@@ -12077,7 +12739,7 @@ return {
 			[1]="deathmark_minion_damage_+%_final"
 		}
 	},
-	[501]={
+	[532]={
 		[1]={
 			[1]={
 				limit={
@@ -12106,7 +12768,7 @@ return {
 			[1]="difficulty_of_meeting_conditional_requirement_+%"
 		}
 	},
-	[502]={
+	[533]={
 		[1]={
 			[1]={
 				[1]={
@@ -12126,7 +12788,7 @@ return {
 			[1]="display_base_intensity_loss"
 		}
 	},
-	[503]={
+	[534]={
 		[1]={
 			[1]={
 				limit={
@@ -12164,7 +12826,7 @@ return {
 			[1]="distance_scaled_accuracy_rating_penalty_+%"
 		}
 	},
-	[504]={
+	[535]={
 		[1]={
 			[1]={
 				[1]={
@@ -12206,7 +12868,7 @@ return {
 			[2]="max_toads_per_doedre_cursed_ground"
 		}
 	},
-	[505]={
+	[536]={
 		[1]={
 			[1]={
 				limit={
@@ -12222,7 +12884,7 @@ return {
 			[1]="dot_multiplier_+"
 		}
 	},
-	[506]={
+	[537]={
 		[1]={
 			[1]={
 				limit={
@@ -12238,7 +12900,7 @@ return {
 			[1]="double_ancestral_boost_effect"
 		}
 	},
-	[507]={
+	[538]={
 		[1]={
 			[1]={
 				limit={
@@ -12267,7 +12929,7 @@ return {
 			[1]="echoed_spell_area_of_effect_+%"
 		}
 	},
-	[508]={
+	[539]={
 		[1]={
 			[1]={
 				limit={
@@ -12283,7 +12945,7 @@ return {
 			[1]="elemental_damage_cannot_be_reflected"
 		}
 	},
-	[509]={
+	[540]={
 		[1]={
 			[1]={
 				limit={
@@ -12312,7 +12974,7 @@ return {
 			[1]="elemental_damage_+%"
 		}
 	},
-	[510]={
+	[541]={
 		[1]={
 			[1]={
 				limit={
@@ -12341,7 +13003,40 @@ return {
 			[1]="elusive_effect_+%"
 		}
 	},
-	[511]={
+	[543]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=10,
+						[2]=10
+					}
+				},
+				text="Выпущенные усиленными умениями снаряды не могут столкнуться с целями пока они не пройдут как минимум {0} м"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Выпущенные усиленными умениями снаряды не могут столкнуться с целями пока они не пройдут как минимум {0} м"
+			}
+		},
+		stats={
+			[1]="enemies_within_x_units_avoid_your_projectiles"
+		}
+	},
+	[544]={
 		[1]={
 			[1]={
 				limit={
@@ -12374,7 +13069,7 @@ return {
 			[1]="enemies_you_shock_movement_speed_+%"
 		}
 	},
-	[512]={
+	[545]={
 		[1]={
 			[1]={
 				limit={
@@ -12403,7 +13098,7 @@ return {
 			[1]="enemies_you_shock_take_%_increased_physical_damage"
 		}
 	},
-	[513]={
+	[546]={
 		[1]={
 			[1]={
 				limit={
@@ -12419,7 +13114,7 @@ return {
 			[1]="support_seraphs_heart_enemy_hits_%_chance_to_treat_all_resistances_as_90%"
 		}
 	},
-	[514]={
+	[547]={
 		[1]={
 			[1]={
 				limit={
@@ -12435,7 +13130,7 @@ return {
 			[1]="enemy_phys_reduction_%_penalty_vs_hit"
 		}
 	},
-	[515]={
+	[548]={
 		[1]={
 			[1]={
 				limit={
@@ -12464,7 +13159,40 @@ return {
 			[1]="energy_generated_+%"
 		}
 	},
-	[516]={
+	[549]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Длительность обороны - {0} секунда"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность обороны - {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="entering_readied_stance_guard_duration_X_ms"
+		}
+	},
+	[550]={
 		[1]={
 			[1]={
 				limit={
@@ -12480,7 +13208,7 @@ return {
 			[1]="evasion_+%_while_performing_action_per_250_ms_attack_time"
 		}
 	},
-	[517]={
+	[551]={
 		[1]={
 			[1]={
 				limit={
@@ -12496,7 +13224,7 @@ return {
 			[1]="explode_on_low_life_%_maximum_life_to_deal"
 		}
 	},
-	[518]={
+	[552]={
 		[1]={
 			[1]={
 				limit={
@@ -12538,7 +13266,32 @@ return {
 			[1]="exposure_effect_+%"
 		}
 	},
-	[519]={
+	[553]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения извлекают {0} дополнительный Прокол при нанесении удара"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]=1
+					}
+				},
+				text="Усиленные умения извлекают {0} дополнительных Прокола при нанесении удара"
+			}
+		},
+		stats={
+			[1]="extract_up_to_X_additional_impale_stacks_on_hit"
+		}
+	},
+	[554]={
 		[1]={
 			[1]={
 				limit={
@@ -12554,7 +13307,7 @@ return {
 			[1]="faster_bleed_%"
 		}
 	},
-	[520]={
+	[555]={
 		[1]={
 			[1]={
 				limit={
@@ -12583,7 +13336,7 @@ return {
 			[1]="faster_burn_%"
 		}
 	},
-	[521]={
+	[556]={
 		[1]={
 			[1]={
 				limit={
@@ -12599,7 +13352,7 @@ return {
 			[1]="faster_poison_%"
 		}
 	},
-	[522]={
+	[557]={
 		[1]={
 			[1]={
 				limit={
@@ -12615,7 +13368,7 @@ return {
 			[1]="faster_poison_%_per_current_rage"
 		}
 	},
-	[523]={
+	[558]={
 		[1]={
 			[1]={
 				limit={
@@ -12644,7 +13397,7 @@ return {
 			[1]="feeding_frenzy_minion_damage_+%_final"
 		}
 	},
-	[524]={
+	[559]={
 		[1]={
 			[1]={
 				limit={
@@ -12673,7 +13426,23 @@ return {
 			[1]="feeding_frenzy_minion_damage_taken_+%_final"
 		}
 	},
-	[525]={
+	[560]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Завершающие удары усиленных умений разрушают {0} брони при нанесении удара"
+			}
+		},
+		stats={
+			[1]="final_strike_apply_X_armour_break_on_hit"
+		}
+	},
+	[561]={
 		[1]={
 			[1]={
 				limit={
@@ -12689,23 +13458,7 @@ return {
 			[1]="final_strike_attack_damage_%_dealt_as_armour_break"
 		}
 	},
-	[526]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Завершающий удар усиленного умения усиливается предками"
-			}
-		},
-		stats={
-			[1]="final_strike_is_ancestrally_boosted"
-		}
-	},
-	[527]={
+	[562]={
 		[1]={
 			[1]={
 				limit={
@@ -12734,7 +13487,7 @@ return {
 			[1]="fire_damage_+%"
 		}
 	},
-	[528]={
+	[563]={
 		[1]={
 			[1]={
 				limit={
@@ -12750,7 +13503,7 @@ return {
 			[1]="fire_dot_multiplier_+"
 		}
 	},
-	[529]={
+	[564]={
 		[1]={
 			[1]={
 				[1]={
@@ -12770,7 +13523,7 @@ return {
 			[1]="firestorm_drop_burning_ground_duration_ms"
 		}
 	},
-	[530]={
+	[565]={
 		[1]={
 			[1]={
 				limit={
@@ -12786,7 +13539,44 @@ return {
 			[1]="flame_pillar_support_maximum_pillars_per_skill_use"
 		}
 	},
-	[531]={
+	[566]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Снаряды от усиленных умений наносят от {0} до {1} дополнительного урона от огня, если они пронзают подожженного врага"
+			}
+		},
+		stats={
+			[1]="flamepierce_minimum_added_fire_damage_if_pierced_ignited_enemy",
+			[2]="flamepierce_maximum_added_fire_damage_if_pierced_ignited_enemy"
+		}
+	},
+	[567]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Снаряды от усиленных умений пронзают подожженых врагов еще раз"
+			}
+		},
+		stats={
+			[1]="flamepierce_pierce_one_ignited_enemy"
+		}
+	},
+	[568]={
 		[1]={
 			[1]={
 				limit={
@@ -12815,7 +13605,7 @@ return {
 			[1]="fortify_duration_+%"
 		}
 	},
-	[532]={
+	[569]={
 		[1]={
 			[1]={
 				limit={
@@ -12831,7 +13621,7 @@ return {
 			[1]="freeze_applies_%_physical_damage_taken_as_armour_break"
 		}
 	},
-	[533]={
+	[570]={
 		[1]={
 			[1]={
 				limit={
@@ -12847,7 +13637,7 @@ return {
 			[1]="freeze_applies_cold_resistance_+"
 		}
 	},
-	[534]={
+	[571]={
 		[1]={
 			[1]={
 				limit={
@@ -12876,7 +13666,7 @@ return {
 			[1]="freeze_duration_ms_+"
 		}
 	},
-	[535]={
+	[572]={
 		[1]={
 			[1]={
 				limit={
@@ -12905,7 +13695,44 @@ return {
 			[1]="freeze_duration_+%"
 		}
 	},
-	[536]={
+	[573]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Снаряды от усиленных умений разветвляются при нанесении удара по замороженному врагу"
+			}
+		},
+		stats={
+			[1]="freezefork_fork_once_on_hitting_frozen_enemy"
+		}
+	},
+	[574]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Снаряды от усиленных умений наносят от {0} до {1} дополнительного урона от холода после разветвления"
+			}
+		},
+		stats={
+			[1]="freezefork_minimum_added_cold_damage_if_forked_from_frozen_enemy",
+			[2]="freezefork_maximum_added_cold_damage_if_forked_from_frozen_enemy"
+		}
+	},
+	[575]={
 		[1]={
 			[1]={
 				[1]={
@@ -12925,7 +13752,7 @@ return {
 			[1]="base_freezing_enemy_chills_enemies_in_radius"
 		}
 	},
-	[537]={
+	[576]={
 		[1]={
 			[1]={
 				limit={
@@ -12941,7 +13768,7 @@ return {
 			[1]="from_quality_brand_activation_rate_+%_final_if_75%_attached_duration_expired"
 		}
 	},
-	[538]={
+	[577]={
 		[1]={
 			[1]={
 				limit={
@@ -12970,7 +13797,7 @@ return {
 			[1]="frost_bomb_damage_+%_final_per_100ms_duration"
 		}
 	},
-	[539]={
+	[578]={
 		[1]={
 			[1]={
 				limit={
@@ -12986,7 +13813,7 @@ return {
 			[1]="fully_break_enemies_armour_on_heavy_stun"
 		}
 	},
-	[540]={
+	[579]={
 		[1]={
 			[1]={
 				[1]={
@@ -13006,7 +13833,23 @@ return {
 			[1]="fully_broken_armour_and_sundered_armour_duration_ms_+"
 		}
 	},
-	[541]={
+	[580]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Накладываемая вами с помощью усиленных умений полностью разрушенная броня также увеличивает получаемый от ударов урон от холода"
+			}
+		},
+		stats={
+			[1]="fully_broken_armour_and_sundered_armour_you_inflict_also_applies_to_cold_damage"
+		}
+	},
+	[581]={
 		[1]={
 			[1]={
 				[1]={
@@ -13026,7 +13869,7 @@ return {
 			[1]="fully_broken_armour_duration_ms_removed_on_hit"
 		}
 	},
-	[542]={
+	[582]={
 		[1]={
 			[1]={
 				limit={
@@ -13042,7 +13885,7 @@ return {
 			[1]="gain_%_of_base_wand_damage_as_added_spell_damage"
 		}
 	},
-	[543]={
+	[583]={
 		[1]={
 			[1]={
 				limit={
@@ -13058,13 +13901,25 @@ return {
 			[1]="gain_1_rage_on_use_%_chance"
 		}
 	},
-	[544]={
+	[584]={
 		[1]={
 			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=3
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
 				},
+				text="Усиленные умения накапливают {0} славы при убийстве вами врага"
+			}
+		},
+		stats={
+			[1]="gain_X_glory_when_an_enemy_is_killed"
+		}
+	},
+	[585]={
+		[1]={
+			[1]={
 				limit={
 					[1]={
 						[1]=1,
@@ -13073,19 +13928,19 @@ return {
 					[2]={
 						[1]=1,
 						[2]="#"
-					},
-					[3]={
-						[1]=1000,
-						[2]=1000
 					}
 				},
-				text="Получает {1} обороны за каждые 10 силы, когда вы оглушаете врага\nПолучает дополнительно {0} обороны за каждые 10 силы, когда вы сильно оглушаете врага\nДлительность обороны - {2} секунда"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=3
-				},
+				text="Дарует оборону в размере {1}% от максимума здоровья плюс {0}, уогда вы берете оружие наизготовку с усиленными умениями"
+			}
+		},
+		stats={
+			[1]="gain_X_guard_on_entering_readied_stance",
+			[2]="gain_%_of_maximum_life_as_guard_on_entering_readied_stance"
+		}
+	},
+	[586]={
+		[1]={
+			[1]={
 				limit={
 					[1]={
 						[1]=1,
@@ -13094,22 +13949,70 @@ return {
 					[2]={
 						[1]=1,
 						[2]="#"
+					}
+				},
+				text="Получает {1} обороны, когда вы оглушаете врага\nПолучает дополнительно {0} обороны, когда вы сильно оглушаете врага\n"
+			}
+		},
+		stats={
+			[1]="gain_X_guard_on_heavy_stun",
+			[2]="gain_X_guard_on_stun"
+		}
+	},
+	[587]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
 					},
-					[3]={
-						[1]="#",
+					[2]={
+						[1]=1,
 						[2]="#"
 					}
 				},
-				text="Получает {1} обороны за каждые 10 силы, когда вы оглушаете врага\nПолучает дополнительно {0} обороны за каждые 10 силы, когда вы сильно оглушаете врага\nДлительность обороны - {2} секунд(-ы)"
+				text="Получает {1} обороны за каждые 10 силы, когда вы оглушаете врага\nПолучает дополнительно {0} обороны за каждые 10 силы, когда вы сильно оглушаете врага"
 			}
 		},
 		stats={
 			[1]="gain_X_guard_on_heavy_stun_per_10_strength",
-			[2]="gain_X_guard_on_stun_per_10_strength",
-			[3]="guard_on_stun_guard_duration_ms"
+			[2]="gain_X_guard_on_stun_per_10_strength"
 		}
 	},
-	[545]={
+	[588]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения даруют зарядов флакона здоровья за каждый поглощенный труп: {0}"
+			}
+		},
+		stats={
+			[1]="gain_X_life_flask_charges_on_using_corpse"
+		}
+	},
+	[589]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения даруют зарядов флакона маны за каждый поглощенный труп: {0}"
+			}
+		},
+		stats={
+			[1]="gain_X_mana_flask_charges_on_using_corpse"
+		}
+	},
+	[590]={
 		[1]={
 			[1]={
 				limit={
@@ -13125,7 +14028,7 @@ return {
 			[1]="gain_X_perfection_on_successful_perfect_timing"
 		}
 	},
-	[546]={
+	[591]={
 		[1]={
 			[1]={
 				limit={
@@ -13134,14 +14037,14 @@ return {
 						[2]=1
 					}
 				},
-				text="Успешное исполнение идеального момента усиленными умениями дарует заряд Ритма Тасалио\nВсе заряды Ритма Тасалио теряются при неудачном исполнении любого идеального момента\nУсиленные умения наносят на 10% больше урона за каждый заряд Ритма Тасалио\nУсиленные умения имеют на 30% более короткое окно идеального момента за каждый заряд Ритма Тасалио\nРитм Тасалио складывается до 5 раз"
+				text="Успешное исполнение идеального момента усиленными умениями дарует заряд Ритма Тасалио\nВсе заряды Ритма Тасалио теряются при неудачном исполнении любого идеального момента\nУсиленные умения наносят на 15% больше урона за каждый заряд Ритма Тасалио\nУсиленные умения имеют на 50% более короткое окно идеального момента за каждый заряд Ритма Тасалио\nРитм Тасалио складывается до 3 раз"
 			}
 		},
 		stats={
 			[1]="gain_X_tasalios_perfection_on_perfect_timing"
 		}
 	},
-	[547]={
+	[592]={
 		[1]={
 			[1]={
 				limit={
@@ -13157,7 +14060,7 @@ return {
 			[1]="gain_X_volatility_on_empowered_skill_use"
 		}
 	},
-	[548]={
+	[593]={
 		[1]={
 			[1]={
 				limit={
@@ -13182,7 +14085,23 @@ return {
 			[1]="gain_X_wildshard_stacks_on_cast"
 		}
 	},
-	[549]={
+	[594]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Получает оскверненную кровь в размере {0}% от вашего максимума здоровья при нанесении удара усиленными умениями"
+			}
+		},
+		stats={
+			[1]="gain_corrupted_blood_%_maximum_life_on_hit"
+		}
+	},
+	[595]={
 		[1]={
 			[1]={
 				[1]={
@@ -13215,7 +14134,7 @@ return {
 			[1]="gain_dangerous_resolve_stack_per_X_ms_channeling"
 		}
 	},
-	[550]={
+	[596]={
 		[1]={
 			[1]={
 				limit={
@@ -13262,7 +14181,7 @@ return {
 			[2]="gain_endurance_charge_on_melee_stun_%"
 		}
 	},
-	[551]={
+	[597]={
 		[1]={
 			[1]={
 				limit={
@@ -13278,7 +14197,7 @@ return {
 			[1]="gain_energy_shield_cost_equal_to_intelligence"
 		}
 	},
-	[552]={
+	[598]={
 		[1]={
 			[1]={
 				limit={
@@ -13294,7 +14213,7 @@ return {
 			[1]="gain_frenzy_charge_on_kill_vs_enemies_with_5+_poisons_%"
 		}
 	},
-	[553]={
+	[599]={
 		[1]={
 			[1]={
 				limit={
@@ -13310,7 +14229,7 @@ return {
 			[1]="gain_frenzy_charge_on_killing_blow_vs_enemies_with_5+_poisons_%"
 		}
 	},
-	[554]={
+	[600]={
 		[1]={
 			[1]={
 				limit={
@@ -13331,7 +14250,7 @@ return {
 			[2]="consume_%_of_maximum_mana_flask_charges_on_skill_use"
 		}
 	},
-	[555]={
+	[601]={
 		[1]={
 			[1]={
 				limit={
@@ -13347,7 +14266,7 @@ return {
 			[1]="gain_%_of_damage_as_physical_per_20_life_cost_up_to_40_%"
 		}
 	},
-	[556]={
+	[602]={
 		[1]={
 			[1]={
 				limit={
@@ -13363,7 +14282,7 @@ return {
 			[1]="gain_%_of_evasion_as_deflection_rating_on_perfect_timing_for_8_seconds"
 		}
 	},
-	[557]={
+	[603]={
 		[1]={
 			[1]={
 				limit={
@@ -13379,7 +14298,7 @@ return {
 			[1]="gain_power_charge_on_kill_with_hit_%"
 		}
 	},
-	[558]={
+	[604]={
 		[1]={
 			[1]={
 				limit={
@@ -13404,7 +14323,7 @@ return {
 			[1]="gain_righteous_charge_on_mana_spent_%"
 		}
 	},
-	[559]={
+	[605]={
 		[1]={
 			[1]={
 				[1]={
@@ -13437,7 +14356,7 @@ return {
 			[1]="gain_unholy_might_for_X_ms_on_command"
 		}
 	},
-	[560]={
+	[606]={
 		[1]={
 			[1]={
 				[1]={
@@ -13457,23 +14376,7 @@ return {
 			[1]="gain_vaal_soul_on_hit_cooldown_ms"
 		}
 	},
-	[561]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения даруют {0}% от максимума свирепости при нанесении удара в ближнем бою"
-			}
-		},
-		stats={
-			[1]="gain_x%_of_maximum_rage_on_melee_hit"
-		}
-	},
-	[562]={
+	[607]={
 		[1]={
 			[1]={
 				limit={
@@ -13498,7 +14401,23 @@ return {
 			[1]="gain_x_endurance_charges_on_heavy_stunning_unique_enemy"
 		}
 	},
-	[563]={
+	[608]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения даруют {0} свирепости при нанесении удара по истекающему кровью врагу"
+			}
+		},
+		stats={
+			[1]="gain_x_rage_on_hit_bleeding_enemy"
+		}
+	},
+	[609]={
 		[1]={
 			[1]={
 				limit={
@@ -13514,7 +14433,7 @@ return {
 			[1]="gain_x_rage_on_melee_hit"
 		}
 	},
-	[564]={
+	[610]={
 		[1]={
 			[1]={
 				limit={
@@ -13530,7 +14449,7 @@ return {
 			[1]="gem_display_quality_has_no_effect"
 		}
 	},
-	[565]={
+	[611]={
 		[1]={
 			[1]={
 				limit={
@@ -13546,7 +14465,7 @@ return {
 			[1]="global_hit_causes_monster_flee_%"
 		}
 	},
-	[566]={
+	[612]={
 		[1]={
 			[1]={
 				limit={
@@ -13562,7 +14481,7 @@ return {
 			[1]="global_knockback"
 		}
 	},
-	[567]={
+	[613]={
 		[1]={
 			[1]={
 				limit={
@@ -13583,7 +14502,7 @@ return {
 			[2]="global_maximum_added_chaos_damage"
 		}
 	},
-	[568]={
+	[614]={
 		[1]={
 			[1]={
 				limit={
@@ -13604,7 +14523,7 @@ return {
 			[2]="global_maximum_added_cold_damage"
 		}
 	},
-	[569]={
+	[615]={
 		[1]={
 			[1]={
 				limit={
@@ -13625,7 +14544,7 @@ return {
 			[2]="global_maximum_added_fire_damage"
 		}
 	},
-	[570]={
+	[616]={
 		[1]={
 			[1]={
 				limit={
@@ -13646,7 +14565,7 @@ return {
 			[2]="global_maximum_added_lightning_damage"
 		}
 	},
-	[571]={
+	[617]={
 		[1]={
 			[1]={
 				limit={
@@ -13667,7 +14586,7 @@ return {
 			[2]="global_maximum_added_physical_damage"
 		}
 	},
-	[572]={
+	[618]={
 		[1]={
 			[1]={
 				limit={
@@ -13696,7 +14615,7 @@ return {
 			[1]="greater_projectile_intensity_projectile_damage_+%_final_per_intensity"
 		}
 	},
-	[573]={
+	[619]={
 		[1]={
 			[1]={
 				limit={
@@ -13705,14 +14624,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Гранаты от усиленных умений не могут взорваться кроме как при помощи детонатора"
+				text="Гранаты от усиленных умений могут сдетонировать при помощи детонатора, но не могут взорваться иначе"
 			}
 		},
 		stats={
 			[1]="grenade_only_detonate_from_detonators"
 		}
 	},
-	[574]={
+	[620]={
 		[1]={
 			[1]={
 				limit={
@@ -13737,7 +14656,7 @@ return {
 			[1]="grenade_skill_%_chance_to_explode_twice"
 		}
 	},
-	[575]={
+	[621]={
 		[1]={
 			[1]={
 				limit={
@@ -13766,7 +14685,7 @@ return {
 			[1]="grenade_skill_cooldown_speed_+%"
 		}
 	},
-	[576]={
+	[622]={
 		[1]={
 			[1]={
 				limit={
@@ -13782,7 +14701,61 @@ return {
 			[1]="grenade_skill_does_not_bounce_off_ground"
 		}
 	},
-	[577]={
+	[623]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Выпущенные усиленными умениями гранаты наносят на {0}% больше урона за каждую секунду, пока они были неподвижны, вплоть до максимума в {1}%"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Выпущенные усиленными умениями гранаты наносят на {0}% меньше урона за каждую секунду, пока они были неподвижны, вплоть до максимума в {1}%"
+			}
+		},
+		stats={
+			[1]="grenade_hit_damage_+%_final_per_500_ms_stopped_up_to_cap",
+			[2]="grenade_hit_damage_+%_final_per_500_ms_stopped_cap"
+		}
+	},
+	[625]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Гранаты от усиленных умений не могут взорваться кроме как при помощи детонатора"
+			}
+		},
+		stats={
+			[1]="grenades_have_infinite_fuse"
+		}
+	},
+	[626]={
 		[1]={
 			[1]={
 				limit={
@@ -13811,7 +14784,7 @@ return {
 			[1]="ground_effects_apply_cooldown_speed_+%_final"
 		}
 	},
-	[578]={
+	[627]={
 		[1]={
 			[1]={
 				limit={
@@ -13827,7 +14800,23 @@ return {
 			[1]="ground_effects_cannot_trigger"
 		}
 	},
-	[579]={
+	[628]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения также применяют Заземляющий стержень при электризации врага"
+			}
+		},
+		stats={
+			[1]="grounding_rod_create_rod_on_electrocuting_enemy"
+		}
+	},
+	[629]={
 		[1]={
 			[1]={
 				limit={
@@ -13836,7 +14825,7 @@ return {
 						[2]=99
 					}
 				},
-				text="Усиленные умения с {0}% шансом могут вызвать срабатывание Статического шока при накладывании шока на врага"
+				text="Усиленные умения с {0}% шансом могут вызвать срабатывание подходящего умения Статического шока при накладывании шока или электризации на врага"
 			},
 			[2]={
 				limit={
@@ -13845,64 +14834,63 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения вызывают срабатывание Статического шока при накладывании шока на врага"
+				text="Усиленные умения вызывают срабатывание подходящего умения Статического шока при накладывании шока или электризации на врага"
 			}
 		},
 		stats={
 			[1]="grounding_shocks_chance_%_to_create_orb_on_shocking_enemy"
 		}
 	},
-	[580]={
+	[630]={
 		[1]={
 			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
 				limit={
 					[1]={
-						[1]=1,
-						[2]=1
+						[1]=1000,
+						[2]=1000
 					}
 				},
-				text="Усиленные умения создают {0} дополнительный гемокристалл при поглощении усугубленного кровотечения"
+				text="Длительность обороны - {0} секунда"
 			},
 			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
 				},
-				text="Усиленные умения создают {0} дополнительных гемокристалла при поглощении усугубленного кровотечения"
-			}
-		},
-		stats={
-			[1]="haemocrystals_X_additional_crystals_on_consuming_aggravated_bleed"
-		}
-	},
-	[581]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Помехи, создаваемые усиленными умениями, перезаряжаются после срабатывания"
-			},
-			[2]={
 				limit={
 					[1]={
 						[1]="#",
 						[2]="#"
 					}
 				},
-				text="Помехи, создаваемые усиленными умениями, с {0}% шансом могут перезарядиться после срабатывания"
+				text="Длительность обороны - {0} секунд(-ы)"
 			}
 		},
 		stats={
-			[1]="hazard_rearm_%_chance"
+			[1]="guard_on_stun_guard_duration_ms"
 		}
 	},
-	[582]={
+	[631]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями помехи имеют {0}% к превосходящему шансу повторно зарядиться"
+			}
+		},
+		stats={
+			[1]="hazard_rearm_surpassing_%_chance"
+		}
+	},
+	[632]={
 		[1]={
 			[1]={
 				limit={
@@ -13918,7 +14906,7 @@ return {
 			[1]="hazards_trigger_at_end_of_duration_instead"
 		}
 	},
-	[583]={
+	[633]={
 		[1]={
 			[1]={
 				limit={
@@ -13947,7 +14935,7 @@ return {
 			[1]="herald_effect_on_self_+%"
 		}
 	},
-	[584]={
+	[634]={
 		[1]={
 			[1]={
 				limit={
@@ -13976,7 +14964,7 @@ return {
 			[1]="hex_transfer_on_death_range_+%"
 		}
 	},
-	[585]={
+	[635]={
 		[1]={
 			[1]={
 				limit={
@@ -14005,7 +14993,23 @@ return {
 			[1]="hit_damage_+%"
 		}
 	},
-	[586]={
+	[636]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Урон от ударов усиленными умениями\nне удаляет оскверненную кровь"
+			}
+		},
+		stats={
+			[1]="hits_cannot_consume_corrupted_blood"
+		}
+	},
+	[637]={
 		[1]={
 			[1]={
 				limit={
@@ -14021,7 +15025,7 @@ return {
 			[1]="hits_ignore_enemy_fire_resistance"
 		}
 	},
-	[587]={
+	[638]={
 		[1]={
 			[1]={
 				limit={
@@ -14037,7 +15041,7 @@ return {
 			[1]="hits_ignore_enemy_monster_physical_damage_reduction_%_chance"
 		}
 	},
-	[588]={
+	[639]={
 		[1]={
 			[1]={
 				limit={
@@ -14053,23 +15057,7 @@ return {
 			[1]="ice_crystal_explosion_cold_damage_can_impale"
 		}
 	},
-	[589]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Создаваемые усиленными умениями ледяные кристаллы с {0}% шансом могут наложить прокол"
-			}
-		},
-		stats={
-			[1]="ice_crystal_explosion_impale_chance_%"
-		}
-	},
-	[590]={
+	[641]={
 		[1]={
 			[1]={
 				limit={
@@ -14098,7 +15086,7 @@ return {
 			[1]="ignite_duration_+%"
 		}
 	},
-	[591]={
+	[642]={
 		[1]={
 			[1]={
 				limit={
@@ -14127,7 +15115,7 @@ return {
 			[1]="ignite_effect_+%_final_against_frozen_enemies"
 		}
 	},
-	[592]={
+	[643]={
 		[1]={
 			[1]={
 				limit={
@@ -14143,7 +15131,7 @@ return {
 			[1]="ignites_apply_fire_resistance_+"
 		}
 	},
-	[593]={
+	[644]={
 		[1]={
 			[1]={
 				limit={
@@ -14172,32 +15160,7 @@ return {
 			[1]="impale_magnitude_+%"
 		}
 	},
-	[594]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=99
-					}
-				},
-				text="Усиленные умения с {0}% шансом могут наложить Прокол на врагов при нанесении удара"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения накладывают Прокол на врагов при нанесении удара"
-			}
-		},
-		stats={
-			[1]="impale_on_hit_%_chance"
-		}
-	},
-	[595]={
+	[645]={
 		[1]={
 			[1]={
 				limit={
@@ -14213,7 +15176,7 @@ return {
 			[1]="impale_support_physical_damage_+%_final"
 		}
 	},
-	[596]={
+	[646]={
 		[1]={
 			[1]={
 				limit={
@@ -14242,7 +15205,7 @@ return {
 			[1]="inc_aoe_plus_more_area_damage_+%_final"
 		}
 	},
-	[597]={
+	[647]={
 		[1]={
 			[1]={
 				[1]={
@@ -14275,7 +15238,7 @@ return {
 			[1]="inflict_exposure_for_x_ms_on_cold_crit"
 		}
 	},
-	[598]={
+	[648]={
 		[1]={
 			[1]={
 				[1]={
@@ -14308,7 +15271,7 @@ return {
 			[1]="inflict_exposure_for_x_ms_on_ignite"
 		}
 	},
-	[599]={
+	[649]={
 		[1]={
 			[1]={
 				[1]={
@@ -14341,7 +15304,32 @@ return {
 			[1]="inflict_exposure_for_x_ms_on_shock"
 		}
 	},
-	[600]={
+	[650]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения накладывают прокол при нанесении удара"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают прокол {0} раза(-а) при нанесении удара"
+			}
+		},
+		stats={
+			[1]="inflict_impale_X_times_on_hit"
+		}
+	},
+	[651]={
 		[1]={
 			[1]={
 				limit={
@@ -14370,7 +15358,7 @@ return {
 			[1]="inspiration_charge_duration_+%"
 		}
 	},
-	[601]={
+	[652]={
 		[1]={
 			[1]={
 				limit={
@@ -14395,7 +15383,7 @@ return {
 			[1]="instability_on_critical_%_chance"
 		}
 	},
-	[602]={
+	[653]={
 		[1]={
 			[1]={
 				limit={
@@ -14411,7 +15399,7 @@ return {
 			[1]="instilling_all_damage_%_to_gain_as_instilling_type"
 		}
 	},
-	[603]={
+	[654]={
 		[1]={
 			[1]={
 				limit={
@@ -14440,7 +15428,7 @@ return {
 			[1]="intensity_loss_frequency_while_moving_+%"
 		}
 	},
-	[604]={
+	[655]={
 		[1]={
 			[1]={
 				limit={
@@ -14456,7 +15444,7 @@ return {
 			[1]="intimidate_on_heavy_stun_vs_ignited_and_fully_armour_broken"
 		}
 	},
-	[607]={
+	[658]={
 		[1]={
 			[1]={
 				limit={
@@ -14472,7 +15460,36 @@ return {
 			[1]="number_of_warcries_exerting_this_action"
 		}
 	},
-	[608]={
+	[659]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Враги на созданной усиленными умениями вздыбленной земле получают увеличенный на {0}% урон"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Враги на созданной усиленными умениями вздыбленной земле получают уменьшенный на {0}% урон"
+			}
+		},
+		stats={
+			[1]="jagged_ground_enemy_damage_taken_+%"
+		}
+	},
+	[660]={
 		[1]={
 			[1]={
 				limit={
@@ -14488,7 +15505,7 @@ return {
 			[1]="knights_legacy_non_active_blocking_melee_skill_damage_+%_final_to_grant_if_active_blocked_with_supported_skills_recently"
 		}
 	},
-	[609]={
+	[661]={
 		[1]={
 			[1]={
 				limit={
@@ -14497,14 +15514,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения имеют {0}% шанс отбросить врагов при нанесении удара с близкого расстояния"
+				text="Усиленные умения с {0}% шансом могут отбросить врагов при нанесении удара в радиусе 2 м"
 			}
 		},
 		stats={
 			[1]="knockback_chance_%_at_close_range"
 		}
 	},
-	[610]={
+	[662]={
 		[1]={
 			[1]={
 				limit={
@@ -14533,7 +15550,7 @@ return {
 			[1]="knockback_distance_+%"
 		}
 	},
-	[611]={
+	[663]={
 		[1]={
 			[1]={
 				limit={
@@ -14549,7 +15566,7 @@ return {
 			[1]="life_leech_from_source_not_removed_at_full_life"
 		}
 	},
-	[612]={
+	[664]={
 		[1]={
 			[1]={
 				limit={
@@ -14578,7 +15595,7 @@ return {
 			[1]="lightning_ailment_effect_+%"
 		}
 	},
-	[613]={
+	[665]={
 		[1]={
 			[1]={
 				limit={
@@ -14607,7 +15624,7 @@ return {
 			[1]="lightning_damage_+%"
 		}
 	},
-	[614]={
+	[666]={
 		[1]={
 			[1]={
 				limit={
@@ -14623,7 +15640,7 @@ return {
 			[1]="lightning_damage_roll_always_min_or_max"
 		}
 	},
-	[615]={
+	[667]={
 		[1]={
 			[1]={
 				limit={
@@ -14652,7 +15669,7 @@ return {
 			[1]="local_gem_dex_requirement_+%"
 		}
 	},
-	[616]={
+	[668]={
 		[1]={
 			[1]={
 				limit={
@@ -14681,7 +15698,7 @@ return {
 			[1]="local_gem_int_requirement_+%"
 		}
 	},
-	[617]={
+	[669]={
 		[1]={
 			[1]={
 				limit={
@@ -14710,7 +15727,7 @@ return {
 			[1]="local_gem_str_requirement_+%"
 		}
 	},
-	[618]={
+	[670]={
 		[1]={
 			[1]={
 				limit={
@@ -14726,7 +15743,7 @@ return {
 			[1]="lose_%_of_life_es_and_mana_when_skill_is_used"
 		}
 	},
-	[619]={
+	[671]={
 		[1]={
 			[1]={
 				limit={
@@ -14751,23 +15768,7 @@ return {
 			[1]="lose_%_of_maximum_rage_on_dealing_critical_strike"
 		}
 	},
-	[620]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Вы восполняете {0}% от урона, нанесенного таким образом здоровью усиленных приспешников в виде здоровья"
-			}
-		},
-		stats={
-			[1]="loyalty_%_of_redirected_damage_recouped_as_life_for_owner"
-		}
-	},
-	[621]={
+	[672]={
 		[1]={
 			[1]={
 				limit={
@@ -14796,7 +15797,7 @@ return {
 			[1]="maim_effect_+%"
 		}
 	},
-	[622]={
+	[673]={
 		[1]={
 			[1]={
 				limit={
@@ -14821,7 +15822,7 @@ return {
 			[1]="maim_on_hit_%"
 		}
 	},
-	[623]={
+	[674]={
 		[1]={
 			[1]={
 				limit={
@@ -14837,7 +15838,7 @@ return {
 			[1]="mana_leech_from_elemental_instead"
 		}
 	},
-	[624]={
+	[675]={
 		[1]={
 			[1]={
 				limit={
@@ -14875,7 +15876,7 @@ return {
 			[2]="manaweave_added_lightning_damage_%_cost_if_payable"
 		}
 	},
-	[625]={
+	[676]={
 		[1]={
 			[1]={
 				limit={
@@ -14891,7 +15892,7 @@ return {
 			[1]="manaweave_added_cold_damage_%_cost_if_payable"
 		}
 	},
-	[626]={
+	[677]={
 		[1]={
 			[1]={
 				[1]={
@@ -14911,7 +15912,36 @@ return {
 			[1]="marked_enemies_leech_physical_attack_damage_taken_as_mana_to_you_permyriad"
 		}
 	},
-	[627]={
+	[678]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Помеченные усиленными умениями враги получают увеличенное на {0}% разрушение брони"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Помеченные усиленными умениями враги получают уменьшенное на {0}% разрушение брони"
+			}
+		},
+		stats={
+			[1]="marked_enemy_armour_break_taken_+%"
+		}
+	},
+	[679]={
 		[1]={
 			[1]={
 				[1]={
@@ -14931,7 +15961,7 @@ return {
 			[1]="marked_enemies_leech_physical_attack_damage_taken_as_life_to_you_permyriad"
 		}
 	},
-	[628]={
+	[680]={
 		[1]={
 			[1]={
 				limit={
@@ -14947,7 +15977,7 @@ return {
 			[1]="marked_target_%_physical_damage_taken_as_armour_break"
 		}
 	},
-	[629]={
+	[681]={
 		[1]={
 			[1]={
 				limit={
@@ -14963,7 +15993,7 @@ return {
 			[1]="marks_avoid_consumption_when_first_activated"
 		}
 	},
-	[630]={
+	[682]={
 		[1]={
 			[1]={
 				limit={
@@ -14992,7 +16022,7 @@ return {
 			[1]="support_melee_physical_damage_+%_final"
 		}
 	},
-	[631]={
+	[683]={
 		[1]={
 			[1]={
 				limit={
@@ -15017,7 +16047,7 @@ return {
 			[1]="maximum_curse_zones_allowed"
 		}
 	},
-	[632]={
+	[684]={
 		[1]={
 			[1]={
 				limit={
@@ -15033,7 +16063,7 @@ return {
 			[1]="maximum_dangerous_resolve_stacks"
 		}
 	},
-	[633]={
+	[685]={
 		[1]={
 			[1]={
 				limit={
@@ -15049,7 +16079,7 @@ return {
 			[1]="maximum_intensify_stacks"
 		}
 	},
-	[634]={
+	[686]={
 		[1]={
 			[1]={
 				limit={
@@ -15078,7 +16108,7 @@ return {
 			[1]="melee_damage_+%"
 		}
 	},
-	[635]={
+	[687]={
 		[1]={
 			[1]={
 				limit={
@@ -15107,7 +16137,7 @@ return {
 			[1]="melee_damage_vs_bleeding_enemies_+%"
 		}
 	},
-	[636]={
+	[688]={
 		[1]={
 			[1]={
 				limit={
@@ -15136,7 +16166,7 @@ return {
 			[1]="melee_physical_damage_+%"
 		}
 	},
-	[637]={
+	[689]={
 		[1]={
 			[1]={
 				[1]={
@@ -15156,123 +16186,7 @@ return {
 			[1]="melee_range_+"
 		}
 	},
-	[638]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% увеличение области срабатывания мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% уменьшение области срабатывания мины"
-			}
-		},
-		stats={
-			[1]="mine_detonation_radius_+%"
-		}
-	},
-	[639]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Мины усиленных умений имеют {0}% повышение скорости взрыва"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Мины усиленных умений имеют {0}% снижение скорости взрыва"
-			}
-		},
-		stats={
-			[1]="mine_detonation_speed_+%"
-		}
-	},
-	[640]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение скорости броска мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение скорости броска мины"
-			}
-		},
-		stats={
-			[1]="mine_laying_speed_+%"
-		}
-	},
-	[641]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение скорости снарядов за заряд ярости при использовании в минах"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение скорости снарядов за заряд ярости при использовании в минах"
-			}
-		},
-		stats={
-			[1]="mine_projectile_speed_+%_per_frenzy_charge"
-		}
-	},
-	[642]={
+	[690]={
 		[1]={
 			[1]={
 				limit={
@@ -15293,7 +16207,7 @@ return {
 			[2]="maximum_added_cold_damage_per_frenzy_charge"
 		}
 	},
-	[643]={
+	[691]={
 		[1]={
 			[1]={
 				limit={
@@ -15309,7 +16223,7 @@ return {
 			[1]="minimum_power_from_quality"
 		}
 	},
-	[644]={
+	[692]={
 		[1]={
 			[1]={
 				limit={
@@ -15338,7 +16252,7 @@ return {
 			[1]="minion_actor_scale_+%"
 		}
 	},
-	[645]={
+	[693]={
 		[1]={
 			[1]={
 				limit={
@@ -15354,7 +16268,7 @@ return {
 			[1]="minion_additional_physical_damage_reduction_%"
 		}
 	},
-	[646]={
+	[694]={
 		[1]={
 			[1]={
 				limit={
@@ -15383,7 +16297,7 @@ return {
 			[1]="minion_attack_speed_+%"
 		}
 	},
-	[647]={
+	[695]={
 		[1]={
 			[1]={
 				limit={
@@ -15399,7 +16313,7 @@ return {
 			[1]="minion_block_%"
 		}
 	},
-	[648]={
+	[696]={
 		[1]={
 			[1]={
 				limit={
@@ -15428,7 +16342,7 @@ return {
 			[1]="minion_burning_damage_+%"
 		}
 	},
-	[649]={
+	[697]={
 		[1]={
 			[1]={
 				limit={
@@ -15457,7 +16371,7 @@ return {
 			[1]="minion_cast_speed_+%"
 		}
 	},
-	[650]={
+	[698]={
 		[1]={
 			[1]={
 				[1]={
@@ -15477,7 +16391,7 @@ return {
 			[1]="minion_cathas_brilliance_blind_aura_radius"
 		}
 	},
-	[651]={
+	[699]={
 		[1]={
 			[1]={
 				limit={
@@ -15493,7 +16407,7 @@ return {
 			[1]="minion_chance_to_deal_double_damage_%"
 		}
 	},
-	[652]={
+	[700]={
 		[1]={
 			[1]={
 				limit={
@@ -15509,7 +16423,7 @@ return {
 			[1]="minion_chance_to_taunt_on_hit_%"
 		}
 	},
-	[653]={
+	[701]={
 		[1]={
 			[1]={
 				limit={
@@ -15538,7 +16452,7 @@ return {
 			[1]="minion_command_skill_cooldown_speed_+%"
 		}
 	},
-	[654]={
+	[702]={
 		[1]={
 			[1]={
 				limit={
@@ -15567,7 +16481,83 @@ return {
 			[1]="minion_cooldown_recovery_+%"
 		}
 	},
-	[655]={
+	[703]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Компаньоны от усиленных умений имеют {0}% увеличение шанса\nкритического удара за каждый совершенный вами недавно критический удар, вплоть до {1}%"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					},
+					[2]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Компаньоны от усиленных умений имеют {0}% увеличение шанса\nкритического удара за каждый совершенный вами\nнедавно критический удар, вплоть до {1}%"
+			}
+		},
+		stats={
+			[1]="minion_critical_strike_chance_+%_per_recent_attack_crit_up_to_cap",
+			[2]="minion_critical_strike_chance_+%_per_recent_attack_crit_cap"
+		}
+	},
+	[704]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Компаньоны от усиленных умений имеют {0}% увеличение\nбонуса критического урона за каждый совершенный вами\nнедавно критический удар, вплоть до {1}%"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					},
+					[2]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Компаньоны от усиленных умений имеют {0}% уменьшение\nбонуса критического урона за каждый совершенный вами\nнедавно критический удар, вплоть до {1}%"
+			}
+		},
+		stats={
+			[1]="minion_critical_strike_multiplier_+_per_recent_attack_crit_up_to_cap",
+			[2]="minion_critical_strike_multiplier_+_per_recent_attack_crit_cap"
+		}
+	},
+	[705]={
 		[1]={
 			[1]={
 				limit={
@@ -15596,7 +16586,7 @@ return {
 			[1]="minion_damage_+%"
 		}
 	},
-	[656]={
+	[706]={
 		[1]={
 			[1]={
 				limit={
@@ -15625,7 +16615,7 @@ return {
 			[1]="minion_damage_+%_on_full_life"
 		}
 	},
-	[657]={
+	[707]={
 		[1]={
 			[1]={
 				[1]={
@@ -15658,7 +16648,7 @@ return {
 			[1]="minion_gain_unholy_might_for_X_ms_on_command"
 		}
 	},
-	[658]={
+	[708]={
 		[1]={
 			[1]={
 				limit={
@@ -15687,7 +16677,7 @@ return {
 			[1]="minion_maximum_life_+%"
 		}
 	},
-	[659]={
+	[709]={
 		[1]={
 			[1]={
 				limit={
@@ -15703,7 +16693,7 @@ return {
 			[1]="minion_melee_splash"
 		}
 	},
-	[660]={
+	[710]={
 		[1]={
 			[1]={
 				limit={
@@ -15732,7 +16722,7 @@ return {
 			[1]="minion_movement_speed_+%"
 		}
 	},
-	[661]={
+	[711]={
 		[1]={
 			[1]={
 				[1]={
@@ -15757,7 +16747,7 @@ return {
 			[2]="minion_on_death_heal_radius"
 		}
 	},
-	[662]={
+	[712]={
 		[1]={
 			[1]={
 				limit={
@@ -15786,7 +16776,7 @@ return {
 			[1]="minion_projectile_speed_+%"
 		}
 	},
-	[663]={
+	[713]={
 		[1]={
 			[1]={
 				limit={
@@ -15802,7 +16792,7 @@ return {
 			[1]="minion_recover_%_maximum_life_on_hit"
 		}
 	},
-	[664]={
+	[714]={
 		[1]={
 			[1]={
 				limit={
@@ -15818,7 +16808,7 @@ return {
 			[1]="minions_are_gigantic"
 		}
 	},
-	[665]={
+	[715]={
 		[1]={
 			[1]={
 				limit={
@@ -15834,7 +16824,7 @@ return {
 			[1]="minions_cannot_be_damaged"
 		}
 	},
-	[666]={
+	[716]={
 		[1]={
 			[1]={
 				limit={
@@ -15850,7 +16840,7 @@ return {
 			[1]="minions_deal_no_damage"
 		}
 	},
-	[667]={
+	[717]={
 		[1]={
 			[1]={
 				limit={
@@ -15875,7 +16865,7 @@ return {
 			[1]="minions_inflict_exposure_on_hit_%_chance"
 		}
 	},
-	[668]={
+	[718]={
 		[1]={
 			[1]={
 				limit={
@@ -15891,7 +16881,7 @@ return {
 			[1]="mirage_archer_number_of_additional_projectiles"
 		}
 	},
-	[669]={
+	[719]={
 		[1]={
 			[1]={
 				limit={
@@ -15920,7 +16910,7 @@ return {
 			[1]="mixed_maladies_bleed_effect_+%_final_vs_poisoned"
 		}
 	},
-	[670]={
+	[720]={
 		[1]={
 			[1]={
 				limit={
@@ -15949,7 +16939,7 @@ return {
 			[1]="mixed_maladies_poison_effect_+%_final_vs_bleeding"
 		}
 	},
-	[671]={
+	[721]={
 		[1]={
 			[1]={
 				limit={
@@ -15965,7 +16955,7 @@ return {
 			[1]="modifiers_to_number_of_projectiles_instead_apply_to_terrain_only_chains"
 		}
 	},
-	[672]={
+	[722]={
 		[1]={
 			[1]={
 				limit={
@@ -15974,7 +16964,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="{0}% увеличение штрафа к скорости передвижения при передвижении"
+				text="Усиленные умения имеют {0}% увеличение штрафа к скорости передвижения при передвижении"
 			},
 			[2]={
 				[1]={
@@ -15987,14 +16977,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="{0}% уменьшение штрафа к скорости передвижения при передвижении"
+				text="Усиленные умения имеют {0}% уменьшение штрафа к скорости передвижения при передвижении"
 			}
 		},
 		stats={
 			[1]="movement_speed_penalty_+%_while_performing_action"
 		}
 	},
-	[673]={
+	[723]={
 		[1]={
 			[1]={
 				limit={
@@ -16023,7 +17013,7 @@ return {
 			[1]="multiple_projectiles_projectile_spread_+%"
 		}
 	},
-	[674]={
+	[724]={
 		[1]={
 			[1]={
 				limit={
@@ -16039,7 +17029,7 @@ return {
 			[1]="never_freeze"
 		}
 	},
-	[675]={
+	[725]={
 		[1]={
 			[1]={
 				limit={
@@ -16055,7 +17045,7 @@ return {
 			[1]="nightblade_elusive_grants_critical_strike_multiplier_+_to_supported_skills"
 		}
 	},
-	[676]={
+	[726]={
 		[1]={
 			[1]={
 				limit={
@@ -16071,7 +17061,7 @@ return {
 			[1]="no_cost"
 		}
 	},
-	[677]={
+	[727]={
 		[1]={
 			[1]={
 				limit={
@@ -16100,7 +17090,7 @@ return {
 			[1]="non_curse_aura_effect_+%"
 		}
 	},
-	[678]={
+	[728]={
 		[1]={
 			[1]={
 				limit={
@@ -16129,7 +17119,7 @@ return {
 			[1]="non_damaging_ailment_effect_+%"
 		}
 	},
-	[679]={
+	[729]={
 		[1]={
 			[1]={
 				limit={
@@ -16145,7 +17135,7 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_chaos"
 		}
 	},
-	[680]={
+	[730]={
 		[1]={
 			[1]={
 				limit={
@@ -16161,7 +17151,23 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_chaos_with_attacks"
 		}
 	},
-	[681]={
+	[731]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят {0}% от урона в виде дополнительного урона от холода"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_cold"
+		}
+	},
+	[732]={
 		[1]={
 			[1]={
 				limit={
@@ -16177,7 +17183,23 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_cold_with_attacks"
 		}
 	},
-	[682]={
+	[733]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят {0}% от урона в виде дополнительного урона от огня"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_fire"
+		}
+	},
+	[734]={
 		[1]={
 			[1]={
 				limit={
@@ -16193,7 +17215,7 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_fire_with_attacks"
 		}
 	},
-	[683]={
+	[735]={
 		[1]={
 			[1]={
 				limit={
@@ -16209,7 +17231,23 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_fire_with_attacks_vs_burning_enemies"
 		}
 	},
-	[684]={
+	[736]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят {0}% от урона в виде дополнительного урона от молнии"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_lightning"
+		}
+	},
+	[737]={
 		[1]={
 			[1]={
 				limit={
@@ -16225,7 +17263,23 @@ return {
 			[1]="non_skill_base_all_damage_%_to_gain_as_lightning_with_attacks"
 		}
 	},
-	[685]={
+	[738]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят {0}% от урона в виде дополнительного физического урона"
+			}
+		},
+		stats={
+			[1]="non_skill_base_all_damage_%_to_gain_as_physical"
+		}
+	},
+	[739]={
 		[1]={
 			[1]={
 				limit={
@@ -16241,7 +17295,7 @@ return {
 			[1]="non_skill_base_cold_damage_%_to_convert_to_fire"
 		}
 	},
-	[686]={
+	[740]={
 		[1]={
 			[1]={
 				limit={
@@ -16257,7 +17311,7 @@ return {
 			[1]="non_skill_base_cold_damage_%_to_gain_as_chaos"
 		}
 	},
-	[687]={
+	[741]={
 		[1]={
 			[1]={
 				limit={
@@ -16273,7 +17327,7 @@ return {
 			[1]="non_skill_base_cold_damage_%_to_gain_as_fire"
 		}
 	},
-	[688]={
+	[742]={
 		[1]={
 			[1]={
 				limit={
@@ -16289,7 +17343,7 @@ return {
 			[1]="non_skill_base_fire_damage_%_to_gain_as_chaos"
 		}
 	},
-	[689]={
+	[743]={
 		[1]={
 			[1]={
 				limit={
@@ -16305,7 +17359,7 @@ return {
 			[1]="non_skill_base_lightning_damage_%_to_gain_as_chaos"
 		}
 	},
-	[690]={
+	[744]={
 		[1]={
 			[1]={
 				limit={
@@ -16321,7 +17375,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_convert_to_chaos"
 		}
 	},
-	[691]={
+	[745]={
 		[1]={
 			[1]={
 				limit={
@@ -16337,7 +17391,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_convert_to_cold"
 		}
 	},
-	[692]={
+	[746]={
 		[1]={
 			[1]={
 				limit={
@@ -16353,7 +17407,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_convert_to_fire"
 		}
 	},
-	[693]={
+	[747]={
 		[1]={
 			[1]={
 				limit={
@@ -16369,7 +17423,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_convert_to_lightning"
 		}
 	},
-	[694]={
+	[748]={
 		[1]={
 			[1]={
 				limit={
@@ -16385,7 +17439,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_convert_to_random_element"
 		}
 	},
-	[695]={
+	[749]={
 		[1]={
 			[1]={
 				limit={
@@ -16401,7 +17455,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_gain_as_chaos"
 		}
 	},
-	[696]={
+	[750]={
 		[1]={
 			[1]={
 				limit={
@@ -16417,7 +17471,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_gain_as_fire"
 		}
 	},
-	[697]={
+	[751]={
 		[1]={
 			[1]={
 				limit={
@@ -16433,7 +17487,7 @@ return {
 			[1]="non_skill_base_physical_damage_%_to_gain_as_lightning"
 		}
 	},
-	[698]={
+	[752]={
 		[1]={
 			[1]={
 				limit={
@@ -16449,7 +17503,7 @@ return {
 			[1]="nova_skills_cast_at_target_location"
 		}
 	},
-	[699]={
+	[753]={
 		[1]={
 			[1]={
 				limit={
@@ -16474,32 +17528,7 @@ return {
 			[1]="number_of_additional_curses_allowed"
 		}
 	},
-	[700]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения бросают вплоть до 1 дополнительной мины"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения бросают вплоть до {0} дополнительных мин"
-			}
-		},
-		stats={
-			[1]="number_of_additional_mines_to_place"
-		}
-	},
-	[701]={
+	[754]={
 		[1]={
 			[1]={
 				limit={
@@ -16515,7 +17544,7 @@ return {
 			[1]="number_of_additional_poison_stacks"
 		}
 	},
-	[702]={
+	[755]={
 		[1]={
 			[1]={
 				limit={
@@ -16549,32 +17578,7 @@ return {
 			[2]="number_of_additional_projectiles"
 		}
 	},
-	[703]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения могут установить дополнительных мин: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения могут установить дополнительных мин: {0}"
-			}
-		},
-		stats={
-			[1]="number_of_additional_remote_mines_allowed"
-		}
-	},
-	[704]={
+	[756]={
 		[1]={
 			[1]={
 				limit={
@@ -16599,7 +17603,7 @@ return {
 			[1]="number_of_additional_traps_allowed"
 		}
 	},
-	[705]={
+	[757]={
 		[1]={
 			[1]={
 				limit={
@@ -16624,7 +17628,7 @@ return {
 			[1]="number_of_dual_cascade_aftershocks"
 		}
 	},
-	[706]={
+	[758]={
 		[1]={
 			[1]={
 				limit={
@@ -16653,7 +17657,7 @@ return {
 			[1]="offering_spells_effect_+%"
 		}
 	},
-	[707]={
+	[759]={
 		[1]={
 			[1]={
 				limit={
@@ -16682,7 +17686,7 @@ return {
 			[1]="offering_spells_effect_+%_if_consumed_additional_skeleton"
 		}
 	},
-	[708]={
+	[760]={
 		[1]={
 			[1]={
 				limit={
@@ -16707,7 +17711,7 @@ return {
 			[1]="on_kill_effect_occur_twice_chance_%_vs_bleeding_enemies"
 		}
 	},
-	[709]={
+	[761]={
 		[1]={
 			[1]={
 				[1]={
@@ -16727,7 +17731,7 @@ return {
 			[1]="onslaught_time_granted_on_killing_shocked_enemy_ms"
 		}
 	},
-	[710]={
+	[762]={
 		[1]={
 			[1]={
 				limit={
@@ -16743,7 +17747,7 @@ return {
 			[1]="overwhelm_%_physical_damage_reduction_while_max_fortification"
 		}
 	},
-	[711]={
+	[763]={
 		[1]={
 			[1]={
 				limit={
@@ -16768,7 +17772,7 @@ return {
 			[1]="palm_skill_number_of_spirit_strikes"
 		}
 	},
-	[712]={
+	[764]={
 		[1]={
 			[1]={
 				limit={
@@ -16797,107 +17801,7 @@ return {
 			[1]="parallel_projectile_firing_point_x_dist_+%"
 		}
 	},
-	[713]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0}% шанс получить заряд ярости, если взрыв мины усиленного умения задел врага"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Дарует заряд ярости, если взрыв мины усиленного умения задел врага"
-			}
-		},
-		stats={
-			[1]="%_chance_to_gain_frenzy_charge_on_mine_detonated_targeting_an_enemy"
-		}
-	},
-	[714]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс получить заряд ярости, если враг вызвал срабатывание вашей ловушки"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Усиленные умения получают заряд ярости, если враг вызвал срабатывание вашей ловушки"
-			}
-		},
-		stats={
-			[1]="%_chance_to_gain_frenzy_charge_on_trap_triggered_by_an_enemy"
-		}
-	},
-	[715]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="{0}% шанс получить заряд энергии, если взрыв мины усиленного умения задел врага"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Дарует заряд энергии, если взрыв мины усиленного умения задел врага"
-			}
-		},
-		stats={
-			[1]="%_chance_to_gain_power_charge_on_mine_detonated_targeting_an_enemy"
-		}
-	},
-	[716]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% шанс получить заряд энергии, если враг вызвал срабатывание вашей ловушки"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Усиленные умения получают заряд энергии, если враг вызвал срабатывание вашей ловушки"
-			}
-		},
-		stats={
-			[1]="%_chance_to_gain_power_charge_on_trap_triggered_by_an_enemy"
-		}
-	},
-	[717]={
+	[765]={
 		[1]={
 			[1]={
 				limit={
@@ -16939,7 +17843,7 @@ return {
 			[1]="perfect_timing_window_ms_+%"
 		}
 	},
-	[718]={
+	[766]={
 		[1]={
 			[1]={
 				limit={
@@ -16968,7 +17872,7 @@ return {
 			[1]="physical_damage_+%"
 		}
 	},
-	[719]={
+	[767]={
 		[1]={
 			[1]={
 				limit={
@@ -16993,7 +17897,7 @@ return {
 			[1]="pillar_of_flame_X_additional_pillars_on_consuming_aggravated_ignite"
 		}
 	},
-	[720]={
+	[768]={
 		[1]={
 			[1]={
 				limit={
@@ -17009,7 +17913,55 @@ return {
 			[1]="pin_almost_pinned_enemies"
 		}
 	},
-	[721]={
+	[769]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Удары по пригвожденным врагам усиленными умениями имеют {0}% увеличение шанса критического удара"
+			}
+		},
+		stats={
+			[1]="pinned_enemies_have_enemy_critical_strike_chance_+%_against_self"
+		}
+	},
+	[770]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Пригвожденные усиленными умениями враги получают увеличенный на {0}% физический урон пока они пригвождены"
+			}
+		},
+		stats={
+			[1]="pinned_enemies_have_physical_damage_taken_+%"
+		}
+	},
+	[771]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наложенное усиленными умениями пригвождение также заставляетудары по врагам разрушать {0} брони"
+			}
+		},
+		stats={
+			[1]="pinned_enemies_take_X_armour_break_when_hit"
+		}
+	},
+	[772]={
 		[1]={
 			[1]={
 				limit={
@@ -17038,7 +17990,7 @@ return {
 			[1]="placing_traps_cooldown_recovery_+%"
 		}
 	},
-	[722]={
+	[773]={
 		[1]={
 			[1]={
 				limit={
@@ -17054,7 +18006,23 @@ return {
 			[1]="plant_skill_damage_+%_final_when_wet"
 		}
 	},
-	[723]={
+	[774]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание Клубка змей при создании облака газа"
+			}
+		},
+		stats={
+			[1]="poison_clouds_trigger_cloud_of_vipers"
+		}
+	},
+	[775]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -17093,7 +18061,7 @@ return {
 			[1]="poison_effect_+%_vs_non_poisoned_enemies"
 		}
 	},
-	[724]={
+	[776]={
 		[1]={
 			[1]={
 				limit={
@@ -17109,7 +18077,7 @@ return {
 			[1]="projectile_chance_to_chain_1_extra_time_from_terrain_%"
 		}
 	},
-	[725]={
+	[777]={
 		[1]={
 			[1]={
 				limit={
@@ -17134,7 +18102,7 @@ return {
 			[1]="projectile_chance_to_not_pierce_%"
 		}
 	},
-	[726]={
+	[778]={
 		[1]={
 			[1]={
 				limit={
@@ -17163,7 +18131,7 @@ return {
 			[1]="projectile_damage_+%"
 		}
 	},
-	[727]={
+	[779]={
 		[1]={
 			[1]={
 				limit={
@@ -17192,7 +18160,7 @@ return {
 			[1]="projectile_damage_+%_if_pierced_enemy"
 		}
 	},
-	[728]={
+	[780]={
 		[1]={
 			[1]={
 				limit={
@@ -17208,7 +18176,7 @@ return {
 			[1]="projectile_randomly_fork_chain_or_pierce"
 		}
 	},
-	[729]={
+	[781]={
 		[1]={
 			[1]={
 				limit={
@@ -17224,7 +18192,7 @@ return {
 			[1]="projectile_speed_additive_modifiers_also_apply_to_projectile_damage"
 		}
 	},
-	[730]={
+	[782]={
 		[1]={
 			[1]={
 				limit={
@@ -17253,7 +18221,7 @@ return {
 			[1]="projectile_damage_+%_vs_nearby_enemies"
 		}
 	},
-	[731]={
+	[783]={
 		[1]={
 			[1]={
 				limit={
@@ -17269,7 +18237,7 @@ return {
 			[1]="projectiles_nova"
 		}
 	},
-	[732]={
+	[784]={
 		[1]={
 			[1]={
 				limit={
@@ -17285,27 +18253,7 @@ return {
 			[1]="projectiles_pierce_all_targets_in_x_range"
 		}
 	},
-	[734]={
-		[1]={
-			[1]={
-				[1]={
-					k="per_minute_to_per_second_1dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Разросшиеся пустулы растут как при нанесении {0} урона от яда в секунду"
-			}
-		},
-		stats={
-			[1]="pustules_grow_as_though_dealing_X_poison_damage_per_minute_when_wet"
-		}
-	},
-	[735]={
+	[786]={
 		[1]={
 			[1]={
 				limit={
@@ -17330,7 +18278,7 @@ return {
 			[1]="rage_skip_consume_chance_%"
 		}
 	},
-	[736]={
+	[787]={
 		[1]={
 			[1]={
 				limit={
@@ -17346,7 +18294,7 @@ return {
 			[1]="random_projectile_direction"
 		}
 	},
-	[737]={
+	[788]={
 		[1]={
 			[1]={
 				limit={
@@ -17355,14 +18303,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Накладывает на вас случайное проклятие, когда вы используете усиленные умения, игнорируя лимит проклятий"
+				text="На вас накладывается случайное проклятие, когда вы используете усиленные умения, игнорируя лимит проклятий"
 			}
 		},
 		stats={
 			[1]="randomly_curse_self_on_skill_use"
 		}
 	},
-	[738]={
+	[789]={
 		[1]={
 			[1]={
 				limit={
@@ -17378,7 +18326,7 @@ return {
 			[1]="recoup_mana_%_on_minion_death"
 		}
 	},
-	[739]={
+	[790]={
 		[1]={
 			[1]={
 				limit={
@@ -17394,7 +18342,7 @@ return {
 			[1]="recoup_%_of_spell_cost_as_mana_on_cast"
 		}
 	},
-	[740]={
+	[791]={
 		[1]={
 			[1]={
 				[1]={
@@ -17414,7 +18362,7 @@ return {
 			[1]="recover_%_life_and_mana_per_minute_for_supported_offering_lifetime"
 		}
 	},
-	[741]={
+	[792]={
 		[1]={
 			[1]={
 				limit={
@@ -17430,7 +18378,7 @@ return {
 			[1]="recover_mana_%_on_minion_death"
 		}
 	},
-	[742]={
+	[793]={
 		[1]={
 			[1]={
 				[1]={
@@ -17450,7 +18398,7 @@ return {
 			[1]="recover_%_life_when_stunning_an_enemy_permyriad"
 		}
 	},
-	[743]={
+	[794]={
 		[1]={
 			[1]={
 				limit={
@@ -17475,7 +18423,7 @@ return {
 			[1]="recover_%_maximum_life_on_cull"
 		}
 	},
-	[744]={
+	[795]={
 		[1]={
 			[1]={
 				limit={
@@ -17491,7 +18439,7 @@ return {
 			[1]="recover_%_maximum_mana_on_cull"
 		}
 	},
-	[745]={
+	[796]={
 		[1]={
 			[1]={
 				[1]={
@@ -17511,7 +18459,7 @@ return {
 			[1]="recover_permyriad_life_on_skill_use"
 		}
 	},
-	[746]={
+	[797]={
 		[1]={
 			[1]={
 				limit={
@@ -17527,7 +18475,7 @@ return {
 			[1]="reduce_enemy_chaos_resistance_%"
 		}
 	},
-	[747]={
+	[798]={
 		[1]={
 			[1]={
 				limit={
@@ -17552,7 +18500,7 @@ return {
 			[1]="refresh_bleeding_duration_on_hit_%_chance"
 		}
 	},
-	[748]={
+	[799]={
 		[1]={
 			[1]={
 				limit={
@@ -17577,7 +18525,7 @@ return {
 			[1]="refresh_ignite_duration_on_critical_strike_chance_%"
 		}
 	},
-	[749]={
+	[800]={
 		[1]={
 			[1]={
 				limit={
@@ -17593,7 +18541,7 @@ return {
 			[1]="regenerate_%_life_over_1_second_on_skill_use"
 		}
 	},
-	[750]={
+	[801]={
 		[1]={
 			[1]={
 				limit={
@@ -17622,7 +18570,7 @@ return {
 			[1]="reload_speed_+%"
 		}
 	},
-	[751]={
+	[802]={
 		[1]={
 			[1]={
 				[1]={
@@ -17655,7 +18603,7 @@ return {
 			[1]="remnant_delay_X_ms"
 		}
 	},
-	[752]={
+	[803]={
 		[1]={
 			[1]={
 				limit={
@@ -17684,7 +18632,7 @@ return {
 			[1]="remnant_effect_+%"
 		}
 	},
-	[753]={
+	[804]={
 		[1]={
 			[1]={
 				limit={
@@ -17713,7 +18661,7 @@ return {
 			[1]="remnant_pickup_range_+%"
 		}
 	},
-	[754]={
+	[805]={
 		[1]={
 			[1]={
 				limit={
@@ -17729,7 +18677,7 @@ return {
 			[1]="remnants_affect_allies_in_presence_instead"
 		}
 	},
-	[755]={
+	[806]={
 		[1]={
 			[1]={
 				[1]={
@@ -17762,23 +18710,7 @@ return {
 			[1]="remnants_vanish_after_X_ms"
 		}
 	},
-	[756]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения получают базовое удержание ресурсов, равное базовому расходу маны и здоровья"
-			}
-		},
-		stats={
-			[1]="remote_mined_by_support"
-		}
-	},
-	[757]={
+	[807]={
 		[1]={
 			[1]={
 				limit={
@@ -17794,23 +18726,7 @@ return {
 			[1]="remove_ailment_when_applying_relevant_ailment"
 		}
 	},
-	[758]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения поглощают заморозку с поджигаемых ими врагов"
-			}
-		},
-		stats={
-			[1]="remove_freeze_on_ignite"
-		}
-	},
-	[759]={
+	[808]={
 		[1]={
 			[1]={
 				limit={
@@ -17826,7 +18742,7 @@ return {
 			[1]="repeat_last_step_of_combo_attack"
 		}
 	},
-	[760]={
+	[809]={
 		[1]={
 			[1]={
 				limit={
@@ -17842,7 +18758,7 @@ return {
 			[1]="restore_%_life_on_skill_use_per_1000_ms_cooldown"
 		}
 	},
-	[761]={
+	[810]={
 		[1]={
 			[1]={
 				limit={
@@ -17858,7 +18774,7 @@ return {
 			[1]="return_%_of_maximum_mana_as_lightning_damage_to_attacker_while_channelling"
 		}
 	},
-	[762]={
+	[811]={
 		[1]={
 			[1]={
 				[1]={
@@ -17878,7 +18794,7 @@ return {
 			[1]="rip_support_life_remnant_creation_radius"
 		}
 	},
-	[763]={
+	[812]={
 		[1]={
 			[1]={
 				limit={
@@ -17894,7 +18810,7 @@ return {
 			[1]="runic_boosted_attack_damage_%_gained_as_physical"
 		}
 	},
-	[764]={
+	[813]={
 		[1]={
 			[1]={
 				limit={
@@ -17910,7 +18826,7 @@ return {
 			[1]="sacrifice_%_life_on_skill_use"
 		}
 	},
-	[765]={
+	[814]={
 		[1]={
 			[1]={
 				limit={
@@ -17926,7 +18842,52 @@ return {
 			[1]="sacrificial_lamb_minion_always_detonatable"
 		}
 	},
-	[766]={
+	[815]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Создаваемые усиленными умениями песчаные диски наносят {0}% от урона в виде дополнительного урона от молнии"
+			}
+		},
+		stats={
+			[1]="sand_disk_non_skill_physical_damage_%_to_gain_as_lightning"
+		}
+	},
+	[816]={
+		[1]={
+			[1]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Создаваемыми усиленными умениями песчаные диски наносят\nна {0}% меньше физического урона"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Создаваемыми усиленными умениями песчаные диски наносят\nна {0}% больше физического урона"
+			}
+		},
+		stats={
+			[1]="sand_disk_physical_damage_+%_final_from_sandstorm_support"
+		}
+	},
+	[817]={
 		[1]={
 			[1]={
 				limit={
@@ -17935,7 +18896,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения имеют {0}% повышение частоты накопления печатей"
+				text="Тени от усиленных умения имеют на {0}% больше максимума здоровья"
 			},
 			[2]={
 				[1]={
@@ -17948,14 +18909,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения имеют {0}% снижение частоты накопления печатей"
+				text="Тени от усиленных умения имеют на {0}% меньше максимума здоровья"
 			}
 		},
 		stats={
-			[1]="seal_gain_frequency_+%"
+			[1]="support_shade_maximum_life_+%_final"
 		}
 	},
-	[767]={
+	[818]={
 		[1]={
 			[1]={
 				limit={
@@ -17964,14 +18925,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Умения мощных ударов, используемые вами будучи превращенным, с {0}% шансом могут вызвать дополнительную остаточную волну"
+				text="Умения мощных ударов, используемые вами будучи превращенным, с {0}% превосходящим шансом могут вызвать остаточную волну"
 			}
 		},
 		stats={
 			[1]="shapeshift_slam_skill_aftershock_chance_%"
 		}
 	},
-	[768]={
+	[819]={
 		[1]={
 			[1]={
 				limit={
@@ -18000,7 +18961,7 @@ return {
 			[1]="shock_chance_+%"
 		}
 	},
-	[769]={
+	[820]={
 		[1]={
 			[1]={
 				limit={
@@ -18029,7 +18990,7 @@ return {
 			[1]="shock_duration_+%"
 		}
 	},
-	[770]={
+	[821]={
 		[1]={
 			[1]={
 				limit={
@@ -18058,7 +19019,7 @@ return {
 			[1]="shock_effect_+%"
 		}
 	},
-	[771]={
+	[822]={
 		[1]={
 			[1]={
 				limit={
@@ -18074,7 +19035,7 @@ return {
 			[1]="shocks_reflected_to_self"
 		}
 	},
-	[772]={
+	[823]={
 		[1]={
 			[1]={
 				limit={
@@ -18103,7 +19064,7 @@ return {
 			[1]="sigil_repeat_frequency_+%"
 		}
 	},
-	[773]={
+	[824]={
 		[1]={
 			[1]={
 				limit={
@@ -18119,32 +19080,7 @@ return {
 			[1]="skill_is_blessing_skill"
 		}
 	},
-	[774]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения выпускают дополнительны снарядов за каждую сломанную печать: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения выпускают дополнительны снарядов за каждую сломанную печать: {0}"
-			}
-		},
-		stats={
-			[1]="skill_additional_projectiles_per_seal_broken"
-		}
-	},
-	[775]={
+	[825]={
 		[1]={
 			[1]={
 				limit={
@@ -18153,7 +19089,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения получают {0}% увеличение области действия за каждую сломанную печать"
+				text="{0}% увеличение области действия усиленных умений при использовании с оружием наизготовку"
 			},
 			[2]={
 				[1]={
@@ -18166,14 +19102,35 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения получают {0}% уменьшение области действия за каждую сломанную печать"
+				text="{0}% уменьшение области действия усиленных умений при использовании с оружием наизготовку"
 			}
 		},
 		stats={
-			[1]="skill_area_of_effect_+%_per_broken_seal"
+			[1]="skill_area_of_effect_+%_if_used_from_readied"
 		}
 	},
-	[776]={
+	[826]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения бури имеют {0}% увеличение области действия в секунду, вплоть до {1}%"
+			}
+		},
+		stats={
+			[1]="skill_area_of_effect_+%_per_second_of_storm_current_lifetime_up_to_cap",
+			[2]="skill_area_of_effect_+%_from_storm_current_lifetime_cap"
+		}
+	},
+	[827]={
 		[1]={
 			[1]={
 				limit={
@@ -18189,7 +19146,7 @@ return {
 			[1]="skill_aura_also_disables_non_blessing_mana_reservation_skills"
 		}
 	},
-	[777]={
+	[828]={
 		[1]={
 			[1]={
 				limit={
@@ -18218,7 +19175,7 @@ return {
 			[1]="skill_buff_effect_+%"
 		}
 	},
-	[778]={
+	[829]={
 		[1]={
 			[1]={
 				limit={
@@ -18234,7 +19191,7 @@ return {
 			[1]="skill_can_own_mirage_archers"
 		}
 	},
-	[779]={
+	[830]={
 		[1]={
 			[1]={
 				[1]={
@@ -18267,7 +19224,7 @@ return {
 			[1]="skill_cannot_be_used_unless_stationary_for_X_ms"
 		}
 	},
-	[780]={
+	[831]={
 		[1]={
 			[1]={
 				limit={
@@ -18283,7 +19240,7 @@ return {
 			[1]="skill_cannot_generate_endurance_charges"
 		}
 	},
-	[781]={
+	[832]={
 		[1]={
 			[1]={
 				limit={
@@ -18299,7 +19256,7 @@ return {
 			[1]="skill_cannot_generate_frenzy_charges"
 		}
 	},
-	[782]={
+	[833]={
 		[1]={
 			[1]={
 				limit={
@@ -18315,7 +19272,7 @@ return {
 			[1]="skill_cannot_generate_power_charges"
 		}
 	},
-	[783]={
+	[834]={
 		[1]={
 			[1]={
 				limit={
@@ -18331,7 +19288,7 @@ return {
 			[1]="skill_conditional_requires_X_volatility"
 		}
 	},
-	[784]={
+	[835]={
 		[1]={
 			[1]={
 				[1]={
@@ -18373,7 +19330,7 @@ return {
 			[2]="skill_consume_up_to_X_corpses_on_use"
 		}
 	},
-	[785]={
+	[836]={
 		[1]={
 			[1]={
 				limit={
@@ -18389,7 +19346,7 @@ return {
 			[1]="skill_consume_frenzy_charge_to_armour_break_for_%_of_physical_damage"
 		}
 	},
-	[786]={
+	[837]={
 		[1]={
 			[1]={
 				limit={
@@ -18418,7 +19375,7 @@ return {
 			[1]="skill_consume_frenzy_charge_to_gain_skill_speed_+%_final"
 		}
 	},
-	[787]={
+	[838]={
 		[1]={
 			[1]={
 				limit={
@@ -18447,7 +19404,40 @@ return {
 			[1]="skill_consume_power_charge_to_gain_critical_strike_chance_+%_final"
 		}
 	},
-	[788]={
+	[839]={
+		[1]={
+			[1]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=1
+					}
+				},
+				text="Усиленные умения имеют на {0}% меньше эффекта тьмы"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют на {0}% больше эффекта тьмы"
+			}
+		},
+		stats={
+			[1]="skill_count_as_consuming_darkness_amount_+%_final"
+		}
+	},
+	[840]={
 		[1]={
 			[1]={
 				limit={
@@ -18463,7 +19453,7 @@ return {
 			[1]="skill_detonate_random_volatility_amount_on_use"
 		}
 	},
-	[789]={
+	[841]={
 		[1]={
 			[1]={
 				limit={
@@ -18514,32 +19504,7 @@ return {
 			[1]="skill_detonation_time_+%"
 		}
 	},
-	[790]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения отражаются эхом {0} раз за каждую сломанную печать"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения отражаются эхом {0} раза за каждую сломанную печать"
-			}
-		},
-		stats={
-			[1]="skill_echoes_per_seal_broken"
-		}
-	},
-	[791]={
+	[842]={
 		[1]={
 			[1]={
 				limit={
@@ -18568,7 +19533,7 @@ return {
 			[1]="skill_effect_and_damaging_ailment_duration_+%"
 		}
 	},
-	[792]={
+	[843]={
 		[1]={
 			[1]={
 				limit={
@@ -18597,7 +19562,7 @@ return {
 			[1]="skill_effect_duration_+%"
 		}
 	},
-	[793]={
+	[844]={
 		[1]={
 			[1]={
 				limit={
@@ -18626,7 +19591,7 @@ return {
 			[1]="skill_effect_duration_+%_while_dead"
 		}
 	},
-	[794]={
+	[845]={
 		[1]={
 			[1]={
 				limit={
@@ -18655,32 +19620,7 @@ return {
 			[1]="skill_enemies_affected_by_non_ailment_damage_over_time_life_regeneration_rate_+%"
 		}
 	},
-	[795]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения получают печать каждый раз, когда вы блокируете удар"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения получают печать каждые {0} ваших блокирования ударов"
-			}
-		},
-		stats={
-			[1]="skill_gain_seal_every_x_hits_blocked"
-		}
-	},
-	[796]={
+	[846]={
 		[1]={
 			[1]={
 				limit={
@@ -18696,7 +19636,7 @@ return {
 			[1]="skill_grenade_detonate_only_at_end_of_duration"
 		}
 	},
-	[797]={
+	[847]={
 		[1]={
 			[1]={
 				limit={
@@ -18712,23 +19652,7 @@ return {
 			[1]="skill_has_double_limit"
 		}
 	},
-	[798]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Атаки усиленными умениями создают призрачный снаряд"
-			}
-		},
-		stats={
-			[1]="skill_has_spectral_arrows"
-		}
-	},
-	[799]={
+	[848]={
 		[1]={
 			[1]={
 				limit={
@@ -18744,7 +19668,7 @@ return {
 			[1]="skill_hyena_cackle_size"
 		}
 	},
-	[800]={
+	[849]={
 		[1]={
 			[1]={
 				limit={
@@ -18773,7 +19697,36 @@ return {
 			[1]="skill_maximum_energy_+%"
 		}
 	},
-	[801]={
+	[850]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% усиление эффекта Мистицизма, пока активно усиленное умение"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% ослабление эффекта Мистицизма, пока активно усиленное умение"
+			}
+		},
+		stats={
+			[1]="skill_mysticism_effect_+%"
+		}
+	},
+	[851]={
 		[1]={
 			[1]={
 				limit={
@@ -18789,23 +19742,7 @@ return {
 			[1]="skill_offering_targets_an_additional_skeleton"
 		}
 	},
-	[802]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения повторяются {0} раз(-а) за каждую сломанную печать"
-			}
-		},
-		stats={
-			[1]="skill_rapid_fire_repeats_per_broken_seal"
-		}
-	},
-	[803]={
+	[852]={
 		[1]={
 			[1]={
 				limit={
@@ -18821,7 +19758,7 @@ return {
 			[1]="skill_reserves_X_life_permyriad_per_spirit_instead_of_spirit"
 		}
 	},
-	[804]={
+	[853]={
 		[1]={
 			[1]={
 				limit={
@@ -18850,7 +19787,7 @@ return {
 			[1]="trinity_skill_speed_+%_while_all_resonance_is_at_least_250_to_grant"
 		}
 	},
-	[805]={
+	[854]={
 		[1]={
 			[1]={
 				[1]={
@@ -18870,7 +19807,7 @@ return {
 			[1]="skill_unusable_until_moved_X_distance"
 		}
 	},
-	[806]={
+	[855]={
 		[1]={
 			[1]={
 				limit={
@@ -18899,7 +19836,23 @@ return {
 			[1]="skill_used_by_fractured_mimic_spell_damage_+%_final"
 		}
 	},
-	[807]={
+	[856]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Размер стаи оборотней - {0}"
+			}
+		},
+		stats={
+			[1]="skill_werewolf_pack_size"
+		}
+	},
+	[857]={
 		[1]={
 			[1]={
 				limit={
@@ -18915,7 +19868,7 @@ return {
 			[1]="skill_wolf_pack_size"
 		}
 	},
-	[808]={
+	[858]={
 		[1]={
 			[1]={
 				limit={
@@ -18931,7 +19884,7 @@ return {
 			[1]="skills_are_usable_without_mana_cost_while_surrounded"
 		}
 	},
-	[809]={
+	[859]={
 		[1]={
 			[1]={
 				limit={
@@ -18940,14 +19893,43 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения с {0}% шансом могут вызвать дополнительную остаточную волну"
+				text="Усиленные умения с {0}% превосходящим шансом могут вызвать остаточную волну"
 			}
 		},
 		stats={
 			[1]="slam_aftershock_chance_%"
 		}
 	},
-	[810]={
+	[860]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение области действия усиленных умений"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение области действия усиленных умений"
+			}
+		},
+		stats={
+			[1]="slam_skill_area_of_effect_+%"
+		}
+	},
+	[861]={
 		[1]={
 			[1]={
 				limit={
@@ -18976,27 +19958,7 @@ return {
 			[1]="snipe_triggered_skill_damage_+%_final"
 		}
 	},
-	[811]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Пульсирует каждые {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="solar_orb_base_pulse_frequency_ms"
-		}
-	},
-	[812]={
+	[862]={
 		[1]={
 			[1]={
 				limit={
@@ -19025,7 +19987,7 @@ return {
 			[1]="spell_critical_strike_chance_+%"
 		}
 	},
-	[813]={
+	[863]={
 		[1]={
 			[1]={
 				limit={
@@ -19054,7 +20016,7 @@ return {
 			[1]="spell_damage_+%"
 		}
 	},
-	[814]={
+	[864]={
 		[1]={
 			[1]={
 				limit={
@@ -19070,7 +20032,7 @@ return {
 			[1]="spell_daze_on_critical_hit_dealing_physical_damage"
 		}
 	},
-	[815]={
+	[865]={
 		[1]={
 			[1]={
 				limit={
@@ -19086,7 +20048,7 @@ return {
 			[1]="spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova"
 		}
 	},
-	[816]={
+	[866]={
 		[1]={
 			[1]={
 				limit={
@@ -19102,7 +20064,7 @@ return {
 			[1]="spell_skill_%_chance_to_fire_8_additional_projectiles_in_nova_per_wildshard_stack"
 		}
 	},
-	[817]={
+	[867]={
 		[1]={
 			[1]={
 				[1]={
@@ -19135,7 +20097,7 @@ return {
 			[1]="static_strike_base_zap_frequency_ms"
 		}
 	},
-	[818]={
+	[868]={
 		[1]={
 			[1]={
 				limit={
@@ -19151,7 +20113,7 @@ return {
 			[1]="static_strike_zap_speed_+%"
 		}
 	},
-	[819]={
+	[869]={
 		[1]={
 			[1]={
 				[1]={
@@ -19171,7 +20133,7 @@ return {
 			[1]="storm_barrier_grants_life_regeneration_rate_per_minute_%"
 		}
 	},
-	[820]={
+	[870]={
 		[1]={
 			[1]={
 				limit={
@@ -19187,7 +20149,7 @@ return {
 			[1]="storm_skills_spawn_at_initiator_location"
 		}
 	},
-	[821]={
+	[871]={
 		[1]={
 			[1]={
 				limit={
@@ -19203,23 +20165,7 @@ return {
 			[1]="stormfire_support_shocks_from_skill_do_not_expire_on_ingited_targets"
 		}
 	},
-	[822]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные удары усиливаются предками"
-			}
-		},
-		stats={
-			[1]="strikes_are_ancestrally_boosted"
-		}
-	},
-	[823]={
+	[872]={
 		[1]={
 			[1]={
 				limit={
@@ -19235,7 +20181,7 @@ return {
 			[1]="summon_mirage_archer_on_hit"
 		}
 	},
-	[824]={
+	[873]={
 		[1]={
 			[1]={
 				limit={
@@ -19264,7 +20210,7 @@ return {
 			[1]="summon_totem_cast_speed_+%"
 		}
 	},
-	[825]={
+	[874]={
 		[1]={
 			[1]={
 				[1]={
@@ -19294,7 +20240,7 @@ return {
 			[3]="shock_nearby_enemy_base_area_of_effect_radius"
 		}
 	},
-	[826]={
+	[875]={
 		[1]={
 			[1]={
 				limit={
@@ -19303,7 +20249,7 @@ return {
 						[2]=99
 					}
 				},
-				text="{0}% шанс вызвать срабатывание Скачущего напряжения, когда удар усиленных умений накладывает шок"
+				text="{0}% шанс вызвать срабатывание подходящего умения Скачущее напряжение, когда удар от усиленных умений накладывает шок или электризацию"
 			},
 			[2]={
 				limit={
@@ -19312,30 +20258,89 @@ return {
 						[2]="#"
 					}
 				},
-				text="Вызывает срабатывание Скачущего напряжения, когда удар усиленных умений накладывает шок"
+				text="Вызывает срабатывание подходящего умения Скачущее напряжение, когда удар от усиленных умений накладывает шок или электризацию"
 			}
 		},
 		stats={
-			[1]="support_%_chance_to_trigger_deadly_current_on_shock"
+			[1]="support_%_chance_to_trigger_deadly_current_on_shock_or_electrocute"
 		}
 	},
-	[827]={
+	[876]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
+						[2]=99
+					}
+				},
+				text="Усиленные умения с {0}% шансом могут вызвать срабатывание\nКусков плоти при наложении ими кровотечения"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=100,
 						[2]="#"
 					}
 				},
-				text="Усиленные чары получают печать каждые {0}% от времени сотворения"
+				text="Усиленные умения вызывают срабатывание\nКусков плоти при наложении ими кровотечения"
 			}
 		},
 		stats={
-			[1]="support_%_of_total_cast_time_as_base_skill_seal_gain_interval"
+			[1]="support_%_chance_trigger_flesh_chunks_on_applying_bleed"
 		}
 	},
-	[828]={
+	[877]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=99
+					}
+				},
+				text="Усиленные умения с {0}% шансом могут вызвать срабатывание\nКусков плоти при расчленении цели"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=100,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывют срабатывание\nКусков плоти при расчленении цели"
+			}
+		},
+		stats={
+			[1]="support_%_chance_trigger_flesh_chunks_on_slice"
+		}
+	},
+	[878]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=99
+					}
+				},
+				text="Усиленные умения с {0}% шансом могут вызвать срабатывание\nКусков плоти при активации созданного ими клинка ветра"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=100,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание\nКусков плоти при активации созданного ими клинка ветра"
+			}
+		},
+		stats={
+			[1]="support_%_chance_trigger_flesh_chunks_on_windblade_stack_hit"
+		}
+	},
+	[879]={
 		[1]={
 			[1]={
 				limit={
@@ -19364,32 +20369,36 @@ return {
 			[1]="support_ablation_offering_skill_damage_+%_final"
 		}
 	},
-	[829]={
+	[880]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
-						[2]=1
-					}
-				},
-				text="{0:+d} заряд восстановления усиленных не мгновенных умений"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
 						[2]="#"
 					}
 				},
-				text="{0:+d} заряда восстановления усиленных не мгновенных умений"
+				text="Усиленные умения наносят на {0}% больше постепенного урона не от состояний"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше постепенного урона не от состояний"
 			}
 		},
 		stats={
-			[1]="support_added_cooldown_count_if_not_instant"
+			[1]="support_acrimony_damage_over_time_+%_final"
 		}
 	},
-	[830]={
+	[881]={
 		[1]={
 			[1]={
 				limit={
@@ -19418,7 +20427,7 @@ return {
 			[1]="support_additional_accurary_rating_+%_final"
 		}
 	},
-	[831]={
+	[882]={
 		[1]={
 			[1]={
 				limit={
@@ -19447,7 +20456,7 @@ return {
 			[1]="support_additional_fissures_damage_+%_final"
 		}
 	},
-	[832]={
+	[883]={
 		[1]={
 			[1]={
 				limit={
@@ -19476,7 +20485,7 @@ return {
 			[1]="support_additional_fissures_skill_speed_+%_final"
 		}
 	},
-	[833]={
+	[884]={
 		[1]={
 			[1]={
 				limit={
@@ -19492,7 +20501,7 @@ return {
 			[1]="support_additional_trap_%_chance_for_1_additional_trap"
 		}
 	},
-	[834]={
+	[885]={
 		[1]={
 			[1]={
 				limit={
@@ -19501,7 +20510,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят на {0}% больше урона в ближнем бою, если вы наносили урон врагу ударом снаряда от атаки в течение последних двух секунд"
+				text="Усиленные умения наносят на {0}% больше урона в ближнем бою, если вы недавно наносили урон врагу ударом от атаки снарядом"
 			},
 			[2]={
 				[1]={
@@ -19514,14 +20523,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения наносят на {0}% меньше урона в ближнем бою, если вы наносили урон врагу ударом снаряда от атаки в течение последних двух секунд"
+				text="Усиленные умения наносят на {0}% меньше урона в ближнем бою, если вы недавно наносили урон врагу ударом от атаки снарядом"
 			}
 		},
 		stats={
-			[1]="support_advancing_assault_melee_damage_+%_final_if_projectile_attack_damage_hit_in_past_2_seconds"
+			[1]="support_advancing_assault_melee_damage_+%_final_if_projectile_attack_damage_hit_in_past_4_seconds"
 		}
 	},
-	[835]={
+	[886]={
 		[1]={
 			[1]={
 				limit={
@@ -19550,7 +20559,7 @@ return {
 			[1]="support_advancing_assault_melee_damage_+%_final_if_projectile_attack_damage_hit_in_past_8_seconds"
 		}
 	},
-	[836]={
+	[887]={
 		[1]={
 			[1]={
 				limit={
@@ -19588,7 +20597,7 @@ return {
 			[1]="support_advancing_assault_projectile_damage_+%_final"
 		}
 	},
-	[837]={
+	[888]={
 		[1]={
 			[1]={
 				limit={
@@ -19617,7 +20626,7 @@ return {
 			[1]="support_ailment_cooldown_ailment_chance_+%_final"
 		}
 	},
-	[838]={
+	[889]={
 		[1]={
 			[1]={
 				limit={
@@ -19646,7 +20655,7 @@ return {
 			[1]="support_ailment_effect_+%_final_while_afflicted_by_relevant_ailment"
 		}
 	},
-	[839]={
+	[890]={
 		[1]={
 			[1]={
 				limit={
@@ -19675,7 +20684,7 @@ return {
 			[1]="support_ambush_critical_strike_chance_vs_enemies_on_full_life_+%_final"
 		}
 	},
-	[840]={
+	[891]={
 		[1]={
 			[1]={
 				limit={
@@ -19704,7 +20713,7 @@ return {
 			[1]="support_ammo_conservation_crossbow_reload_speed_+%_final"
 		}
 	},
-	[841]={
+	[892]={
 		[1]={
 			[1]={
 				limit={
@@ -19733,7 +20742,7 @@ return {
 			[1]="support_ancestral_call_damage_+%_final"
 		}
 	},
-	[842]={
+	[893]={
 		[1]={
 			[1]={
 				limit={
@@ -19762,7 +20771,7 @@ return {
 			[1]="support_ancestral_warrior_totem_attack_speed_+%_final"
 		}
 	},
-	[843]={
+	[894]={
 		[1]={
 			[1]={
 				limit={
@@ -19791,7 +20800,7 @@ return {
 			[1]="support_aoe_cooldown_aoe_+%_final"
 		}
 	},
-	[844]={
+	[895]={
 		[1]={
 			[1]={
 				limit={
@@ -19807,7 +20816,7 @@ return {
 			[1]="support_apply_daze_on_armour_break"
 		}
 	},
-	[845]={
+	[896]={
 		[1]={
 			[1]={
 				limit={
@@ -19823,7 +20832,40 @@ return {
 			[1]="support_apply_daze_on_warcry"
 		}
 	},
-	[847]={
+	[897]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения накладывают восприимчивость на {0} секунду при наложении заморозки"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают восприимчивость на {0} секунд(-ы) при наложении заморозки"
+			}
+		},
+		stats={
+			[1]="support_apply_exposure_for_X_ms_on_freeze"
+		}
+	},
+	[899]={
 		[1]={
 			[1]={
 				limit={
@@ -19852,7 +20894,7 @@ return {
 			[1]="support_arcane_surge_spell_damage_+%_final_while_you_have_arcane_surge"
 		}
 	},
-	[848]={
+	[900]={
 		[1]={
 			[1]={
 				limit={
@@ -19881,7 +20923,36 @@ return {
 			[1]="support_area_of_effect_+%_final"
 		}
 	},
-	[849]={
+	[901]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Скорость атаки усиленных умений на {0}% больше"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Скорость атаки усиленных умений на {0}% меньше"
+			}
+		},
+		stats={
+			[1]="support_armour_break_attack_speed_+%_final"
+		}
+	},
+	[902]={
 		[1]={
 			[1]={
 				limit={
@@ -19897,7 +20968,7 @@ return {
 			[1]="support_armour_explosion"
 		}
 	},
-	[850]={
+	[903]={
 		[1]={
 			[1]={
 				limit={
@@ -19926,7 +20997,7 @@ return {
 			[1]="support_arms_length_knockback_distance_+%_final"
 		}
 	},
-	[851]={
+	[904]={
 		[1]={
 			[1]={
 				limit={
@@ -19955,7 +21026,49 @@ return {
 			[1]="support_astral_projection_aoe_+%_final"
 		}
 	},
-	[852]={
+	[905]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=4000,
+						[2]=4000
+					}
+				},
+				text="Нехватка маны не мешает сотворению или активации чар, если недавно вы достигали малого количества маны, пока активно усиленное умение"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Нехватка маны не мешает сотворению или активации чар, если за последнюю {0} секунду вы достигали малого количества маны, пока активно усиленное умение"
+			},
+			[3]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Нехватка маны не мешает сотворению или активации чар, если за последние {0} секунд(-ы) вы достигали малого количества маны, пока активно усиленное умение"
+			}
+		},
+		stats={
+			[1]="support_atmospheric_mana_spells_usable_without_mana_cost_for_X_ms_on_reaching_low_mana"
+		}
+	},
+	[906]={
 		[1]={
 			[1]={
 				limit={
@@ -19984,7 +21097,7 @@ return {
 			[1]="support_attack_damage_spirit_cost_attack_damage_+%_on_low_life"
 		}
 	},
-	[853]={
+	[907]={
 		[1]={
 			[1]={
 				limit={
@@ -20013,27 +21126,7 @@ return {
 			[1]="support_atziri_curse_effect_+%_final"
 		}
 	},
-	[854]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Базовая длительность аур от усиленных умений: {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_aura_duration_base_buff_duration"
-		}
-	},
-	[855]={
+	[908]={
 		[1]={
 			[1]={
 				limit={
@@ -20062,7 +21155,7 @@ return {
 			[1]="support_auto_shotgun_attack_speed_+%_final"
 		}
 	},
-	[856]={
+	[909]={
 		[1]={
 			[1]={
 				limit={
@@ -20091,7 +21184,7 @@ return {
 			[1]="support_auto_shotgun_damage_+%_final"
 		}
 	},
-	[857]={
+	[910]={
 		[1]={
 			[1]={
 				limit={
@@ -20120,7 +21213,7 @@ return {
 			[1]="support_auto_shotgun_projectile_count_+%_final"
 		}
 	},
-	[858]={
+	[911]={
 		[1]={
 			[1]={
 				limit={
@@ -20149,7 +21242,7 @@ return {
 			[1]="support_auto_shotgun_reload_speed_+%_final"
 		}
 	},
-	[859]={
+	[912]={
 		[1]={
 			[1]={
 				limit={
@@ -20178,36 +21271,7 @@ return {
 			[1]="support_barrage_attack_time_+%_per_projectile_fired"
 		}
 	},
-	[860]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="На {0}% большее время броска ловушки и мины усиленных умений за каждый снаряд"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="На {0}% меньшее время броска ловушки и мины усиленных умений за каждый снаряд"
-			}
-		},
-		stats={
-			[1]="support_barrage_trap_and_mine_throwing_time_+%_final_per_projectile_fired"
-		}
-	},
-	[861]={
+	[913]={
 		[1]={
 			[1]={
 				limit={
@@ -20236,7 +21300,7 @@ return {
 			[1]="support_biting_frost_damage_+%_final_vs_frozen_unique_enemies"
 		}
 	},
-	[862]={
+	[914]={
 		[1]={
 			[1]={
 				[1]={
@@ -20278,7 +21342,7 @@ return {
 			[2]="support_blazing_crits_base_duration_ms"
 		}
 	},
-	[863]={
+	[915]={
 		[1]={
 			[1]={
 				[1]={
@@ -20298,7 +21362,7 @@ return {
 			[1]="support_blood_fountain_life_regeneration_rate_per_minute_%"
 		}
 	},
-	[864]={
+	[916]={
 		[1]={
 			[1]={
 				limit={
@@ -20327,7 +21391,7 @@ return {
 			[1]="support_blood_thirst_damage_+%_final"
 		}
 	},
-	[865]={
+	[917]={
 		[1]={
 			[1]={
 				limit={
@@ -20352,7 +21416,7 @@ return {
 			[1]="support_blunt_chance_to_trigger_shockwave_on_hit_%"
 		}
 	},
-	[866]={
+	[918]={
 		[1]={
 			[1]={
 				limit={
@@ -20361,14 +21425,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Наносит {0}% от здоровья пригвожденной цели в виде физического урона"
+				text="Усиленные умения вызывают срабатывание Костяного шпиля при нанесении удара по пригвожденным врагам"
 			}
 		},
 		stats={
-			[1]="support_bone_shrapnel_physical_damage_equal_to_%_monster_life"
+			[1]="support_bone_spire_trigger_on_hit"
 		}
 	},
-	[867]={
+	[919]={
 		[1]={
 			[1]={
 				limit={
@@ -20397,7 +21461,7 @@ return {
 			[1]="support_brand_area_of_effect_+%_final"
 		}
 	},
-	[868]={
+	[920]={
 		[1]={
 			[1]={
 				limit={
@@ -20426,7 +21490,7 @@ return {
 			[1]="support_brand_damage_+%_final"
 		}
 	},
-	[869]={
+	[921]={
 		[1]={
 			[1]={
 				limit={
@@ -20442,7 +21506,7 @@ return {
 			[1]="support_break_%_armour_on_freeze_or_electrocute"
 		}
 	},
-	[870]={
+	[922]={
 		[1]={
 			[1]={
 				limit={
@@ -20471,7 +21535,7 @@ return {
 			[1]="support_brink_damage_+%_final_vs_heavy_stunned_target"
 		}
 	},
-	[871]={
+	[923]={
 		[1]={
 			[1]={
 				limit={
@@ -20500,7 +21564,23 @@ return {
 			[1]="support_brink_hit_damage_stun_multiplier_+%_final"
 		}
 	},
-	[872]={
+	[924]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят {0}% урона в виде дополнительного урона от холода, если ими был поглощен заряд ярости"
+			}
+		},
+		stats={
+			[1]="support_buried_blade_%_damage_to_gain_as_cold_when_consuming_frenzy_charges_for_chilled_ground"
+		}
+	},
+	[926]={
 		[1]={
 			[1]={
 				limit={
@@ -20529,7 +21609,7 @@ return {
 			[1]="support_burning_damage_+%_final"
 		}
 	},
-	[873]={
+	[927]={
 		[1]={
 			[1]={
 				limit={
@@ -20545,7 +21625,7 @@ return {
 			[1]="support_burning_runes_base_fire_damage_equal_to_%_maximum_mana"
 		}
 	},
-	[874]={
+	[928]={
 		[1]={
 			[1]={
 				limit={
@@ -20566,7 +21646,7 @@ return {
 			[2]="support_bursting_plague_max_value_%_of_max_life"
 		}
 	},
-	[875]={
+	[929]={
 		[1]={
 			[1]={
 				limit={
@@ -20582,7 +21662,7 @@ return {
 			[1]="support_called_shots_additional_projectiles_when_matching_indicated_direction"
 		}
 	},
-	[876]={
+	[930]={
 		[1]={
 			[1]={
 				limit={
@@ -20611,7 +21691,7 @@ return {
 			[1]="support_called_shots_projectile_damage_+%_final_when_matching_direction"
 		}
 	},
-	[877]={
+	[931]={
 		[1]={
 			[1]={
 				limit={
@@ -20627,7 +21707,7 @@ return {
 			[1]="support_cannibalism_recover_%_maximum_life_on_kill"
 		}
 	},
-	[878]={
+	[932]={
 		[1]={
 			[1]={
 				limit={
@@ -20656,7 +21736,36 @@ return {
 			[1]="support_cast_on_crit_quality_attack_damage_+%_final"
 		}
 	},
-	[879]={
+	[933]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% повышение скорости сотворения чар усиленными умениями за каждые отдельные чары, которые вы сотворяли за последние 8 секунд"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% снижение скорости сотворения чар усиленными умениями за каждые отдельные чары, которые вы сотворяли за последние 8 секунд"
+			}
+		},
+		stats={
+			[1]="support_cast_speed_+%_per_num_unique_spells_cast_in_last_8_seconds"
+		}
+	},
+	[934]={
 		[1]={
 			[1]={
 				limit={
@@ -20685,7 +21794,7 @@ return {
 			[1]="support_cast_while_channelling_triggered_skill_non_damaging_ailment_effect_+%"
 		}
 	},
-	[880]={
+	[935]={
 		[1]={
 			[1]={
 				limit={
@@ -20694,14 +21803,43 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения вызывают срабатывание Катализирующего разряда при усилении стихийным наземным эффектом"
+				text="Усиленные умения вызывают срабатывание подходящего умения Катализирующего разряда при подпитке стихийным наземным эффектом"
 			}
 		},
 		stats={
 			[1]="support_catalysing_elements_triggers_elemental_discharge"
 		}
 	},
-	[881]={
+	[936]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона ловушками"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона ловушками"
+			}
+		},
+		stats={
+			[1]="support_chain_reaction_damage_+%_final"
+		}
+	},
+	[938]={
 		[1]={
 			[1]={
 				limit={
@@ -20730,7 +21868,7 @@ return {
 			[1]="support_chance_to_bleed_bleeding_effect_+%_final"
 		}
 	},
-	[882]={
+	[939]={
 		[1]={
 			[1]={
 				limit={
@@ -20772,7 +21910,7 @@ return {
 			[2]="support_channelling_damage_cap"
 		}
 	},
-	[883]={
+	[940]={
 		[1]={
 			[1]={
 				limit={
@@ -20801,7 +21939,7 @@ return {
 			[1]="support_chaos_attacks_damage_+%_final"
 		}
 	},
-	[884]={
+	[941]={
 		[1]={
 			[1]={
 				limit={
@@ -20830,7 +21968,7 @@ return {
 			[1]="support_chaos_damage_+%_final_if_corpse_consumed_on_use"
 		}
 	},
-	[885]={
+	[942]={
 		[1]={
 			[1]={
 				limit={
@@ -20859,7 +21997,7 @@ return {
 			[1]="support_chaos_damage_+%_final_per_corpse_consumed_on_use"
 		}
 	},
-	[886]={
+	[943]={
 		[1]={
 			[1]={
 				limit={
@@ -20868,7 +22006,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят на {0}% больше урона не-хаосом"
+				text="Усиленные умения наносят на {0}% больше урона от стихий"
 			},
 			[2]={
 				[1]={
@@ -20881,14 +22019,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения наносят на {0}% меньше урона не-хаосом"
+				text="Усиленные умения наносят на {0}% меньше урона от стихий"
 			}
 		},
 		stats={
-			[1]="support_chaos_support_non_chaos_damage_+%_final"
+			[1]="support_chaos_support_elemental_damage_+%_final"
 		}
 	},
-	[887]={
+	[944]={
 		[1]={
 			[1]={
 				limit={
@@ -20904,7 +22042,7 @@ return {
 			[1]="support_chaotic_assassination_damage_over_time_+%_final_against_full_life_enemies"
 		}
 	},
-	[888]={
+	[945]={
 		[1]={
 			[1]={
 				limit={
@@ -20933,7 +22071,7 @@ return {
 			[1]="support_chaotic_assassination_skill_effect_duration_+%_final"
 		}
 	},
-	[889]={
+	[946]={
 		[1]={
 			[1]={
 				limit={
@@ -20949,7 +22087,36 @@ return {
 			[1]="support_chaotic_freeze_dots_allow_enemies_to_be_frozen_by_chaos_damage"
 		}
 	},
-	[890]={
+	[947]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона, если у вас есть заряд"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона, если у вас есть заряд"
+			}
+		},
+		stats={
+			[1]="support_charge_inhibitor_damage_+%_final_if_you_have_charge"
+		}
+	},
+	[948]={
 		[1]={
 			[1]={
 				limit={
@@ -20974,7 +22141,7 @@ return {
 			[1]="support_charged_shots_applies_every_X_shots"
 		}
 	},
-	[891]={
+	[949]={
 		[1]={
 			[1]={
 				limit={
@@ -20990,7 +22157,7 @@ return {
 			[1]="support_charged_shots_%_damage_to_gain_as_lightning"
 		}
 	},
-	[892]={
+	[950]={
 		[1]={
 			[1]={
 				limit={
@@ -21006,7 +22173,7 @@ return {
 			[1]="support_charged_shots_recover_%_mana_cost_on_use"
 		}
 	},
-	[893]={
+	[951]={
 		[1]={
 			[1]={
 				limit={
@@ -21035,7 +22202,7 @@ return {
 			[1]="support_charm_charges_gained_+%_final_from_killing_blow"
 		}
 	},
-	[894]={
+	[952]={
 		[1]={
 			[1]={
 				limit={
@@ -21064,7 +22231,61 @@ return {
 			[1]="support_chilled_ground_effect_duration_+%_final"
 		}
 	},
-	[895]={
+	[953]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Замерзшая земля получает на {0}% больше радиуса в секунду, вплоть до максимума в {1}%"
+			}
+		},
+		stats={
+			[1]="support_chilly_blade_ground_effect_radius_+%_per_second",
+			[2]="support_chilly_blade_ground_effect_radius_+%_max"
+		}
+	},
+	[954]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=10,
+						[2]=10
+					}
+				},
+				text="Радиус замерзшей земли - {0} м"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Радиус замерзшей земли - {0} м"
+			}
+		},
+		stats={
+			[1]="support_chilly_blades_chilled_ground_radius"
+		}
+	},
+	[955]={
 		[1]={
 			[1]={
 				limit={
@@ -21093,7 +22314,7 @@ return {
 			[1]="support_clarity_mana_regeneration_rate_+%"
 		}
 	},
-	[896]={
+	[956]={
 		[1]={
 			[1]={
 				limit={
@@ -21109,7 +22330,7 @@ return {
 			[1]="support_close_combat_attack_damage_+%_final_from_distance"
 		}
 	},
-	[897]={
+	[957]={
 		[1]={
 			[1]={
 				limit={
@@ -21138,7 +22359,7 @@ return {
 			[1]="support_clustertrap_damage_+%_final"
 		}
 	},
-	[898]={
+	[958]={
 		[1]={
 			[1]={
 				limit={
@@ -21167,7 +22388,7 @@ return {
 			[1]="support_cold_and_fire_damage_+%_final"
 		}
 	},
-	[899]={
+	[959]={
 		[1]={
 			[1]={
 				limit={
@@ -21196,7 +22417,7 @@ return {
 			[1]="support_cold_and_lightning_damage_+%_final"
 		}
 	},
-	[900]={
+	[960]={
 		[1]={
 			[1]={
 				limit={
@@ -21225,7 +22446,36 @@ return {
 			[1]="support_cold_exposure_damage_+%_final"
 		}
 	},
-	[901]={
+	[962]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона от молнии и огня, если у вас есть насыщение холодом"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона от молнии и огня, если у вас есть насыщение холодом"
+			}
+		},
+		stats={
+			[1]="support_cold_inhibitor_fire_and_lightning_damage_+%_final_if_you_have_a_cold_infusion"
+		}
+	},
+	[963]={
 		[1]={
 			[1]={
 				limit={
@@ -21254,7 +22504,7 @@ return {
 			[1]="support_combo_finisher_damage_+%_final"
 		}
 	},
-	[902]={
+	[964]={
 		[1]={
 			[1]={
 				limit={
@@ -21283,7 +22533,7 @@ return {
 			[1]="support_combo_finisher_damage_+%_final_per_combo"
 		}
 	},
-	[903]={
+	[965]={
 		[1]={
 			[1]={
 				limit={
@@ -21292,14 +22542,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="После продления комбо следующее использование усиленного требует дополнительно {0} комбо"
+				text="После траты комбо следующее использование усиленного требует дополнительно {0} комбо"
 			}
 		},
 		stats={
 			[1]="support_combo_finisher_next_use_requires_x_additional_combo"
 		}
 	},
-	[904]={
+	[966]={
 		[1]={
 			[1]={
 				limit={
@@ -21325,7 +22575,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения требуют {0} комбо для использования\nТребование комбо снижается до {0} после продления {1} комбо"
+				text="Усиленные умения требуют {0} комбо для использования\nТребование комбо снижается до {0} после траты {1} комбо"
 			}
 		},
 		stats={
@@ -21333,7 +22583,7 @@ return {
 			[2]="support_combo_finisher_max_combo_required"
 		}
 	},
-	[905]={
+	[967]={
 		[1]={
 			[1]={
 				limit={
@@ -21362,7 +22612,7 @@ return {
 			[1]="support_command_skill_damage_+%_final"
 		}
 	},
-	[906]={
+	[968]={
 		[1]={
 			[1]={
 				limit={
@@ -21400,7 +22650,7 @@ return {
 			[2]="consume_%_of_maximum_life_flask_charges_on_skill_use"
 		}
 	},
-	[907]={
+	[969]={
 		[1]={
 			[1]={
 				limit={
@@ -21429,7 +22679,7 @@ return {
 			[1]="support_conduction_chance_to_shock_+%_final"
 		}
 	},
-	[908]={
+	[970]={
 		[1]={
 			[1]={
 				limit={
@@ -21454,7 +22704,7 @@ return {
 			[1]="support_consume_X_endurance_charges_on_use"
 		}
 	},
-	[909]={
+	[971]={
 		[1]={
 			[1]={
 				limit={
@@ -21483,7 +22733,7 @@ return {
 			[1]="support_consume_power_charge_to_gain_curse_duration_+%_final"
 		}
 	},
-	[910]={
+	[972]={
 		[1]={
 			[1]={
 				limit={
@@ -21512,7 +22762,7 @@ return {
 			[1]="support_cooldown_reduction_cooldown_recovery_+%"
 		}
 	},
-	[911]={
+	[973]={
 		[1]={
 			[1]={
 				limit={
@@ -21528,7 +22778,7 @@ return {
 			[1]="support_corrupting_cry_%_life_cost_per_supported_skill_trigger_or_use_recently_up_to_30%"
 		}
 	},
-	[912]={
+	[974]={
 		[1]={
 			[1]={
 				limit={
@@ -21557,7 +22807,7 @@ return {
 			[1]="support_corrupting_cry_area_of_effect_+%_final"
 		}
 	},
-	[913]={
+	[975]={
 		[1]={
 			[1]={
 				limit={
@@ -21573,7 +22823,23 @@ return {
 			[1]="support_corrupting_cry_%_life_lost_per_corrupting_blood_applied"
 		}
 	},
-	[914]={
+	[976]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание Кратера при приземлении"
+			}
+		},
+		stats={
+			[1]="support_crater_trigger_fissure_on_landing"
+		}
+	},
+	[977]={
 		[1]={
 			[1]={
 				limit={
@@ -21602,23 +22868,97 @@ return {
 			[1]="support_crazed_minions_minion_damage_+%_final_if_revived_recently"
 		}
 	},
-	[915]={
+	[978]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
-						[1]=1,
+						[1]="#",
 						[2]="#"
 					}
 				},
-				text="Усиленные умения создают вздыбленную землю при поглощении заряда выносливости"
+				text="Усиленные приспешники накапливают на {0}% больше шкалы заморозки, если они недавно возрождались"
 			}
 		},
 		stats={
-			[1]="support_create_jagged_ground_if_consumed_endurance_charge"
+			[1]="support_crazed_minions_minion_hit_damage_freeze_multiplier_+%_final_if_revived_recently"
 		}
 	},
-	[916]={
+	[979]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% физического урона усиленных приспешников становится уроном от холода, если они недавно возрождались"
+			}
+		},
+		stats={
+			[1]="support_crazed_minions_minion_non_skill_base_physical_damage_%_to_convert_to_cold_if_revived_recently"
+		}
+	},
+	[980]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные приспешники наносят {0}% от урона в виде дополнительного урона от холода, если они недавно возрождались"
+			}
+		},
+		stats={
+			[1]="support_crazed_minions_non_skill_base_all_damage_%_to_gain_as_cold_if_revived_recently"
+		}
+	},
+	[981]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения создают на {1} секунд(ы) вздыбленную землю при поглощении заряда выносливости"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения создают на {1} секунд(ы) вздыбленную землю при поглощении заряда выносливости"
+			}
+		},
+		stats={
+			[1]="support_create_jagged_ground_if_consumed_endurance_charge",
+			[2]="support_jagged_ground_base_duration_ms"
+		}
+	},
+	[982]={
 		[1]={
 			[1]={
 				limit={
@@ -21643,7 +22983,7 @@ return {
 			[1]="support_creeping_chill_consume_X_power_charges_to_trigger_on_ice_crystals"
 		}
 	},
-	[917]={
+	[983]={
 		[1]={
 			[1]={
 				limit={
@@ -21652,7 +22992,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Атаки усиленными умениями, не являющиеся завершающими ударами, имеют на {0}% больше скорости атаки"
+				text="Атаки усиленными умениями, не являющиеся завершающими ударами, имеют {0}% повышение скорости атаки"
 			},
 			[2]={
 				[1]={
@@ -21665,14 +23005,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Атаки усиленными умениями, не являющиеся завершающими ударами, имеют на {0}% меньше скорости атаки"
+				text="Атаки усиленными умениями, не являющиеся завершающими ударами, имеют {0}% снижение скорости атаки"
 			}
 		},
 		stats={
-			[1]="support_crescendo_non_final_strike_attack_speed_+%_final"
+			[1]="support_crescendo_non_final_strike_attack_speed_+%"
 		}
 	},
-	[918]={
+	[984]={
 		[1]={
 			[1]={
 				limit={
@@ -21701,7 +23041,7 @@ return {
 			[1]="support_crit_cooldown_crit_chance_+%_final"
 		}
 	},
-	[919]={
+	[985]={
 		[1]={
 			[1]={
 				limit={
@@ -21730,7 +23070,7 @@ return {
 			[1]="support_critical_damage_critical_strike_chance_+%_final"
 		}
 	},
-	[920]={
+	[986]={
 		[1]={
 			[1]={
 				limit={
@@ -21759,7 +23099,7 @@ return {
 			[1]="support_critical_damage_hit_damage_+%_final"
 		}
 	},
-	[921]={
+	[987]={
 		[1]={
 			[1]={
 				[1]={
@@ -21779,7 +23119,7 @@ return {
 			[1]="support_crushing_stuns_crush_on_stun_ms"
 		}
 	},
-	[922]={
+	[988]={
 		[1]={
 			[1]={
 				[1]={
@@ -21804,23 +23144,7 @@ return {
 			[2]="support_crystalshatter_buff_duration"
 		}
 	},
-	[923]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения добивают редких или уникальных врагов"
-			}
-		},
-		stats={
-			[1]="support_culling_strike_vs_rare_or_unique_enemy"
-		}
-	},
-	[924]={
+	[989]={
 		[1]={
 			[1]={
 				limit={
@@ -21849,7 +23173,7 @@ return {
 			[1]="support_culmination_damage_+%_final_per_combo_stack"
 		}
 	},
-	[925]={
+	[990]={
 		[1]={
 			[1]={
 				limit={
@@ -21878,7 +23202,7 @@ return {
 			[1]="support_focus_curse_curse_delay_+%_final"
 		}
 	},
-	[926]={
+	[991]={
 		[1]={
 			[1]={
 				limit={
@@ -21907,7 +23231,7 @@ return {
 			[1]="support_curse_effect_+%_final"
 		}
 	},
-	[927]={
+	[992]={
 		[1]={
 			[1]={
 				limit={
@@ -21932,7 +23256,36 @@ return {
 			[1]="support_cursed_ground_trigger_curse_explosion_on_hazard_trigger_chance_%"
 		}
 	},
-	[928]={
+	[993]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения самострелов наносят на {0}% больше урона за каждый болт, который был перезаряжен этим умением за последние 4 секунд"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения самострелов наносят на {0}% меньше урона за каждый болт, который был перезаряжен этим умением за последние 4 секунд"
+			}
+		},
+		stats={
+			[1]="support_damage_+%_final_per_crossbow_bolt_reloaded_in_past_4_seconds"
+		}
+	},
+	[994]={
 		[1]={
 			[1]={
 				limit={
@@ -21961,7 +23314,7 @@ return {
 			[1]="support_damage_+%_final_per_crossbow_bolt_reloaded_in_past_6_seconds"
 		}
 	},
-	[929]={
+	[995]={
 		[1]={
 			[1]={
 				limit={
@@ -21990,7 +23343,7 @@ return {
 			[1]="support_damage_+%_final_per_crossbow_bolt_reloaded_in_past_8_seconds"
 		}
 	},
-	[930]={
+	[996]={
 		[1]={
 			[1]={
 				limit={
@@ -22019,7 +23372,23 @@ return {
 			[1]="support_danse_macabre_offering_skill_damage_+%_final_if_consumed_additional_skeleton"
 		}
 	},
-	[931]={
+	[997]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения тратят {0} тьмы, если это возможно,\nи считают атаку совершенной из скрытности"
+			}
+		},
+		stats={
+			[1]="support_dark_torture_darkness_cost"
+		}
+	},
+	[998]={
 		[1]={
 			[1]={
 				[1]={
@@ -22065,7 +23434,7 @@ return {
 			[1]="support_daze_break_duration_ms"
 		}
 	},
-	[932]={
+	[999]={
 		[1]={
 			[1]={
 				[1]={
@@ -22111,7 +23480,7 @@ return {
 			[1]="support_dazed_cry_duration_ms"
 		}
 	},
-	[933]={
+	[1000]={
 		[1]={
 			[1]={
 				limit={
@@ -22140,7 +23509,7 @@ return {
 			[1]="support_deadly_poison_hit_damage_+%_final"
 		}
 	},
-	[934]={
+	[1001]={
 		[1]={
 			[1]={
 				limit={
@@ -22169,7 +23538,94 @@ return {
 			[1]="support_deadly_poison_poison_effect_+%_final"
 		}
 	},
-	[935]={
+	[1004]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона"
+			}
+		},
+		stats={
+			[1]="support_decay_damage_+%_final"
+		}
+	},
+	[1005]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают на {0}% больше зарядов Разложения"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения накладывают на {0}% меньше зарядов Разложения"
+			}
+		},
+		stats={
+			[1]="support_decay_decay_inflicted_+%_final"
+		}
+	},
+	[1006]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Снаряды от усиленных умений наносят на {0}% больше урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Снаряды от усиленных умений наносят на {0}% меньше урона"
+			}
+		},
+		stats={
+			[1]="support_deceleration_projectile_damage_+%_final"
+		}
+	},
+	[1007]={
 		[1]={
 			[1]={
 				limit={
@@ -22198,7 +23654,7 @@ return {
 			[1]="support_deep_cuts_bleeding_effect_+%_final"
 		}
 	},
-	[936]={
+	[1008]={
 		[1]={
 			[1]={
 				limit={
@@ -22227,7 +23683,40 @@ return {
 			[1]="support_deep_cuts_hit_damage_+%_final"
 		}
 	},
-	[937]={
+	[1009]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Созданные усиленными умениями помехи, не имеющие длительности, получают базовую длительность в {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями помехи, не имеющие длительности, получают базовую длительность в {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_delayed_reaction_base_hazard_duration_override"
+		}
+	},
+	[1010]={
 		[1]={
 			[1]={
 				limit={
@@ -22256,7 +23745,7 @@ return {
 			[1]="support_deliberation_damage_+%_final"
 		}
 	},
-	[938]={
+	[1011]={
 		[1]={
 			[1]={
 				limit={
@@ -22285,7 +23774,7 @@ return {
 			[1]="support_deliberation_movement_speed_penalty_+%_final_while_performing_action"
 		}
 	},
-	[939]={
+	[1012]={
 		[1]={
 			[1]={
 				limit={
@@ -22301,7 +23790,36 @@ return {
 			[1]="support_demolisher_physical_damage_taken_+%_on_fully_armour_breaking_up_to_20%"
 		}
 	},
-	[940]={
+	[1013]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше постепенного урона не от состояний"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше постепенного урона не от состояний"
+			}
+		},
+		stats={
+			[1]="support_derange_damage_over_time_+%_final"
+		}
+	},
+	[1014]={
 		[1]={
 			[1]={
 				limit={
@@ -22330,7 +23848,7 @@ return {
 			[1]="support_discount_accuracy_rating_+%_final_if_empowered"
 		}
 	},
-	[941]={
+	[1015]={
 		[1]={
 			[1]={
 				limit={
@@ -22359,7 +23877,7 @@ return {
 			[1]="support_discount_skill_cost_+%_final_if_empowered"
 		}
 	},
-	[942]={
+	[1016]={
 		[1]={
 			[1]={
 				limit={
@@ -22388,7 +23906,7 @@ return {
 			[1]="support_divine_cry_damage_+%_final"
 		}
 	},
-	[943]={
+	[1017]={
 		[1]={
 			[1]={
 				limit={
@@ -22417,7 +23935,7 @@ return {
 			[1]="support_djinn_lineage_damage_+%_final_per_different_command_in_last_8_seconds"
 		}
 	},
-	[944]={
+	[1018]={
 		[1]={
 			[1]={
 				limit={
@@ -22446,7 +23964,7 @@ return {
 			[1]="support_double_barrel_crossbow_reload_speed_-%_final"
 		}
 	},
-	[945]={
+	[1019]={
 		[1]={
 			[1]={
 				limit={
@@ -22471,7 +23989,7 @@ return {
 			[1]="support_double_barrel_number_of_crossbow_bolts_+"
 		}
 	},
-	[946]={
+	[1020]={
 		[1]={
 			[1]={
 				limit={
@@ -22487,7 +24005,7 @@ return {
 			[1]="support_double_number_of_cooldown_uses"
 		}
 	},
-	[947]={
+	[1021]={
 		[1]={
 			[1]={
 				limit={
@@ -22503,7 +24021,7 @@ return {
 			[1]="support_drained_ailment_damage_over_time_+%_final_if_ailment_consumed"
 		}
 	},
-	[948]={
+	[1022]={
 		[1]={
 			[1]={
 				limit={
@@ -22532,7 +24050,7 @@ return {
 			[1]="support_dual_cascade_aftershocks_attack_speed_+%_final"
 		}
 	},
-	[949]={
+	[1023]={
 		[1]={
 			[1]={
 				limit={
@@ -22561,7 +24079,7 @@ return {
 			[1]="support_echoing_cry_area_of_effect_+%_final"
 		}
 	},
-	[950]={
+	[1024]={
 		[1]={
 			[1]={
 				limit={
@@ -22590,7 +24108,7 @@ return {
 			[1]="support_echoing_cry_damage_+%_final"
 		}
 	},
-	[951]={
+	[1025]={
 		[1]={
 			[1]={
 				[1]={
@@ -22623,7 +24141,7 @@ return {
 			[1]="support_echoing_cry_warcry_monster_power_+%_final"
 		}
 	},
-	[952]={
+	[1026]={
 		[1]={
 			[1]={
 				limit={
@@ -22652,23 +24170,7 @@ return {
 			[1]="support_electrocute_damage_+%_final"
 		}
 	},
-	[953]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения вызывают срабатывание Бушующего грома при убийстве наэлектризованных врагов"
-			}
-		},
-		stats={
-			[1]="support_electrocute_lineage_triggers_explosion"
-		}
-	},
-	[954]={
+	[1028]={
 		[1]={
 			[1]={
 				limit={
@@ -22697,7 +24199,7 @@ return {
 			[1]="support_elemental_armament_attack_damage_+%_final_per_elemental_ailment_on_target"
 		}
 	},
-	[955]={
+	[1029]={
 		[1]={
 			[1]={
 				limit={
@@ -22726,7 +24228,7 @@ return {
 			[1]="support_elemental_assault_melee_damage_+%_final_per_elemental_ailment_on_target"
 		}
 	},
-	[956]={
+	[1030]={
 		[1]={
 			[1]={
 				limit={
@@ -22735,7 +24237,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят на {0}% больше урона от стихий за каждое недавно использованное умение различных типов стихий"
+				text="Усиленные умения наносят на {0}% больше урона от стихий за каждое\nиспользованное умение различных типов стихий за последние 8 секунд"
 			},
 			[2]={
 				[1]={
@@ -22748,30 +24250,43 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения наносят на {0}% меньше урона от стихий за каждое недавно использованное умение различных типов стихий"
+				text="Усиленные умения наносят на {0}% меньше урона от стихий за каждое\nиспользованное умение различных типов стихий за последние 8 секунд"
+			}
+		},
+		stats={
+			[1]="support_elemental_damage_+%_final_per_different_elemental_skill_used_in_the_past_8_seconds"
+		}
+	},
+	[1031]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона от стихий\nза каждое недавно использованное умение различных типов стихий"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона от стихий\nза каждое недавно использованное умение различных типов стихий"
 			}
 		},
 		stats={
 			[1]="support_elemental_damage_+%_final_per_different_elemental_skill_used_recently"
 		}
 	},
-	[957]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Получение заряда энергии усиленными умениями улучшает {0} атак(-и)"
-			}
-		},
-		stats={
-			[1]="support_empower_X_attacks_with_spark_on_power_charge_gain"
-		}
-	},
-	[958]={
+	[1032]={
 		[1]={
 			[1]={
 				limit={
@@ -22787,7 +24302,7 @@ return {
 			[1]="support_empowered_culling_strike"
 		}
 	},
-	[959]={
+	[1033]={
 		[1]={
 			[1]={
 				limit={
@@ -22816,7 +24331,7 @@ return {
 			[1]="support_empowered_damage_+%_final"
 		}
 	},
-	[960]={
+	[1034]={
 		[1]={
 			[1]={
 				limit={
@@ -22841,7 +24356,23 @@ return {
 			[1]="support_empowers_x_additional_other_skills"
 		}
 	},
-	[961]={
+	[1035]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Дарует {0} тьмы когда вы переходите в состояние скрытности с помощью усиленных умений"
+			}
+		},
+		stats={
+			[1]="support_enter_shadow_gain_darkness_on_entering_stealth"
+		}
+	},
+	[1036]={
 		[1]={
 			[1]={
 				limit={
@@ -22870,7 +24401,7 @@ return {
 			[1]="support_eternal_flame_chance_to_ignite_+%_final"
 		}
 	},
-	[962]={
+	[1037]={
 		[1]={
 			[1]={
 				limit={
@@ -22899,7 +24430,7 @@ return {
 			[1]="support_executioner_damage_+%_final_while_on_low_life"
 		}
 	},
-	[963]={
+	[1038]={
 		[1]={
 			[1]={
 				limit={
@@ -22928,7 +24459,7 @@ return {
 			[1]="support_executioner_damage_vs_enemies_on_low_life_+%_final"
 		}
 	},
-	[964]={
+	[1039]={
 		[1]={
 			[1]={
 				[1]={
@@ -22948,7 +24479,7 @@ return {
 			[1]="support_executioner_gain_one_rare_monster_mod_on_kill_ms"
 		}
 	},
-	[965]={
+	[1040]={
 		[1]={
 			[1]={
 				[1]={
@@ -22968,7 +24499,7 @@ return {
 			[1]="support_executioner_gain_two_rare_monster_mod_on_kill_ms"
 		}
 	},
-	[966]={
+	[1041]={
 		[1]={
 			[1]={
 				limit={
@@ -22984,7 +24515,7 @@ return {
 			[1]="support_executioner_refresh_stolen_mod_on_hitting_rare_or_unique_monster_chance_%"
 		}
 	},
-	[967]={
+	[1042]={
 		[1]={
 			[1]={
 				limit={
@@ -22993,14 +24524,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Вызывает срабатывание Ускоренного роста на разрастающихся растениях, созданных усиленными умениями"
+				text="Растения от усиленных умений вызывают срабатывание подходящего умения Ускоренного роста при разрастании"
 			}
 		},
 		stats={
 			[1]="support_explosive_growth_trigger_explosion_on_plant_growth"
 		}
 	},
-	[968]={
+	[1043]={
 		[1]={
 			[1]={
 				limit={
@@ -23009,14 +24540,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Вызывает срабатывание Раздувшегося пламени при нанесении удара усиленными умениями по подожженому врагу"
+				text="Вызывает срабатывание подходящего умения Раздувшееся пламя при нанесении удара усиленными умениями по подожженному врагу"
 			}
 		},
 		stats={
 			[1]="support_fan_the_flames_trigger_explosion_on_hit_vs_ignited_enemies"
 		}
 	},
-	[969]={
+	[1044]={
 		[1]={
 			[1]={
 				limit={
@@ -23032,7 +24563,7 @@ return {
 			[1]="support_far_combat_attack_damage_+%_final_from_distance"
 		}
 	},
-	[970]={
+	[1045]={
 		[1]={
 			[1]={
 				limit={
@@ -23061,7 +24592,7 @@ return {
 			[1]="support_faster_attacks_attack_speed_+%_final"
 		}
 	},
-	[971]={
+	[1046]={
 		[1]={
 			[1]={
 				limit={
@@ -23090,7 +24621,7 @@ return {
 			[1]="support_faster_attacks_damage_+%_final"
 		}
 	},
-	[972]={
+	[1047]={
 		[1]={
 			[1]={
 				limit={
@@ -23119,7 +24650,7 @@ return {
 			[1]="support_faster_casting_cast_speed_+%_final"
 		}
 	},
-	[973]={
+	[1048]={
 		[1]={
 			[1]={
 				limit={
@@ -23148,7 +24679,7 @@ return {
 			[1]="support_faster_casting_damage_+%_final"
 		}
 	},
-	[974]={
+	[1049]={
 		[1]={
 			[1]={
 				limit={
@@ -23177,7 +24708,37 @@ return {
 			[1]="support_faster_projectiles_projectile_speed_+%_final"
 		}
 	},
-	[975]={
+	[1050]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=3
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					},
+					[3]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Добавляет от {0} до {1} урона от огня атакам на {2} секунд(-ы) при убийстве подожженных врагов усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_fiery_demise_buff_grant_minimum_added_fire_damage",
+			[2]="support_fiery_demise_buff_grant_maximum_added_fire_damage",
+			[3]="support_fiery_demise_base_buff_duration"
+		}
+	},
+	[1051]={
 		[1]={
 			[1]={
 				limit={
@@ -23206,7 +24767,7 @@ return {
 			[1]="support_fire_and_lightning_damage_+%_final"
 		}
 	},
-	[976]={
+	[1052]={
 		[1]={
 			[1]={
 				limit={
@@ -23235,32 +24796,36 @@ return {
 			[1]="support_fire_exposure_damage_+%_final"
 		}
 	},
-	[977]={
+	[1053]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
-						[2]=1
-					}
-				},
-				text="Усиленные умения создают трещин при приземлении: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
 						[2]="#"
 					}
 				},
-				text="Усиленные умения создают трещин при приземлении: {0}"
+				text="Усиленные умения наносят на {0}% больше урона от холода и молнии, если у вас есть насыщение огнем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона от холода и молнии, если у вас есть насыщение огнем"
 			}
 		},
 		stats={
-			[1]="support_fissure_on_landing_create_X_fissures_on_impact"
+			[1]="support_fire_inhibitor_cold_and_lightning_damage_+%_final_if_you_have_a_fire_infusion"
 		}
 	},
-	[978]={
+	[1055]={
 		[1]={
 			[1]={
 				limit={
@@ -23289,7 +24854,7 @@ return {
 			[1]="support_focus_curse_curse_delay_+%_final"
 		}
 	},
-	[979]={
+	[1056]={
 		[1]={
 			[1]={
 				limit={
@@ -23318,7 +24883,7 @@ return {
 			[1]="support_focused_ballista_totem_attack_speed_+%_final"
 		}
 	},
-	[980]={
+	[1057]={
 		[1]={
 			[1]={
 				limit={
@@ -23347,7 +24912,7 @@ return {
 			[1]="support_focused_ballista_totem_damage_+%_final"
 		}
 	},
-	[981]={
+	[1058]={
 		[1]={
 			[1]={
 				limit={
@@ -23376,7 +24941,7 @@ return {
 			[1]="support_fortify_melee_damage_+%_final"
 		}
 	},
-	[982]={
+	[1059]={
 		[1]={
 			[1]={
 				limit={
@@ -23405,7 +24970,7 @@ return {
 			[1]="support_freeze_protection_spirit_cost_freeze_duration_on_self_+%_final"
 		}
 	},
-	[984]={
+	[1060]={
 		[1]={
 			[1]={
 				limit={
@@ -23414,7 +24979,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="На {0}% больше силы поджога, накладываемого усиленными умениями на замороженных уникальных врагов"
+				text="На {0}% больше силы поджога, наложенного усиленными умениями на врагов за каждую поглощенную заморозку"
 			},
 			[2]={
 				[1]={
@@ -23427,30 +24992,93 @@ return {
 						[2]=-1
 					}
 				},
-				text="На {0}% меньше силы поджога, накладываемого усиленными умениями на замороженных уникальных врагов"
+				text="На {0}% меньше силы поджога, наложенного усиленными умениями на врагов за каждую поглощенную заморозку"
 			}
 		},
 		stats={
-			[1]="support_frostfire_ignite_effect_+%_final_vs_frozen_unique_enemies"
+			[1]="support_frostfire_ignite_effect_+%_final_per_freeze_consumption"
 		}
 	},
-	[985]={
+	[1061]={
 		[1]={
 			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями ледяные кристаллы вызывают срабатывание кусков льда за каждые {0} потерянного ими здоровья"
+			}
+		},
+		stats={
+			[1]="support_frozen_fragments_create_ice_fragment_every_X_life_lost"
+		}
+	},
+	[1062]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от урона в виде физического урона в течение {1} секунд(-ы) при сильном оглушении врага усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_fury_buff_grant_%_added_physical_damage",
+			[2]="support_fury_base_buff_duration"
+		}
+	},
+	[1063]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=-100,
+						[2]=-100
+					}
+				},
+				text="Усиленные умения не накапливают шкалу оглушения"
+			},
+			[2]={
 				limit={
 					[1]={
 						[1]=1,
 						[2]="#"
 					}
 				},
-				text="Наносит {0}% от максимума здоровья замороженной цели в виде урона от холода"
+				text="Усиленные умения накапливают на {0}% больше шкалы оглушения"
+			},
+			[3]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения накапливают на {0}% меньше шкалы оглушения"
 			}
 		},
 		stats={
-			[1]="support_frozen_spite_%_enemy_maximum_life_dealt_as_cold_damage"
+			[1]="support_fury_hit_damage_stun_multiplier_+%_final"
 		}
 	},
-	[986]={
+	[1064]={
 		[1]={
 			[1]={
 				limit={
@@ -23479,7 +25107,32 @@ return {
 			[1]="support_fusillade_skill_speed_+%_final"
 		}
 	},
-	[987]={
+	[1065]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Дарует заряд ярости при расчленении усиленными умениями"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Дарует {0} заряда ярости при расчленении усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_gain_X_frenzy_charges_on_dismembering_killing_blow"
+		}
+	},
+	[1066]={
 		[1]={
 			[1]={
 				limit={
@@ -23508,7 +25161,7 @@ return {
 			[1]="support_gambleshot_projectile_damage_+%_final"
 		}
 	},
-	[988]={
+	[1067]={
 		[1]={
 			[1]={
 				limit={
@@ -23537,7 +25190,7 @@ return {
 			[1]="support_gem_consume_enemy_fully_broken_armour_to_gain_damage_+%_final"
 		}
 	},
-	[989]={
+	[1068]={
 		[1]={
 			[1]={
 				[1]={
@@ -23557,7 +25210,7 @@ return {
 			[1]="support_ghost_base_duration"
 		}
 	},
-	[990]={
+	[1069]={
 		[1]={
 			[1]={
 				limit={
@@ -23586,7 +25239,7 @@ return {
 			[1]="support_glacier_ice_crystal_maximum_life_+%_final"
 		}
 	},
-	[991]={
+	[1070]={
 		[1]={
 			[1]={
 				limit={
@@ -23615,39 +25268,7 @@ return {
 			[1]="support_glory_required_+%_final"
 		}
 	},
-	[992]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения даруют зарядов флакона здоровья за каждый поглощенный труп: {0}"
-			}
-		},
-		stats={
-			[1]="support_grants_X_life_flask_charges_on_using_corpse"
-		}
-	},
-	[993]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Усиленные умения даруют зарядов флакона маны за каждый поглощенный труп: {0}"
-			}
-		},
-		stats={
-			[1]="support_grants_X_mana_flask_charges_on_using_corpse"
-		}
-	},
-	[994]={
+	[1071]={
 		[1]={
 			[1]={
 				limit={
@@ -23676,7 +25297,7 @@ return {
 			[1]="support_greater_projectile_intensity_projectile_damage_+%_final"
 		}
 	},
-	[995]={
+	[1072]={
 		[1]={
 			[1]={
 				[1]={
@@ -23696,7 +25317,7 @@ return {
 			[1]="support_greatwood_life_regeneration_rate_per_minute_%_per_totem_in_radius"
 		}
 	},
-	[996]={
+	[1073]={
 		[1]={
 			[1]={
 				limit={
@@ -23725,7 +25346,7 @@ return {
 			[1]="support_greatwood_maximum_life_+%_final"
 		}
 	},
-	[997]={
+	[1074]={
 		[1]={
 			[1]={
 				limit={
@@ -23741,7 +25362,7 @@ return {
 			[1]="support_greatwood_maximum_number_of_active_totems_in_radius_for_effects"
 		}
 	},
-	[998]={
+	[1075]={
 		[1]={
 			[1]={
 				[1]={
@@ -23774,65 +25395,7 @@ return {
 			[1]="support_greatwood_number_of_active_totems_in_base_radius_to_track"
 		}
 	},
-	[999]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют на {0}% больше скорости атаки"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют на {0}% меньше скорости атаки"
-			}
-		},
-		stats={
-			[1]="support_grenade_ballista_attack_speed_+%_final"
-		}
-	},
-	[1000]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения гранат наносят на {0}% больше урона"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения гранат наносят на {0}% меньше урона"
-			}
-		},
-		stats={
-			[1]="support_grenade_ballista_damage_+%_final"
-		}
-	},
-	[1001]={
+	[1076]={
 		[1]={
 			[1]={
 				limit={
@@ -23861,7 +25424,7 @@ return {
 			[1]="support_grenade_damage_+%_final"
 		}
 	},
-	[1002]={
+	[1077]={
 		[1]={
 			[1]={
 				limit={
@@ -23874,7 +25437,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Эффекты земли, создаваемые усиленными умениями, получают {0}% увеличение области действия в секунду, вплоть до максимума в {1}%"
+				text="Эффекты земли, созданные усиленными умениями, получают на {0}% больше радиуса в секунду, вплоть до максимума в {1}%"
 			},
 			[2]={
 				[1]={
@@ -23895,31 +25458,57 @@ return {
 						[2]=-1
 					}
 				},
-				text="Эффекты земли, создаваемые усиленными умениями, теряют {0}% увеличение области действия в секунду, вплоть до максимума в {1}%"
+				text="Эффекты земли, созданные усиленными умениями, теряют на {0}% больше радиуса в секунду, вплоть до максимума в {1}%"
 			}
 		},
 		stats={
-			[1]="support_ground_effect_area_of_effect_+%_final_per_second",
-			[2]="support_ground_effect_area_of_effect_+%_final_per_second_max"
+			[1]="support_ground_effect_radius_+%_final_per_second",
+			[2]="support_ground_effect_radius_+%_final_per_second_max"
 		}
 	},
-	[1003]={
+	[1078]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
 						[1]=1,
 						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
 					}
 				},
-				text="Максимум активных гемокристаллов: {0}"
+				text="Эффекты земли, созданные усиленными умениями, получают на {0}% больше радиуса в секунду, вплоть до максимума в {1}%"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				[2]={
+					k="negate",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					},
+					[2]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Эффекты земли, созданные усиленными умениями, теряют {0}% радиуса в секунду, вплоть до максимума в {1}%"
 			}
 		},
 		stats={
-			[1]="support_haemocrystals_maximum_allowed_crystals"
+			[1]="support_ground_effect_radius_+%_per_second",
+			[2]="support_ground_effect_radius_+%_max"
 		}
 	},
-	[1004]={
+	[1079]={
 		[1]={
 			[1]={
 				limit={
@@ -23944,83 +25533,23 @@ return {
 			[1]="support_hardy_totems_trigger_splinter_explosion_on_death_chance_%"
 		}
 	},
-	[1005]={
+	[1080]={
 		[1]={
 			[1]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=2
-				},
 				limit={
 					[1]={
-						[1]=1,
-						[2]=1
-					},
-					[2]={
-						[1]=10,
-						[2]=10
-					}
-				},
-				text="После убийства {0} врага в радиусе {1} м от созданных усиленными умениями объектов, они расколятся и вызовут срабатывание Бродячих камней"
-			},
-			[2]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					},
-					[2]={
-						[1]=10,
-						[2]=10
-					}
-				},
-				text="После убийства {0} врагов в радиусе {1} м от созданных усиленными умениями объектов, они расколятся и вызовут срабатывание Бродячих камней"
-			},
-			[3]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					},
-					[2]={
 						[1]="#",
 						[2]="#"
 					}
 				},
-				text="После убийства {0} врага в радиусе {1} м от созданных усиленными умениями объектов, они расколятся и вызовут срабатывание Бродячих камней"
-			},
-			[4]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=2
-				},
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="После убийства {0} врагов в радиусе {1} м от созданных усиленными умениями объектов, они расколятся и вызовут срабатывание Бродячих камней"
+				text="Земляные формации, созданные усиленными умениями, вызывают срабатывание Ходячих камней при раскалывании"
 			}
 		},
 		stats={
-			[1]="support_hatching_elementals_hatch_after_X_deaths_in_radius",
-			[2]="support_hatching_elementals_base_radius"
+			[1]="support_hatching_elementals_triggered_on_shatter"
 		}
 	},
-	[1006]={
+	[1081]={
 		[1]={
 			[1]={
 				[1]={
@@ -24071,7 +25600,7 @@ return {
 			[3]="support_healing_runes_healing_per_ward_spent_%"
 		}
 	},
-	[1007]={
+	[1082]={
 		[1]={
 			[1]={
 				limit={
@@ -24100,7 +25629,7 @@ return {
 			[1]="support_heft_maximum_physical_damage_+%_final"
 		}
 	},
-	[1008]={
+	[1083]={
 		[1]={
 			[1]={
 				limit={
@@ -24129,7 +25658,7 @@ return {
 			[1]="support_herbalism_life_recovery_+%_from_life_flasks"
 		}
 	},
-	[1009]={
+	[1084]={
 		[1]={
 			[1]={
 				[1]={
@@ -24162,7 +25691,7 @@ return {
 			[1]="support_hide_of_helbrym_soak_duration_ms"
 		}
 	},
-	[1010]={
+	[1085]={
 		[1]={
 			[1]={
 				limit={
@@ -24178,7 +25707,7 @@ return {
 			[1]="support_hinder_dots_also_apply_hinder"
 		}
 	},
-	[1011]={
+	[1086]={
 		[1]={
 			[1]={
 				limit={
@@ -24203,7 +25732,23 @@ return {
 			[1]="support_hit_damage_stun_multiplier_+%_final_from_current_poise"
 		}
 	},
-	[1012]={
+	[1087]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения накладывают расколотую броню при нанесении удара по целям с полностью разрушенной броней"
+			}
+		},
+		stats={
+			[1]="support_hits_inflict_sundered_armour_on_hit"
+		}
+	},
+	[1088]={
 		[1]={
 			[1]={
 				[1]={
@@ -24223,7 +25768,7 @@ return {
 			[1]="support_holy_descent_consecrated_ground_base_duration_ms"
 		}
 	},
-	[1013]={
+	[1089]={
 		[1]={
 			[1]={
 				[1]={
@@ -24256,7 +25801,7 @@ return {
 			[1]="support_holy_descent_consecrated_ground_on_landing_radius"
 		}
 	},
-	[1014]={
+	[1090]={
 		[1]={
 			[1]={
 				[1]={
@@ -24289,7 +25834,7 @@ return {
 			[1]="support_hourglass_display_cooldown_time_ms"
 		}
 	},
-	[1015]={
+	[1091]={
 		[1]={
 			[1]={
 				limit={
@@ -24318,7 +25863,7 @@ return {
 			[1]="support_hypothermia_cold_damage_over_time_+%_final"
 		}
 	},
-	[1016]={
+	[1092]={
 		[1]={
 			[1]={
 				limit={
@@ -24347,7 +25892,7 @@ return {
 			[1]="support_hypothermia_damage_+%_vs_chilled_enemies_final"
 		}
 	},
-	[1017]={
+	[1093]={
 		[1]={
 			[1]={
 				limit={
@@ -24376,32 +25921,36 @@ return {
 			[1]="support_hypothermia_hit_damage_freeze_multiplier_+%_final"
 		}
 	},
-	[1018]={
+	[1097]={
 		[1]={
 			[1]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=2
-				},
 				limit={
 					[1]={
 						[1]=1,
 						[2]="#"
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
 					}
 				},
-				text="Наносит {0}% от урона в виде урона от холода в течение {1} секунд(-ы) при заморозке врага усиленными умениями"
+				text="Усиленные умения накапливают на {0}% больше шкалы заморозки"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения накапливают на {0}% меньше шкалы заморозки"
 			}
 		},
 		stats={
-			[1]="support_ice_bite_buff_grant_%_added_cold_attack_damage",
-			[2]="support_ice_bite_base_buff_duration"
+			[1]="support_ice_bite_hit_damage_freeze_multiplier_+%_final"
 		}
 	},
-	[1019]={
+	[1098]={
 		[1]={
 			[1]={
 				limit={
@@ -24430,7 +25979,7 @@ return {
 			[1]="support_icicle_ice_crystal_maximum_life_+%_final"
 		}
 	},
-	[1020]={
+	[1099]={
 		[1]={
 			[1]={
 				limit={
@@ -24459,7 +26008,7 @@ return {
 			[1]="support_ignite_duration_ignite_effect_+%_final"
 		}
 	},
-	[1021]={
+	[1100]={
 		[1]={
 			[1]={
 				limit={
@@ -24488,7 +26037,7 @@ return {
 			[1]="support_ignite_protection_spirit_cost_ignite_duration_on_self_+%_final"
 		}
 	},
-	[1022]={
+	[1101]={
 		[1]={
 			[1]={
 				limit={
@@ -24517,7 +26066,7 @@ return {
 			[1]="support_ignited_ground_effect_duration_+%_final"
 		}
 	},
-	[1023]={
+	[1102]={
 		[1]={
 			[1]={
 				limit={
@@ -24546,7 +26095,61 @@ return {
 			[1]="support_ignition_chance_to_ignite_+%_final"
 		}
 	},
-	[1024]={
+	[1103]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=2
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от урона в виде урона от огня на {1} секунд(-ы) при поджоге врага усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_immolate_buff_grant_%_added_fire_damage",
+			[2]="support_immolate_base_buff_duration"
+		}
+	},
+	[1104]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше силы Горючести усиленных умений"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="На {0}% меньше силы Горючести усиленных умений"
+			}
+		},
+		stats={
+			[1]="support_immolate_chance_to_ignite_+%_final"
+		}
+	},
+	[1105]={
 		[1]={
 			[1]={
 				[1]={
@@ -24579,7 +26182,36 @@ return {
 			[1]="support_impact_shockwave_base_non_slam_aftershock_on_heavy_stun_radius"
 		}
 	},
-	[1025]={
+	[1106]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют на {0}% больше длительности проклятия"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения имеют на {0}% меньше длительности проклятия"
+			}
+		},
+		stats={
+			[1]="support_impending_doom_curse_duration_+%_final"
+		}
+	},
+	[1107]={
 		[1]={
 			[1]={
 				limit={
@@ -24595,7 +26227,7 @@ return {
 			[1]="support_incision_bleeding_effect_+%_final_per_incision_consumed_recently_up_to_30%"
 		}
 	},
-	[1026]={
+	[1108]={
 		[1]={
 			[1]={
 				limit={
@@ -24624,7 +26256,7 @@ return {
 			[1]="support_increased_area_damage_+%_final"
 		}
 	},
-	[1027]={
+	[1109]={
 		[1]={
 			[1]={
 				limit={
@@ -24653,7 +26285,7 @@ return {
 			[1]="support_increased_armour_break_armour_break_amount_+%_final"
 		}
 	},
-	[1028]={
+	[1110]={
 		[1]={
 			[1]={
 				limit={
@@ -24674,7 +26306,7 @@ return {
 			[2]="support_inevitable_criticals_critical_strike_chance_+%_cap"
 		}
 	},
-	[1029]={
+	[1111]={
 		[1]={
 			[1]={
 				[1]={
@@ -24724,7 +26356,36 @@ return {
 			[2]="support_inevitable_criticals_critical_strike_multiplier_+%_final_cap"
 		}
 	},
-	[1030]={
+	[1112]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона, если у вас есть насыщение"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона, если у вас есть насыщение"
+			}
+		},
+		stats={
+			[1]="support_infusion_inhibitor_damage_+%_final_if_you_have_infusion"
+		}
+	},
+	[1113]={
 		[1]={
 			[1]={
 				limit={
@@ -24753,7 +26414,7 @@ return {
 			[1]="support_inhibitor_damage_+%_final_per_charge_type_or_infusion_type"
 		}
 	},
-	[1031]={
+	[1114]={
 		[1]={
 			[1]={
 				[1]={
@@ -24770,7 +26431,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Наносит {0}% от урона в виде урона от молнии в течение {1} секунд(-ы) при убийстве врага под действием шока усиленными умениями"
+				text="Наносит {0}% от урона в виде урона от молнии в течение {1} секунд(-ы) при наложении шока или электризации на врага усиленными умениями"
 			}
 		},
 		stats={
@@ -24778,7 +26439,36 @@ return {
 			[2]="support_innervate_buff_base_duration_ms"
 		}
 	},
-	[1032]={
+	[1115]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше шанс наложить шок усиленными умениями"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="На {0}% меньше шанс наложить шок усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_innervate_chance_to_shock_+%_final"
+		}
+	},
+	[1116]={
 		[1]={
 			[1]={
 				limit={
@@ -24807,7 +26497,7 @@ return {
 			[1]="support_inspiration_cost_+%_final"
 		}
 	},
-	[1033]={
+	[1117]={
 		[1]={
 			[1]={
 				limit={
@@ -24836,27 +26526,7 @@ return {
 			[1]="support_jagged_ground_area_of_effect_+%_final"
 		}
 	},
-	[1034]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Длительность вздыбленной земли - {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_jagged_ground_base_duration_ms"
-		}
-	},
-	[1035]={
+	[1118]={
 		[1]={
 			[1]={
 				limit={
@@ -24872,7 +26542,7 @@ return {
 			[1]="support_knights_legacy_heavy_stun_threshold_+%_final_while_performing_action"
 		}
 	},
-	[1036]={
+	[1119]={
 		[1]={
 			[1]={
 				limit={
@@ -24888,7 +26558,7 @@ return {
 			[1]="support_knockback_wave_on_stunned"
 		}
 	},
-	[1037]={
+	[1120]={
 		[1]={
 			[1]={
 				[1]={
@@ -24921,7 +26591,7 @@ return {
 			[1]="support_last_gasp_duration_ms"
 		}
 	},
-	[1038]={
+	[1121]={
 		[1]={
 			[1]={
 				limit={
@@ -24937,7 +26607,7 @@ return {
 			[1]="support_last_gasp_minion_soul_eater_while_undying"
 		}
 	},
-	[1039]={
+	[1122]={
 		[1]={
 			[1]={
 				limit={
@@ -24966,7 +26636,7 @@ return {
 			[1]="support_lasting_shock_chance_to_shock_+%_final"
 		}
 	},
-	[1040]={
+	[1123]={
 		[1]={
 			[1]={
 				limit={
@@ -24995,7 +26665,7 @@ return {
 			[1]="support_life_flask_charges_gained_+%_final_from_killing_blow"
 		}
 	},
-	[1041]={
+	[1124]={
 		[1]={
 			[1]={
 				limit={
@@ -25011,7 +26681,7 @@ return {
 			[1]="support_lifetap_spent_life_threshold"
 		}
 	},
-	[1042]={
+	[1125]={
 		[1]={
 			[1]={
 				limit={
@@ -25040,7 +26710,7 @@ return {
 			[1]="support_lifetap_damage_+%_final_while_buffed"
 		}
 	},
-	[1043]={
+	[1126]={
 		[1]={
 			[1]={
 				[1]={
@@ -25099,7 +26769,7 @@ return {
 			[2]="quality_display_lifetap_is_gem"
 		}
 	},
-	[1044]={
+	[1127]={
 		[1]={
 			[1]={
 				limit={
@@ -25128,7 +26798,36 @@ return {
 			[1]="support_lightning_exposure_damage_+%_final"
 		}
 	},
-	[1045]={
+	[1128]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона от холода и огня, если у вас есть насыщение молнией"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона от холода и огня, если у вас есть насыщение молнией"
+			}
+		},
+		stats={
+			[1]="support_lightning_inhibitor_fire_and_cold_damage_+%_final_if_you_have_a_lightning_infusion"
+		}
+	},
+	[1130]={
 		[1]={
 			[1]={
 				limit={
@@ -25157,7 +26856,7 @@ return {
 			[1]="support_limit_skill_effect_duration_+%_final"
 		}
 	},
-	[1046]={
+	[1131]={
 		[1]={
 			[1]={
 				limit={
@@ -25173,7 +26872,7 @@ return {
 			[1]="support_lineage_remnants_grant_cdr_buff_on_collection"
 		}
 	},
-	[1047]={
+	[1132]={
 		[1]={
 			[1]={
 				limit={
@@ -25202,7 +26901,7 @@ return {
 			[1]="support_lingering_mirage_damage_+%_final"
 		}
 	},
-	[1048]={
+	[1133]={
 		[1]={
 			[1]={
 				limit={
@@ -25231,7 +26930,7 @@ return {
 			[1]="support_lockdown_distance_based_pin_damage_+%_final"
 		}
 	},
-	[1049]={
+	[1134]={
 		[1]={
 			[1]={
 				limit={
@@ -25260,7 +26959,88 @@ return {
 			[1]="support_long_fuse_detonation_damage_+%_final"
 		}
 	},
-	[1050]={
+	[1135]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% получаемого урона от ударов берется из здоровья усиленного компаньона вместо вашего"
+			}
+		},
+		stats={
+			[1]="support_loyalty_parent_damage_takes_%_from_companion_life"
+		}
+	},
+	[1136]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Вы восполняете {0}% от урона, нанесенного таким образом здоровью усиленных приспешников в виде здоровья"
+			}
+		},
+		stats={
+			[1]="loyalty_%_of_redirected_damage_recouped_as_life_for_owner"
+		}
+	},
+	[1137]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Усиленные умения бури вызывают срабатывание Порыва каждую {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения бури вызывают срабатывание Порыва каждые {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_lundaras_gale_base_repeat_interval_ms"
+		}
+	},
+	[1138]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Свойства скорости перезарядки также применяются к частоте срабатывания Порыва"
+			}
+		},
+		stats={
+			[1]="support_lundaras_gale_cooldown_recovery_modifiers_also_apply_to_repeat_interval"
+		}
+	},
+	[1139]={
 		[1]={
 			[1]={
 				limit={
@@ -25289,7 +27069,7 @@ return {
 			[1]="support_maimed_enemies_physical_damage_taken_+%"
 		}
 	},
-	[1051]={
+	[1140]={
 		[1]={
 			[1]={
 				limit={
@@ -25318,7 +27098,7 @@ return {
 			[1]="support_mana_flask_charges_gained_+%_final_from_killing_blow"
 		}
 	},
-	[1052]={
+	[1141]={
 		[1]={
 			[1]={
 				limit={
@@ -25347,7 +27127,7 @@ return {
 			[1]="support_mana_fountain_mana_regeneration_rate_+%"
 		}
 	},
-	[1053]={
+	[1142]={
 		[1]={
 			[1]={
 				limit={
@@ -25376,7 +27156,7 @@ return {
 			[1]="support_manaforged_arrows_damage_+%_final"
 		}
 	},
-	[1054]={
+	[1143]={
 		[1]={
 			[1]={
 				limit={
@@ -25392,7 +27172,7 @@ return {
 			[1]="support_manaforged_arrows_hit_damage_+%_final_per_mana_spent"
 		}
 	},
-	[1055]={
+	[1144]={
 		[1]={
 			[1]={
 				limit={
@@ -25401,7 +27181,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения наносят вплоть до на {0}% больше урона от атак, это значение увеличивается по мере накопления вашей шкалы оглушения"
+				text="Усиленные умения наносят на {0}% больше урона атаками пока у вас копится шкала оглушения"
 			},
 			[2]={
 				[1]={
@@ -25414,14 +27194,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Усиленные умения наносят вплоть до на {0}% меньше урона от атак, это значение уменьшается по мере накопления вашей шкалы оглушения"
+				text="Усиленные умения наносят на {0}% меньше урона атаками пока у вас копится шкала оглушения"
 			}
 		},
 		stats={
-			[1]="support_max_attack_damage_+%_final_from_current_poise"
+			[1]="support_max_attack_damage_+%_final_if_current_poise_is_nonzero"
 		}
 	},
-	[1056]={
+	[1145]={
 		[1]={
 			[1]={
 				limit={
@@ -25450,7 +27230,7 @@ return {
 			[1]="support_measured_speed_attack_speed_+%_final_per_stack"
 		}
 	},
-	[1057]={
+	[1146]={
 		[1]={
 			[1]={
 				[1]={
@@ -25492,7 +27272,7 @@ return {
 			[2]="support_measured_speed_disabled_ms"
 		}
 	},
-	[1058]={
+	[1147]={
 		[1]={
 			[1]={
 				limit={
@@ -25521,7 +27301,7 @@ return {
 			[1]="support_meat_shield_minion_damage_+%_final"
 		}
 	},
-	[1059]={
+	[1148]={
 		[1]={
 			[1]={
 				limit={
@@ -25597,7 +27377,7 @@ return {
 			[2]="support_melee_damage_+%_final_vs_lower_percent_life_target"
 		}
 	},
-	[1060]={
+	[1149]={
 		[1]={
 			[1]={
 				limit={
@@ -25626,65 +27406,7 @@ return {
 			[1]="support_melee_physical_damage_attack_speed_+%_final"
 		}
 	},
-	[1061]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения наносят на {0}% больше урона"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона"
-			}
-		},
-		stats={
-			[1]="support_minefield_mine_damage_+%_final"
-		}
-	},
-	[1062]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют на {0}% больше скорости броска мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют на {0}% меньше скорости броска мины"
-			}
-		},
-		stats={
-			[1]="support_minefield_mine_throwing_speed_+%_final"
-		}
-	},
-	[1063]={
+	[1150]={
 		[1]={
 			[1]={
 				limit={
@@ -25705,7 +27427,7 @@ return {
 			[2]="global_maximum_added_fire_damage_vs_burning_enemies"
 		}
 	},
-	[1064]={
+	[1151]={
 		[1]={
 			[1]={
 				limit={
@@ -25734,7 +27456,7 @@ return {
 			[1]="support_minion_damage_+%_final"
 		}
 	},
-	[1065]={
+	[1152]={
 		[1]={
 			[1]={
 				limit={
@@ -25763,7 +27485,7 @@ return {
 			[1]="support_minion_damage_minion_life_+%_final"
 		}
 	},
-	[1066]={
+	[1153]={
 		[1]={
 			[1]={
 				limit={
@@ -25792,7 +27514,7 @@ return {
 			[1]="support_minion_damage_spirit_cost_minion_damage_+%_while_missing_mana"
 		}
 	},
-	[1067]={
+	[1154]={
 		[1]={
 			[1]={
 				limit={
@@ -25821,7 +27543,7 @@ return {
 			[1]="support_minion_damage_with_non_command_skills_+%_final"
 		}
 	},
-	[1068]={
+	[1155]={
 		[1]={
 			[1]={
 				limit={
@@ -25850,7 +27572,7 @@ return {
 			[1]="support_minion_defensive_stance_minion_damage_+%_final_against_enemies_near_you"
 		}
 	},
-	[1069]={
+	[1156]={
 		[1]={
 			[1]={
 				limit={
@@ -25879,7 +27601,7 @@ return {
 			[1]="support_minion_defensive_stance_minion_damage_taken_+%_final"
 		}
 	},
-	[1070]={
+	[1157]={
 		[1]={
 			[1]={
 				limit={
@@ -25895,7 +27617,7 @@ return {
 			[1]="minion_fire_damage_resistance_%"
 		}
 	},
-	[1071]={
+	[1158]={
 		[1]={
 			[1]={
 				limit={
@@ -25924,7 +27646,7 @@ return {
 			[1]="support_minion_focus_fire_critical_strike_chance_+%_vs_focused_target"
 		}
 	},
-	[1072]={
+	[1159]={
 		[1]={
 			[1]={
 				limit={
@@ -25940,7 +27662,7 @@ return {
 			[1]="support_minion_focus_fire_critical_strike_multiplier_+_vs_focused_target"
 		}
 	},
-	[1073]={
+	[1160]={
 		[1]={
 			[1]={
 				limit={
@@ -25969,7 +27691,7 @@ return {
 			[1]="support_minion_focus_fire_damage_+%_final_vs_focussed_target"
 		}
 	},
-	[1074]={
+	[1161]={
 		[1]={
 			[1]={
 				limit={
@@ -25998,7 +27720,7 @@ return {
 			[1]="support_minion_maximum_life_+%_final"
 		}
 	},
-	[1075]={
+	[1162]={
 		[1]={
 			[1]={
 				limit={
@@ -26019,7 +27741,7 @@ return {
 			[2]="support_minion_pact_damage_+%_final"
 		}
 	},
-	[1076]={
+	[1163]={
 		[1]={
 			[1]={
 				limit={
@@ -26048,7 +27770,7 @@ return {
 			[1]="support_minion_totem_resistance_elemental_damage_+%_final"
 		}
 	},
-	[1077]={
+	[1164]={
 		[1]={
 			[1]={
 				limit={
@@ -26064,7 +27786,7 @@ return {
 			[1]="support_minion_use_focussed_target"
 		}
 	},
-	[1078]={
+	[1165]={
 		[1]={
 			[1]={
 				[1]={
@@ -26089,7 +27811,7 @@ return {
 			[2]="infernal_legion_minion_burning_effect_radius"
 		}
 	},
-	[1079]={
+	[1166]={
 		[1]={
 			[1]={
 				limit={
@@ -26118,7 +27840,7 @@ return {
 			[1]="support_mirage_archer_attack_speed_+%_final"
 		}
 	},
-	[1080]={
+	[1167]={
 		[1]={
 			[1]={
 				[1]={
@@ -26138,7 +27860,7 @@ return {
 			[1]="support_mirage_archer_base_duration"
 		}
 	},
-	[1081]={
+	[1168]={
 		[1]={
 			[1]={
 				limit={
@@ -26167,7 +27889,7 @@ return {
 			[1]="support_mirage_archer_damage_+%_final"
 		}
 	},
-	[1082]={
+	[1169]={
 		[1]={
 			[1]={
 				limit={
@@ -26196,7 +27918,7 @@ return {
 			[1]="support_mobile_assault_skill_speed_+%_final"
 		}
 	},
-	[1083]={
+	[1170]={
 		[1]={
 			[1]={
 				limit={
@@ -26225,7 +27947,7 @@ return {
 			[1]="support_mobility_damage_+%_final"
 		}
 	},
-	[1084]={
+	[1171]={
 		[1]={
 			[1]={
 				limit={
@@ -26254,7 +27976,7 @@ return {
 			[1]="support_mobility_movement_speed_penalty_+%_final_while_performing_action"
 		}
 	},
-	[1085]={
+	[1172]={
 		[1]={
 			[1]={
 				[1]={
@@ -26338,7 +28060,7 @@ return {
 			[2]="support_momnetum_damage_+%_final_with_momentum"
 		}
 	},
-	[1086]={
+	[1173]={
 		[1]={
 			[1]={
 				limit={
@@ -26367,7 +28089,7 @@ return {
 			[1]="support_more_duration_skill_effect_duration_+%_final"
 		}
 	},
-	[1087]={
+	[1174]={
 		[1]={
 			[1]={
 				[1]={
@@ -26400,7 +28122,7 @@ return {
 			[1]="support_mothers_declaration_intimidate_enemies_when_they_enter_your_presence_base_duration_ms"
 		}
 	},
-	[1088]={
+	[1175]={
 		[1]={
 			[1]={
 				[1]={
@@ -26420,7 +28142,7 @@ return {
 			[1]="support_mothers_ward_base_duration_ms"
 		}
 	},
-	[1089]={
+	[1176]={
 		[1]={
 			[1]={
 				limit={
@@ -26453,7 +28175,36 @@ return {
 			[1]="support_multi_poison_poison_duration_+%_final"
 		}
 	},
-	[1090]={
+	[1177]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют на {0}% больше скорости снарядов"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения имеют на {0}% меньше скорости снарядов"
+			}
+		},
+		stats={
+			[1]="support_multiple_arrows_projectile_speed_+%_final"
+		}
+	},
+	[1178]={
 		[1]={
 			[1]={
 				limit={
@@ -26482,7 +28233,7 @@ return {
 			[1]="support_multiple_attack_and_cast_speed_+%_final"
 		}
 	},
-	[1091]={
+	[1179]={
 		[1]={
 			[1]={
 				limit={
@@ -26511,7 +28262,36 @@ return {
 			[1]="support_multiple_orbs_area_of_effect_+%_final"
 		}
 	},
-	[1092]={
+	[1180]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% увеличение области действия умений, используемых с усиленным оружием наизготовку"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение области действия умений, используемых с усиленным оружием наизготовку"
+			}
+		},
+		stats={
+			[1]="support_next_skill_used_from_readied_gains_area_of_effect_+%"
+		}
+	},
+	[1181]={
 		[1]={
 			[1]={
 				[1]={
@@ -26531,7 +28311,7 @@ return {
 			[1]="support_no_energy_shield_recharge_delay_for_duration_ms_on_stunned"
 		}
 	},
-	[1093]={
+	[1182]={
 		[1]={
 			[1]={
 				limit={
@@ -26547,7 +28327,7 @@ return {
 			[1]="support_no_fear_damage_+%_final_per_second_up_to_30%"
 		}
 	},
-	[1094]={
+	[1183]={
 		[1]={
 			[1]={
 				limit={
@@ -26576,7 +28356,7 @@ return {
 			[1]="support_nova_projectiles_damage_+%_final"
 		}
 	},
-	[1095]={
+	[1184]={
 		[1]={
 			[1]={
 				limit={
@@ -26601,7 +28381,39 @@ return {
 			[1]="support_number_of_additional_uses_before_expiry"
 		}
 	},
-	[1096]={
+	[1185]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует положительный эффект, заставлющий {0} ваши следующие атаки вызвать Лучи кровавой луны, когда вы получаете заряд выносливости усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_on_endurance_charge_gain_next_X_attacks_trigger_seviras_wrath_beam_on_use"
+		}
+	},
+	[1186]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует положительный эффект, заставлющий {0} ваши следующие атаки вызвать Лунные лучи, когда вы получаете заряд ярости усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_on_frenzy_charge_gain_next_X_attacks_trigger_empowered_moonbeam_on_use"
+		}
+	},
+	[1188]={
 		[1]={
 			[1]={
 				limit={
@@ -26630,7 +28442,87 @@ return {
 			[1]="support_overextend_critical_strike_multiplier_+%_final"
 		}
 	},
-	[1097]={
+	[1189]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Дарует Перегрузку после поддержания\nусиленных умений в течение {0} секунды"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Дарует Перегрузку после поддержания\nусиленных умений в течение {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_overflowing_channel_become_prepared_after_X_ms_of_channel_time"
+		}
+	},
+	[1190]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=0,
+						[2]=0
+					}
+				},
+				text="Перегрузка дарует умениям на {0}% больше урона"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=0,
+						[2]=0
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Перегрузка дарует умениям {0}% увеличение области действия"
+			},
+			[3]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Перегрузка дарует умениям на {0}% больше\nурона и {1}% увеличение области действия"
+			}
+		},
+		stats={
+			[1]="support_overflowing_channel_damage_+%_final",
+			[2]="overflowing_channel_support_area_of_effect_+%"
+		}
+	},
+	[1191]={
 		[1]={
 			[1]={
 				limit={
@@ -26659,7 +28551,7 @@ return {
 			[1]="support_overpower_damage_+%_final"
 		}
 	},
-	[1098]={
+	[1192]={
 		[1]={
 			[1]={
 				limit={
@@ -26684,7 +28576,7 @@ return {
 			[1]="support_overpower_hit_damage_stun_multiplier_+%_final"
 		}
 	},
-	[1099]={
+	[1193]={
 		[1]={
 			[1]={
 				limit={
@@ -26709,7 +28601,7 @@ return {
 			[1]="support_parallel_projectile_number_of_points_per_side"
 		}
 	},
-	[1100]={
+	[1194]={
 		[1]={
 			[1]={
 				limit={
@@ -26738,7 +28630,7 @@ return {
 			[1]="support_parallel_projectiles_damage_+%_final"
 		}
 	},
-	[1101]={
+	[1195]={
 		[1]={
 			[1]={
 				limit={
@@ -26767,7 +28659,7 @@ return {
 			[1]="support_phys_chaos_projectile_chaos_damage_over_time_+%_final"
 		}
 	},
-	[1102]={
+	[1196]={
 		[1]={
 			[1]={
 				limit={
@@ -26796,7 +28688,7 @@ return {
 			[1]="support_phys_chaos_projectile_physical_damage_over_time_+%_final"
 		}
 	},
-	[1103]={
+	[1197]={
 		[1]={
 			[1]={
 				limit={
@@ -26825,7 +28717,7 @@ return {
 			[1]="support_phys_chaos_projectile_spell_physical_projectile_damage_+%_final"
 		}
 	},
-	[1104]={
+	[1198]={
 		[1]={
 			[1]={
 				limit={
@@ -26841,7 +28733,36 @@ return {
 			[1]="support_physical_damage_%_to_gain_as_daze_build_up"
 		}
 	},
-	[1105]={
+	[1199]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Цели получают увеличенный на {0}% физический урон, пока они истекают кровью от усиленных умений"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Цели получают уменьшенный на {0}% физический урон, пока они истекают кровью от усиленных умений"
+			}
+		},
+		stats={
+			[1]="support_physical_damage_taken_while_bleeding_+%"
+		}
+	},
+	[1200]={
 		[1]={
 			[1]={
 				limit={
@@ -26870,7 +28791,7 @@ return {
 			[1]="support_pierce_damage_+%_final_per_pierced_target"
 		}
 	},
-	[1106]={
+	[1201]={
 		[1]={
 			[1]={
 				limit={
@@ -26899,7 +28820,7 @@ return {
 			[1]="support_pierce_projectile_damage_+%_final_if_pierced_enemy"
 		}
 	},
-	[1107]={
+	[1202]={
 		[1]={
 			[1]={
 				limit={
@@ -26915,7 +28836,7 @@ return {
 			[1]="support_pin_buildup_pin_instead_of_stun"
 		}
 	},
-	[1108]={
+	[1203]={
 		[1]={
 			[1]={
 				limit={
@@ -26953,7 +28874,7 @@ return {
 			[1]="support_pin_hit_damage_stun_multiplier_+%_final"
 		}
 	},
-	[1109]={
+	[1204]={
 		[1]={
 			[1]={
 				limit={
@@ -26969,7 +28890,7 @@ return {
 			[1]="support_pin_physical_damage_can_pin"
 		}
 	},
-	[1110]={
+	[1205]={
 		[1]={
 			[1]={
 				limit={
@@ -26998,7 +28919,7 @@ return {
 			[1]="support_pin_pin_buildup_+%_final"
 		}
 	},
-	[1111]={
+	[1206]={
 		[1]={
 			[1]={
 				limit={
@@ -27027,7 +28948,36 @@ return {
 			[1]="support_pin_pin_duration_+%_final"
 		}
 	},
-	[1112]={
+	[1207]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="На {0}% больше длительности пригвождения, вызванного усиленными умениями"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="На {0}% меньше длительности пригвождения, вызванного усиленными умениями"
+			}
+		},
+		stats={
+			[1]="support_pinned_pin_duration_+%_final"
+		}
+	},
+	[1208]={
 		[1]={
 			[1]={
 				limit={
@@ -27056,7 +29006,7 @@ return {
 			[1]="support_pinpoint_critical_strike_chance_+%_final"
 		}
 	},
-	[1113]={
+	[1209]={
 		[1]={
 			[1]={
 				limit={
@@ -27085,7 +29035,23 @@ return {
 			[1]="support_pinpoint_critical_strike_multiplier_+%_final"
 		}
 	},
-	[1114]={
+	[1210]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные ловушки не могут срабатывать от врагов"
+			}
+		},
+		stats={
+			[1]="support_planned_trap_cannot_be_triggered_by_enemies"
+		}
+	},
+	[1211]={
 		[1]={
 			[1]={
 				limit={
@@ -27114,7 +29080,7 @@ return {
 			[1]="support_power_charge_on_crit_damage_+%_final_per_power_charge"
 		}
 	},
-	[1115]={
+	[1212]={
 		[1]={
 			[1]={
 				limit={
@@ -27143,7 +29109,7 @@ return {
 			[1]="support_precision_accuracy_rating_+%"
 		}
 	},
-	[1116]={
+	[1213]={
 		[1]={
 			[1]={
 				limit={
@@ -27172,7 +29138,7 @@ return {
 			[1]="support_projectile_attack_physical_damage_+%_final"
 		}
 	},
-	[1117]={
+	[1214]={
 		[1]={
 			[1]={
 				limit={
@@ -27201,7 +29167,7 @@ return {
 			[1]="support_projectile_attack_speed_+%_final"
 		}
 	},
-	[1118]={
+	[1215]={
 		[1]={
 			[1]={
 				limit={
@@ -27230,7 +29196,7 @@ return {
 			[1]="support_pulverise_area_of_effect_+%_final"
 		}
 	},
-	[1119]={
+	[1216]={
 		[1]={
 			[1]={
 				limit={
@@ -27259,7 +29225,7 @@ return {
 			[1]="support_pulverise_attack_speed_+%_final"
 		}
 	},
-	[1120]={
+	[1217]={
 		[1]={
 			[1]={
 				limit={
@@ -27288,7 +29254,23 @@ return {
 			[1]="support_pulverise_melee_area_damage_+%_final"
 		}
 	},
-	[1121]={
+	[1218]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% к превосходящему шансу получить заряд Кукловода при возрождении одного из ваших приспешников пока активно усиленное умение"
+			}
+		},
+		stats={
+			[1]="support_puppet_master_surpassing_chance_%_to_gain_1_puppeteer_stack_when_one_of_your_minions_is_revived"
+		}
+	},
+	[1219]={
 		[1]={
 			[1]={
 				limit={
@@ -27317,7 +29299,7 @@ return {
 			[1]="support_pure_shock_shock_duration_+%_final"
 		}
 	},
-	[1122]={
+	[1220]={
 		[1]={
 			[1]={
 				limit={
@@ -27346,7 +29328,7 @@ return {
 			[1]="support_greater_volley_projectile_damage_+%_final"
 		}
 	},
-	[1123]={
+	[1221]={
 		[1]={
 			[1]={
 				limit={
@@ -27375,7 +29357,7 @@ return {
 			[1]="support_rage_attack_damage_+%_final"
 		}
 	},
-	[1124]={
+	[1222]={
 		[1]={
 			[1]={
 				limit={
@@ -27404,7 +29386,7 @@ return {
 			[1]="support_rage_attack_speed_+%_while_not_at_maximum_rage"
 		}
 	},
-	[1125]={
+	[1223]={
 		[1]={
 			[1]={
 				[1]={
@@ -27424,7 +29406,7 @@ return {
 			[1]="support_rage_fountain_rage_regeneration_per_minute"
 		}
 	},
-	[1126]={
+	[1224]={
 		[1]={
 			[1]={
 				[1]={
@@ -27444,7 +29426,7 @@ return {
 			[1]="support_rage_gain_rage_on_melee_hit_cooldown_ms"
 		}
 	},
-	[1127]={
+	[1225]={
 		[1]={
 			[1]={
 				limit={
@@ -27482,7 +29464,7 @@ return {
 			[2]="support_rageforged_enraged_damage_+%_final"
 		}
 	},
-	[1128]={
+	[1226]={
 		[1]={
 			[1]={
 				[1]={
@@ -27507,7 +29489,7 @@ return {
 			[2]="support_randomise_higher_aoe_+%_final"
 		}
 	},
-	[1129]={
+	[1227]={
 		[1]={
 			[1]={
 				[1]={
@@ -27532,7 +29514,7 @@ return {
 			[2]="support_randomise_higher_projectile_speed_+%_final"
 		}
 	},
-	[1130]={
+	[1228]={
 		[1]={
 			[1]={
 				[1]={
@@ -27557,7 +29539,7 @@ return {
 			[2]="support_randomise_higher_damage_+%_final"
 		}
 	},
-	[1131]={
+	[1229]={
 		[1]={
 			[1]={
 				[1]={
@@ -27582,7 +29564,7 @@ return {
 			[2]="support_randomise_higher_recover_%_cost_on_use"
 		}
 	},
-	[1132]={
+	[1230]={
 		[1]={
 			[1]={
 				limit={
@@ -27611,7 +29593,7 @@ return {
 			[1]="support_rapid_activation_brand_activation_rate_+%_final"
 		}
 	},
-	[1133]={
+	[1231]={
 		[1]={
 			[1]={
 				limit={
@@ -27640,7 +29622,7 @@ return {
 			[1]="support_reach_accuracy_within_2m_+%_final"
 		}
 	},
-	[1134]={
+	[1232]={
 		[1]={
 			[1]={
 				limit={
@@ -27669,7 +29651,7 @@ return {
 			[1]="support_reach_area_of_effect_+%_final"
 		}
 	},
-	[1135]={
+	[1233]={
 		[1]={
 			[1]={
 				limit={
@@ -27685,7 +29667,7 @@ return {
 			[1]="support_recover_%_maximum_energy_shield_killing_shocked_enemies"
 		}
 	},
-	[1136]={
+	[1234]={
 		[1]={
 			[1]={
 				limit={
@@ -27714,7 +29696,7 @@ return {
 			[1]="critical_strike_chance_+%_per_righteous_charge"
 		}
 	},
-	[1137]={
+	[1235]={
 		[1]={
 			[1]={
 				limit={
@@ -27743,7 +29725,7 @@ return {
 			[1]="elemental_damage_+%_final_per_righteous_charge"
 		}
 	},
-	[1138]={
+	[1236]={
 		[1]={
 			[1]={
 				limit={
@@ -27759,7 +29741,7 @@ return {
 			[1]="lose_all_righteous_charges_on_mana_use_threshold"
 		}
 	},
-	[1139]={
+	[1237]={
 		[1]={
 			[1]={
 				[1]={
@@ -27779,7 +29761,7 @@ return {
 			[1]="support_regenerate_mana_per_minute_on_shock"
 		}
 	},
-	[1140]={
+	[1238]={
 		[1]={
 			[1]={
 				limit={
@@ -27800,114 +29782,7 @@ return {
 			[2]="support_relentless_rage_gain_X_rage_on_skill_use_if_enough_was_spent"
 		}
 	},
-	[1141]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Базовое время взрыва мины усиленных умений составляет {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_2_base_mine_detonation_time_ms"
-		}
-	},
-	[1142]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения наносят на {0}% больше урона"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_2_damage_+%_final"
-		}
-	},
-	[1143]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения наносят на {0}% больше урона за каждую взорвавшуюся мину в последовательности"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона за каждую взорвавшуюся мину в последовательности"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_damage_+%_final_per_mine_detonation_cascade"
-		}
-	},
-	[1144]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения наносят на {0}% больше урона от мин при ударе"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения наносят на {0}% меньше урона от мин при ударе"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_hit_damage_+%_final"
-		}
-	},
-	[1145]={
+	[1239]={
 		[1]={
 			[1]={
 				limit={
@@ -27945,7 +29820,65 @@ return {
 			[1]="support_retreating_assault_melee_damage_+%_final"
 		}
 	},
-	[1148]={
+	[1240]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона снарядами, если вы недавно наносили урон врагу удар в ближнем бою"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона снарядами, если вы недавно наносили урон врагу удар в ближнем бою"
+			}
+		},
+		stats={
+			[1]="support_retreating_assault_projectile_damage_+%_final_if_melee_hit_in_past_4_seconds"
+		}
+	},
+	[1241]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше урона снарядами, если за последние 8 секунд наносили удар врагу в ближнем бою"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше урона снарядами, если за последние 8 секунд наносили удар врагу в ближнем бою"
+			}
+		},
+		stats={
+			[1]="support_retreating_assault_projectile_damage_+%_final_if_melee_hit_in_past_8_seconds"
+		}
+	},
+	[1242]={
 		[1]={
 			[1]={
 				limit={
@@ -27974,7 +29907,7 @@ return {
 			[1]="support_ritual_curse_curse_delay_+%_final"
 		}
 	},
-	[1149]={
+	[1243]={
 		[1]={
 			[1]={
 				limit={
@@ -27990,7 +29923,7 @@ return {
 			[1]="support_rupture_aggravate_bleeding_on_hitting_heavy_stunned_enemy"
 		}
 	},
-	[1150]={
+	[1244]={
 		[1]={
 			[1]={
 				[1]={
@@ -28023,7 +29956,56 @@ return {
 			[1]="support_sacrificial_lamb_base_radius"
 		}
 	},
-	[1151]={
+	[1245]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Принесение в жертву тени позволяет избегать обнаружения в течения {0} секунды"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Принесение в жертву тени позволяет избегать обнаружения в течения {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="support_sacrificial_shades_detection_immunity_ms"
+		}
+	},
+	[1246]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Удары песчаными дисками, созданными\nусиленными умениями, разрушают {0} брони"
+			}
+		},
+		stats={
+			[1]="support_sand_disk_break_X_armour_on_hit"
+		}
+	},
+	[1247]={
 		[1]={
 			[1]={
 				limit={
@@ -28052,7 +30034,7 @@ return {
 			[1]="support_scattershot_skill_speed_+%_final"
 		}
 	},
-	[1152]={
+	[1248]={
 		[1]={
 			[1]={
 				limit={
@@ -28081,7 +30063,7 @@ return {
 			[1]="support_scion_onslaught_duration_+%"
 		}
 	},
-	[1153]={
+	[1249]={
 		[1]={
 			[1]={
 				limit={
@@ -28102,7 +30084,7 @@ return {
 			[2]="support_scion_onslaught_on_unique_hit_duration_ms"
 		}
 	},
-	[1154]={
+	[1250]={
 		[1]={
 			[1]={
 				[1]={
@@ -28132,7 +30114,7 @@ return {
 			[3]="virtual_support_scion_onslaught_on_killing_blow_duration_ms"
 		}
 	},
-	[1155]={
+	[1251]={
 		[1]={
 			[1]={
 				limit={
@@ -28161,7 +30143,32 @@ return {
 			[1]="support_scouring_flame_ignite_effect_+%_final"
 		}
 	},
-	[1156]={
+	[1252]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Тени от усиленных умений имеют +{0}% к сопротивлению всем стихиям"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Тени от усиленных умений имеют -{0}% к сопротивлению всем стихиям"
+			}
+		},
+		stats={
+			[1]="support_shade_all_elemental_resistance_%"
+		}
+	},
+	[1253]={
 		[1]={
 			[1]={
 				limit={
@@ -28190,7 +30197,7 @@ return {
 			[1]="support_shield_sacrifice_damage_over_time_+%_final_per_100_intelligence"
 		}
 	},
-	[1157]={
+	[1254]={
 		[1]={
 			[1]={
 				limit={
@@ -28219,7 +30226,7 @@ return {
 			[1]="support_shock_protection_spirit_cost_shock_duration_on_self_+%_final"
 		}
 	},
-	[1158]={
+	[1255]={
 		[1]={
 			[1]={
 				limit={
@@ -28248,7 +30255,7 @@ return {
 			[1]="support_shocked_ground_effect_duration_+%_final"
 		}
 	},
-	[1159]={
+	[1256]={
 		[1]={
 			[1]={
 				[1]={
@@ -28340,7 +30347,7 @@ return {
 			[2]="support_shocking_leap_shocked_ground_radius"
 		}
 	},
-	[1160]={
+	[1257]={
 		[1]={
 			[1]={
 				limit={
@@ -28369,7 +30376,7 @@ return {
 			[1]="support_short_fuse_damage_+%_final"
 		}
 	},
-	[1161]={
+	[1258]={
 		[1]={
 			[1]={
 				limit={
@@ -28394,7 +30401,7 @@ return {
 			[1]="support_slam_spend_%_supported_skill_cost_as_ward_for_runic_boost"
 		}
 	},
-	[1162]={
+	[1259]={
 		[1]={
 			[1]={
 				[1]={
@@ -28427,7 +30434,7 @@ return {
 			[1]="support_slashing_buff_base_duration_ms"
 		}
 	},
-	[1163]={
+	[1260]={
 		[1]={
 			[1]={
 				limit={
@@ -28456,7 +30463,7 @@ return {
 			[1]="support_slashing_buff_attack_speed_+%_final_to_grant"
 		}
 	},
-	[1164]={
+	[1261]={
 		[1]={
 			[1]={
 				limit={
@@ -28485,7 +30492,7 @@ return {
 			[1]="support_slow_cast_cast_speed_+%_final"
 		}
 	},
-	[1165]={
+	[1262]={
 		[1]={
 			[1]={
 				limit={
@@ -28514,7 +30521,7 @@ return {
 			[1]="support_slow_cast_spell_damage_+%_final"
 		}
 	},
-	[1166]={
+	[1263]={
 		[1]={
 			[1]={
 				limit={
@@ -28543,7 +30550,7 @@ return {
 			[1]="support_slower_projectiles_damage_+%_final"
 		}
 	},
-	[1167]={
+	[1264]={
 		[1]={
 			[1]={
 				limit={
@@ -28559,40 +30566,7 @@ return {
 			[1]="support_soulbreaker_%_enemy_energy_shield_dealt_as_chaos_damage"
 		}
 	},
-	[1168]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Призрачные снаряды выпускаются, если за последнюю {0} секунду не создавались призрачные снаряды"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Призрачные снаряды выпускаются, если за последнюю {0} секунд(-ы) не создавались призрачные снаряды"
-			}
-		},
-		stats={
-			[1]="support_spectral_arrows_base_duration_ms"
-		}
-	},
-	[1169]={
+	[1265]={
 		[1]={
 			[1]={
 				limit={
@@ -28621,7 +30595,7 @@ return {
 			[1]="support_spectral_arrows_damage_+%_final_with_non_spectral_projectiles"
 		}
 	},
-	[1170]={
+	[1266]={
 		[1]={
 			[1]={
 				limit={
@@ -28650,7 +30624,7 @@ return {
 			[1]="support_spectral_arrows_damage_+%_final_with_spectral_projectiles"
 		}
 	},
-	[1171]={
+	[1267]={
 		[1]={
 			[1]={
 				limit={
@@ -28666,7 +30640,7 @@ return {
 			[1]="support_spectral_arrows_maximum_spectral_arrows"
 		}
 	},
-	[1172]={
+	[1268]={
 		[1]={
 			[1]={
 				limit={
@@ -28742,7 +30716,7 @@ return {
 			[2]="support_spell_boost_area_of_effect_+%_final_per_charge"
 		}
 	},
-	[1173]={
+	[1269]={
 		[1]={
 			[1]={
 				limit={
@@ -28771,7 +30745,7 @@ return {
 			[1]="support_spell_cascade_area_delay_+%"
 		}
 	},
-	[1174]={
+	[1270]={
 		[1]={
 			[1]={
 				limit={
@@ -28800,7 +30774,7 @@ return {
 			[1]="support_spell_cascade_area_of_effect_+%_final"
 		}
 	},
-	[1175]={
+	[1271]={
 		[1]={
 			[1]={
 				limit={
@@ -28829,7 +30803,7 @@ return {
 			[1]="support_spell_cascade_area_of_effect_+%_for_cascade"
 		}
 	},
-	[1176]={
+	[1272]={
 		[1]={
 			[1]={
 				limit={
@@ -28858,7 +30832,7 @@ return {
 			[1]="support_spell_cascade_damage_+%_final"
 		}
 	},
-	[1177]={
+	[1273]={
 		[1]={
 			[1]={
 				limit={
@@ -28892,7 +30866,7 @@ return {
 			[2]="support_spell_cascade_sideways"
 		}
 	},
-	[1178]={
+	[1274]={
 		[1]={
 			[1]={
 				limit={
@@ -28921,36 +30895,7 @@ return {
 			[1]="support_spell_damage_+%_final_while_above_90%_maximum_mana"
 		}
 	},
-	[1179]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Наносит увеличенный на {0}% урон от чар при полном энергетическом щите пока активно усиленное умение"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Наносит уменьшенный на {0}% урон от чар при полном энергетическом щите пока активно усиленное умение"
-			}
-		},
-		stats={
-			[1]="support_spell_damage_spirit_cost_spell_damage_+%_on_full_energy_shield"
-		}
-	},
-	[1180]={
+	[1275]={
 		[1]={
 			[1]={
 				limit={
@@ -28979,7 +30924,7 @@ return {
 			[1]="support_spell_echo_area_of_effect_+%_final"
 		}
 	},
-	[1181]={
+	[1276]={
 		[1]={
 			[1]={
 				limit={
@@ -29008,7 +30953,7 @@ return {
 			[1]="support_spell_echo_area_of_effect_+%_final_for_cascade_0"
 		}
 	},
-	[1182]={
+	[1277]={
 		[1]={
 			[1]={
 				limit={
@@ -29037,7 +30982,7 @@ return {
 			[1]="support_spell_echo_area_of_effect_+%_final_for_cascade_1"
 		}
 	},
-	[1183]={
+	[1278]={
 		[1]={
 			[1]={
 				limit={
@@ -29066,7 +31011,7 @@ return {
 			[1]="support_spell_echo_area_of_effect_+%_final_for_cascade_2"
 		}
 	},
-	[1184]={
+	[1279]={
 		[1]={
 			[1]={
 				limit={
@@ -29095,7 +31040,7 @@ return {
 			[1]="support_spell_echo_area_of_effect_+%_final_for_cascade_3"
 		}
 	},
-	[1185]={
+	[1280]={
 		[1]={
 			[1]={
 				limit={
@@ -29124,7 +31069,7 @@ return {
 			[1]="support_spell_echo_damage_+%_final"
 		}
 	},
-	[1186]={
+	[1281]={
 		[1]={
 			[1]={
 				limit={
@@ -29153,7 +31098,7 @@ return {
 			[1]="support_spellslinger_damage_+%_final"
 		}
 	},
-	[1187]={
+	[1282]={
 		[1]={
 			[1]={
 				limit={
@@ -29182,7 +31127,7 @@ return {
 			[1]="support_spiral_projectiles_damage_+%_final"
 		}
 	},
-	[1188]={
+	[1283]={
 		[1]={
 			[1]={
 				limit={
@@ -29211,7 +31156,7 @@ return {
 			[1]="support_spiritual_cry_damage_+%_final"
 		}
 	},
-	[1189]={
+	[1284]={
 		[1]={
 			[1]={
 				limit={
@@ -29236,7 +31181,7 @@ return {
 			[1]="support_splinter_totem_X_times"
 		}
 	},
-	[1190]={
+	[1285]={
 		[1]={
 			[1]={
 				[1]={
@@ -29265,7 +31210,7 @@ return {
 			[1]="support_splinter_totem_area_of_effect_+%_final_each_splinter"
 		}
 	},
-	[1191]={
+	[1286]={
 		[1]={
 			[1]={
 				[1]={
@@ -29294,7 +31239,7 @@ return {
 			[1]="support_splinter_totem_damage_+%_final_each_splinter"
 		}
 	},
-	[1192]={
+	[1287]={
 		[1]={
 			[1]={
 				[1]={
@@ -29323,7 +31268,7 @@ return {
 			[1]="support_splinter_totem_maximum_life_+%_final_each_splinter"
 		}
 	},
-	[1193]={
+	[1288]={
 		[1]={
 			[1]={
 				[1]={
@@ -29352,7 +31297,7 @@ return {
 			[1]="support_splinter_totem_skill_speed_+%_final_each_splinter"
 		}
 	},
-	[1194]={
+	[1289]={
 		[1]={
 			[1]={
 				limit={
@@ -29377,7 +31322,7 @@ return {
 			[1]="support_splinter_totem_splinter_after_X_actions"
 		}
 	},
-	[1195]={
+	[1290]={
 		[1]={
 			[1]={
 				limit={
@@ -29406,7 +31351,7 @@ return {
 			[1]="support_stability_heavy_stun_threshold_+%_final_while_performing_action"
 		}
 	},
-	[1196]={
+	[1291]={
 		[1]={
 			[1]={
 				limit={
@@ -29431,7 +31376,32 @@ return {
 			[1]="support_static_charge_X_chains_per_10_charge"
 		}
 	},
-	[1197]={
+	[1292]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Усиленные умения наносят удар по цепи {0} раз за каждые 40 поглощенных вольтаксовых зарядов"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят удар по цепи {0} раз(-а) за каждые 40 поглощенных вольтаксовых зарядов"
+			}
+		},
+		stats={
+			[1]="support_static_charge_X_chains_per_40_charge"
+		}
+	},
+	[1293]={
 		[1]={
 			[1]={
 				limit={
@@ -29447,7 +31417,7 @@ return {
 			[1]="support_static_charge_%_damage_gained_as_lightning_per_10_charge"
 		}
 	},
-	[1198]={
+	[1294]={
 		[1]={
 			[1]={
 				limit={
@@ -29476,7 +31446,7 @@ return {
 			[1]="support_steadfast_ailment_threshold_+%_final_while_channelling"
 		}
 	},
-	[1199]={
+	[1295]={
 		[1]={
 			[1]={
 				limit={
@@ -29505,7 +31475,36 @@ return {
 			[1]="support_steadfast_stun_threshold_+%_final_while_channelling"
 		}
 	},
-	[1200]={
+	[1296]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения наносят на {0}% больше стихийного урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения наносят на {0}% меньше стихийного урона"
+			}
+		},
+		stats={
+			[1]="support_steel_infusion_elemental_damage_+%_final"
+		}
+	},
+	[1297]={
 		[1]={
 			[1]={
 				limit={
@@ -29534,7 +31533,7 @@ return {
 			[1]="support_sticky_grenade_damage_+%_final"
 		}
 	},
-	[1201]={
+	[1298]={
 		[1]={
 			[1]={
 				limit={
@@ -29550,7 +31549,7 @@ return {
 			[1]="support_stomping_ground"
 		}
 	},
-	[1202]={
+	[1299]={
 		[1]={
 			[1]={
 				[1]={
@@ -29583,7 +31582,7 @@ return {
 			[1]="support_storm_barrier_damage_buff_base_duration_ms"
 		}
 	},
-	[1203]={
+	[1300]={
 		[1]={
 			[1]={
 				[1]={
@@ -29655,7 +31654,7 @@ return {
 			[2]="support_storm_barrier_damage_buff_time_threshold_ms"
 		}
 	},
-	[1204]={
+	[1301]={
 		[1]={
 			[1]={
 				limit={
@@ -29684,7 +31683,7 @@ return {
 			[1]="support_storm_barrier_damage_+%_final"
 		}
 	},
-	[1205]={
+	[1302]={
 		[1]={
 			[1]={
 				limit={
@@ -29713,7 +31712,7 @@ return {
 			[1]="support_storm_barrier_physical_damage_taken_when_hit_+%_final"
 		}
 	},
-	[1206]={
+	[1303]={
 		[1]={
 			[1]={
 				limit={
@@ -29742,7 +31741,7 @@ return {
 			[1]="support_storm_barrier_skill_type_damage_+%_final"
 		}
 	},
-	[1207]={
+	[1304]={
 		[1]={
 			[1]={
 				[1]={
@@ -29762,7 +31761,7 @@ return {
 			[1]="support_storm_barrier_skill_type_damage_taken_when_hit_+%_final"
 		}
 	},
-	[1208]={
+	[1305]={
 		[1]={
 			[1]={
 				limit={
@@ -29771,14 +31770,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Пораженные шоком от усиленных умений враги получают {0}% урона от поджога в виде урона от молнии и урона от огня"
+				text="Поджог на целях с шоком от усиленных умений наносит {0}% от урона от огня в видн дополнительного урона от молнии"
 			}
 		},
 		stats={
 			[1]="support_stormfire_targets_shocked_by_this_take_%_of_damage_from_ignite_as_lightning_damage"
 		}
 	},
-	[1209]={
+	[1306]={
 		[1]={
 			[1]={
 				limit={
@@ -29807,7 +31806,7 @@ return {
 			[1]="support_stronger_ignites_hit_damage_+%_final"
 		}
 	},
-	[1210]={
+	[1307]={
 		[1]={
 			[1]={
 				limit={
@@ -29836,7 +31835,7 @@ return {
 			[1]="support_stronger_ignites_ignite_effect_+%_final"
 		}
 	},
-	[1211]={
+	[1312]={
 		[1]={
 			[1]={
 				[1]={
@@ -29853,7 +31852,7 @@ return {
 						[2]=1000
 					}
 				},
-				text="Дарует {0}% увеличение урона от чар на {1} секунду при сильном оглушении врага усиленными умениями"
+				text="Дарует на {0}% больше урона от чар на {1} секунду при сильном оглушении врага усиленными умениями"
 			},
 			[2]={
 				[1]={
@@ -29870,15 +31869,15 @@ return {
 						[2]="#"
 					}
 				},
-				text="Дарует {0}% увеличение урона от чар на {1} секунд(-ы) при сильном оглушении врага усиленными умениями"
+				text="Дарует на {0}% больше урона от чар на {1} секунд(-ы) при сильном оглушении врага усиленными умениями"
 			}
 		},
 		stats={
-			[1]="support_stunning_magic_grant_spell_damage_+%_buff_on_heavy_stunning",
+			[1]="support_stunning_magic_grant_spell_damage_+%_final_buff_on_heavy_stunning",
 			[2]="support_stunning_magic_buff_duration_ms"
 		}
 	},
-	[1212]={
+	[1313]={
 		[1]={
 			[1]={
 				limit={
@@ -29907,7 +31906,7 @@ return {
 			[1]="support_sunblast_hazard_hazard_damage_+%_final"
 		}
 	},
-	[1213]={
+	[1314]={
 		[1]={
 			[1]={
 				limit={
@@ -29936,7 +31935,65 @@ return {
 			[1]="support_sunblast_hazard_hazard_duration_+%_final"
 		}
 	},
-	[1214]={
+	[1315]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют на {0}% больше шанса критического удара при нападении из засады"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения имеют на {0}% меньше шанса критического удара при нападении из засады"
+			}
+		},
+		stats={
+			[1]="support_surprise_attack_ambushing_critical_strike_chance_+%_final"
+		}
+	},
+	[1316]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные умения имеют на {0}% больше бонуса к критическому урону при нападении из засады"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные умения имеют на {0}% меньше бонуса к критическому урону при нападении из засады"
+			}
+		},
+		stats={
+			[1]="support_surprise_attack_ambushing_critical_strike_multiplier_+%_final"
+		}
+	},
+	[1317]={
 		[1]={
 			[1]={
 				limit={
@@ -29965,7 +32022,7 @@ return {
 			[1]="support_swift_affliction_non_ailment_damage_over_time_+%_final_if_duration_below_1_second"
 		}
 	},
-	[1215]={
+	[1318]={
 		[1]={
 			[1]={
 				limit={
@@ -29994,7 +32051,7 @@ return {
 			[1]="support_swift_affliction_skill_effect_and_damaging_ailment_duration_+%_final"
 		}
 	},
-	[1216]={
+	[1319]={
 		[1]={
 			[1]={
 				limit={
@@ -30010,7 +32067,7 @@ return {
 			[1]="support_tangmazu_light_radius_+%"
 		}
 	},
-	[1217]={
+	[1320]={
 		[1]={
 			[1]={
 				limit={
@@ -30039,7 +32096,7 @@ return {
 			[1]="support_tangmazu_slow_potency_+%"
 		}
 	},
-	[1218]={
+	[1321]={
 		[1]={
 			[1]={
 				limit={
@@ -30055,7 +32112,7 @@ return {
 			[1]="support_tangmazu_sprint_speed_+%"
 		}
 	},
-	[1219]={
+	[1322]={
 		[1]={
 			[1]={
 				limit={
@@ -30064,14 +32121,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные знамена накладывают Преломляющий распад на врагов в их радиусе\nПреломляющий распад накладывает {0}% восприимчивости к стихиям за 1000 брони у игрока, вплоть до 80%"
+				text="Враги в радиусе усиленных знамен {0}% восприимчивости к стихиям за 1000 брони у игрока, вплоть до 50%"
 			}
 		},
 		stats={
 			[1]="support_tempered_valour_banner_applies_%_elemental_exposure_per_1000_armour"
 		}
 	},
-	[1220]={
+	[1323]={
 		[1]={
 			[1]={
 				limit={
@@ -30087,7 +32144,7 @@ return {
 			[1]="support_tempered_valour_deflection_rating_%_of_evasion_rating"
 		}
 	},
-	[1221]={
+	[1324]={
 		[1]={
 			[1]={
 				limit={
@@ -30103,7 +32160,7 @@ return {
 			[1]="support_tempered_valour_%_armour_to_apply_to_elemental_damage"
 		}
 	},
-	[1222]={
+	[1325]={
 		[1]={
 			[1]={
 				limit={
@@ -30132,32 +32189,40 @@ return {
 			[1]="support_thorns_spirit_cost_thorns_damage_+%"
 		}
 	},
-	[1223]={
+	[1326]={
 		[1]={
 			[1]={
 				[1]={
 					k="milliseconds_to_seconds",
-					v=2
+					v=1
 				},
 				limit={
 					[1]={
-						[1]=1,
-						[2]="#"
-					},
-					[2]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Дарует эффект Азарт убийства на {0} секунду при добивании цели с шокои или электризацией усиленными умениями"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds",
+					v=1
+				},
+				limit={
+					[1]={
 						[1]="#",
 						[2]="#"
 					}
 				},
-				text="Атаки наносят {0}% от урона в виде урона от молнии в течение {1} секунд(-ы) при добивании врага усиленными умениями"
+				text="Дарует эффект Азарт убийства на {0} секунд(-ы) при добивании цели с шокои или электризацией усиленными умениями"
 			}
 		},
 		stats={
-			[1]="support_thrill_of_the_kill_buff_grant_%_added_lightning_attack_damage",
-			[2]="support_thrill_of_the_kill_buff_base_duration_ms"
+			[1]="support_thrill_of_the_kill_buff_base_duration_ms"
 		}
 	},
-	[1224]={
+	[1327]={
 		[1]={
 			[1]={
 				limit={
@@ -30166,7 +32231,23 @@ return {
 						[2]="#"
 					}
 				},
-				text="Положительный эффект Азарт убийства также дарует {0}% увеличение шанса наложения шока"
+				text="Положительный эффект Азарт убийства дарует нанесение {0}% от урона в виде дополнительного урона от молнии"
+			}
+		},
+		stats={
+			[1]="support_thrill_of_the_kill_buff_grant_%_added_lightning_damage"
+		}
+	},
+	[1328]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Положительный эффект Азарт убийства дарует {0}% увеличение шанса наложения шока"
 			},
 			[2]={
 				[1]={
@@ -30179,14 +32260,14 @@ return {
 						[2]=-1
 					}
 				},
-				text="Положительный эффект Азарт убийства также дарует {0}% уменьшение шанса наложения шока"
+				text="Положительный эффект Азарт убийства дарует {0}% уменьшение шанса наложения шока"
 			}
 		},
 		stats={
 			[1]="support_thrill_of_the_kill_buff_shock_chance_+%"
 		}
 	},
-	[1226]={
+	[1330]={
 		[1]={
 			[1]={
 				limit={
@@ -30215,7 +32296,7 @@ return {
 			[1]="support_titanic_arrows_attack_speed_+%_final"
 		}
 	},
-	[1227]={
+	[1331]={
 		[1]={
 			[1]={
 				limit={
@@ -30244,65 +32325,7 @@ return {
 			[1]="support_titanic_arrows_projectile_speed_+%_final"
 		}
 	},
-	[1228]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют на {0}% больше скорости броска мины"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют на {0}% меньше скорости броска мины"
-			}
-		},
-		stats={
-			[1]="support_trap_and_mine_damage_mine_throwing_speed_+%_final"
-		}
-	},
-	[1229]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют на {0}% больше скорости броска ловушки"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют на {0}% меньше скорости броска ловушки"
-			}
-		},
-		stats={
-			[1]="support_trap_and_mine_damage_trap_throwing_speed_+%_final"
-		}
-	},
-	[1230]={
+	[1332]={
 		[1]={
 			[1]={
 				limit={
@@ -30331,7 +32354,7 @@ return {
 			[1]="support_trap_hit_damage_+%_final"
 		}
 	},
-	[1231]={
+	[1333]={
 		[1]={
 			[1]={
 				limit={
@@ -30340,14 +32363,62 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения вызывают срабатывание Вспышки маны при нанесении критического удара"
+				text="Усиленные умения вызываеют срабатывание Кольца крови при нанесении удара атакой"
+			}
+		},
+		stats={
+			[1]="support_trigger_blood_nova_on_attack_hit"
+		}
+	},
+	[1334]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные мощные умения вызывают срабатывание колючек"
+			}
+		},
+		stats={
+			[1]="support_trigger_brambleslam_on_slam"
+		}
+	},
+	[1336]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Улучшенные усиленными умениями атаки в ближнем бою вызывают срабатывание Сожжения при нанесении смертельного удара"
+			}
+		},
+		stats={
+			[1]="support_trigger_empowered_fire_explosion_on_kill"
+		}
+	},
+	[1338]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание подходящего умения Вспышки маны при нанесении критического удара"
 			}
 		},
 		stats={
 			[1]="support_trigger_mana_flare_on_crit"
 		}
 	},
-	[1232]={
+	[1339]={
 		[1]={
 			[1]={
 				limit={
@@ -30363,7 +32434,7 @@ return {
 			[1]="support_trigger_pummel_on_heavy_stun"
 		}
 	},
-	[1233]={
+	[1340]={
 		[1]={
 			[1]={
 				limit={
@@ -30379,7 +32450,7 @@ return {
 			[1]="support_trigger_shocked_ground_on_mark_activate"
 		}
 	},
-	[1234]={
+	[1341]={
 		[1]={
 			[1]={
 				limit={
@@ -30395,7 +32466,7 @@ return {
 			[1]="support_triple_number_of_cooldown_uses"
 		}
 	},
-	[1235]={
+	[1342]={
 		[1]={
 			[1]={
 				limit={
@@ -30424,7 +32495,7 @@ return {
 			[1]="support_trusty_companion_minion_life_+%_final"
 		}
 	},
-	[1236]={
+	[1343]={
 		[1]={
 			[1]={
 				limit={
@@ -30453,7 +32524,7 @@ return {
 			[1]="support_uhtred_damage_+%_final_per_different_cooldown_skill_in_last_8_seconds"
 		}
 	},
-	[1237]={
+	[1344]={
 		[1]={
 			[1]={
 				limit={
@@ -30482,7 +32553,7 @@ return {
 			[1]="support_unbound_ailments_damaging_ailment_effect_+%_final"
 		}
 	},
-	[1238]={
+	[1345]={
 		[1]={
 			[1]={
 				limit={
@@ -30511,7 +32582,36 @@ return {
 			[1]="support_unbreakable_light_stun_threshold_+%_final_while_performing_action"
 		}
 	},
-	[1239]={
+	[1346]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные приспешники-нежить наносят на {0}% больше урона за каждый отдельный тип призванных вами возрождающихся приспешников-нежити"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные приспешники-нежить наносят на {0}% меньше урона за каждый отдельный тип призванных вами возрождающихся приспешников-нежити"
+			}
+		},
+		stats={
+			[1]="support_undead_minion_damage_+%_final_per_different_persistent_undead_minion"
+		}
+	},
+	[1347]={
 		[1]={
 			[1]={
 				limit={
@@ -30540,7 +32640,7 @@ return {
 			[1]="support_unending_ailments_all_ailment_duration_+%_final"
 		}
 	},
-	[1240]={
+	[1348]={
 		[1]={
 			[1]={
 				limit={
@@ -30578,7 +32678,7 @@ return {
 			[2]="support_unmoving_damage_multiplier_cap"
 		}
 	},
-	[1241]={
+	[1349]={
 		[1]={
 			[1]={
 				limit={
@@ -30607,7 +32707,7 @@ return {
 			[1]="support_unseen_critical_damage_multiplier_+%_final_vs_blinded_enemies"
 		}
 	},
-	[1242]={
+	[1350]={
 		[1]={
 			[1]={
 				limit={
@@ -30636,7 +32736,7 @@ return {
 			[1]="support_unseen_critical_strike_chance_+%_final_vs_blinded_enemies"
 		}
 	},
-	[1243]={
+	[1351]={
 		[1]={
 			[1]={
 				limit={
@@ -30665,7 +32765,7 @@ return {
 			[1]="support_upheaval_area_of_effect_+%_final"
 		}
 	},
-	[1244]={
+	[1352]={
 		[1]={
 			[1]={
 				limit={
@@ -30681,36 +32781,7 @@ return {
 			[1]="support_vaal_lineage_trigger_detonate_on_landing"
 		}
 	},
-	[1245]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные приспешники наносят на {0}% больше урона за каждый отдельный тип призванных вами возрождающихся приспешников"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные приспешники наносят на {0}% меньше урона за каждый отдельный тип призванных вами возрождающихся приспешников"
-			}
-		},
-		stats={
-			[1]="support_varied_troops_damage_+%_final_per_different_persistent_ominion"
-		}
-	},
-	[1246]={
+	[1353]={
 		[1]={
 			[1]={
 				limit={
@@ -30739,7 +32810,7 @@ return {
 			[1]="support_vicious_projectiles_physical_damage_+%_final"
 		}
 	},
-	[1247]={
+	[1354]={
 		[1]={
 			[1]={
 				limit={
@@ -30768,7 +32839,7 @@ return {
 			[1]="support_vicious_projectiles_chaos_damage_+%_final"
 		}
 	},
-	[1248]={
+	[1355]={
 		[1]={
 			[1]={
 				[1]={
@@ -30788,7 +32859,7 @@ return {
 			[1]="support_vitality_life_regeneration_rate_per_minute_%"
 		}
 	},
-	[1249]={
+	[1356]={
 		[1]={
 			[1]={
 				limit={
@@ -30813,7 +32884,7 @@ return {
 			[1]="support_volcanic_eruption_%_chance_to_trigger_vs_ignited_enemies"
 		}
 	},
-	[1250]={
+	[1357]={
 		[1]={
 			[1]={
 				limit={
@@ -30829,7 +32900,7 @@ return {
 			[1]="support_voranas_siege_hit_damage_+%_final_vs_isolated_enemies"
 		}
 	},
-	[1251]={
+	[1358]={
 		[1]={
 			[1]={
 				limit={
@@ -30858,7 +32929,7 @@ return {
 			[1]="support_wall_fortress_area_of_effect_+%_final"
 		}
 	},
-	[1252]={
+	[1359]={
 		[1]={
 			[1]={
 				limit={
@@ -30891,7 +32962,7 @@ return {
 			[1]="support_wall_fortress_hit_damage_+%_final"
 		}
 	},
-	[1253]={
+	[1360]={
 		[1]={
 			[1]={
 				limit={
@@ -30912,7 +32983,7 @@ return {
 			[2]="support_enraged_warcry_+%_damage_final_for_exerted_attacks"
 		}
 	},
-	[1254]={
+	[1361]={
 		[1]={
 			[1]={
 				limit={
@@ -30941,7 +33012,7 @@ return {
 			[1]="support_window_of_opportunity_perfect_timing_damage_+%_final"
 		}
 	},
-	[1255]={
+	[1362]={
 		[1]={
 			[1]={
 				limit={
@@ -30970,7 +33041,7 @@ return {
 			[1]="support_winterblast_chill_effect_+%_final"
 		}
 	},
-	[1256]={
+	[1363]={
 		[1]={
 			[1]={
 				limit={
@@ -30999,7 +33070,7 @@ return {
 			[1]="support_withering_touch_damage_+%_final"
 		}
 	},
-	[1257]={
+	[1364]={
 		[1]={
 			[1]={
 				limit={
@@ -31015,7 +33086,7 @@ return {
 			[1]="support_zerphis_legacy_area_of_effect_+%"
 		}
 	},
-	[1258]={
+	[1365]={
 		[1]={
 			[1]={
 				limit={
@@ -31031,7 +33102,7 @@ return {
 			[1]="support_zerphis_legacy_damage_+%_final"
 		}
 	},
-	[1259]={
+	[1366]={
 		[1]={
 			[1]={
 				[1]={
@@ -31051,23 +33122,7 @@ return {
 			[1]="supported_offerings_grant_you_a_powercharge_every_x_ms"
 		}
 	},
-	[1260]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения получают {0}% повышение скорости атаки за каждые 5 свирепости"
-			}
-		},
-		stats={
-			[1]="supported_skill_attack_speed_+%_per_5_rage"
-		}
-	},
-	[1261]={
+	[1367]={
 		[1]={
 			[1]={
 				limit={
@@ -31083,7 +33138,7 @@ return {
 			[1]="supported_skill_can_only_use_axe_and_sword"
 		}
 	},
-	[1262]={
+	[1368]={
 		[1]={
 			[1]={
 				limit={
@@ -31099,7 +33154,7 @@ return {
 			[1]="skill_can_only_use_bow"
 		}
 	},
-	[1263]={
+	[1369]={
 		[1]={
 			[1]={
 				limit={
@@ -31115,7 +33170,7 @@ return {
 			[1]="supported_skill_can_only_use_dagger_and_claw"
 		}
 	},
-	[1264]={
+	[1370]={
 		[1]={
 			[1]={
 				limit={
@@ -31131,7 +33186,7 @@ return {
 			[1]="supported_skill_can_only_use_mace_and_staff"
 		}
 	},
-	[1265]={
+	[1371]={
 		[1]={
 			[1]={
 				limit={
@@ -31147,7 +33202,7 @@ return {
 			[1]="skill_can_only_use_non_melee_weapons"
 		}
 	},
-	[1266]={
+	[1372]={
 		[1]={
 			[1]={
 				[1]={
@@ -31180,7 +33235,76 @@ return {
 			[1]="supported_skill_grants_shatter_fang_to_you_and_allies_in_presence_for_base_X_ms_on_freeze"
 		}
 	},
-	[1267]={
+	[1373]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные умения вызывают срабатывание Живой молнии при нанесении урона от молнии ударами"
+			}
+		},
+		stats={
+			[1]="supported_skill_triggers_living_lightning_on_dealing_lightning_damage"
+		}
+	},
+	[1374]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% к превосходящему шансу за каждый уровень угрозы врага получить заряд выносливости при полном разрушении брони усиленными умениями"
+			}
+		},
+		stats={
+			[1]="surpassing_chance_%_to_gain_endurance_charge_per_monster_power_on_full_armour_break"
+		}
+	},
+	[1375]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0}% к превосходящему шансу за каждый уровень угрозы врага получить заряд выносливости при наложении сильного оглушения усиленными умениями"
+			}
+		},
+		stats={
+			[1]="surpassing_chance_x%_to_gain_endurance_charge_per_monster_power_on_heavy_stun"
+		}
+	},
+	[1376]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					},
+					[2]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Наэлектризованные усиленными умениями цели получают 1 заряд встряски каждую секунду, вплоть до максимума в 6\nПосле окончания электризации на цели, заряды встряски остаются в течение времени, равному длительности электризации"
+			}
+		},
+		stats={
+			[1]="targets_electrocuted_by_you_gain_1_jolt_per_second",
+			[2]="jolt_lightning_damage_taken_+%_per_stack"
+		}
+	},
+	[1377]={
 		[1]={
 			[1]={
 				limit={
@@ -31196,7 +33320,7 @@ return {
 			[1]="totem_elemental_resistance_%"
 		}
 	},
-	[1268]={
+	[1378]={
 		[1]={
 			[1]={
 				[1]={
@@ -31229,7 +33353,45 @@ return {
 			[1]="totem_gain_onslaught_for_x_ms_after_summon"
 		}
 	},
-	[1269]={
+	[1379]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями тотемы имеют {0}% повышение скорости умений за каждую секунду их существования, вплоть до максимума в {1}%"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Созданные усиленными умениями тотемы имеют {0}% снижение скорости умений за каждую секунду их существования, вплоть до максимума в {1}%"
+			}
+		},
+		stats={
+			[1]="totem_skill_skill_speed_+%_per_second_of_totem_current_lifetime_up_to_cap",
+			[2]="totem_skill_skill_speed_+%_from_totem_current_lifetime_cap"
+		}
+	},
+	[1380]={
 		[1]={
 			[1]={
 				limit={
@@ -31245,7 +33407,7 @@ return {
 			[1]="transfer_hexes_to_X_nearby_enemies_on_kill"
 		}
 	},
-	[1270]={
+	[1381]={
 		[1]={
 			[1]={
 				limit={
@@ -31261,7 +33423,7 @@ return {
 			[1]="trap_critical_strike_multiplier_+_per_power_charge"
 		}
 	},
-	[1271]={
+	[1382]={
 		[1]={
 			[1]={
 				limit={
@@ -31290,7 +33452,36 @@ return {
 			[1]="trap_damage_+%"
 		}
 	},
-	[1272]={
+	[1383]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Бросаемые усиленными умениями ловушки имеют на {0}% больше дальности срабатывания"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Бросаемые усиленными умениями ловушки имеют на {0}% меньше дальности срабатывания"
+			}
+		},
+		stats={
+			[1]="trap_detonation_radius_+%"
+		}
+	},
+	[1384]={
 		[1]={
 			[1]={
 				limit={
@@ -31319,65 +33510,7 @@ return {
 			[1]="trap_spread_+%"
 		}
 	},
-	[1273]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение скорости броска ловушки"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение скорости броска ловушки"
-			}
-		},
-		stats={
-			[1]="trap_throwing_speed_+%"
-		}
-	},
-	[1274]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Усиленные умения имеют {0}% повышение скорости броска ловушек за заряд ярости"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="Усиленные умения имеют {0}% снижение скорости броска ловушек за заряд ярости"
-			}
-		},
-		stats={
-			[1]="trap_throwing_speed_+%_per_frenzy_charge"
-		}
-	},
-	[1275]={
+	[1385]={
 		[1]={
 			[1]={
 				limit={
@@ -31406,7 +33539,7 @@ return {
 			[1]="trap_trigger_radius_+%"
 		}
 	},
-	[1276]={
+	[1386]={
 		[1]={
 			[1]={
 				limit={
@@ -31435,7 +33568,7 @@ return {
 			[1]="trap_trigger_radius_+%_per_power_charge"
 		}
 	},
-	[1277]={
+	[1387]={
 		[1]={
 			[1]={
 				limit={
@@ -31460,7 +33593,7 @@ return {
 			[1]="treat_enemy_resistances_as_negated_on_elemental_damage_hit_%_chance"
 		}
 	},
-	[1278]={
+	[1388]={
 		[1]={
 			[1]={
 				limit={
@@ -31469,14 +33602,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения вызывают срабатывание Кусков льда при убийстве замороженных врагов"
+				text="Усиленные умения вызывают срабатывание Кусков льда при на несении смертельного удара по замороженным врагам"
 			}
 		},
 		stats={
 			[1]="trigger_ballistic_ice_chunks_on_killing_frozen_enemy"
 		}
 	},
-	[1279]={
+	[1389]={
 		[1]={
 			[1]={
 				limit={
@@ -31485,14 +33618,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные умения вызывают срабатывание Взрыва костяной шрапнели при убийстве пригвожденных врагов"
+				text="Усиленные умения вызывают срабатывание взрывов Костяной шрапнели при нанесении смертельного удара по пригвожденным врагам"
 			}
 		},
 		stats={
 			[1]="trigger_bone_shrapnel_explosion_on_killing_pinned_enemy"
 		}
 	},
-	[1280]={
+	[1390]={
 		[1]={
 			[1]={
 				limit={
@@ -31521,7 +33654,7 @@ return {
 			[1]="trigger_brand_support_hit_damage_+%_final_vs_branded_enemy"
 		}
 	},
-	[1281]={
+	[1391]={
 		[1]={
 			[1]={
 				limit={
@@ -31537,7 +33670,7 @@ return {
 			[1]="trigger_caltrops_at_end_of_projectile_flight"
 		}
 	},
-	[1282]={
+	[1392]={
 		[1]={
 			[1]={
 				[1]={
@@ -31570,7 +33703,7 @@ return {
 			[1]="trigger_from_hayhoxis_binding_after_x_ms"
 		}
 	},
-	[1283]={
+	[1393]={
 		[1]={
 			[1]={
 				limit={
@@ -31586,7 +33719,7 @@ return {
 			[1]="trigger_frozen_vortex_on_shattering_enemy"
 		}
 	},
-	[1284]={
+	[1394]={
 		[1]={
 			[1]={
 				limit={
@@ -31602,7 +33735,7 @@ return {
 			[1]="trigger_on_attack_hit_against_rare_or_unique"
 		}
 	},
-	[1285]={
+	[1395]={
 		[1]={
 			[1]={
 				limit={
@@ -31618,7 +33751,7 @@ return {
 			[1]="trigger_on_trigger_link_target_hit"
 		}
 	},
-	[1286]={
+	[1396]={
 		[1]={
 			[1]={
 				limit={
@@ -31634,7 +33767,7 @@ return {
 			[1]="trigger_poison_spore_pustule"
 		}
 	},
-	[1287]={
+	[1397]={
 		[1]={
 			[1]={
 				limit={
@@ -31659,7 +33792,7 @@ return {
 			[1]="trigger_prismatic_burst_on_hit_%_chance"
 		}
 	},
-	[1288]={
+	[1398]={
 		[1]={
 			[1]={
 				limit={
@@ -31675,7 +33808,7 @@ return {
 			[1]="trigger_skills_refund_half_energy_spent_chance_%"
 		}
 	},
-	[1289]={
+	[1399]={
 		[1]={
 			[1]={
 				limit={
@@ -31700,7 +33833,7 @@ return {
 			[1]="trigger_spiked_gauntlets_for_X_hits_after_thorns_trigger"
 		}
 	},
-	[1290]={
+	[1400]={
 		[1]={
 			[1]={
 				limit={
@@ -31716,7 +33849,7 @@ return {
 			[1]="trigger_titanic_arrows_on_impact"
 		}
 	},
-	[1291]={
+	[1401]={
 		[1]={
 			[1]={
 				limit={
@@ -31732,7 +33865,7 @@ return {
 			[1]="triggered_by_brand_support"
 		}
 	},
-	[1292]={
+	[1402]={
 		[1]={
 			[1]={
 				limit={
@@ -31748,7 +33881,7 @@ return {
 			[1]="triggered_by_divine_cry"
 		}
 	},
-	[1293]={
+	[1403]={
 		[1]={
 			[1]={
 				limit={
@@ -31782,7 +33915,7 @@ return {
 			[2]="support_manaforged_arrows_mana_cost_%_threshold"
 		}
 	},
-	[1294]={
+	[1404]={
 		[1]={
 			[1]={
 				limit={
@@ -31798,7 +33931,7 @@ return {
 			[1]="triggered_by_spiritual_cry"
 		}
 	},
-	[1295]={
+	[1405]={
 		[1]={
 			[1]={
 				limit={
@@ -31814,7 +33947,7 @@ return {
 			[1]="triggered_fan_the_flames_spread_ignite_to_hit_enemies"
 		}
 	},
-	[1296]={
+	[1406]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -31853,90 +33986,14 @@ return {
 			[1]="triggered_skill_damage_+%"
 		}
 	},
-	[1297]={
+	[1407]={
 		[1]={
 		},
 		stats={
 			[1]="triggers_burning_runes_on_placing_ground_rune"
 		}
 	},
-	[1298]={
-		[1]={
-			[1]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					},
-					[2]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="При наложении шока на врага, когда в радиусе {0} находится как минимум {1} враг с шоком и вне Шокового разрыва, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание Шокового разрыва"
-			},
-			[2]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					},
-					[2]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="При наложении шока на врага, когда в радиусе {0} находится как минимум {1} врага(-ов) с шоком и вне Шокового разрыва, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание Шокового разрыва"
-			},
-			[3]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					},
-					[2]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="При наложении шока на врага, когда в радиусе {0} находится как минимум {1} враг с шоком и вне Шокового разрыва, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание Шокового разрыва"
-			},
-			[4]={
-				[1]={
-					k="divide_by_ten_1dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					},
-					[2]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="При наложении шока на врага, когда в радиусе {0} находится как минимум {1} врага(-ов) с шоком и вне Шокового разрыва, усиленные умения поглощают шок на всех врагах в радиусе {0} м и вызывают срабатывание Шокового разрыва"
-			}
-		},
-		stats={
-			[1]="try_consuming_shock_to_trigger_shocking_rift_in_radius_on_shocking_enemy",
-			[2]="consume_shock_of_X_enemies_to_trigger_shocking_rift"
-		}
-	},
-	[1299]={
+	[1408]={
 		[1]={
 			[1]={
 				limit={
@@ -31952,7 +34009,7 @@ return {
 			[1]="wall_is_created_along_a_fissure_instead"
 		}
 	},
-	[1300]={
+	[1409]={
 		[1]={
 			[1]={
 				limit={
@@ -31968,7 +34025,7 @@ return {
 			[1]="wall_is_created_in_a_circle_instead"
 		}
 	},
-	[1301]={
+	[1410]={
 		[1]={
 			[1]={
 				limit={
@@ -31984,7 +34041,7 @@ return {
 			[1]="warcry_bypass_cooldown_spending_X_rage_instead_of_endurance_charge"
 		}
 	},
-	[1302]={
+	[1411]={
 		[1]={
 			[1]={
 				limit={
@@ -32052,7 +34109,7 @@ return {
 			[2]="warcry_echo_delay_ms_from_support"
 		}
 	},
-	[1303]={
+	[1412]={
 		[1]={
 			[1]={
 				[1]={
@@ -32081,7 +34138,7 @@ return {
 			[1]="warcry_echo_area_of_effect_+%_final_per_repeat"
 		}
 	},
-	[1304]={
+	[1413]={
 		[1]={
 			[1]={
 				limit={
@@ -32097,7 +34154,7 @@ return {
 			[1]="warcry_grant_X_rage_per_5_power"
 		}
 	},
-	[1305]={
+	[1414]={
 		[1]={
 			[1]={
 				limit={
@@ -32126,7 +34183,7 @@ return {
 			[1]="warcry_speed_+%"
 		}
 	},
-	[1306]={
+	[1415]={
 		[1]={
 			[1]={
 				limit={
@@ -32142,7 +34199,7 @@ return {
 			[1]="warcry_triggers_corrupting_cry"
 		}
 	},
-	[1307]={
+	[1416]={
 		[1]={
 			[1]={
 				limit={
@@ -32158,7 +34215,7 @@ return {
 			[1]="warcry_triggers_paquates_pact"
 		}
 	},
-	[1308]={
+	[1417]={
 		[1]={
 			[1]={
 				limit={
@@ -32187,7 +34244,7 @@ return {
 			[1]="weapon_elemental_damage_+%"
 		}
 	},
-	[1309]={
+	[1418]={
 		[1]={
 			[1]={
 				limit={
@@ -32203,7 +34260,7 @@ return {
 			[1]="wither_applies_additional_wither_%"
 		}
 	},
-	[1310]={
+	[1419]={
 		[1]={
 			[1]={
 				limit={
@@ -32219,7 +34276,7 @@ return {
 			[1]="wither_on_hit_chance_rollovercapped"
 		}
 	},
-	[1311]={
+	[1420]={
 		[1]={
 			[1]={
 				limit={
@@ -32244,7 +34301,7 @@ return {
 			[1]="withered_on_chaos_damage_hit_chance_%"
 		}
 	},
-	[1312]={
+	[1421]={
 		[1]={
 			[1]={
 				[1]={
@@ -32264,7 +34321,7 @@ return {
 			[1]="withered_on_hit_chance_%_for_every_100%_target_ailment_threshold_dealt_as_chaos_damage"
 		}
 	},
-	[1313]={
+	[1422]={
 		[1]={
 			[1]={
 				limit={
@@ -32293,7 +34350,7 @@ return {
 			[1]="support_active_skill_consume_enemy_freeze_to_gain_damage_+%_final"
 		}
 	},
-	[1314]={
+	[1423]={
 		[1]={
 			[1]={
 				limit={
@@ -32322,7 +34379,23 @@ return {
 			[1]="support_morrigans_refuge_damage_+%_final_vs_frozen_enemies"
 		}
 	},
-	[1315]={
+	[1424]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="На вас действует Мистицизм при полном энергетическом щите, пока активно усиленное умение"
+			}
+		},
+		stats={
+			[1]="you_have_mysticism_while_on_full_energy_shield"
+		}
+	},
+	[1425]={
 		[1]={
 			[1]={
 				limit={
@@ -32347,7 +34420,23 @@ return {
 			[1]="your_marks_spread_to_a_nearby_enemies_on_consume_%_chance"
 		}
 	},
-	[1316]={
+	[1426]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные ловушки могут быть сдетонированы умениями-детонаторами"
+			}
+		},
+		stats={
+			[1]="hazard_can_be_detonated_by_detonator_skills"
+		}
+	},
+	[1427]={
 		[1]={
 			[1]={
 				limit={
@@ -32363,7 +34452,7 @@ return {
 			[1]="support_active_skill_consume_enemy_freeze_to_apply_chill"
 		}
 	},
-	[1317]={
+	[1428]={
 		[1]={
 			[1]={
 				limit={
@@ -32392,23 +34481,7 @@ return {
 			[1]="support_spell_rapid_fire_repeat_use_damage_+%_final"
 		}
 	},
-	[1318]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Каждая мина с усиленным умением накладывает {0}% шанс нанести двойной урон ударами по врагам рядом с ней, вплоть до максимума в 100%"
-			}
-		},
-		stats={
-			[1]="support_remote_mine_2_chance_to_deal_double_damage_%_against_enemies_near_mines"
-		}
-	},
-	[1319]={
+	[1429]={
 		[1]={
 			[1]={
 				limit={
@@ -32424,7 +34497,7 @@ return {
 			[1]="minion_larger_aggro_radius"
 		}
 	},
-	[1320]={
+	[1430]={
 		[1]={
 			[1]={
 				limit={
@@ -32440,7 +34513,7 @@ return {
 			[1]="minions_are_defensive"
 		}
 	},
-	[1321]={
+	[1431]={
 		[1]={
 			[1]={
 				limit={
@@ -32456,7 +34529,7 @@ return {
 			[1]="support_slam_chance_for_one_additional_aftershock_%"
 		}
 	},
-	[1322]={
+	[1432]={
 		[1]={
 			[1]={
 				limit={
@@ -32472,7 +34545,7 @@ return {
 			[1]="support_warcries_explode_ice_crystals"
 		}
 	},
-	[1323]={
+	[1433]={
 		[1]={
 			[1]={
 				limit={
@@ -32488,7 +34561,7 @@ return {
 			[1]="support_slam_chance_for_two_additional_aftershocks_%"
 		}
 	},
-	[1324]={
+	[1434]={
 		[1]={
 			[1]={
 				limit={
@@ -32497,14 +34570,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные боевые кличи подрывают ваши куски льда"
+				text="Усиленные боевые кличи детонируют ваши ледяные фрагменты"
 			}
 		},
 		stats={
 			[1]="support_warcries_detonate_your_ice_fragments"
 		}
 	},
-	[1325]={
+	[1435]={
 		[1]={
 			[1]={
 				limit={
@@ -32520,7 +34593,7 @@ return {
 			[1]="fully_broken_armour_and_sundered_armour_you_inflict_also_applies_to_cold_and_lightning_damage"
 		}
 	},
-	[1326]={
+	[1436]={
 		[1]={
 			[1]={
 				limit={
@@ -32549,7 +34622,7 @@ return {
 			[1]="support_culling_strike_threshold_+%_on_cull_for_seconds_from_code"
 		}
 	},
-	[1327]={
+	[1437]={
 		[1]={
 			[1]={
 				limit={
@@ -32578,7 +34651,7 @@ return {
 			[1]="support_last_gasp_attack_and_cast_speed_+%_while_undying"
 		}
 	},
-	[1328]={
+	[1438]={
 		[1]={
 			[1]={
 				limit={
@@ -32594,7 +34667,7 @@ return {
 			[1]="returning_projectiles_always_pierce"
 		}
 	},
-	[1329]={
+	[1439]={
 		[1]={
 			[1]={
 				limit={
@@ -32610,7 +34683,7 @@ return {
 			[1]="support_slam_chance_for_three_additional_aftershocks_%"
 		}
 	},
-	[1331]={
+	[1441]={
 		[1]={
 			[1]={
 				limit={
@@ -32639,7 +34712,7 @@ return {
 			[1]="support_unstable_earth_damage_+%_final"
 		}
 	},
-	[1332]={
+	[1442]={
 		[1]={
 			[1]={
 				limit={
@@ -32648,7 +34721,7 @@ return {
 						[2]="#"
 					}
 				},
-				text="Усиленные боевые кличи улучшают дополнительно {0} атак(-и), если они разрушили суммарно как минимум 5 ледяных кристаллов и кусков льда"
+				text="Усиленные боевые кличи улучшают {0} дополнительных атак, если они разрушают суммарно как минимум 5кусков льда и ледяных фрагментов"
 			}
 		},
 		stats={

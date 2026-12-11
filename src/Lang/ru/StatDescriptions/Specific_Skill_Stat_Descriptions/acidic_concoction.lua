@@ -42,24 +42,24 @@ return {
 			[1]="active_skill_base_area_of_effect_radius"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				[1]={
-					k="divide_by_ten_1dp_if_required",
+					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
 				},
 				limit={
 					[1]={
-						[1]=10,
-						[2]=10
+						[1]=1000,
+						[2]=1000
 					}
 				},
-				text="Радиус взрыва равен {0} м"
+				text="Длительность облака - {0} секунда"
 			},
 			[2]={
 				[1]={
-					k="divide_by_ten_1dp_if_required",
+					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
 				},
 				limit={
@@ -68,14 +68,14 @@ return {
 						[2]="#"
 					}
 				},
-				text="Радиус взрыва равен {0} м"
+				text="Длительность облака - {0} секунд(-ы)"
 			}
 		},
 		stats={
-			[1]="active_skill_base_secondary_area_of_effect_radius"
+			[1]="base_skill_effect_duration"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -89,31 +89,6 @@ return {
 		},
 		stats={
 			[1]="cannot_poison"
-		}
-	},
-	[5]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=100,
-						[2]=100
-					}
-				},
-				text="Враги теряют здоровье в размере ожидаемого оставшегося урона от поглощенного яда"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Враги теряют здоровье в размере {0}% от ожидаемого оставшегося урона от поглощенного яда"
-			}
-		},
-		stats={
-			[1]="poison_concoction_poison_burst_physical_damage_equal_to_%_of_strongest_active_poison"
 		}
 	},
 	[6]={

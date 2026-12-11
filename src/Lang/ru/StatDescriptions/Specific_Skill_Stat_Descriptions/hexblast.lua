@@ -69,7 +69,7 @@ return {
 			[1]="active_skill_secondary_area_of_effect_radius"
 		}
 	},
-	[5]={
+	[7]={
 		[1]={
 			[1]={
 				limit={

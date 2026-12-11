@@ -241,38 +241,6 @@ return {
 						[2]="#"
 					}
 				},
-				text="На {0}% больше накопления шкалы заморозки по промокшим врагам"
-			}
-		},
-		stats={
-			[1]="thunderstorm_wet_debuff_hit_damage_freeze_multiplier_+%_final"
-		}
-	},
-	[11]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Промокшие враги имеют на {0}% больший шанс получить шок"
-			}
-		},
-		stats={
-			[1]="thunderstorm_wet_debuff_shock_chance_on_+%_final"
-		}
-	},
-	[12]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
 				text="Лимит Гроз@{0}"
 			}
 		},
@@ -280,7 +248,7 @@ return {
 			[1]="virtual_lightning_storm_max_number_of_storms"
 		}
 	},
-	[13]={
+	[11]={
 		[1]={
 			[1]={
 				[1]={
@@ -293,21 +261,21 @@ return {
 						[2]="#"
 					}
 				},
-				text="Длительность промокания - {0} секунда"
+				text="Длительность промокания на целях - {0} секунда"
 			}
 		},
 		stats={
 			[1]="base_secondary_skill_effect_duration"
 		}
 	},
-	[14]={
+	[12]={
 		[1]={
 		},
 		stats={
 			[1]="secondary_skill_effect_duration"
 		}
 	},
-	[15]={
+	[13]={
 		[1]={
 			[1]={
 				limit={

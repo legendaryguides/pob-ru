@@ -2,14 +2,14 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[1]={
+	[2]={
 		[1]={
 		},
 		stats={
 			[1]="active_skill_area_of_effect_radius"
 		}
 	},
-	[2]={
+	[3]={
 		[1]={
 			[1]={
 				[1]={

@@ -77,28 +77,12 @@ return {
 	},
 	[4]={
 		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Смерчи наносят удары с частотой в {0}% от скорости атаки"
-			}
-		},
-		stats={
-			[1]="sandstorm_swipe_hit_frequency_attack_speed_%"
-		}
-	},
-	[5]={
-		[1]={
 		},
 		stats={
 			[1]="skill_effect_duration"
 		}
 	},
-	[6]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -114,7 +98,7 @@ return {
 			[1]="twister_damage_+%_final_per_whirling_slash_stage"
 		}
 	},
-	[7]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -130,7 +114,7 @@ return {
 			[1]="twister_gain_%_elemental_damage_of_corresponding_type"
 		}
 	},
-	[8]={
+	[7]={
 		[1]={
 			[1]={
 				[1]={
@@ -163,7 +147,7 @@ return {
 			[1]="twister_hit_interval_ms"
 		}
 	},
-	[9]={
+	[8]={
 		[1]={
 			[1]={
 				limit={
@@ -177,26 +161,6 @@ return {
 		},
 		stats={
 			[1]="twister_%_chance_for_additional_twister"
-		}
-	},
-	[10]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Интервал нанесения ударов смерчем@{0} с"
-			}
-		},
-		stats={
-			[1]="virtual_sandstorm_swipe_hit_interval"
 		}
 	}
 }

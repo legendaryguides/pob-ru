@@ -32,54 +32,23 @@ return {
 			}
 		},
 		stats={
-			[1]="igneous_shield_charge_up_time_ms"
+			[1]="base_cooldown_modifiable_repeat_interval_ms"
 		}
 	},
 	[2]={
 		[1]={
 			[1]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				["gem_quality"]=true,
 				limit={
 					[1]={
 						[1]="#",
 						[2]="#"
 					}
 				},
-				text="{0}% уменьшение времени усиления"
-			},
-			[2]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]=-1
-					}
-				},
-				text="{0}% уменьшение времени усиления"
-			},
-			[3]={
-				[1]={
-					k="negate",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="{0}% увельчение времени усиления"
+				text="Свойства скорости перезарядки умений также применяются\nк частоте насыщений"
 			}
 		},
 		stats={
-			[1]="igneous_shield_charge_up_time_+%"
+			[1]="cooldown_recovery_modifiers_also_apply_to_repeat_interval"
 		}
 	},
 	[3]={
@@ -125,7 +94,7 @@ return {
 		[1]={
 		},
 		stats={
-			[1]="virtual_igneous_shield_charge_up_time_ms"
+			[1]="virtual_cooldown_modifiable_repeat_interval_ms"
 		}
 	}
 }

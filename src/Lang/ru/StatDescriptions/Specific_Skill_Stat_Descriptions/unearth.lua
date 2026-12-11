@@ -58,6 +58,23 @@ return {
 	[3]={
 		[1]={
 			[1]={
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="На {0}% больше скорости атаки"
+			}
+		},
+		stats={
+			[1]="active_skill_minion_attack_speed_+%_final"
+		}
+	},
+	[4]={
+		[1]={
+			[1]={
 				[1]={
 					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
@@ -131,14 +148,14 @@ return {
 			[2]="quality_display_base_skill_effect_duration_is_gem"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 		},
 		stats={
 			[1]="minion_duration"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -177,7 +194,7 @@ return {
 			[1]="minion_movement_speed_+%"
 		}
 	},
-	[6]={
+	[7]={
 		[1]={
 			[1]={
 				limit={

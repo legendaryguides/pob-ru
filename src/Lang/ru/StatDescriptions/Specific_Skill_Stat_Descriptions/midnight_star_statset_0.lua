@@ -58,5 +58,26 @@ return {
 		stats={
 			[1]="midnight_star_gain_x_ice_seeds_when_you_critically_hit_a_rare_or_unique_enemy"
 		}
+	},
+	[4]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Поглощает Арктических лепестков для создания {1} ледяных кристаллов, если это возможно: {0}"
+			}
+		},
+		stats={
+			[1]="midnight_star_attempt_to_consume_x_ice_seeds_to_create_an_ice_crystal_each_time_you_gain_ice_seeds",
+			[2]="unique_nattblom_crystals_per_trigger"
+		}
 	}
 }

@@ -2,14 +2,14 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[1]={
+	[3]={
 		[1]={
 		},
 		stats={
 			[1]="active_skill_area_of_effect_radius"
 		}
 	},
-	[2]={
+	[4]={
 		[1]={
 			[1]={
 				[1]={
@@ -40,6 +40,31 @@ return {
 		},
 		stats={
 			[1]="active_skill_base_area_of_effect_radius"
+		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_one_hundred_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Это умение накапливает {0} славы, когда вы накладываете шок или поджог на цель"
+			}
+		},
+		stats={
+			[1]="active_skill_hundred_times_generates_glory_per_ignite",
+			[2]="active_skill_hundred_times_generates_glory_per_shock"
 		}
 	}
 }

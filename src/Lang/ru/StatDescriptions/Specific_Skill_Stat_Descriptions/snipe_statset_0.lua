@@ -41,21 +41,5 @@ return {
 		stats={
 			[1]="active_skill_base_area_of_effect_radius"
 		}
-	},
-	[4]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Свойства скорости атаки также влияют на расход ресурсов этим умением"
-			}
-		},
-		stats={
-			[1]="attack_speed_modifiers_apply_to_over_time_cost"
-		}
 	}
 }

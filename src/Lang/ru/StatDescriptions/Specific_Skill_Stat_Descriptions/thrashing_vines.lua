@@ -4,12 +4,28 @@
 return {
 	[1]={
 		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Разросшиеся лианы наносят на {0}% больше урона"
+			}
+		},
+		stats={
+			[1]="plant_skill_damage_+%_final_when_wet"
+		}
+	},
+	[2]={
+		[1]={
 		},
 		stats={
 			[1]="active_skill_area_of_effect_radius"
 		}
 	},
-	[2]={
+	[3]={
 		[1]={
 			[1]={
 				[1]={
@@ -68,7 +84,7 @@ return {
 			[1]="active_skill_base_area_of_effect_radius"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				[1]={
@@ -101,14 +117,14 @@ return {
 			[1]="active_skill_base_tertiary_area_of_effect_radius"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 		},
 		stats={
 			[1]="active_skill_tertiary_area_of_effect_radius"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -124,48 +140,28 @@ return {
 			[1]="awakened_forest_area_of_effect_+%_final_when_wet"
 		}
 	},
-	[6]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Интервал прорастания лоз равен {0}% от времени сотворения этого умения"
-			}
-		},
-		stats={
-			[1]="awakened_forest_spawn_vines_per_X%_cast_time"
-		}
-	},
 	[7]={
 		[1]={
-			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]=1
-					}
-				},
-				text="Лимит областей роста лиан: {0}"
-			},
-			[2]={
-				limit={
-					[1]={
-						[1]=2,
-						[2]="#"
-					}
-				},
-				text="Лимит областей роста лиан: {0}"
-			}
 		},
 		stats={
-			[1]="base_number_of_awakened_forests_allowed"
+			[1]="number_of_awakened_forests_allowed"
 		}
 	},
 	[8]={
+		[1]={
+		},
+		stats={
+			[1]="skill_effect_duration"
+		}
+	},
+	[9]={
+		[1]={
+		},
+		stats={
+			[1]="virtual_thrashing_vines_retarget_cooldown_ms"
+		}
+	},
+	[10]={
 		[1]={
 			[1]={
 				[1]={
@@ -185,34 +181,20 @@ return {
 			[1]="base_skill_effect_duration"
 		}
 	},
-	[9]={
-		[1]={
-		},
-		stats={
-			[1]="number_of_awakened_forests_allowed"
-		}
-	},
-	[10]={
+	[11]={
 		[1]={
 			[1]={
 				limit={
 					[1]={
-						[1]=1,
+						[1]="#",
 						[2]="#"
 					}
 				},
-				text="Разросшиеся лианы наносят на {0}% больше урона"
+				text="Интервал прорастания лоз равен {0}% от времени сотворения этого умения"
 			}
 		},
 		stats={
-			[1]="plant_skill_damage_+%_final_when_wet"
-		}
-	},
-	[11]={
-		[1]={
-		},
-		stats={
-			[1]="skill_effect_duration"
+			[1]="awakened_forest_spawn_vines_per_X%_cast_time"
 		}
 	},
 	[12]={
@@ -245,7 +227,32 @@ return {
 			}
 		},
 		stats={
-			[1]="thrashing_vines_retarget_cooldown_ms"
+			[1]="thrashing_vines_base_retarget_frequency_ms"
+		}
+	},
+	[14]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Лимит областей роста лиан: {0}"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=2,
+						[2]="#"
+					}
+				},
+				text="Лимит областей роста лиан: {0}"
+			}
+		},
+		stats={
+			[1]="base_number_of_awakened_forests_allowed"
 		}
 	}
 }

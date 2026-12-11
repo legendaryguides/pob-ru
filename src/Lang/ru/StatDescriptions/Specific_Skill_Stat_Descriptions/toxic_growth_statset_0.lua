@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[4]={
+	[1]={
 		[1]={
 			[1]={
 				limit={
@@ -79,7 +79,7 @@ return {
 			[3]="quality_display_base_number_of_projectiles_is_gem"
 		}
 	},
-	[5]={
+	[2]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -124,7 +124,7 @@ return {
 			[1]="number_of_poisonbloom_arrow_bloom_allowed"
 		}
 	},
-	[6]={
+	[3]={
 		[1]={
 		},
 		stats={

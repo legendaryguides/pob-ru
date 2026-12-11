@@ -40,6 +40,13 @@ return {
 	},
 	[3]={
 		[1]={
+		},
+		stats={
+			[1]="spellflux_delay_between_fluxes_ms"
+		}
+	},
+	[4]={
+		[1]={
 			[1]={
 				limit={
 					[1]={
@@ -67,7 +74,7 @@ return {
 			[1]="spellflux_frequency_+%_final_per_socketed_valid_spell"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={

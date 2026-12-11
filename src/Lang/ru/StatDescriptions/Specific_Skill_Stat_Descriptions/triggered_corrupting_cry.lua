@@ -86,5 +86,25 @@ return {
 		stats={
 			[1]="skill_effect_duration"
 		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_one_hundred",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Накладывает на {0}% больше оскверненной крови за каждые 10 мгновенного расхода здоровья сработавшими умениями"
+			}
+		},
+		stats={
+			[1]="support_corrupting_cry_apply_corrupted_blood_+%_final_permyriad_per_10_upfront_life_cost_of_triggering_skill"
+		}
 	}
 }

@@ -40,6 +40,35 @@ return {
 						[2]="#"
 					}
 				},
+				text="{0}% увеличение шанса критического удара\nпока у вас есть заряд энергии"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% уменьшение шанса критического удара\nпока у вас есть заряд энергии"
+			}
+		},
+		stats={
+			[1]="charge_mastery_crit_chance_+%_with_power_charges"
+		}
+	},
+	[3]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
 				text="На {0}% больше брони, уклонения и энергетического щита пока у вас есть заряд выносливости"
 			},
 			[2]={
@@ -60,7 +89,7 @@ return {
 			[1]="charge_mastery_armour_evasion_energy_shield_+%_final_with_endurance_charges"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -89,7 +118,7 @@ return {
 			[1]="charge_mastery_skill_speed_+%_final_with_frenzy_charges"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -118,7 +147,7 @@ return {
 			[1]="charge_mastery_skill_speed_+%_with_frenzy_charges"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={

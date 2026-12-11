@@ -55,6 +55,39 @@ return {
 						[2]=1000
 					}
 				},
+				text="Длительность осколка - {0} секунда"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Длительность осколка - {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="base_skill_effect_duration"
+		}
+	},
+	[6]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
 				text="Осколки заряжаются через {0} секунду"
 			},
 			[2]={
@@ -75,7 +108,7 @@ return {
 			[1]="permafrost_shard_arming_time_ms"
 		}
 	},
-	[6]={
+	[7]={
 		[1]={
 			[1]={
 				[1]={
@@ -152,7 +185,7 @@ return {
 			[3]="permafrost_shard_bonus_damage_delay_ms"
 		}
 	},
-	[7]={
+	[8]={
 		[1]={
 			[1]={
 				limit={
@@ -175,6 +208,13 @@ return {
 		},
 		stats={
 			[1]="permafrost_shard_limit"
+		}
+	},
+	[9]={
+		[1]={
+		},
+		stats={
+			[1]="skill_effect_duration"
 		}
 	}
 }

@@ -859,19 +859,33 @@ function TreeTabClass:ModifyVariantPopup(node)
 	for _, option in ipairs(node.options) do
 		nameCounts[option.name] = (nameCounts[option.name] or 0) + 1
 	end
+	-- Shown labels in Russian; the list keeps the English ones
+	local ruLabels = { }
 	for _, option in ipairs(node.options) do
 		local label = option.name
+		local ruLabel = L.nodeNameByEnglish(option.name) or option.name
 		if nameCounts[label] > 1 then
 			label = label .. ": " .. table.concat(option.stats, "; ")
+			local ruStats = { }
+			for _, stat in ipairs(option.stats) do
+				t_insert(ruStats, L.nodeLine(stat))
+			end
+			ruLabel = ruLabel .. ": " .. table.concat(ruStats, "; ")
 		end
+		ruLabels[label] = ruLabel
 		t_insert(options, label)
 	end
 	controls.variantSelect = new("DropDownControl"):DropDownControl({ "TOPLEFT", nil, "TOPLEFT" }, { 130, 30, 290, 18 }, options, nil)
+	controls.variantSelect.labelTranslator = function(text)
+		return ruLabels[text] or L.ui(text)
+	end
 	controls.variantSelect.tooltipFunc = function(tooltip, mode, index)
 		tooltip:Clear()
 		if mode ~= "OUT" and node.options[index] then
-			for _, line in ipairs(node.options[index].sd) do
-				tooltip:AddLine(16, "^7" .. line)
+			for _, group in ipairs(L.nodeLineGroups(node.options[index].sd)) do
+				for _, line in ipairs(group.lines) do
+					tooltip:AddLine(16, "^7" .. line)
+				end
 			end
 		end
 	end
@@ -899,7 +913,7 @@ function TreeTabClass:ModifyVariantPopup(node)
 	controls.close = new("ButtonControl"):ButtonControl(nil, { 50, 65, 80, 20 }, "Cancel", function()
 		main:ClosePopup()
 	end)
-	main:OpenPopup(550, 100, "Choose " .. node.name, controls, "save")
+	main:OpenPopup(550, 100, Tf("Choose {0}", L.nodeNameByEnglish(node.name) or node.name), controls, "save")
 end
 
 function TreeTabClass:ModifyAttributePopup(hoverNode, allocMode)

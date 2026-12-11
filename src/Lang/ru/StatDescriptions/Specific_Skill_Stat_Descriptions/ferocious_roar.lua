@@ -75,6 +75,22 @@ return {
 			}
 		},
 		stats={
+			[1]="display_warcry_grant_break_X_armour_on_hit"
+		}
+	},
+	[6]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Улучшенные атаки разрушают {0} брони при нанесении удара"
+			}
+		},
+		stats={
 			[1]="warcry_grant_break_X_armour_on_hit"
 		}
 	}

@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[2]={
+	[1]={
 		[1]={
 			[1]={
 				[1]={
@@ -35,7 +35,7 @@ return {
 			[1]="base_skill_effect_duration"
 		}
 	},
-	[3]={
+	[2]={
 		[1]={
 		},
 		stats={

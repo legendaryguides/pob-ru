@@ -15,7 +15,7 @@ return {
 			}
 		},
 		stats={
-			[1]="display_bear_warcry"
+			[1]="skill_triggered_by_bear_warcry"
 		}
 	},
 	[2]={
@@ -81,6 +81,22 @@ return {
 			[1]={
 				limit={
 					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Ауры знамен также накладывают размещенные умения проклятий на врагов"
+			}
+		},
+		stats={
+			[1]="skill_triggered_by_cultural_banner_ezomyte"
+		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
 						[1]=1,
 						[2]="#"
 					}
@@ -105,7 +121,7 @@ return {
 			[1]="support_blasphemy_curse_effect_+%_final"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -134,7 +150,7 @@ return {
 			[1]="support_spell_totem_cast_speed_+%_final"
 		}
 	},
-	[6]={
+	[7]={
 		[1]={
 			[1]={
 				limit={
@@ -163,7 +179,7 @@ return {
 			[1]="support_attack_totem_attack_speed_+%_final"
 		}
 	},
-	[7]={
+	[8]={
 		[1]={
 			[1]={
 				limit={
@@ -179,9 +195,55 @@ return {
 			[1]="disable_skill_if_melee_attack"
 		}
 	},
-	[8]={
+	[9]={
 		[1]={
 			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="{0}% повышение скорости сотворения чар размещенных умений за каждый призванный тотем"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="{0}% снижение скорости сотворения чар размещенных умений за каждый призванный тотем"
+			}
+		},
+		stats={
+			[1]="totems_spells_cast_speed_+%_per_active_totem"
+		}
+	},
+	[10]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					},
+					[2]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Размещенные умения имеют {0:+d} м к базовому радиусу"
+			},
+			[2]={
 				[1]={
 					k="divide_by_ten_1dp_if_required",
 					v=1
@@ -204,7 +266,7 @@ return {
 			[2]="quality_display_active_skill_base_area_of_effect_radius_is_gem"
 		}
 	},
-	[9]={
+	[11]={
 		[1]={
 			[1]={
 				limit={
@@ -233,7 +295,7 @@ return {
 			[1]="base_cooldown_speed_+%"
 		}
 	},
-	[10]={
+	[12]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -272,7 +334,7 @@ return {
 			[1]="base_curse_duration_+%"
 		}
 	},
-	[11]={
+	[13]={
 		[1]={
 			[1]={
 				limit={
@@ -301,7 +363,7 @@ return {
 			[1]="base_skill_area_of_effect_+%"
 		}
 	},
-	[12]={
+	[14]={
 		[1]={
 			[1]={
 				limit={
@@ -330,7 +392,7 @@ return {
 			[1]="base_skill_cost_efficiency_+%"
 		}
 	},
-	[13]={
+	[15]={
 		[1]={
 			[1]={
 				limit={
@@ -346,7 +408,7 @@ return {
 			[1]="base_skill_ward_cost_as_%_of_life_and_mana_cost"
 		}
 	},
-	[14]={
+	[16]={
 		[1]={
 			[1]={
 				limit={
@@ -362,7 +424,7 @@ return {
 			[1]="cannot_consume_power_frenzy_endurance_charges"
 		}
 	},
-	[15]={
+	[17]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -401,7 +463,7 @@ return {
 			[1]="curse_effect_+%"
 		}
 	},
-	[16]={
+	[18]={
 		[1]={
 			[1]={
 				limit={
@@ -430,27 +492,65 @@ return {
 			[1]="damage_+%"
 		}
 	},
-	[17]={
+	[19]={
 		[1]={
 			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Размещенные умения знамен имеют на {0}% больше силы ауры"
+			},
+			[2]={
 				[1]={
-					k="divide_by_one_hundred_2dp_if_required",
+					k="negate",
 					v=1
 				},
 				limit={
 					[1]={
 						[1]="#",
-						[2]="#"
+						[2]=-1
 					}
 				},
-				text="Размещенные атаки поглощают 10 энергии за каждые {0} секунд(-ы) базового времени атаки умения для создания Образа"
+				text="Размещенные умения знамен имеют на {0}% меньше силы ауры"
 			}
 		},
 		stats={
-			[1]="feral_invocation_energy_cost_per_X_ms_of_base_attack_time"
+			[1]="enduring_legacy_aura_effect_+%_final"
 		}
 	},
-	[18]={
+	[20]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Размещенные умения знамен имеют на {0}% больше области действия"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Размещенные умения знамен имеют на {0}% меньше области действия"
+			}
+		},
+		stats={
+			[1]="enduring_legacy_banner_area_of_effect_+%_final"
+		}
+	},
+	[21]={
 		[1]={
 			[1]={
 				[1]={
@@ -492,7 +592,7 @@ return {
 			[2]="generic_ongoing_trigger_triggers_at_maximum_energy"
 		}
 	},
-	[19]={
+	[22]={
 		[1]={
 			[1]={
 				limit={
@@ -521,7 +621,7 @@ return {
 			[1]="mantra_of_illusions_triggered_skill_attack_speed_+%_final"
 		}
 	},
-	[20]={
+	[23]={
 		[1]={
 			[1]={
 				limit={
@@ -550,7 +650,7 @@ return {
 			[1]="mantra_of_illusions_triggered_skill_damage_+%_final"
 		}
 	},
-	[21]={
+	[24]={
 		[1]={
 			[1]={
 				["gem_quality"]=true,
@@ -589,7 +689,52 @@ return {
 			[1]="mark_effect_+%"
 		}
 	},
-	[22]={
+	[25]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Размещенные умения расходуют на {0}% больше маны"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Размещенные умения расходуют на {0}% меньше маны"
+			}
+		},
+		stats={
+			[1]="meta_totem_support_mana_cost_+%_final"
+		}
+	},
+	[26]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Базовое время перезарядки размещенных умений\nдобавляется к времени перезарядки Мортиры"
+			}
+		},
+		stats={
+			[1]="skill_base_cooldown_is_added_to_mortar_cannon"
+		}
+	},
+	[27]={
 		[1]={
 			[1]={
 				limit={
@@ -618,7 +763,7 @@ return {
 			[1]="skill_effect_duration_+%"
 		}
 	},
-	[23]={
+	[29]={
 		[1]={
 			[1]={
 				limit={
@@ -647,7 +792,81 @@ return {
 			[1]="curse_effect_+%"
 		}
 	},
-	[24]={
+	[30]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Размещенные умения имеют на {0}% больше скорости атаки"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Размещенные умения имеют на {0}% меньше скорости атаки"
+			}
+		},
+		stats={
+			[1]="support_grenade_ballista_attack_speed_+%_final"
+		}
+	},
+	[31]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Размещенные умения наносят на {0}% больше урона"
+			},
+			[2]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Размещенные умения наносят на {0}% меньше урона"
+			}
+		},
+		stats={
+			[1]="support_grenade_ballista_damage_+%_final"
+		}
+	},
+	[32]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Размещенные ловушки имеют {0}% к превосходящему шансу повторной зарядки"
+			}
+		},
+		stats={
+			[1]="trap_rearm_surpassing_%_chance"
+		}
+	},
+	[33]={
 		[1]={
 			[1]={
 				limit={
@@ -676,7 +895,46 @@ return {
 			[1]="trigger_meta_gem_damage_+%_final"
 		}
 	},
-	[25]={
+	[34]={
+		[1]={
+			[1]={
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Усиленные чары наносят увеличенный на {0}% урон при срабатывании"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Усиленные срабатывающие чары наносят увеличенный на {0}% урон"
+			},
+			[3]={
+				[1]={
+					k="negate",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]=-1
+					}
+				},
+				text="Усиленные срабатывающие чары наносят уменьшенный на {0}% урон"
+			}
+		},
+		stats={
+			[1]="triggered_skill_damage_+%"
+		}
+	},
+	[35]={
 		[1]={
 			[1]={
 				limit={
@@ -705,7 +963,7 @@ return {
 			[1]="warcry_buff_effect_+%"
 		}
 	},
-	[26]={
+	[36]={
 		[1]={
 			[1]={
 				limit={
@@ -739,7 +997,7 @@ return {
 			[2]="skill_empower_limitation_specifier_for_stat_description"
 		}
 	},
-	[27]={
+	[37]={
 		[1]={
 			[1]={
 				limit={

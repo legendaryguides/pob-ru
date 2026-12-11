@@ -63,15 +63,15 @@ describe("TreeTab", function()
 		local tooltip = dropdown.tooltip
 
 		dropdown.tooltipFunc(tooltip, "HOVER", 1)
-		assert.are.equals("^7Can Allocate Passive Skills from the Sorceress's starting point", tooltip.lines[1].text)
-		assert.are.equals("^7Grants 4 Passive Skill Points", tooltip.lines[2].text)
+		assert.are.equals("^7Можно выбрать пассивные умения из начальной точки Чародейки", tooltip.lines[1].text)
+		assert.are.equals("^7Дарует 4 очка(-ов) пассивных умений", tooltip.lines[2].text)
 
 		dropdown.tooltipFunc(tooltip, "HOVER", 2)
-		assert.are.equals("^7Can Allocate Passive Skills from the Warrior's starting point", tooltip.lines[1].text)
+		assert.are.equals("^7Можно выбрать пассивные умения из начальной точки Воина", tooltip.lines[1].text)
 		assert.are.equals(2, #tooltip.lines)
 
 		dropdown.tooltipFunc(tooltip, "BODY", 1)
-		assert.are.equals("^7Can Allocate Passive Skills from the Sorceress's starting point", tooltip.lines[1].text)
+		assert.are.equals("^7Можно выбрать пассивные умения из начальной точки Чародейки", tooltip.lines[1].text)
 		dropdown.tooltipFunc(tooltip, "OUT", 1)
 		assert.are.equals(0, #tooltip.lines)
 		main:ClosePopup()

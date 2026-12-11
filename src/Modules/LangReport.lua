@@ -63,8 +63,11 @@ end
 
 function report.build()
 	local bases = newCounter("Base names (data.itemBases)")
-	for name in pairs(data.itemBasesByName) do
-		count(bases, hasCyrillic(L.base(name)), name)
+	for name, list in pairs(data.itemBasesByName) do
+		-- skip names from before 1.0 (data.renamedBases): aliases of the renamed bases
+		if list[1].name == name then
+			count(bases, hasCyrillic(L.base(name)), name)
+		end
 	end
 
 	local uniqueNames = newCounter("Unique names")

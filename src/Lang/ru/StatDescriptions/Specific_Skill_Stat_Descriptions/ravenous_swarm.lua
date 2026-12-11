@@ -79,39 +79,6 @@ return {
 	[4]={
 		[1]={
 			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Длительность роя - {0} секунда"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Длительность роя - {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="base_skill_effect_duration"
-		}
-	},
-	[5]={
-		[1]={
-			[1]={
 				limit={
 					[1]={
 						[1]="#",
@@ -125,21 +92,30 @@ return {
 			[1]="cooldown_recovery_modifiers_also_apply_to_repeat_interval"
 		}
 	},
-	[6]={
+	[5]={
 		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Призывает роев: {0}"
+			}
 		},
 		stats={
-			[1]="minion_duration"
+			[1]="ravenous_swarm_maximum_swarm_count"
 		}
 	},
-	[7]={
+	[6]={
 		[1]={
 		},
 		stats={
 			[1]="virtual_cooldown_modifiable_repeat_interval_ms"
 		}
 	},
-	[8]={
+	[7]={
 		[1]={
 			[1]={
 				limit={

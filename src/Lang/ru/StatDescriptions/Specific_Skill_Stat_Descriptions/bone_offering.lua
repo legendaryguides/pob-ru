@@ -4,6 +4,46 @@
 return {
 	[2]={
 		[1]={
+		},
+		stats={
+			[1]="active_skill_area_of_effect_radius"
+		}
+	},
+	[3]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=10,
+						[2]=10
+					}
+				},
+				text="Радиус взрыва - {0} м"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Радиус взрыва - {0} м"
+			}
+		},
+		stats={
+			[1]="active_skill_base_area_of_effect_radius"
+		}
+	},
+	[4]={
+		[1]={
 			[1]={
 				[1]={
 					k="milliseconds_to_seconds_2dp_if_required",
@@ -35,7 +75,7 @@ return {
 			[1]="base_skill_effect_duration"
 		}
 	},
-	[3]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -64,7 +104,7 @@ return {
 			[1]="bone_offering_damage_taken_+%_final"
 		}
 	},
-	[4]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -80,7 +120,7 @@ return {
 			[1]="bone_offering_hit_threshold_%_of_maximum_life"
 		}
 	},
-	[5]={
+	[7]={
 		[1]={
 		},
 		stats={

@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[2]={
+	[3]={
 		[1]={
 			[1]={
 				limit={
@@ -27,7 +27,7 @@ return {
 			[1]="mana_costing_lightning_spells_number_of_additional_beam_chains"
 		}
 	},
-	[3]={
+	[4]={
 		[1]={
 			[1]={
 				limit={
@@ -52,7 +52,7 @@ return {
 			[1]="mana_costing_lightning_spells_number_of_additional_beam_splits"
 		}
 	},
-	[4]={
+	[5]={
 		[1]={
 			[1]={
 				limit={
@@ -68,7 +68,7 @@ return {
 			[1]="mana_costing_lightning_spells_projectiles_fork"
 		}
 	},
-	[5]={
+	[6]={
 		[1]={
 			[1]={
 				limit={
@@ -93,7 +93,7 @@ return {
 			[1]="mana_tempest_empowered_spells_split_to_X_additional_targets"
 		}
 	},
-	[6]={
+	[7]={
 		[1]={
 			[1]={
 				limit={

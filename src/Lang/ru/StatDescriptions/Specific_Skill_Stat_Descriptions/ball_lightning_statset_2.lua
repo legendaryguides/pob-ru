@@ -120,7 +120,7 @@ return {
 		[1]={
 		},
 		stats={
-			[1]="skill_effect_duration"
+			[1]="skill_ignited_ground_effect_duration_ms"
 		}
 	},
 	[5]={

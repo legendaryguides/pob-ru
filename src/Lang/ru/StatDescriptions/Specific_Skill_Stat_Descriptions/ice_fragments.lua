@@ -41,5 +41,21 @@ return {
 		stats={
 			[1]="active_skill_base_area_of_effect_radius"
 		}
+	},
+	[3]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от максимума здоровья убитой цели в виде урона от холода"
+			}
+		},
+		stats={
+			[1]="ice_fragments_%_enemy_maximum_life_dealt_as_secondary_cold_damage"
+		}
 	}
 }

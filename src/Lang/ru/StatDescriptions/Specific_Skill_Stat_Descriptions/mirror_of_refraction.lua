@@ -150,19 +150,35 @@ return {
 	},
 	[9]={
 		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Возвращающиеся снаряде не копируются Зеркалами"
+			}
 		},
 		stats={
-			[1]="skill_effect_duration"
+			[1]="returning_projectiles_cannot_trigger_mirror_nova"
 		}
 	},
 	[10]={
 		[1]={
 		},
 		stats={
-			[1]="total_number_of_projectiles_to_fire_from_stats"
+			[1]="skill_effect_duration"
 		}
 	},
 	[11]={
+		[1]={
+		},
+		stats={
+			[1]="total_number_of_projectiles_to_fire_from_stats"
+		}
+	},
+	[12]={
 		[1]={
 		},
 		stats={

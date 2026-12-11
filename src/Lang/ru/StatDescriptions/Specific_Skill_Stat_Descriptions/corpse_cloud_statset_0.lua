@@ -131,7 +131,7 @@ return {
 		[1]={
 		},
 		stats={
-			[1]="skill_effect_duration"
+			[1]="skill_ground_effect_duration"
 		}
 	}
 }

@@ -120,9 +120,35 @@ return {
 	},
 	[4]={
 		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Задержка Молотопада - {0} секунда"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Задержка Молотопада - {0} секунд(-ы)"
+			}
 		},
 		stats={
-			[1]="skill_effect_duration"
+			[1]="skill_unscalable_fall_time_ms"
 		}
 	}
 }

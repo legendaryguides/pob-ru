@@ -7,22 +7,6 @@ return {
 			[1]={
 				limit={
 					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Создает {0}% от потраченного рунического барьера в виде славы для этого умения"
-			}
-		},
-		stats={
-			[1]="active_skill_generates_%_of_ward_spent_as_glory"
-		}
-	},
-	[2]={
-		[1]={
-			[1]={
-				limit={
-					[1]={
 						[1]=1,
 						[2]=1
 					}
@@ -43,7 +27,7 @@ return {
 			[1]="verisium_comet_number_of_minions_to_create"
 		}
 	},
-	[3]={
+	[2]={
 		[1]={
 			[1]={
 				limit={
@@ -68,14 +52,14 @@ return {
 			[1]="base_number_of_verisium_octopus_minions_allowed"
 		}
 	},
-	[4]={
+	[3]={
 		[1]={
 		},
 		stats={
 			[1]="active_skill_area_of_effect_radius"
 		}
 	},
-	[5]={
+	[4]={
 		[1]={
 			[1]={
 				[1]={

@@ -132,6 +132,39 @@ return {
 	[6]={
 		[1]={
 			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1000,
+						[2]=1000
+					}
+				},
+				text="Создает вздыбленную землю с длительностью времени детонации в {0} секунду"
+			},
+			[2]={
+				[1]={
+					k="milliseconds_to_seconds_2dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Создает вздыбленную землю с длительностью времени детонации в {0} секунд(-ы)"
+			}
+		},
+		stats={
+			[1]="base_skill_detonation_time"
+		}
+	},
+	[7]={
+		[1]={
+			[1]={
 				limit={
 					[1]={
 						[1]="#",
@@ -145,44 +178,11 @@ return {
 			[1]="number_of_earthquakes_allowed"
 		}
 	},
-	[7]={
+	[8]={
 		[1]={
 		},
 		stats={
 			[1]="skill_effect_duration"
-		}
-	},
-	[8]={
-		[1]={
-			[1]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]=1000,
-						[2]=1000
-					}
-				},
-				text="Длительность вздыбленной земли - {0} секунда"
-			},
-			[2]={
-				[1]={
-					k="milliseconds_to_seconds_2dp_if_required",
-					v=1
-				},
-				limit={
-					[1]={
-						[1]="#",
-						[2]="#"
-					}
-				},
-				text="Длительность вздыбленной земли - {0} секунд(-ы)"
-			}
-		},
-		stats={
-			[1]="skill_jagged_ground_base_duration_ms"
 		}
 	}
 }

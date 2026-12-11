@@ -120,6 +120,23 @@ return {
 	},
 	[6]={
 		[1]={
+			[1]={
+				["gem_quality"]=true,
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="{0:+d} к максимуму стадий"
+			}
+		},
+		stats={
+			[1]="channelled_slam_max_stages_from_quality"
+		}
+	},
+	[7]={
+		[1]={
 		},
 		stats={
 			[1]="virtual_channelled_slam_max_stages"

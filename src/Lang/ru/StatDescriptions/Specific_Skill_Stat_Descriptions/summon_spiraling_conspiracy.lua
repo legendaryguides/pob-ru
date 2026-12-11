@@ -88,5 +88,21 @@ return {
 		stats={
 			[1]="tangmazu_raven_flock_count"
 		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="К вашей стае может присоединиться максимум {0} ворона(-ов)"
+			}
+		},
+		stats={
+			[1]="skill_specific_stat_description_mode"
+		}
 	}
 }

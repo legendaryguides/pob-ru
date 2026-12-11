@@ -2,14 +2,14 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[3]={
+	[6]={
 		[1]={
 		},
 		stats={
 			[1]="active_skill_area_of_effect_radius"
 		}
 	},
-	[4]={
+	[7]={
 		[1]={
 			[1]={
 				limit={
@@ -38,7 +38,7 @@ return {
 			[1]="active_skill_attack_speed_+%_final_while_dual_wielding"
 		}
 	},
-	[5]={
+	[8]={
 		[1]={
 			[1]={
 				[1]={

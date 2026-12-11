@@ -41,5 +41,53 @@ return {
 		stats={
 			[1]="active_skill_base_area_of_effect_radius"
 		}
+	},
+	[4]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Вызывает вторичный взрыв при нанесении удара по подожженной цели"
+			}
+		},
+		stats={
+			[1]="explosive_shot_do_secondary_explode_on_hitting_ignited_enemy"
+		}
+	},
+	[5]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Наносит {0}% от силы поджога в виде немасштабируемого урона от огня"
+			}
+		},
+		stats={
+			[1]="explosive_shot_secondary_explosion_ignite_damage_per_second_%_as_unscaled_fire_damage"
+		}
+	},
+	[6]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Только один вторичный взрыв от каждого взрыва снаряда может нанести удар по каждой цели"
+			}
+		},
+		stats={
+			[1]="skill_specific_stat_description_mode"
+		}
 	}
 }

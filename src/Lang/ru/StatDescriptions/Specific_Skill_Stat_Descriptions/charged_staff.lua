@@ -42,5 +42,12 @@ return {
 		stats={
 			[1]="charged_staff_buff_duration_per_stack_ms"
 		}
+	},
+	[3]={
+		[1]={
+		},
+		stats={
+			[1]="virtual_charged_staff_buff_duration_per_stack_ms"
+		}
 	}
 }

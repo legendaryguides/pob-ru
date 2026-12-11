@@ -31,6 +31,7 @@ local replacements = {
 	["\226\128\142"] = "",   -- left-to-right mark U+200E
 	["\226\128\143"] = "",   -- right-to-left mark U+200F
 	["\226\128\139"] = "",   -- zero width space U+200B
+	["\204\129"] = "",       -- combining acute accent U+0301 (stress mark: "бо́льшим")
 	["\195\164"] = "a",      -- ä
 	["\195\182"] = "o",      -- ö
 	["\195\188"] = "u",      -- ü
@@ -42,7 +43,7 @@ local replacements = {
 
 -- Text with the characters above replaced; others are kept
 function M.text(text)
-	if type(text) ~= "string" or not text:find("[\194\195\226]") then
+	if type(text) ~= "string" or not text:find("[\194\195\204\226]") then
 		return text
 	end
 	return (text:gsub("[\194-\244][\128-\191]+", function(char)

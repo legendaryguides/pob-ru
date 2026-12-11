@@ -251,7 +251,7 @@ return {
 			}
 		},
 		stats={
-			[1]="firestorm_damage_+%_if_consumed_fire_infusion"
+			[1]="firestorm_damage_+%_final_if_consumed_fire_infusion"
 		}
 	},
 	[9]={

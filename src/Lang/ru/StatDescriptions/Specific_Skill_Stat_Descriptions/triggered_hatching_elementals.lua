@@ -30,22 +30,6 @@ return {
 	[2]={
 		[1]={
 			[1]={
-				limit={
-					[1]={
-						[1]=1,
-						[2]="#"
-					}
-				},
-				text="Уровень приспешников основывается на уровне срабатывающего умения"
-			}
-		},
-		stats={
-			[1]="display_minion_level_from_triggering_skill_level"
-		}
-	},
-	[3]={
-		[1]={
-			[1]={
 				[1]={
 					k="milliseconds_to_seconds_2dp_if_required",
 					v=1
@@ -76,7 +60,7 @@ return {
 			[1]="base_skill_effect_duration"
 		}
 	},
-	[4]={
+	[3]={
 		[1]={
 			[1]={
 				limit={
@@ -101,7 +85,7 @@ return {
 			[1]="maximum_hatching_elementals_allowed"
 		}
 	},
-	[5]={
+	[4]={
 		[1]={
 		},
 		stats={

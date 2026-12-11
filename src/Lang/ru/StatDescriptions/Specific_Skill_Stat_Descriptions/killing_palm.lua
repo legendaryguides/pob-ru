@@ -2,7 +2,7 @@
 -- Item data (c) Grinding Gear Games
 
 return {
-	[1]={
+	[2]={
 		[1]={
 			[1]={
 				limit={

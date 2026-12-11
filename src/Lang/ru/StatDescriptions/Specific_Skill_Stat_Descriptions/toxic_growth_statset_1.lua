@@ -45,17 +45,106 @@ return {
 	[6]={
 		[1]={
 			[1]={
+				[1]={
+					k="per_minute_to_per_second_1dp",
+					v=1
+				},
 				limit={
 					[1]={
 						[1]="#",
 						[2]="#"
 					}
 				},
-				text="Пустулы сохраняют ожидаемый наносимый им урон от яда"
+				text="Разросшиеся пустулы считаются получающими {0} дополнительного урона от яда в секунду"
 			}
 		},
 		stats={
-			[1]="skill_specific_stat_description_mode"
+			[1]="pustules_grow_as_though_taking_X_additional_poison_damage_per_minute_when_overgrown"
+		}
+	},
+	[7]={
+		[1]={
+			[1]={
+				[1]={
+					k="milliseconds_to_seconds_2dp",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Пустулы детонируют на 1% быстрее за каждые {0} полученного урона от отравления"
+			}
+		},
+		stats={
+			[1]="toxic_pustule_duration_expires_1%_faster_per_x_poison_millidamage_taken"
+		}
+	},
+	[8]={
+		[1]={
+			[1]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=10,
+						[2]=10
+					}
+				},
+				text="Получаемый урон от яда добавляет вплоть до {0} м к радиусу взрыва"
+			},
+			[2]={
+				[1]={
+					k="divide_by_ten_1dp_if_required",
+					v=1
+				},
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Получаемый урон от яда добавляет вплоть до {0} м к радиусу взрыва"
+			}
+		},
+		stats={
+			[1]="toxic_pustule_max_additional_burst_base_radius_+"
+		}
+	},
+	[9]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]="#"
+					}
+				},
+				text="Получаемый урон от яда дарует вплоть до на {0}% больше урона"
+			}
+		},
+		stats={
+			[1]="toxic_pustule_max_burst_damage_+%_final_from_stored_poison"
+		}
+	},
+	[10]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Пустулы получают максимальный бонус к урону и радиусу после получения {0} суммарного урона от яда"
+			}
+		},
+		stats={
+			[1]="toxic_pustule_poison_damage_taken_for_max_damage_and_area_bonus"
 		}
 	}
 }

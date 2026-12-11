@@ -158,5 +158,30 @@ return {
 		stats={
 			[1]="virtual_circle_of_power_max_stages"
 		}
+	},
+	[10]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]=1,
+						[2]=1
+					}
+				},
+				text="Лимит Печатей силы: {0}"
+			},
+			[2]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Лимит Печатей силы: {0}"
+			}
+		},
+		stats={
+			[1]="base_number_of_sigil_of_power_allowed"
+		}
 	}
 }

@@ -126,5 +126,21 @@ return {
 		stats={
 			[1]="skill_effect_duration"
 		}
+	},
+	[7]={
+		[1]={
+			[1]={
+				limit={
+					[1]={
+						[1]="#",
+						[2]="#"
+					}
+				},
+				text="Вы не можете получать заряды энергии при использовании этого уменеия"
+			}
+		},
+		stats={
+			[1]="cannot_gain_power_charges_during_skill"
+		}
 	}
 }

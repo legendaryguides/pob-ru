@@ -78,43 +78,27 @@ return {
 	[4]={
 		[1]={
 			[1]={
-				[1]={
-					k="per_minute_to_per_second_2dp_if_required",
-					v=1
-				},
+				["gem_quality"]=true,
 				limit={
 					[1]={
 						[1]="#",
 						[2]="#"
-					},
-					[2]={
-						[1]=0,
-						[2]=0
 					}
 				},
-				text="Дополнительные {0:+d}% избыточного урона вносят вклад в базовый урон от поджога"
+				text="Поджигает как при нанесении {0:+d}% избыточного\nурона в виде немасштабируемого урона от огня"
 			},
 			[2]={
-				[1]={
-					k="per_minute_to_per_second_2dp_if_required",
-					v=1
-				},
 				limit={
 					[1]={
 						[1]="!",
 						[2]=0
-					},
-					[2]={
-						[1]="#",
-						[2]="#"
 					}
 				},
-				text="Базовый урон от поджога составляет {0}% от избыточного урона"
+				text="Поджигает как при нанесении {0}% избыточного\nурона в виде немасштабируемого урона от огня"
 			}
 		},
 		stats={
-			[1]="herald_of_ash_burning_%_overkill_damage_per_minute",
-			[2]="quality_display_herald_of_ash_burning_%_overkill_damage_per_minute_is_gem"
+			[1]="herald_of_ash_%_overkill_damage_as_fire_attack_damage"
 		}
 	},
 	[5]={
