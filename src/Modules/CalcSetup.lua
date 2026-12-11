@@ -1002,8 +1002,7 @@ function calcs.initEnv(build, mode, override, specEnv)
 		modDB:NewMod("MovementSpeed", "INC", data.characterConstants["movement_velocity_+%_per_10_rampage_stacks"], "Base", { type = "Multiplier", var = "Rampage", limit = data.characterConstants["max_rampage_stacks"] / 20, div = 20 })
 		modDB:NewMod("Speed", "INC", 5, "Base", ModFlag.Attack, { type = "Multiplier", var = "SoulEater"})
 		modDB:NewMod("Speed", "INC", 5, "Base", ModFlag.Cast, { type = "Multiplier", var = "SoulEater" })
-		-- Not character constants since 1.0
-		modDB:NewMod("ActiveTrapLimit", "BASE", data.characterConstants["base_number_of_traps_allowed"] or 0, "Base")
+		modDB:NewMod("ActiveTrapLimit", "BASE", data.characterConstants["base_number_of_traps_allowed"] or data.characterConstants["TrapBaseLimit"] or 0, "Base")
 		modDB:NewMod("ActiveMineLimit", "BASE", data.characterConstants["base_number_of_remote_mines_allowed"] or 0, "Base")
 		modDB:NewMod("MineThrowCount", "BASE", 1, "Base")
 		modDB:NewMod("TrapThrowCount", "BASE", 1, "Base")
@@ -2729,12 +2728,11 @@ function calcs.initEnv(build, mode, override, specEnv)
 	end
 
 	-- Gem Studded, Gemling notable support
-	if (slotSupportGemSocketsCount.R >= slotSupportGemSocketsCount.G) and (slotSupportGemSocketsCount.R >= slotSupportGemSocketsCount.B) then
-		env.modDB.conditions["MostNumerousRedSocketedSupports"] = true;
-	elseif (slotSupportGemSocketsCount.G >= slotSupportGemSocketsCount.R) and (slotSupportGemSocketsCount.G >= slotSupportGemSocketsCount.B) then
-		env.modDB.conditions["MostNumerousGreenSocketedSupports"] = true;
-	elseif (slotSupportGemSocketsCount.B >= slotSupportGemSocketsCount.R) and (slotSupportGemSocketsCount.B >= slotSupportGemSocketsCount.G) then
-		env.modDB.conditions["MostNumerousBlueSocketedSupports"] = true;
+	local mostNumerousSupportCount = m_max(slotSupportGemSocketsCount.R, slotSupportGemSocketsCount.G, slotSupportGemSocketsCount.B)
+	if mostNumerousSupportCount > 0 then
+		env.modDB.conditions["MostNumerousRedSocketedSupports"] = slotSupportGemSocketsCount.R == mostNumerousSupportCount
+		env.modDB.conditions["MostNumerousGreenSocketedSupports"] = slotSupportGemSocketsCount.G == mostNumerousSupportCount
+		env.modDB.conditions["MostNumerousBlueSocketedSupports"] = slotSupportGemSocketsCount.B == mostNumerousSupportCount
 	end
 
 	return env, cachedPlayerDB, cachedEnemyDB, cachedMinionDB

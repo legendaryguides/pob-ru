@@ -1603,6 +1603,7 @@ the "Releases" section of the GitHub page.]] ] = [[
 	["Custom PvP Damage multiplier percent:"] = "Свой множитель урона в PvP, %:",
 	["Reserved Darkness:"] = "Удержано тьмы:",
 	["# of Hazards triggered recently:"] = "Число помех, сработавших недавно:",
+	["# of Hazards triggered in past 8s:"] = "Число помех, сработавших за 8 с:",
 	["Distance to enemy:"] = "Расстояние до врага:",
 	["# of times Skill has Forked:"] = "Сколько раз умение разветвилось:",
 	["# of times Skill has Chained:"] = "Сколько раз умение отскочило:",
