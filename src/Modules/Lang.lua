@@ -828,6 +828,30 @@ local function translateName(part)
 end
 L.translateName = translateName
 
+-- Label of a base in the base list. Bases that share a name get the distinction
+-- PoB adds (data.getItemBaseDistinction: an implicit line, a granted skill,
+-- "Level N" or "#N"), in Russian: "Храмовый скипетр (Спасение от огня)"
+function L.baseLabel(name, base, others)
+	local label = L.base(name):gsub(" %(.+%)", "")
+	if not others or #others < 2 then
+		return label
+	end
+	local distinction = data.getItemBaseDistinction(base, others)
+	if not distinction then
+		return label
+	end
+	local level = distinction:match("^Level (%d+)$")
+	local russian
+	if level then
+		russian = L.ui("Level") .. " " .. level
+	elseif distinction:match("^#%d+$") then
+		russian = distinction
+	else
+		russian = skillName(distinction) or L.modLine(distinction)
+	end
+	return label .. " (" .. russian .. ")"
+end
+
 local function translateComposite(body)
 	for _, rule in ipairs(composites) do
 		local parts = { body:match(rule[1]) }
