@@ -68,5 +68,6 @@ runtime/ru-ui-missing.txt
 
 # Local notes for the assistant: specs, plans, project memory
 CLAUDE.md
+docs/UPDATING.md
 docs/superpowers/
 .claude/
