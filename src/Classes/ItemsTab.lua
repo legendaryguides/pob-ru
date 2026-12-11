@@ -4059,7 +4059,16 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 			tooltip:AddLine(fontSizeBig, "^x7F7F7F"..T("Requires Class").." "..(self.build.spec.curClassName == item.classRestriction and colorCodes.POSITIVE or colorCodes.NEGATIVE)..item.classRestriction, "FONTIN SC")
 		end
 		if item.jewelRadiusLabel then
-			tooltip:AddLine(fontSizeBig, "^x7F7F7F"..T("Radius")..": ^7"..item.jewelRadiusLabel, "FONTIN SC")
+			local radiusLine = "^x7F7F7F"..T("Radius")..": ^7"..item.jewelRadiusLabel
+			if item.base and item.base.subType == "Radius"
+				and item.rarity ~= "UNIQUE" and item.rarity ~= "RELIC"
+				and self.build.calcsTab and self.build.calcsTab.mainEnv and self.build.calcsTab.mainEnv.modDB then
+				local upgradePct = self.build.calcsTab.mainEnv.modDB:Sum("INC", nil, "NonUniqueTimeLostJewelRadius")
+				if upgradePct > 0 then
+					radiusLine = radiusLine .. " ^x7F7F7F"..Tf("(+{0}% from tree)", upgradePct)
+				end
+			end
+			tooltip:AddLine(fontSizeBig, radiusLine, "FONTIN SC")
 		end
 		if item.jewelRadiusData and slot and item.jewelRadiusData[slot.nodeId] then
 			local radiusData = item.jewelRadiusData[slot.nodeId]
@@ -4271,7 +4280,7 @@ function ItemsTabClass:AddItemTooltip(tooltip, item, slot, dbMode, maxWidth)
 			tooltip:AddSeparator(10)
 		end
 		if item.mirrored then
-			tooltip:AddLine(fontSizeBig, colorCodes.NEGATIVE..T("Mirrored"), "FONTIN SC")
+			tooltip:AddLine(fontSizeBig, colorCodes.MAGIC..T("Mirrored"), "FONTIN SC")
 		end
 		if item.sanctified then
 			tooltip:AddLine(fontSizeBig, colorCodes.FRACTURED..T("Sanctified"), "FONTIN SC")

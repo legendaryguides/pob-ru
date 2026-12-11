@@ -109,6 +109,7 @@ return {
 	["metres"] = "м",
 	["Requires Class"] = "Требуется класс",
 	["Radius"] = "Радиус",
+	["(+{0}% from tree)"] = "(+{0}% от дерева)",
 	["Attributes in Radius"] = "Характеристики в радиусе",
 	["Socketed Jewel Effect"] = "Эффект размещённого самоцвета",
 	["Twice Corrupted"] = "Дважды осквернено",
