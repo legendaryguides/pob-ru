@@ -69,15 +69,20 @@ jobs:
           VERSION: ${{ steps.ver.outputs.version }}
         run: |
           cat > notes.md <<EOF
-          **Установщик**: \`PathOfBuilding-PoE2-RU-Setup-$VERSION.exe\` - ставится без прав администратора, обновляется сам.
-          **Без установки**: \`PathOfBuilding-PoE2-RU-$VERSION.zip\` - распаковать и запустить \`Path of Building-PoE2.exe\`.
+          **Установщик**: \`PathOfBuilding-PoE2-RU-Setup.exe\` - ставится без прав администратора, обновляется сам.
+          **Без установки**: \`PathOfBuilding-PoE2-RU.zip\` - распаковать и запустить \`Path of Building-PoE2.exe\`.
 
           Если Windows пишет «Windows защитила ваш компьютер»: «Подробнее» -> «Выполнить в любом случае».
           Если программа не запускается с ошибкой про SimpleGraphic.dll - выключите Smart App Control (Безопасность Windows -> Управление приложениями/браузером).
           EOF
+          # Release files have no version in the name: the landing page links to
+          # releases/latest/download/<name>, which needs the same name in every release.
+          # (Auto-update reads the master/beta branches, not the release files.)
+          mv "dist/PathOfBuilding-PoE2-RU-Setup-$VERSION.exe" dist/PathOfBuilding-PoE2-RU-Setup.exe
+          mv "dist/PathOfBuilding-PoE2-RU-$VERSION.zip" dist/PathOfBuilding-PoE2-RU.zip
           gh release create "$GITHUB_REF_NAME" \
-            "dist/PathOfBuilding-PoE2-RU-Setup-$VERSION.exe" \
-            "dist/PathOfBuilding-PoE2-RU-$VERSION.zip" \
+            dist/PathOfBuilding-PoE2-RU-Setup.exe \
+            dist/PathOfBuilding-PoE2-RU.zip \
             --title "$GITHUB_REF_NAME" --notes-file notes.md
 
       - name: Publish update branches
