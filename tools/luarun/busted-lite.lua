@@ -146,10 +146,48 @@ local function makeProxy(negated)
 	})
 end
 
+-- spy.on(object, methodName): wraps the method and counts calls; :revert() puts it back
+local function spyCheck(s, neg, count)
+	local ok = count and #s.calls == count or not count and #s.calls > 0
+	if neg then ok = not ok end
+	if not ok then
+		error(string.format("spy was called %d time(s), expected %s%s", #s.calls, neg and "not " or "", count and tostring(count) or "at least once"), 3)
+	end
+end
+spy = {
+	on = function(object, methodName)
+		local original = object[methodName]
+		local s = { calls = { } }
+		object[methodName] = function(...)
+			table.insert(s.calls, { ... })
+			return original(...)
+		end
+		function s:revert()
+			object[methodName] = original
+		end
+		return s
+	end,
+}
+local function spyAssert(s)
+	local was = {
+		called = function(count) spyCheck(s, false, count) end,
+		not_called = function() spyCheck(s, true) end,
+	}
+	return {
+		was = was,
+		was_called = was.called,
+		was_not_called = was.not_called,
+		called = was.called,
+	}
+end
+
 assert = setmetatable({ }, {
 	__index = function(_, key)
 		if key == "fail" then
 			return function(msg) error(msg or "assert.fail", 2) end
+		end
+		if key == "spy" then
+			return spyAssert
 		end
 		return makeProxy(false)[key]
 	end,
@@ -176,10 +214,18 @@ function runBustedLite()
 			skipped = skipped + 1
 			print("PENDING " .. test.name)
 		else
+			-- finally(fn) inside a test runs fn after the body, even when it fails
+			local finalizers = { }
+			finally = function(fn) table.insert(finalizers, fn) end
 			local ok, err = xpcall(function()
 				for _, fn in ipairs(collect(test.block, "before", { })) do fn() end
 				test.body()
 			end, debug.traceback)
+			finally = nil
+			for i = #finalizers, 1, -1 do
+				local okFinal, errFinal = xpcall(finalizers[i], debug.traceback)
+				if ok and not okFinal then ok, err = okFinal, errFinal end
+			end
 			local afters = collect(test.block, "after", { })
 			for i = #afters, 1, -1 do
 				local okAfter, errAfter = xpcall(afters[i], debug.traceback)

@@ -809,11 +809,11 @@ local function translateName(part)
 		return known
 	end
 	local title, base = part:match("^(.-), (.+)$")
-	if title and data and data.itemBases and data.itemBases[base] then
+	if title and data and data.itemBasesByName and data.itemBasesByName[base] then
 		local ruTitle = ruUniques()[title] or L.rareName(title) or lookupUI(title) or title
 		return ruTitle .. ", " .. L.base(base):gsub(" %(.+%)", "")
 	end
-	if data and data.itemBases and data.itemBases[part] then
+	if data and data.itemBasesByName and data.itemBasesByName[part] then
 		return L.base(part)
 	end
 	if part:find(", ", 1, true) then

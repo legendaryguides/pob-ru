@@ -63,7 +63,7 @@ end
 
 function report.build()
 	local bases = newCounter("Base names (data.itemBases)")
-	for name in pairs(data.itemBases) do
+	for name in pairs(data.itemBasesByName) do
 		count(bases, hasCyrillic(L.base(name)), name)
 	end
 

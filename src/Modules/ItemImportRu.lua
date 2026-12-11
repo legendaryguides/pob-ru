@@ -69,7 +69,7 @@ local function getMaps()
 	-- Names: Russian -> English
 	maps.bases, maps.baseList = { }, { }
 	for english, entry in pairs(loadLang("Bases")) do
-		if data.itemBases[english] then
+		if data.itemBasesByName[english] then
 			local key = utf8.lower(entry.name)
 			-- Prefer a base without a variant suffix when names repeat
 			if not maps.bases[key] or #english < #maps.bases[key] then

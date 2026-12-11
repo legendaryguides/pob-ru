@@ -17,7 +17,7 @@ tools/luarun/run-all.sh
 
 - `Program.cs` — загружает `runtime/lua51.dll`, делает рабочей папкой `src/`, запускает `run-spec.lua`;
 - `run-spec.lua` — задаёт `package.path/cpath` на `runtime/`, загружает `HeadlessWrapper.lua` (как helper в `.busted`), затем `busted-lite.lua` и спеку;
-- `busted-lite.lua` — минимальная замена busted: `describe`, `it`, `before_each`, `after_each`, `teardown`, `pending` и формы `assert.*`, которые встречаются в спеках. Неизвестная форма — ошибка «unsupported assert», её надо дописать.
+- `busted-lite.lua` — минимальная замена busted: `describe`, `it`, `before_each`, `after_each`, `teardown`, `pending`, `finally`, `spy.on` (+ `assert.spy(...).was_called/was_not_called`) и формы `assert.*`, которые встречаются в спеках. Неизвестная форма — ошибка «unsupported assert», её надо дописать.
 
 Отличия от busted: все тесты одного файла выполняются в одном состоянии Lua (как и у busted с helper), каждый файл — отдельным процессом, поэтому подмены из других спек сюда не доходят (в Docker доходят); теги (`#builds`) не поддерживаются. Как в busted: каждый файл спек работает в своём окружении (присваивание глобальной переменной в спеке не меняет функции PoB), assert без аргументов (кроме `is_nil`) — ошибка.
 

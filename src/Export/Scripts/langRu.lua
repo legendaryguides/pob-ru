@@ -297,7 +297,7 @@ writeFile("../Lang/ru/ClientStrings.lua", clientStringsRu, "Client strings")
 -- Items: base names, item classes, unique names, flavour text, affix names
 --
 
--- English base names exactly as src/Data/Bases has them (see Scripts/bases.lua)
+-- Bases as src/Data/Bases has them (see Scripts/bases.lua), keyed by GGG base type Id
 local itemBases = { }
 local handle = NewFileSearch("../Data/Bases/*.lua")
 while handle do
@@ -306,36 +306,39 @@ while handle do
 		break
 	end
 end
-local function baseDisplayName(name)
-	return (name:gsub("\195\182", "o"):gsub("^%s*(.-)%s*$", "%1"))
-end
--- Base: { name = Russian name, inflection = "MS"/"FS"/"NS"/"MP"/... (gender and number, picks the affix form) }
+-- Base: { name = Russian name, inflection = "MS"/"FS"/"NS"/"MP"/... (gender and number, picks the affix form) },
+-- keyed by the English name PoB shows (bases sharing a name share the entry).
 -- Item class (plural, as in the game) is taken from the same row, keyed by the PoB item type.
 local basesRu = { }
 local itemClassesRu = { }
-for row in dat("BaseItemTypes"):Rows() do
-	local name = baseDisplayName(row.Name)
-	local names = name == "Energy Blade" and { "Energy Blade One Handed", "Energy Blade Two Handed" } or { name }
-	for _, englishName in ipairs(names) do
-		local base = itemBases[englishName]
-		if base and not basesRu[englishName] then
-			local ruRow = datRu("BaseItemTypes"):GetRowByIndex(row._rowIndex)
-			local entry = { name = ru("BaseItemTypes", row, "Name") }
-			if ruRow and #ruRow.Inflection > 0 then
-				entry.inflection = ruRow.Inflection
-			end
-			basesRu[englishName] = entry.name and entry or nil
-			if row.ItemClass and not itemClassesRu[base.type] then
-				itemClassesRu[base.type] = ru("ItemClasses", row.ItemClass, "Name")
-			end
+local baseIds = { }
+for id in pairs(itemBases) do
+	table.insert(baseIds, id)
+end
+table.sort(baseIds)
+for _, id in ipairs(baseIds) do
+	local base = itemBases[id]
+	local row = dat("BaseItemTypes"):GetRow("Id", id)
+	if row and not basesRu[base.name] then
+		local ruRow = datRu("BaseItemTypes"):GetRowByIndex(row._rowIndex)
+		local entry = { name = ru("BaseItemTypes", row, "Name") }
+		if ruRow and #ruRow.Inflection > 0 then
+			entry.inflection = ruRow.Inflection
 		end
+		basesRu[base.name] = entry.name and entry or nil
+	end
+	if row and row.ItemClass and not itemClassesRu[base.type] then
+		itemClassesRu[base.type] = ru("ItemClasses", row.ItemClass, "Name")
 	end
 end
-local baseCount, baseFound = 0, 0
-for name in pairs(itemBases) do
-	baseCount = baseCount + 1
-	if basesRu[name] then
-		baseFound = baseFound + 1
+local baseCount, baseFound, countedNames = 0, 0, { }
+for _, base in pairs(itemBases) do
+	if not countedNames[base.name] then
+		countedNames[base.name] = true
+		baseCount = baseCount + 1
+		if basesRu[base.name] then
+			baseFound = baseFound + 1
+		end
 	end
 end
 writeFile("../Lang/ru/Bases.lua", basesRu, "Item data")
